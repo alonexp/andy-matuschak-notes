@@ -1,6 +1,6 @@
-"""Shared helpers for the Andy Matuschak notes archive.
+"""Andy Matuschak 笔记归档的共享辅助函数。
 
-Standard-library only (Python 3.9+). No external packages, no credentials.
+仅使用标准库（Python 3.9+），无外部依赖，无凭据。
 """
 from __future__ import annotations
 

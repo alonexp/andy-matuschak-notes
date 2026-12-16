@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Collect every public Andy Matuschak note into a local archive.
+"""把 Andy Matuschak 的全部公开笔记采集到本地归档。
 
-Usage:
-  python scripts/collect.py             # fetch missing data, then build outputs (resumes)
+用法：
+  python scripts/collect.py             # 抓取缺失数据，然后构建输出（可断点续跑）
   python scripts/collect.py --fetch-only
-  python scripts/collect.py --rebuild   # rebuild derived files from already-fetched data
-  python scripts/collect.py --fresh     # ignore existing fetch log/data and re-fetch everything
+  python scripts/collect.py --rebuild   # 不抓取，仅从已抓取的数据重建派生文件
+  python scripts/collect.py --fresh     # 忽略现有抓取日志/数据，重新抓取全部内容
 
-The collector uses only the public website:
-  * https://notes.andymatuschak.org/notes/manifest.json  (title/alias -> slug map)
-  * https://notes.andymatuschak.org/<slug>               (HTML page with
-    notetower-initial-data JSON containing noteCache[slug].data)
+采集器只使用公开网站：
+  * https://notes.andymatuschak.org/notes/manifest.json  （标题/别名 -> slug 映射）
+  * https://notes.andymatuschak.org/<slug>               （HTML 页面，内含
+    notetower-initial-data JSON，其中有 noteCache[slug].data）
 
-It is deliberately polite: one global rate limiter, 4 workers, ~8 req/s max,
-clear User-Agent, 3 retries max, every HTTP failure logged.
+采集刻意保持克制：单一全局限速器、4 个工作线程、最高约 8 次请求/秒、
+明确的 User-Agent、最多 3 次重试，所有 HTTP 失败都会记录。
 """
 from __future__ import annotations
 
@@ -336,9 +336,9 @@ def load_discovered() -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--fetch-only", action="store_true", help="only fetch raw data; do not build outputs")
-    ap.add_argument("--rebuild", action="store_true", help="do not fetch; rebuild outputs from data/")
-    ap.add_argument("--fresh", action="store_true", help="delete prior fetch log/note data before starting")
+    ap.add_argument("--fetch-only", action="store_true", help="只抓取原始数据，不构建输出")
+    ap.add_argument("--rebuild", action="store_true", help="不抓取，仅从 data/ 重建输出")
+    ap.add_argument("--fresh", action="store_true", help="开始前删除已有抓取日志和笔记数据")
     args = ap.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)

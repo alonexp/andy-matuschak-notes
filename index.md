@@ -1,15 +1,15 @@
-# Andy Matuschak's Public Notes — Archive Index
+# Andy Matuschak 公开笔记 —— 归档索引
 
-- Source: <https://notes.andymatuschak.org/>
-- Notes archived: **2003**
-- First note fetch: `2026-12-16T10:44:44Z`
-- Last note fetch: `2026-12-16T11:00:56Z`
-- Browseable raw Markdown files: `notes/<slug>.md`
-- Structured manifest: [`manifest.json`](manifest.json)
-- Link graph and unresolved targets: [`links.json`](links.json)
-- Verification report: [`VERIFICATION.md`](VERIFICATION.md)
+- 来源：<https://notes.andymatuschak.org/>
+- 已归档笔记数：**2003**
+- 首次笔记抓取：`2026-12-16T10:44:44Z`
+- 末次笔记抓取：`2026-12-16T11:00:56Z`
+- 可浏览的原始 Markdown 文件：`notes/<slug>.md`
+- 结构化清单：[`manifest.json`](manifest.json)
+- 链接图与未解析目标：[`links.json`](links.json)
+- 校验报告：[`VERIFICATION.md`](VERIFICATION.md)
 
-## All notes (alphabetical by title)
+## 全部笔记（按标题字母排序）
 
 - [Obsession as high-order bit](notes/zTYb9ysCATFYCnvay3V5sF2.md) — `zTYb9ysCATFYCnvay3V5sF2`
 - [10 GUI](notes/zTFkdL4jzcxs7sfSrwrQ8VR.md) — `zTFkdL4jzcxs7sfSrwrQ8VR`
