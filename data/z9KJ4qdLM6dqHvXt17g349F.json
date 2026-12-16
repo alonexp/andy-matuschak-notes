@@ -1,0 +1,29 @@
+{
+  "slug": "z9KJ4qdLM6dqHvXt17g349F",
+  "title": "Ivan Pavlov",
+  "contentMarkdown": "# Ivan Pavlov\n\nPioneer of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] and [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Behaviorism",
+      "linkingNoteSlug": "zKiPNZsc9Eqk7Hvxx7TavqM",
+      "contextBlocks": [
+        "[[z9KJ4qdLM6dqHvXt17g349F:::Ivan Pavlov]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Classical conditioning",
+      "linkingNoteSlug": "z7DEBj8tSRKL4jbwXQTi49b",
+      "contextBlocks": [
+        "A primary idea in [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], pioneered by [[z9KJ4qdLM6dqHvXt17g349F:::Ivan Pavlov]]. The key idea: pairing a neutral conditioned stimulus with an unconditioned stimulus that elicits a response eventually causes the conditioned stimulus to elicit a response. It’s a kind of learning by association."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7DEBj8tSRKL4jbwXQTi49b",
+    "zKiPNZsc9Eqk7Hvxx7TavqM"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

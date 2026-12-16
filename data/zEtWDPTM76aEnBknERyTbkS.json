@@ -1,0 +1,9 @@
+{
+  "slug": "zEtWDPTM76aEnBknERyTbkS",
+  "title": "Attention is All you Need",
+  "contentMarkdown": "# Attention is All you Need\n\n```yaml\ndoc_type: hypothesis-highlights\nurl: 'urn:x-pdf:36c935f5b33714825d5ae1af9c0507b5'\n```\n\n\n\n## Highlights\n\n> The fundamentalconstraint of sequential computation, however, remains [↗](https://hyp.is/joaLQnIUEe-8rM8Z6M4UNA/proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf)\n\n> allowing modeling of dependencies without regard to their distance inthe input or output sequences [↗](https://hyp.is/lohFiHIUEe-RRcO3qAt3Ig/proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf)\n\n> The Transformer allows for significantly more parallelization [↗](https://hyp.is/rr3zAHIUEe-ijd9rYTOmbg/proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf)\n\n> the Transformer this isreduced to a constant number of operations [↗](https://hyp.is/vaKaOHIUEe-p0tPia7QL4A/proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf)\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

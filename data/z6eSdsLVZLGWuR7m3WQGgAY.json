@@ -1,0 +1,68 @@
+{
+  "slug": "z6eSdsLVZLGWuR7m3WQGgAY",
+  "title": "How might the mnemonic medium enable readers in genres outside platform knowledge?",
+  "contentMarkdown": "# How might the mnemonic medium enable readers in genres outside platform knowledge?\n\n[[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]], but we suspect it can help readers connect more deeply to material in other genres, like:\n\n*   persuasive writing\n*   informal discussion\n*   reference material\n    *   Max Roser, 2020-06-15, points out that in some ways, OWiD is more like an augmented spreadsheet than like augmented prose.\n    *   [[zNpHay3Eyohdk2mnjHvqNPC:::Cell Biology by the Numbers]] is in between in an interesting way… it’s also like an augmented spreadsheet, but the expository prose adds much richness, akin to [[zAwYPQGGGv2rPXVWRuHNgij:::Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)]]\n*   academic papers\n*   Twitter threads: [[zJkR7LEzpMF7NzxuGZb1zwC:::Twitter threads could be an interesting context for the mnemonic medium]]\n\nSome challenges from work so far: [[zG29usta2L9LLjkVbnvCzcV:::Lessons learned from applying the mnemonic medium to non-technical texts]]\n\nOne significant difference between these genres and platform knowledge will be significantly increased user variation—both in terms of motivation/purpose and in terms of prior knowledge. I expect this will require the medium to become more flexible. [[z3BAzmUnG7hvAmfhKytuCWF:::How might the mnemonic medium adapt to readers’ differing backgrounds and goals?]]\n\nI suspect that one key approach will be using the medium less to build detailed memory and more in terms of [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]].\n\nOne framing that bears on this question: [[zSKTbk3MzrCU4Dv9nFUrqS7:::What if the mnemonic medium were reframed as a means to engage more deeply with a text?]]\n\nRelated potential mechanisms:\n\n*   [[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Effects of the mnemonic medium on reader memory",
+      "linkingNoteSlug": "zqetsQERteJhyPitmRoaeE",
+      "contextBlocks": [
+        "[[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What if the mnemonic medium were reframed as a means to engage more deeply with a text?",
+      "linkingNoteSlug": "zSKTbk3MzrCU4Dv9nFUrqS7",
+      "contextBlocks": [
+        "In thinking about [[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]], one approach is to use the prompts less as a means for building detailed memory and more as a means for prompting deeper engagement (a la [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]), not just during the reading experience but stretching through time ([[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer note titles with complete phrases to sharpen claims",
+      "linkingNoteSlug": "zLhoRUyjKU665EY16u4XXJy",
+      "contextBlocks": [
+        "Questions also make good note titles because that position creates pressure to make the question get to the core of the matter. Some questions really are evergreen ([[z3CX38AdFzNGcujEwctVj5X:::To what extent is exceptional ability heritable?]]); others are more ephemeral creative prompts ([[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]]). The goal with the latter type of note is to eventually drop the question mark, refactoring it into declarative/imperative notes."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium adapt to readers’ differing backgrounds and goals?",
+      "linkingNoteSlug": "z3BAzmUnG7hvAmfhKytuCWF",
+      "contextBlocks": [
+        "See also: [[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What might constitute canonical uses of the mnemonic medium?",
+      "linkingNoteSlug": "zGi5kDHJWeKAi2QdPQpNasj",
+      "contextBlocks": [
+        "Outside of platform knowledge, our understanding of the applications of the mnemonic medium is much weaker ([[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLgARWxc2xbGQP7LC3s1CSe",
+    "zNpHay3Eyohdk2mnjHvqNPC",
+    "zAwYPQGGGv2rPXVWRuHNgij",
+    "zJkR7LEzpMF7NzxuGZb1zwC",
+    "zG29usta2L9LLjkVbnvCzcV",
+    "z3BAzmUnG7hvAmfhKytuCWF",
+    "zCQuiDgcNqncwB6pTvhdRWk",
+    "zSKTbk3MzrCU4Dv9nFUrqS7",
+    "zGZAVcDnNSnWF3oPLn2JmQp"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

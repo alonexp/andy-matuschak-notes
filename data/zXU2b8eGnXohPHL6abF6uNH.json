@@ -1,0 +1,18 @@
+{
+  "slug": "zXU2b8eGnXohPHL6abF6uNH",
+  "title": "Lesiuk - 2005 - effect of music listening on work performance",
+  "contentMarkdown": "# Lesiuk - 2005 - effect of music listening on work performance\n\n```yaml\nreferenceArchiveUUID: \"5edeb3dd-ecef-4f80-95e9-18daaea50d67\"\nfullTitle: \"The effect of music listening on work performance\"\nauthors: [\"Teresa Lesiuk\"]\n```\n\nExperiments on the effects of background music on software design. Quasi-experimental design: they asked people to stop listening for music in the final week. They find a modest positive effect of music, attributable to affect.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Impact of background music on cognition",
+      "linkingNoteSlug": "zTAu7LhA42PZvSAgzfBW5gR",
+      "contextBlocks": [
+        "[[zXU2b8eGnXohPHL6abF6uNH:::Lesiuk - 2005 - effect of music listening on work performance]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

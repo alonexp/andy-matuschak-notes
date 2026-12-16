@@ -1,0 +1,21 @@
+{
+  "slug": "zJwc8NbVXrAL3qWuD1TShHp",
+  "title": "OEmbed",
+  "contentMarkdown": "# OEmbed\n\nThis simple protocol offers a standardized way to get the embedded representation of a URL, possibly subject to constraints (like size or format). See [spec here](https://oembed.com).\n\nIts primary endpoint responds with HTML suitable for embedding a given URL in client web pages. Most vendors (e.g. Medium, Notion) don’t really want to deal with unrestricted remote HTML embedded into their canvases, so they use OAuth through [[zNVJq9m6pmjwit5XzAzHWJ7:::Embed.ly]], which ensures that the HTML consists solely of an iframe and additionally sandboxes / vets providers.\n\nThe spec also includes a discovery standard: by embedding a suitable `link` tag into the head of a URL, providers can specify the URL of the OEmbed endpoint for that page. For instance:\n\n    <link rel=“alternate” type=“application/json+oembed”\n      href=“http://flickr.com/services/oembed?url=http%3A%2F%2Fflickr.com%2Fphotos%2Fbees%2F2362225867%2F&format=json”\n      title=“Bacon Lollys oEmbed Profile” />\n\nIt seems to me that the spec could have largely obviated the need for [[zNVJq9m6pmjwit5XzAzHWJ7:::Embed.ly]] by adding a way for responses to specify an iframe URL directly, rather than unbounded HTML.\n\nLeah was one of the authors—neat!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Embed.ly",
+      "linkingNoteSlug": "zNVJq9m6pmjwit5XzAzHWJ7",
+      "contextBlocks": [
+        "It’s a relatively thin wrapper around [[zJwc8NbVXrAL3qWuD1TShHp:::OEmbed]] which adds some security and consistency guarantees. In particular, it requires that the responses consist simply of an iframe. Providers are also manually vetted, so clients of Embed.ly are assured that pasted URLs will generally behave reasonably."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNVJq9m6pmjwit5XzAzHWJ7",
+    "zNVJq9m6pmjwit5XzAzHWJ7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

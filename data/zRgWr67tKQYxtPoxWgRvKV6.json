@@ -1,0 +1,34 @@
+{
+  "slug": "zRgWr67tKQYxtPoxWgRvKV6",
+  "title": "Five-factor model",
+  "contentMarkdown": "# Five-factor model\n\nAlso known as “the big five” and the “Big Five personality traits,” these traits are clusters of consistent responses backed out from statistical analysis of psychological survey data.\n\nThe traits:\n\n*   Openness to experience\n*   Conscientiousness\n*   Extroversion\n*   Agreeableness\n*   Neuroticism\n\n## Heritability\n\n*   {Jang} et al ({1996}) ran a large twin study and found substantial heritability: [☉](orbit://task/Ee5fgSXoXZi2_EuLlU9HCA)\n\n> Broad genetic influence on the five dimensions of Neuroticism, Extraversion, Openness, Agreeableness, and Conscientiousness was estimated at 41%, 53%, 61%, 41%, and 44%, respectively.\n\n## References\n\nJang, K. L., Livesley, W. J., & Vemon, P. A. (1996). Heritability of the Big Five Personality Dimensions and Their Facets: A Twin Study. Journal of Personality, 64(3), 577–592. <https://doi.org/10.1111/j.1467-6494.1996.tb00522.x>\n\nTupes, E. C., & Christal, R. E. (1961). *Recurrent Personality Factors Based on Trait Ratings* (ASD-TR-61-97).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "California Psychological Inventory",
+      "linkingNoteSlug": "zY25cEZM97Ak78qZZCAFv7Z",
+      "contextBlocks": [
+        "A self-reporting personality inventory with 20 scales, meant to represent vernacular and recognizable traits. Unlike the [[zRgWr67tKQYxtPoxWgRvKV6:::Five-factor model]], these traits aren’t meant to be orthogonal; some correlate highly with others."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Exceptional ability may correlate with personality traits",
+      "linkingNoteSlug": "zDFvsuQWQXXyThDj8ToCkWQ",
+      "contextBlocks": [
+        "[[zRgWr67tKQYxtPoxWgRvKV6:::Five-factor model]]: creative scientists more extraverted (d = 0.39) and open to experience (d = 0.31)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conscientiousness",
+      "linkingNoteSlug": "zPELxZ4fsZKoFFECgRAEZCS",
+      "contextBlocks": [
+        "One of the [[zRgWr67tKQYxtPoxWgRvKV6:::Five-factor model]]: disciplined, hard-working, dependable, deliberative."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

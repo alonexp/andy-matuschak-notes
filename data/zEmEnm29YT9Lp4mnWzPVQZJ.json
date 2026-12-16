@@ -1,0 +1,51 @@
+{
+  "slug": "zEmEnm29YT9Lp4mnWzPVQZJ",
+  "title": "Memory system practice sessions are too disconnected from activities you actually care about",
+  "contentMarkdown": "# Memory system practice sessions are too disconnected from activities you actually care about\n\n[[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] often feels so abstract: trying to remember a bunch of material from various books and papers you read in the past, all jumbled, in the form of questions you’ve answered before, in an artificial environment. Generously, perhaps, it’s a kind of [[Deliberate practice, after Ericsson]], but it often feels like a chore in part because it’s not *doing the thing*, and the practice session’s emotional connection with *doing the thing* is weak.\n\nCan we create something *like* a retrieval practice session, but much more strongly grounded in what you actually care about? More clearly connected with your actual goals? Situated in the actual activity or context? Embedded in a social context? [[zTLbubuUTz75EDoYizxCSXg:::Think harder about sociality and memory systems]]\n\nRelated:\n\n*   [[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]\n*   [[zCTE5aQmFCnq5mXsDfMpe6B:::Current conception of Orbit is overly memory-focused; where’s the poetry?]]\n*   [[zLYGz27y8Ba6wbQLJbqyXkr:::Taking emotion seriously]]\n\n## References\n\nMichael discusses this in [[z2QzqNwnFdhaLHv7XoYz5Ki:::Building a better memory system - Michael Nielsen]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zEmEnm29YT9Lp4mnWzPVQZJ:::Memory system practice sessions are too disconnected from activities you actually care about]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents",
+      "linkingNoteSlug": "zPiRwRHQxGfF9Zej765PB8M",
+      "contextBlocks": [
+        "Many researchers are trying to make a more efficient [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], but I believe that the critical thing to optimize is *emotional connection to the review session and its contents*—and conversely, to ruthlessly minimize elements which provoke a sigh. These systems, left to their natural inclinations, naturally decay to produce dutiful sessions which feel disconnected from anything that matters to you: [[zEmEnm29YT9Lp4mnWzPVQZJ:::Memory system practice sessions are too disconnected from activities you actually care about]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The dominant culture around spaced repetition memory systems is fixated on meaningless goals",
+      "linkingNoteSlug": "z4ULp2KUgq3hBCJMWTUnLDX",
+      "contextBlocks": [
+        "[[zEmEnm29YT9Lp4mnWzPVQZJ:::Memory system practice sessions are too disconnected from activities you actually care about]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Current conception of Orbit is overly memory-focused; where’s the poetry?",
+      "linkingNoteSlug": "zCTE5aQmFCnq5mXsDfMpe6B",
+      "contextBlocks": [
+        "[[zEmEnm29YT9Lp4mnWzPVQZJ:::Memory system practice sessions are too disconnected from activities you actually care about]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "Deliberate practice, after Ericsson",
+    "zTLbubuUTz75EDoYizxCSXg",
+    "zPiRwRHQxGfF9Zej765PB8M",
+    "zCTE5aQmFCnq5mXsDfMpe6B",
+    "zLYGz27y8Ba6wbQLJbqyXkr",
+    "z2QzqNwnFdhaLHv7XoYz5Ki"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

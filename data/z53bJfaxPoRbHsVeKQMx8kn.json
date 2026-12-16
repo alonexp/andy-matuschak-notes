@@ -1,0 +1,57 @@
+{
+  "slug": "z53bJfaxPoRbHsVeKQMx8kn",
+  "title": "Hypothes.is",
+  "contentMarkdown": "# Hypothes.is\n\nOpen source platform, service, and application for [[zUrzTb6eEALyFKLpSxrgLwh:::Web annotation]].\n\nJSON [export](https://jonudell.info/h/facet/?max=50) tool\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Web annotation",
+      "linkingNoteSlug": "zUrzTb6eEALyFKLpSxrgLwh",
+      "contextBlocks": [
+        "[[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Few digital reading environments support marginal notes",
+      "linkingNoteSlug": "zGsRWkonFv1KGAsWwiYA3he",
+      "contextBlocks": [
+        "[[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] offers a halfway solution, providing some spatialized indexes by way of edge marks in the gutter of its sidebar. But the annotations themselves are presented in a flat list; the edge marks just apply a filter. You still can’t scroll through a document and read the annotations alongside it, as [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]] had depicted in 1972 (!)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might we adapt existing texts to the mnemonic medium, without participation of the author?",
+      "linkingNoteSlug": "zLcjaBnM5J2VdvfYVHKSEfF",
+      "contextBlocks": [
+        "[[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] uses one of these to make its sharable links work: via.hypothes.is injects the target URL."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A dataset of expert-written prompts would help development of prompt generation systems",
+      "linkingNoteSlug": "zAetJawFYvTkJHubeyCbevq",
+      "contextBlocks": [
+        "For that matter, now that I’m using [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] and my own prototype to do much of my prompt-writing about explanatory text, I should consider creating a pipeline which automatically attempts to generate prompts from the same highlights in the same textual context. I can evaluate them with [[zJ7PMGzjcgBUoPjLUHBF9jn:::GPT-4 can probably estimate whether two flashcards are functionally equivalent]] (assuming I get that to work). It’ll also help me determine how often it’s true that [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]], since these prompts won’t have those special annotations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "I write inline prompts using [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] (using the same format as described in [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]])",
+        "When I’m looking at a prompt I’d already written, the [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] interface is such that I’m almost always looking at it *in context*—I see the “nearby” text at the same time. This is great!",
+        "In principal, a huge advantage here *should be* spatiality—the physical association between prompt location and text location. Unfortunately, this effect is diminished in my current prototype because [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] annotations aren’t really spatialized, like Google Docs comments: they sit in a linear list in the sidebar.",
+        "I don’t like that [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] only imports from [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] only once per day. That makes it difficult to fluidly move between writing inline prompts and writing open-ended prose notes, since the note for the web page in question likely doesn’t exist yet.",
+        "There’s an [[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]] plugin which imports directly from [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]]; I’ll try to switch to that.",
+        "Also, [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] doesn’t seem to import [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]]’s document location metadata, so I can’t easily jump back to a page location from a note excerpt."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zUrzTb6eEALyFKLpSxrgLwh"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

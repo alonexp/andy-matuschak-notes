@@ -1,0 +1,20 @@
+{
+  "slug": "zL1spAm8YguH3xjcotd8CC9",
+  "title": "Logseq",
+  "contentMarkdown": "# Logseq\n\nOpen-source local-first implementation of [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]], using an extended Markdown as its data format.\n[Logseq: Your joyful, private digital garden](https://logseq.com)\n\nThey plan to sell backend services.\n\nAppears to have no designer on the team; it’s mostly just a clone of Roam.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Networked note-writing software",
+      "linkingNoteSlug": "zJRmoVPc9vyv8QxSD5voijR",
+      "contextBlocks": [
+        "[[zL1spAm8YguH3xjcotd8CC9:::Logseq]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXYQBEqc4T4YypNmPWwkn1y"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

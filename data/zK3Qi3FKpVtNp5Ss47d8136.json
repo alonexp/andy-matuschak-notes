@@ -1,0 +1,68 @@
+{
+  "slug": "zK3Qi3FKpVtNp5Ss47d8136",
+  "title": "Expertise requires building sophisticated chunk recoding schemes",
+  "contentMarkdown": "# Expertise requires building sophisticated chunk recoding schemes\n\nIn many fields, experts become experts mostly by developing more sophisticated mental representations ([[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]), which amounts to increasing the size of their mental chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]). This increases their information processing capacity ([[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]). This happens through practice: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]\n\n> What sets expert performers apart from everyone else is the quality and quantity of their mental representations.\n\n(Ericsson and Pool, 2016, p. 62, not well-cited)\n\nFor example, the model developed by Simon and Gilmartin (1973) suggests that chess masters have encoded order tens of thousands of chunks. (See also [[zS64tidr4brqfuEo5xs2ySy:::Chase and Simon - Perception in chess]])\n\n[[z2t9jQbyU3uDb5crGY29C5z:::Knowledge work often requires solving search problems]]. Ericsson and Pool suggest that expert search performance comes from more complex chunk schemas (2016, p. 70-72). The argument’s not made very strongly, but because [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], this would seem to explain superior culling and feedback-uptake performance.\n\n---\n\n## References\n\nSimon, H. A., & Gilmartin, K. (1973). A simulation of memory for chess positions. Cognitive Psychology, 5(1), 29–46. <https://doi.org/10.1016/0010-0285(73)90024-8>\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "Central claim: [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Recoding can increase chunk size",
+      "linkingNoteSlug": "z3p78NbwsU2Pi1t3Q24psfB",
+      "contextBlocks": [
+        "This process is important not just because it helps us remember useful information, but because it’s likely the key to how anyone processes any kind of complex material (in particular, [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]). A pianist initially reads individual notes (C, E, G—ah, a C chord!) but later sees that shape as a single chord (ah, a C major triad). It’s not possible to sight-read music of any real complexity with the former-approach."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many people view memory as unimportant to deep creative work",
+      "linkingNoteSlug": "z3R2EmEqQz6CVZifHWYMB7B",
+      "contextBlocks": [
+        "[[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deep understanding requires detailed knowledge of fundamentals",
+      "linkingNoteSlug": "zDxwRLcf5pn3crwNN2EqSYM",
+      "contextBlocks": [
+        "Another argument draws on our understanding of human information processing: [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Good practice encodes more effective chunk recoding schemes",
+      "linkingNoteSlug": "z3QWwvfYS5exfZE53dKwt7r",
+      "contextBlocks": [
+        "[[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]], which can be achieved through effective practice (e.g. [[z9uHnUB5sQeGcEmmmqEGqBV:::Purposeful practice, after Ericsson and Pool]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge work often requires solving search problems",
+      "linkingNoteSlug": "z2t9jQbyU3uDb5crGY29C5z",
+      "contextBlocks": [
+        "Anecdotally, my experiences in design and engineering suggest that experts are better at generating possibilities in the right “regions,” at rapidly culling possibilities which are unlikely to work, and at updating their search based on observations/feedback. One possible explanation: [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSQhVMNeFNGfggB9Pg6MMDX",
+    "zXxUPAFZBthh97wAKBEj7Tq",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "z3p78NbwsU2Pi1t3Q24psfB",
+    "z3QWwvfYS5exfZE53dKwt7r",
+    "zS64tidr4brqfuEo5xs2ySy",
+    "z2t9jQbyU3uDb5crGY29C5z",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "z4biJ7i6da3exh3qmXXohjh",
+  "title": "Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead",
+  "contentMarkdown": "# Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead\n\nTo reach an average of 2 months of demonstrated retention, 2019H1 [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] readers spent an average of 90 minutes reviewing. Because it takes the average reader about 4 hours to read the essay, we can frame the review time as a relative overhead: by spending 35-50% more time with the essay, readers will reliably retain all its details.\n\nIt’s like an add-on. Would you like avocado with your burger for $2 extra? It seems that detailed retention works like that, at least for QCVC. What if you could “purchase that add-on” for anything you read? Or if you could spend 10% more time to retain the subset of details you found most valuable?\n\nThe inevitability associated with this proposition is what makes the mnemonic medium a possible [[zVyJffuisLSjaDVtBtxsmSS:::Executable strategy]] for solving [[zL33c5cHy4bH7HvMcv2py9H:::People seem to forget most of what they read, and they mostly don’t notice]].\n\nJust how small can we make that overhead? Looking at 2019H1 vs. 2019H2 [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] readers (the latter having a more aggressive schedule), it appears that we may have already reduced the cost by 25%.\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019). How can we develop transformative tools for thought? Retrieved December 2, 2019, from <https://numinous.productions/ttft>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Effects of the mnemonic medium on reader memory",
+      "linkingNoteSlug": "zqetsQERteJhyPitmRoaeE",
+      "contextBlocks": [
+        "[[z4biJ7i6da3exh3qmXXohjh:::Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium’s design relies on light-weight prompts",
+      "linkingNoteSlug": "zCfJ4TfWWa24aKoRS7dpNc5",
+      "contextBlocks": [
+        "If we only consider in-essay reading time, it wouldn’t be so bad if prompts took twice as long to answer. 20 minutes instead of 10 minutes in the context of a 3-4 hour reading experience doesn’t seem terribly material. But the efficiencies (or inefficiencies) compound. Most readers require 5-7 repetitions to reach multi-month retention, so at 6 seconds per prompt, we can expect that retaining those 112 prompts “costs” about 90 minutes in the ensuing months. Doubling that number would be a significant burden. (See [[z4biJ7i6da3exh3qmXXohjh:::Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aggressively scaling the mnemonic medium in 2020 is premature",
+      "linkingNoteSlug": "zAMGD5ZWBpmzRD3tMgVqfg1",
+      "contextBlocks": [
+        "Separately, *the medium is not yet good enough*. For example, it’s true that [[z4biJ7i6da3exh3qmXXohjh:::Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead]], but our small experiments have suggested that there’s a huge amount of low-hanging fruit there."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[z4biJ7i6da3exh3qmXXohjh:::Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWAH46Pd3DWGrfdiU8bV25A",
+    "zVyJffuisLSjaDVtBtxsmSS",
+    "zL33c5cHy4bH7HvMcv2py9H",
+    "zWAH46Pd3DWGrfdiU8bV25A"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

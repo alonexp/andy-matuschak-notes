@@ -1,0 +1,247 @@
+{
+  "slug": "zXA8c6XtMLgRCGwJFGnZUvw",
+  "title": "Retrieval practice",
+  "contentMarkdown": "# Retrieval practice\n\nLearning activity designed to produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "in this broader systematic review of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], the authors note that “Effect sizes were generally smaller for experiments with rephrased questions compared to experiments with verbatim or repeated questions.” The effect looks smallish—perhaps d~0.1-0.2.",
+        "[[zCtk2teEZ9Rcu25hx6TEJuh:::Interleaved practice]], which in this instance would involve both [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] and the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]], produces markedly improved results on a delayed transfer test.",
+        "Study primarily designed to assess [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]] vs. [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], but assessment involves inference questions requiring transfer; on these questions, students in the retrieval practice condition performed better than all other conditions (repeated studying, concept mapping), and fairly well in absolute terms."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "While the term “worked example effect” usually refers to comparisons of studying related worked examples to solving related problems, it’s sometimes discussed in comparison to the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—i.e. is it better to study related worked examples, or to engage in [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] by re-solving related problems? See e.g. Yeo and Fazio, 2019. [[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] argues (see commentary on [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]) that “the worked-example experiments all failed to show retrieval practice effects because of the way retrieval practice was implemented” (i.e. immediate, massed, “requiring no episodic context reinstatement”)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning",
+      "linkingNoteSlug": "zV1xNteVY4otyHP5gCcanVN",
+      "contextBlocks": [
+        "A systematic review from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] and colleagues examining “apples-to-apples” comparisons of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] versus “business as usual” practice in classroom, typically lecture, but including any activities which don’t qualify as retrieval (including [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]], see [[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]). Highly focused on single-measure quantitative outcomes. Covers 50 experiments across 37 publications."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+      "linkingNoteSlug": "zCAASkbEEbYcDdG49n1HKVi",
+      "contextBlocks": [
+        "Methodologically, this paper includes an interesting application of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] to authoring [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] questions: it gives a scheme for creating retrieval practice questions for apply, analyze, evaluate, create."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Henry L. Roediger",
+      "linkingNoteSlug": "zTDVHBLRk1LKQ6G6bFHFoVZ",
+      "contextBlocks": [
+        "Experimental cognitive psychologist. His research often investigates [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Transfer-appropriate processing",
+      "linkingNoteSlug": "z6TYDg3hS2xeHNjpQdNHxss",
+      "contextBlocks": [
+        "But then: who cares? The test isn’t what matters. Authentic performance is what matters. So, if we’re looking at [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] results, in authentic settings, do we see better results with heterogenous [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] formats? And are those better results worth the experience / authorship costs of multiple choice? e.g. see [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-explanation effect",
+      "linkingNoteSlug": "zF9BD4B7W9MaknXXn3Uhvox",
+      "contextBlocks": [
+        "Presumably related to [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], and [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis",
+      "linkingNoteSlug": "z5zckzyAM1DwEQqt94qMpsd",
+      "contextBlocks": [
+        "Experimental study demonstrating [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in the context of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Concept mapping",
+      "linkingNoteSlug": "z2crTaHNqd6APCtmzXk7x6W",
+      "contextBlocks": [
+        "concept mapping for [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] doesn’t produce a larger [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] than writing recalled info"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Implicit retrieval practice",
+      "linkingNoteSlug": "zQGck6tJtxXKa79HWtsV9LT",
+      "contextBlocks": [
+        "[[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] which occurs implicitly in the course of other, possibly more authentic activities. Unclear whether and in what scenarios this has the same effect as explicit retrieval practice."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog et al. - 2015 - Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy",
+      "linkingNoteSlug": "zACCVs7DZQCm7H4txDJD134",
+      "contextBlocks": [
+        "For high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material (modestly complex problem solving), the authors fail to find a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and instead find a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]: restudying isomorphic worked examples leads to better results on final test performance. This holds both when the [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] involves solving isomorphic/identical problems and also when it involves simply recalling the text of the example solution."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pre-testing effect",
+      "linkingNoteSlug": "zCaVdAEo3YDwAbuxLeW9JZ7",
+      "contextBlocks": [
+        "Taking practice tests *before* information has been learned may cause improved learning performance. Presumably this occurs through a different mechanism than [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] / [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]].",
+        "The [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] literature explored this before the [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] literature, so there’s some discussion here: [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory system practice sessions are too disconnected from activities you actually care about",
+      "linkingNoteSlug": "zEmEnm29YT9Lp4mnWzPVQZJ",
+      "contextBlocks": [
+        "[[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] often feels so abstract: trying to remember a bunch of material from various books and papers you read in the past, all jumbled, in the form of questions you’ve answered before, in an artificial environment. Generously, perhaps, it’s a kind of [[Deliberate practice, after Ericsson]], but it often feels like a chore in part because it’s not *doing the thing*, and the practice session’s emotional connection with *doing the thing* is weak."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer “memory system” to “spaced repetition system”",
+      "linkingNoteSlug": "zKa9YkyLmK8ynFKCWZBDBpk",
+      "contextBlocks": [
+        "[[Michael Nielsen]] points out (e.g. in [[z6yDMhNY6M7tp6UtnRBhe6G:::How to make memory systems widespread? - Michael Nielsen]]) that [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] inappropriately emphasizes one specific mechanism. The exciting prospect is for memory systems (and, indeed, *practice* systems—[[zUdBBp4QwMGcUujgfbyBZcC:::Perhaps “practice systems”, not “memory systems”]]) in general. Spaced repetition is one idea (well—really—several) of many which will be important in creating powerful such systems. For example, different methods of encoding of ideas into [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] prompts likely have more impact than details of spacing. The feeling of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is substantially defined by initial review—[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]] (i.e. no spacing, no repetition!)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pooja Agarwal",
+      "linkingNoteSlug": "zX5XZn5xwaR74RXAa4gjDtV",
+      "contextBlocks": [
+        "Cognitive psychologist at WUStL with many papers on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]; also does science communications work evangelizing same."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "In a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], the central noun is the prompt—a task constructed to promote [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] or to produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. But I’m interested in exploring an alternative formulation in which *ideas* are the core noun, or at least exist alongside prompts. To put this another way: to put something into a memory system right now, you encode it into prompts and tasks. What if, instead, you could put *the thing itself* into the memory system? And then, when you show up for your daily review sessions, you’d be presented with activities which reinforce and deepen those things?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Elaborative verbal rehearsal",
+      "linkingNoteSlug": "zUR6RM21Sa88cFDfC47svVv",
+      "contextBlocks": [
+        "[[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks",
+      "linkingNoteSlug": "z2kS2Sj5WMfc3QqwoohbEGB",
+      "contextBlocks": [
+        "The authors demonstrate that making [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] function as [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] (i.e. via closed-book testing) is a double-edged strategy: closed-book practice improves recall, but it also lowers immediate performance. When adjunct questions are complex, the impact on immediate performance is enough to produce an **inverted** [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. i.e: “a closed-book implementation style can substantially moderate the superiority of high complexity adjunct questions.” This is an interesting answer to [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention",
+      "linkingNoteSlug": "zTdKd8YdaLP9XWmRUWcCfBN",
+      "contextBlocks": [
+        "These experiments compare the effects of delayed [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] and [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] on recall, both to evaluate the impact of the former and to evaluate potential mechanisms."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Blunt & Karpicke - 2014 - Learning With Retrieval-Based Concept Mapping",
+      "linkingNoteSlug": "zKDWDVyZ7kBQLnq6Fq5KSj6",
+      "contextBlocks": [
+        "Finding: [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]] for [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] doesn’t produce a larger [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] than writing explanations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "One problem for [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] is that for many types of learning, I think [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] is right: effective learning does in fact require that attention be paid to the realities of working memory, long-term memory, depth of processing, and fluency. Unfortunately, the standard ways to achieve that (e.g. [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]]) are usually decontextualized and hence non-authentic or “illegitimate”."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity",
+      "linkingNoteSlug": "zRWFTbAvXoJTcRYxrhJoHBw",
+      "contextBlocks": [
+        "166 college students engage in a relatively standard three-phase [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] study design, varying the second phase (re-study vs. test), retention interval (10 minutes, 2 days), and feedback (present, absent). Before phase two, students completed a working memory span test. Material studied was general knowledge trivia."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2008 - Examining the testing effect with open- and closed-book tests",
+      "linkingNoteSlug": "zXj6XXj1iJWsmHHKTCdNa1H",
+      "contextBlocks": [
+        "In two small-scale experiments on undergrads, open-book testing and closed-book testing (with feedback) achieve the same (substantial) [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] on a test delayed one-week, relative to re-studying. This suggests that [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] interventions can possibly be made open-book without meaningful loss in efficacy."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "OpenStax",
+      "linkingNoteSlug": "zC67NCLihjvFdmX773Q95DV",
+      "contextBlocks": [
+        "Hm… it seems they’re doing experiments on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]! They’ve developed something called “[OpenStax Tutor](https://openstax.org/openstax-tutor)”, with support in 10 of their books."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Make it Stick - Brown, Roediger, McDaniel",
+      "linkingNoteSlug": "zYNgdfkzMAT6LuiN154ZoYC",
+      "contextBlocks": [
+        "By [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]] and others. Not really meant for me—a fairly shallow popular introduction to various phenomena in [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]], with a heavy emphasis on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]. Illustrated with many uplifting anecdotes, per the norm for books of this type."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Salience prompts",
+      "linkingNoteSlug": "zF8pCkzLVarNsaFyBxF9Aib",
+      "contextBlocks": [
+        "This is in some sense an implicit retrieval task. It’s not clear if [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] makes it more likely. My instinct is that it does… but what kinds of practice work best? What schedule is most appropriate? [[zxcWAKafDjKB3GTNi39Dkz:::How to experimentally characterize salience prompts?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Test-enhanced learning",
+      "linkingNoteSlug": "zEc2UJc674CYs8d4wPqNQEo",
+      "contextBlocks": [
+        "i.e. instructional design which intentionally exploits the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] to produce better learning outcomes, whether through [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] or higher-level problem-solving tests."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hartman et al. - 2022 - Improving student success in chemistry through cognitive science",
+      "linkingNoteSlug": "zQaw87ErFw4uiJSWdRUbTYg",
+      "contextBlocks": [
+        "This is a nice review of the [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] literature around learning, as specifically applied to the challenges of learning chemistry. The central thesis is based on [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]; the recommendations are largely [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] oriented; the implication is that [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Marr’s levels of analysis",
+      "linkingNoteSlug": "zQnTUMfm4YPLyi8GFA1Ym1e",
+      "contextBlocks": [
+        "an **algorithmic** analysis might discern that based on a computational theory of the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], a spaced study schedule would be a good procedure for learning"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "zE1htR3r4baYXA2aj1zaq55",
+  "title": "CSCW",
+  "contentMarkdown": "# CSCW\n\nComputer-supported collaborative work. A field of [[Human-computer interaction]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Michael Bernstein",
+      "linkingNoteSlug": "zYXHHBJEno1egJr3A2vM52U",
+      "contextBlocks": [
+        "[[Human-computer interaction]] professor at [[z52Qf39TJLnmPfp7PwPFWaQ:::Stanford]]. Focused on [[zE1htR3r4baYXA2aj1zaq55:::CSCW]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought are individual-centric",
+      "linkingNoteSlug": "z5xneoJYjCJ7wJhbUXNCebj",
+      "contextBlocks": [
+        "There’s [[zE1htR3r4baYXA2aj1zaq55:::CSCW]], of course. Arguably the semi-synchronous workflows enabled by the modern suite of collaborative UX elements are a meaningful tool for thought, relative to fully-synchronous and slow-asynchronous precedents."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

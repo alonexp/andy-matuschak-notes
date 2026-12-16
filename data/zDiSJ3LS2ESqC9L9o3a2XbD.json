@@ -1,0 +1,21 @@
+{
+  "slug": "zDiSJ3LS2ESqC9L9o3a2XbD",
+  "title": "Vitalik Buterin",
+  "contentMarkdown": "# Vitalik Buterin\n\nInventor of [[zCTeFQfhW4JMiPvpLAvK7wz:::Ethereum]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Retroactive public goods funding",
+      "linkingNoteSlug": "zGxVf7sRgT7B4wRUcXhmJfJ",
+      "contextBlocks": [
+        "Programs like [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] attempt to distribute funds for [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]] projects according to people’s estimates of how valuable the project will be. But people are often much more sure in hindsight how valuable a project was. So Optimism (an [[zCTeFQfhW4JMiPvpLAvK7wz:::Ethereum]]-centric company) and [[zDiSJ3LS2ESqC9L9o3a2XbD:::Vitalik Buterin]] propose that retroactive public goods funding, in which a “Results Oracle” commits to rewarding projects recognized to have delivered value.",
+        "Q. What’s the name of the model that Ethereum Optimism and [[zDiSJ3LS2ESqC9L9o3a2XbD:::Vitalik Buterin]] proposed for creating an “exit” for public goods projects?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCTeFQfhW4JMiPvpLAvK7wz"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

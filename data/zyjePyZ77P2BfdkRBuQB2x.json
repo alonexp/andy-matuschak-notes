@@ -1,0 +1,47 @@
+{
+  "slug": "zyjePyZ77P2BfdkRBuQB2x",
+  "title": "Designing new enabling environments can be framed as designing a University++",
+  "contentMarkdown": "# Designing new enabling environments can be framed as designing a University++\n\nUniversities have historically been effective examples of an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] (along some axes, and with some significant limitations):\n\n*   The best ones are centered around professors’ research, rather than instruction ([[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]; [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]])\n*   Students at the best universities actually advance their field, rather than just learning facts. ([[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]])\n*   Universities use rituals, culture, structured timelines, titles, and physical space to (weakly) create an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]], demonstrating [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]].\n\nContemporary enabling environments like [[z9MxCsvv8DcHndqRECbxrRi:::Y Combinator]] have already replaced elements of the university. It’s interesting to consider designing novel enabling environments with this purpose specifically in mind; e.g.:\n\n*   to expand the amount of original research participants (including expert participants) can do\n*   to do a better job than the university at connecting to meaning ([[z2nUCgx2yYZFT1zaFSocZop:::Transcendental narrative]]; [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])\n*   to more effectively bootstrap novices into doing ([[zPrYC99kH227c1otipAefyQ:::Novices in enabling environments often can’t do what’s enabled]])\n*   to scale more effectively ([[z984ZZLbG4wREM6HAZAovMB:::Enacted experiences have incredible potential as a mass medium]])\n\nMOOCs were a failed attempt in this direction. A related useful framing, then, is “What do MOOCs really want to be?”\n\nSee also [[zP7xzHHLs9rLZudGvGjmD9k:::The Primer++ is embedded in a field, bootstrapping participation through enacted experience]]\n\n---\n\n## References\n\n<https://github.com/mnielsen/tpft/blob/master/big_picture.md>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "[[zyjePyZ77P2BfdkRBuQB2x:::Designing new enabling environments can be framed as designing a University++]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought should be evaluated in the context of intrinsically meaningful purposes",
+      "linkingNoteSlug": "zKtYU4Uk7aTCGyqHr9Ca3Sb",
+      "contextBlocks": [
+        "[[zyjePyZ77P2BfdkRBuQB2x:::Designing new enabling environments can be framed as designing a University++]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[zyjePyZ77P2BfdkRBuQB2x:::Designing new enabling environments can be framed as designing a University++]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "z2huUCj3ko99HdzFcmEDfZD",
+    "zY3aLuvtsYS54QnymGKFGwg",
+    "z2etsLyP1LJUwNDPCwvRdUG",
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "zKubRcJXKjiCDPsPgJWckkP",
+    "z9MxCsvv8DcHndqRECbxrRi",
+    "z2nUCgx2yYZFT1zaFSocZop",
+    "z3PJFWDZ7gar2ttawQTmBek",
+    "zPrYC99kH227c1otipAefyQ",
+    "z984ZZLbG4wREM6HAZAovMB",
+    "zP7xzHHLs9rLZudGvGjmD9k"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

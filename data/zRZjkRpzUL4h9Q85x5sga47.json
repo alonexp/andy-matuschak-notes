@@ -1,0 +1,27 @@
+{
+  "slug": "zRZjkRpzUL4h9Q85x5sga47",
+  "title": "Distributed representation",
+  "contentMarkdown": "# Distributed representation\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Feature net",
+      "linkingNoteSlug": "zK79s9yPHGNKvdGMT97iJFe",
+      "contextBlocks": [
+        "Q. How do feature nets demonstrate [[zRZjkRpzUL4h9Q85x5sga47:::Distributed representation]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human brain",
+      "linkingNoteSlug": "zC2WzC7vEo8QFo7Xrazn9w4",
+      "contextBlocks": [
+        "Q. Two maximally contrasting theories of coding in neuroscience:",
+        "Q. At a high level, how is information coded in the brain?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

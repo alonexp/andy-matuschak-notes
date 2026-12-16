@@ -1,0 +1,22 @@
+{
+  "slug": "z2ibKZrbqX6TyxBri7t4rEp",
+  "title": "Decorated plaintext",
+  "contentMarkdown": "# Decorated plaintext\n\nCoinage for a design paradigm which combines the interaction model and data-fluidity of plaintext editors with the higher-level semantics of structured editors.\n\nFor instance: \n\n*   [[zTHTckubsQm5wB1a6YgFQDA:::Emacs org-mode]] is perhaps the original, treating plaintext documents like outlines and adding (simplistic) UI affordances for task lists, timers, etc.\n    *   TaskPaper (and [[zRNmVWoVhFnPp3yxhFKpVXU:::TaskTXT]]) add polished UI affordances for task lists expressed in plaintext\n*   [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]] is a weaker version this… but not as much as I want: the editor isn’t “live-aware” of the elements, doesn’t decorate them with affordances in the editing experience itself.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "TaskTXT",
+      "linkingNoteSlug": "zRNmVWoVhFnPp3yxhFKpVXU",
+      "contextBlocks": [
+        "Akin to TaskPaper, a [[z2ibKZrbqX6TyxBri7t4rEp:::Decorated plaintext]] editor which interprets your writing as tasks and adds affordances like timers."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTHTckubsQm5wB1a6YgFQDA",
+    "zRNmVWoVhFnPp3yxhFKpVXU",
+    "z6sX7ZcYdPiya3SzQ5segaq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

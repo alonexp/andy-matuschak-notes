@@ -1,0 +1,20 @@
+{
+  "slug": "zWroUe3yqkHnFngBCmuZ55e",
+  "title": "Desktop Neo",
+  "contentMarkdown": "# Desktop Neo\n\n[Desktop Neo – rethinking the desktop interface for productivity.](https://desktopneo.com) by Lennart Ziburski in 2016. I think it was his undergrad thesis?\n\nSliding full-height panel interface, with collapsable and pinnacle panels, somewhat akin to [[zTFkdL4jzcxs7sfSrwrQ8VR:::10 GUI]]. Apps are dragged in from a panel which slides down from the top of the screen, a refinement of the iPadOS app selection paradigm.\n\nWell-polished comps here, but I wish the reasoning were a bit more thorough. Sentences like this are typical, without further discussion of exactly what problems are to be solved: “The desktop metaphor as the basis of computer interfaces is inefficient and outdated.” “The concept of a file being located in a single place seems outdated.”\n\nInterestingly, it proposes gaze tracking as a core input mechanism.\n![](BearImages/F1CD1BA9-268D-43BD-B094-5A07013E001D/59D10AFF-9727-45EB-8187-16A60B0924DA.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Future OS concepts",
+      "linkingNoteSlug": "zDBKUyXprMYCSaSdeXn3kJf",
+      "contextBlocks": [
+        "[[zWroUe3yqkHnFngBCmuZ55e:::Desktop Neo]] by Lennart Ziburski"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTFkdL4jzcxs7sfSrwrQ8VR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

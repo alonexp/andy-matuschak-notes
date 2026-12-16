@@ -1,0 +1,39 @@
+{
+  "slug": "z7vwT25ymfiJN9N4Dzp4uFd",
+  "title": "Augmented reality environment for situated learning",
+  "contentMarkdown": "# Augmented reality environment for situated learning\n\n[[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]] seems promising for contextual learning a la [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]] and perhaps [[zWxp9Cw9Nc7ixAGAaXwqq3H:::The Primer++]]\n\n### Implementations\n\n*   [ScopeAR WorkLink](https://www.scopear.com/solutions/worklink-platform)\n\n## References\n\n*   Herbert, B., Ens, B., Weerasinghe, A., Billinghurst, M., & Wigley, G. (2018). Design considerations for combining augmented reality with intelligent tutors. Computers & Graphics, 77, 166–182. <https://doi.org/10.1016/j.cag.2018.09.017>\n*   [[zF38TT4wN2NSpY5utwYiEun:::Huang et al. - 2021 - AdapTutAR]]\n*   Lee, B., Sedlmair, M., & Schmalstieg, D. (2023). Design Patterns for Situated Visualization in Augmented Reality. IEEE Transactions on Visualization and Computer Graphics, 1–12. <https://doi.org/10.1109/TVCG.2023.3327398>\n*   Skreinig, L. R., Stanescu, A., Mori, S., Heyen, F., Mohr, P., Sedlmair, M., Schmalstieg, D., & Kalkofen, D. (2022). AR Hero: Generating Interactive Augmented Reality Guitar Tutorials. *2022 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)*, 395–401. ~<https://doi.org/10.1109/VRW55335.2022.00086>~\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reality",
+      "linkingNoteSlug": "zCTbQSbvZcetaunR2MEgKLW",
+      "contextBlocks": [
+        "[[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Huang et al. - 2021 - AdapTutAR",
+      "linkingNoteSlug": "zF38TT4wN2NSpY5utwYiEun",
+      "contextBlocks": [
+        "Nice paper demonstrating an [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]] which includes auto-adaptive [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] with a lightweight [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] model."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Huh et al. - 2025 - Vid2Coach",
+      "linkingNoteSlug": "zLtG4tioLBuXtMCFbNW2vhG",
+      "contextBlocks": [
+        "A creative pipeline transforms instructional videos into realtime augmented reality assistants. The test case is a cooking video for preparing eggs benedict, as performed by a blind and low-vision person. It’s intended as an accessibility-oriented intervention, but the approach seems like quite an interesting contribution in general for [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]]. Senior author [[Amy Pavel]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCTbQSbvZcetaunR2MEgKLW",
+    "zQp36KQ3k8phqVba6ZMpNEm",
+    "zWxp9Cw9Nc7ixAGAaXwqq3H",
+    "zF38TT4wN2NSpY5utwYiEun"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

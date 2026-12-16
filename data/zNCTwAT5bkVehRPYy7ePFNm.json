@@ -1,0 +1,22 @@
+{
+  "slug": "zNCTwAT5bkVehRPYy7ePFNm",
+  "title": "Keeping the big picture in mind while reading helps one learn",
+  "contentMarkdown": "# Keeping the big picture in mind while reading helps one learn\n\nA core idea of [[zFSbY4oPcbeKpotrJVf1A8P:::How to Read a Book - Adler and van Doren]]. Surprisingly hard to do in practice; the medium doesn’t really help. One attempted intervention is the [[zAkgXnwHwuvrTjaFM49S5P1:::Textbook problem sets aren’t great reading comprehension checks]].\n\nThis effect, if it exists, may relate to [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]], though my understanding is that the latter are generally much more specific (rather than “big-picture”).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Advance organizer",
+      "linkingNoteSlug": "zEKjyJzYTbKEVyuKwY89EVh",
+      "contextBlocks": [
+        "this provides evidence for (and an intervention which instantiates) [[zNCTwAT5bkVehRPYy7ePFNm:::Keeping the big picture in mind while reading helps one learn]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFSbY4oPcbeKpotrJVf1A8P",
+    "zAkgXnwHwuvrTjaFM49S5P1",
+    "zCaVdAEo3YDwAbuxLeW9JZ7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

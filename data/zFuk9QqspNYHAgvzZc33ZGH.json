@@ -1,0 +1,101 @@
+{
+  "slug": "zFuk9QqspNYHAgvzZc33ZGH",
+  "title": "Close open loops",
+  "contentMarkdown": "# Close open loops\n\nTasks left undone, observations left unrecorded, replies yet to be written—these swirl about our minds, as if we’re rehearsing them over and over again to make sure they’re not forgotten. To get rid of this nagging and create a “mind like water” (to use the term in Allen, 2015), build systems to reliably close these open loops.\n\nFor instance: for operational to-dos, this means (Allen, 2015):\n\n1.  You should be able to record a task anywhere\n2.  You regularly drain tasks from this list\n3.  You regularly delegate, refactor, or delete tasks which you can’t prioritize\n\nTaken together, these properties ensure that when you record a task, *you can stop thinking about it.* Ubiquitous capture isn’t enough, as most to-do systems demonstrate. If you don’t regularly review your task list and decide to delete or re-strategize lingering tasks, you won’t be able to trust that you’ll follow up on tasks you record.\n\nSee also [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]].\n\n---\n\n## References\n\nAllen, D. (2015). Getting Things Done: The Art of Stress-Free Productivity.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "A reading inbox to capture possibly-useful references",
+      "linkingNoteSlug": "zDXBGEWk7msyonQ2Ngnrf8h",
+      "contextBlocks": [
+        "Importantly, this isn’t a “someday maybe” list. It doesn’t accumulate indefinitely, because then it wouldn’t be a reliable way to [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Inboxes only work if you trust how they’re drained",
+      "linkingNoteSlug": "zGKqPvetpYbvbXmPmuuvfx8",
+      "contextBlocks": [
+        "Reliable inboxes are powerful because they let us [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]] and focus on the work itself, rather than on meta-work.",
+        "Inboxes only let us [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]] if they’re reliable—that is, if you can add something to it with total confidence that it’ll get “handled” in some reasonable timeframe. “Handled” is fuzzy: you just need to feel that the fate of those items roughly reflects your true preferences. You’ll trust an inbox system which ends up dropping 90% of items if the other 10% were the only ones you really cared about. You won’t trust an inbox system in which 90% of tasks get done, but the 10% which don’t get done are the ones you really cared about."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Use phones to collect and triage, not (usually) to read",
+      "linkingNoteSlug": "z5WxoE5azJstBPkERETy5kv",
+      "contextBlocks": [
+        "When I feel tempted to read something thoroughly on my phone, I should instead [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]] by using [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]. I can just add that thing to my queue and move on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes permit smooth incremental progress in writing (“incremental writing”)",
+      "linkingNoteSlug": "zNqLdKMiTo9EHA9EWYGXs7b",
+      "contextBlocks": [
+        "Evergreen notes’ atomic size ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) and link structures ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) make it easy to stop and resume work. This helps us [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A writing inbox for transient and incomplete notes",
+      "linkingNoteSlug": "zUP4GuzPF33dWkZPiu9N6V5",
+      "contextBlocks": [
+        "Even if you aspires to write [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], most notes begin as transient notes. You should be able to capture thoughts without friction ([[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]), then reliably develop them into evergreen notes over time ([[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]]). This implies two important mechanisms:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most people use notes as a bucket for storage or scratch thoughts",
+      "linkingNoteSlug": "zNQV445UEcyLXVsRVgoVSfv",
+      "contextBlocks": [
+        "In this conception, notes are a way to [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]], not to accumulate insight. The “real” work happens outside the notes; the notes are just a reference system which stores information which might help, or a write-once pile of “messy” thoughts (Khoe)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to collect observations while reading",
+      "linkingNoteSlug": "zME6gV6mc1mQ2KDE5acyho8",
+      "contextBlocks": [
+        "It’s important to [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]], but it’s distracting to switch back and forth between reading and writing polished notes. Instead, collect insights in a lightweight way while you read. You can put them in [[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]. That'll [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]], and you’ll process them later (see [[zEr7kCcH6zUUroDJBwDj2n5:::How to process reading annotations into evergreen notes]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes lower the emotional stakes in editing manuscripts",
+      "linkingNoteSlug": "zSKD44o2VTbQuQYqmjupo4B",
+      "contextBlocks": [
+        "In writing, it can be painful to “kill one’s darlings.” It may make the effort involved in writing those sections feel wasted. It may also create open loops (see [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]): you may feel that you want to make sure you want to publish those ideas *somewhere,* so now you have to remember that section (or keep track of the snippet) somewhere so that you can remember to include it in another manuscript."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Daily working log",
+      "linkingNoteSlug": "zXRs9fj5BuX5FmrQzPxqWUs",
+      "contextBlocks": [
+        "This is a space where I can put anything and feel zero friction. ([[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to Take Smart Notes - Ahrens",
+      "linkingNoteSlug": "zH7AVUkqYYK7xmoAn8PTpAV",
+      "contextBlocks": [
+        "[[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Inboxes and attention management",
+      "linkingNoteSlug": "zShQzFXDGrA1bTMCnbM9Qud",
+      "contextBlocks": [
+        "[[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDXBGEWk7msyonQ2Ngnrf8h"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "zGFtGAjdHWAT5sHiGxCLCqK",
+  "title": "Knowledge work",
+  "contentMarkdown": "# Knowledge work\n\nAfter “knowledge industries” were introduced as a key U.S. economic concern by Fritz Machlup in 1962, Peter Drucker described those activities as “knowledge work” in 1969. ==Or perhaps in 1966 in *The Effective Executive*—will need to check==\n\nMachlup points out in 1962 that 29% of US GDP is attributable to the “knowledge industry.”\n\n---\n\n## References\n\nDrucker, P. F. (1970). *The age of discontinuity: Guidelines to our changing society*. London, England: William Heineman Ltd.\n\nMachlup, F. (1962). *The production and distribution of knowledge in the United States*. Princeton, NJ: Princeton University Press.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Knowledge work should accrete",
+      "linkingNoteSlug": "zTn3g4wTm1hbkNFUvLLjpev",
+      "contextBlocks": [
+        "Many activities in [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]] seem to be ephemeral efforts, their outputs mostly discarded after they’re completed."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most (especially early) experimental literature on the spacing effect involves inauthentic learning environments",
+      "linkingNoteSlug": "zSpH2JJ636oT9zLw1SskCTX",
+      "contextBlocks": [
+        "Over time, a small number of studies have interceded directly in a course’s curriculum and tested the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] (and often also the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) in that context. These studies are probably more instructive w.r.t. implications of these effects on [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]]. See e.g. systematic review [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge work often requires solving search problems",
+      "linkingNoteSlug": "z2t9jQbyU3uDb5crGY29C5z",
+      "contextBlocks": [
+        "Designing an interface, writing a compelling introductory sentence, and making a diagnosis—many types of [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]] depend on cycles of generating possibilities, culling them, and repeating based on observations or feedback."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We don’t know how to measure knowledge worker productivity",
+      "linkingNoteSlug": "zUJzDyeg71G9XRAXjgHQS6y",
+      "contextBlocks": [
+        "We can’t measure number of widgets produced in [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]]. We can measure trailing-indicator outcomes like OKRs instead, but that’s separate from the work itself."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "brief history of [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]] (appeal to economic growth, etc)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Management science focuses on knowledge work at the level of the firm and the manager, not at the level of the individual",
+      "linkingNoteSlug": "z42RbvjQwHecBesDThrPobe",
+      "contextBlocks": [
+        "When economic output shifted to [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]], the field’s focus remained on the manager and the firm, since the individual workers had never mattered that much. This may be one reason why [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]] and [[zUJzDyeg71G9XRAXjgHQS6y:::We don’t know how to measure knowledge worker productivity]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

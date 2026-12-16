@@ -1,0 +1,53 @@
+{
+  "slug": "z4jkVxd8nCgsfsz5mYGPU4z",
+  "title": "How complex should tasks be for test-enhanced learning?",
+  "contentMarkdown": "# How complex should tasks be for test-enhanced learning?\n\nIf one plans to exploit the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] for [[zEc2UJc674CYs8d4wPqNQEo:::Test-enhanced learning]] (e.g. in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]), should you test yourself on lots of simple items or higher-level tasks, to promote [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]?\n\nCommonplace practice typically advises the former ([[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]), but the balance of research is more ambivalent:\n\n*   Best practice task complexity matches test task complexity; i.e. low-complexity practice outperforms high-complexity practice on low-complexity tasks (see also [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]):\n    *   Jensen, J. L., McDaniel, M. A., Woodard, S. M., & Kummer, T. A. (2014). Teaching to the Test…or Testing to Teach: Exams Requiring Higher Order Thinking Skills Encourage Greater Conceptual Understanding. Educational Psychology Review, 26(2), 307–329. <https://doi.org/10.1007/s10648-013-9248-9>\n    *   [[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]\n*   High-complexity practice outperforms low- for test items of both low and high complexity:\n    *   [[z2kS2Sj5WMfc3QqwoohbEGB:::Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks]]\n\nThere’s also [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], which claims that the testing effect doesn’t apply to complex tasks, but this seems to be at best only sometimes true.\n\nSee also: [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+      "linkingNoteSlug": "zCAASkbEEbYcDdG49n1HKVi",
+      "contextBlocks": [
+        "This paper from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] questions the sequentiality of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]], contra e.g. [[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]. Provides evidence around [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "It’s worth noting, too, that the cogpsy basis of spaced repetition (the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) has been demonstrated for conceptual knowledge as well as for declarative knowledge (see Karpicke and Blunt, 2011). But should you practice integrative tasks for conceptual learning instead of atomic tasks (per [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]])? Probably, at least in part: [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "Note, however, that the research literature on broader applications of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] paints a more ambivalent picture: [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks",
+      "linkingNoteSlug": "z2kS2Sj5WMfc3QqwoohbEGB",
+      "contextBlocks": [
+        "The authors demonstrate that making [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] function as [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] (i.e. via closed-book testing) is a double-edged strategy: closed-book practice improves recall, but it also lowers immediate performance. When adjunct questions are complex, the impact on immediate performance is enough to produce an **inverted** [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. i.e: “a closed-book implementation style can substantially moderate the superiority of high complexity adjunct questions.” This is an interesting answer to [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "zEc2UJc674CYs8d4wPqNQEo",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z7ffiDfqTR9pPcEEUUbCL7C",
+    "zFgK9ArxAXq57iMukRsVVE9",
+    "z6TYDg3hS2xeHNjpQdNHxss",
+    "zCAASkbEEbYcDdG49n1HKVi",
+    "z2kS2Sj5WMfc3QqwoohbEGB",
+    "zMjGz9ddgwjxadBRxQCnnWY",
+    "zRTw8KaPErhSCyC2NYGHyP7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

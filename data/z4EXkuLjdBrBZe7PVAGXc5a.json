@@ -1,0 +1,150 @@
+{
+  "slug": "z4EXkuLjdBrBZe7PVAGXc5a",
+  "title": "Evergreen note-writing helps insight accumulate",
+  "contentMarkdown": "# Evergreen note-writing helps insight accumulate\n\nMuch of the day-to-day thinking involved in creative work is simply lost, like sand castles in the tide. Ephemerality can actually be useful in low-fidelity thought, but it’s simply an accidental property in many cases. We should do our serious thinking in the form of [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] so that the thinking accumulates.\n\n[[zVeajFC9i9mrpLhZ5ScXumn:::Leaps of insight emerge from prior thought]]. So where does that thought happen? It could happen in your head, or in a series of fleeting sketches in the pages of your notebook, but [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]], and those mechanisms are awfully lossy.\n\nConsider some hypothetical leap of insight you’d like to be able to make. To  make that leap, you’ll typically need to evolve many independent, partially-formed ideas simultaneously, until they suddenly converge in a flash of inspiration. If you need to iterate on more than a few pieces at once, you may struggle to keep them all in your head.\n\nBy contrast, because [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], they’re small enough in scope that you can start and finish one note in well under half an hour (see [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]]). Yet each note you write represents an increment in your thinking about that specific idea, and each note enriches the broader network of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]). Because these are [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], you now have a clear place to stand as you iterate on this specific idea.\n\nThe notes you write will interact with materials you read ([[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]) and will produce the foundations of new manuscripts ([[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]).\n\nAnd if you can’t write even one atomic note on the idea you have, [[zSK4LyrCbG9zDrdCWmcovUW:::Spaced repetition may be a helpful tool to incrementally develop inklings]].\n\nRelated: [[zAf4oNSV9qB38ncSvYEZGAb:::“Better note-taking” misses the point; what matters is “better thinking”]]\n\n---\n\n## References\n\nLuhmann, N. (1992). Communicating with Slip Boxes. In A. Kieserling (Ed.), & M. Kuehn (Trans.), *Universität als Milieu: Kleine Schriften* (pp. 53–61). Retrieved from  <http://luhmann.surge.sh/communicating-with-slip-boxes> \n\n> Naturally, independence presupposes a minimal measure of intrinsic complexity. The slip box needs a number of years in order to reach critical mass. Until then, it functions as a mere container from which we can retrieve what we put in. This changes with its growth in size and complexity. On the one hand, the number of approaches and occasions for questions increases. The slip box becomes a universal instrument.\n\nAhrens, S. (2017). *How to Take Smart Notes: One Simple Technique to Boost Writing, Learning and Thinking – for Students, Academics and Nonfiction Book Writers*.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "A collection of densely-connected [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] can be an enabling environment for the author: [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]. (See also [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing as fundamental unit of knowledge work",
+      "linkingNoteSlug": "zR6RRbCfY5rFkiimFnaJZKB",
+      "contextBlocks": [
+        "[[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes should be concept-oriented",
+      "linkingNoteSlug": "z2hQEhqWkdRLL9JUwfawZZx",
+      "contextBlocks": [
+        "Over time, we accumulate notes which we can combine in increasingly complex ways ([[zDh1yhNFQNxDEre12B4zd8k:::Evergreen note titles are like APIs]]) to produce novel insights ([[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“Better note-taking” misses the point; what matters is “better thinking”",
+      "linkingNoteSlug": "zAf4oNSV9qB38ncSvYEZGAb",
+      "contextBlocks": [
+        "Answers to these questions are unsatisfying because the questions are focused on the wrong thing. The goal is not to take notes—the goal is to think effectively. Better questions are “what practices can help me reliably develop insights over time?”, “how can I shepherd my attention effectively?” etc. This is the frame in which [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]] makes sense: [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps reading efforts accumulate",
+      "linkingNoteSlug": "zKiPFE1KYieeAJs3cEaCtdf",
+      "contextBlocks": [
+        "It’s important to [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]], but instead of just writing about the specific book you’re reading, you can (and should) write your notes such that your reading observations accumulate over time as they interact with each other and with your own ideas (see [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]], [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Writing forces sharper understanding",
+      "linkingNoteSlug": "zRbqwbnhmVdfLtKxMCibMoX",
+      "contextBlocks": [
+        "Writing is a great way to put pressure on your thinking: it’s hard to summarize something you don’t sharply understand. By trying to explain an idea, you’ll naturally try multiple framings, flesh out its edges, and see new connections. This is part of why [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]] and why you should [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition may be a helpful tool to incrementally develop inklings",
+      "linkingNoteSlug": "zSK4LyrCbG9zDrdCWmcovUW",
+      "contextBlocks": [
+        "Related: [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge workers usually have no specific methods for developing ideas over time",
+      "linkingNoteSlug": "zQUKGy9JpHnWRDJh7X6yP9t",
+      "contextBlocks": [
+        "One possible solution: [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My morning writing practice",
+      "linkingNoteSlug": "zHTevHGZQPu8QHpRhUmtsuK",
+      "contextBlocks": [
+        "As part of my [[zSve33D7x1qe5WUjojDcM9y:::My daily routine]], mornings are often spent writing and revising [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. This is typically the most challenging work I do all day, so I like to do it when I have the most clarity and focus. It’s not for “note-taking” in a traditional sense—writing down other people’s ideas, or recording things that happened—it’s for developing ideas. (i.e. [[zNQV445UEcyLXVsRVgoVSfv:::Most people use notes as a bucket for storage or scratch thoughts]] vs. [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes lower the emotional stakes in editing manuscripts",
+      "linkingNoteSlug": "zSKD44o2VTbQuQYqmjupo4B",
+      "contextBlocks": [
+        "But if one uses the note-based [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]], then much of the work goes into writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. Material which isn’t essential for a particular piece can become a durable note, seeding a network of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) and contributing to future insight (see [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]). Or if it needs more development, it can be added to one’s writing inbox ([[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Short assignments, after Anne Lamott",
+      "linkingNoteSlug": "zWxo7SzXzdGq1cHd3TUXquw",
+      "contextBlocks": [
+        "This is some piece of the motivation behind [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Brainstorming may often substitute for missing insight accretion systems",
+      "linkingNoteSlug": "zGbMMKcybSmwFR4jLS12iY2",
+      "contextBlocks": [
+        "A brainstorm’s generative, uncritical mindset might lead to surprising results, but often we also use brainstorming as a practical way to brain-dump all our ideas about a subject in one place. That may be a sign that we haven’t designed our knowledge systems as described in [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]]. With [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] and dense associative structure (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]), our ideas are collected and distilled continuously. [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]], so there’s less need for brainstorming because those insights have already emerged—and captured in an ongoing fashion—in one’s day-to-day work."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Where do ideas come from?",
+      "linkingNoteSlug": "zLg3XjSSrDofz6cW3F6DESx",
+      "contextBlocks": [
+        "[[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Knowledge work as serious discipline",
+      "linkingNoteSlug": "zAVF3mepMcuTWVUJaeHTL77",
+      "contextBlocks": [
+        "[[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zVeajFC9i9mrpLhZ5ScXumn",
+    "zTn3g4wTm1hbkNFUvLLjpev",
+    "zNUaiGAXp21eorsER1Jm9yU",
+    "zNqLdKMiTo9EHA9EWYGXs7b",
+    "zF8xCU4BwXwbmSyp7tmff9i",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zKiPFE1KYieeAJs3cEaCtdf",
+    "zCknixwETdFm1MWdWPwMcXs",
+    "zSK4LyrCbG9zDrdCWmcovUW",
+    "zAf4oNSV9qB38ncSvYEZGAb"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

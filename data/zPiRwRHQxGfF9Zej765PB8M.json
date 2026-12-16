@@ -1,0 +1,83 @@
+{
+  "slug": "zPiRwRHQxGfF9Zej765PB8M",
+  "title": "The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents",
+  "contentMarkdown": "# The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents\n\nMany researchers are trying to make a more efficient [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], but I believe that the critical thing to optimize is *emotional connection to the review session and its contents*—and conversely, to ruthlessly minimize elements which provoke a sigh. These systems, left to their natural inclinations, naturally decay to produce dutiful sessions which feel disconnected from anything that matters to you: [[zEmEnm29YT9Lp4mnWzPVQZJ:::Memory system practice sessions are too disconnected from activities you actually care about]]\n\nPart of this is writing good prompts: [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]. But this isn’t enough. Review sessions need ongoing grooming to stay interesting. If you don’t add anything new for a while, your sessions will feel stale: [[zgpG2pyVtsVgvoXTj1dfDU:::Spaced repetition review sessions often become boring and detached without a steady stream of new prompts]]. If you often forget an answer, you must refactor the question or risk future eye-rolls.\n\nFor me, the most important type of maintenance concerns my shifting interests. I might stumble on a fascinating paper and write a few dozen prompts to help me internalize the details. Now fast forward six months. In the happy case, I’m thrilled when these questions recur because they reconnect me to the ideas of this fascinating paper, which now appear richer through the lens of my intervening experiences. Much of the time, I simply feel grateful to still remember the details. But sometimes, I no longer find the paper very interesting; the questions just feel like a chore. They’ve become “orphan prompts”—[[z3uFvLFRt8ognrjd6ADZMJc:::Avoid orphan spaced repetition memory prompts]].\n\nOne possible solution: [[zCajfeVzLxpqtCzvF7jXVVy:::A “skip” mechanism may help spaced repetition memory system sessions remain emotionally connected]].\n\nPart of the [[zLYGz27y8Ba6wbQLJbqyXkr:::Taking emotion seriously]] umbrella; related: [[zDG6oSEj3Z6x5eLuAZcDWUH:::How might we apply insights from the mnemonic medium to forms which focus on deep emotional connection?]]\n\n---\n\nQ. Most SRM researchers focus on optimizing the scheduler, but I think it’s most important to optimize…\nA. Emotional connection to the review session and its contents [☉](orbit://task/F_RgrsplVsihBdAGBFvmJg)\n\n## References\n\nMy Patreon post elaborating this topic: [“Skip”: exponential-backoff deferral mechanisms and fuzzy inboxes | Andy Matuschak on Patreon](https://www.patreon.com/posts/skip-exponential-40672377)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The dominant culture around spaced repetition memory systems is fixated on meaningless goals",
+      "linkingNoteSlug": "z4ULp2KUgq3hBCJMWTUnLDX",
+      "contextBlocks": [
+        "This is a hazard for my work. I don’t want to serve or expand this culture. Early adopters for my work will often come from this culture. I must be careful to filter what they say through this lens. [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]. Time spent in deliberate practice with a memory system is helpful insofar as it removes barriers from doing something actually meaningful. [[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory system practice sessions are too disconnected from activities you actually care about",
+      "linkingNoteSlug": "zEmEnm29YT9Lp4mnWzPVQZJ",
+      "contextBlocks": [
+        "[[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be concise",
+      "linkingNoteSlug": "z9vSQjkBVL6dCVC6QhCu4Br",
+      "contextBlocks": [
+        "One key reason for this is simply that it maintains a light, fluid rhythm in review sessions. “Heavy”-feeling questions can make concentration difficult, but perhaps more importantly, they can contribute to review sessions feeling like a chore: [[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Avoid orphan spaced repetition memory prompts",
+      "linkingNoteSlug": "z3uFvLFRt8ognrjd6ADZMJc",
+      "contextBlocks": [
+        "After a while, these isolated prompts often start to feel like a burden in the review session, disconnected from what you actually care about (contra [[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A “skip” mechanism may help spaced repetition memory system sessions remain emotionally connected",
+      "linkingNoteSlug": "zCajfeVzLxpqtCzvF7jXVVy",
+      "contextBlocks": [
+        "[[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]. One possible lever here is to give users a low-friction way to de-prioritize material they don’t care about. In particular, perhaps we could offer a “skip” button which defers a prompt with exponential backoff. This would be a lower-stakes alternative to deletion: [[zJ5Yzvba2729XKXivBBZ91J:::Spaced repetition can lower the stakes around destructive inbox-maintenance operations]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Building a better memory system - Michael Nielsen",
+      "linkingNoteSlug": "z2QzqNwnFdhaLHv7XoYz5Ki",
+      "contextBlocks": [
+        "Some very thoughtful comments from [[Michael Nielsen]] unpacking unusual directions for design research in memory systems. Particularly valuable are the background remarks, which emphasize meaning ([[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]); depth of understanding, emotional connection ([[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]), sociality ([[zTLbubuUTz75EDoYizxCSXg:::Think harder about sociality and memory systems]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zEmEnm29YT9Lp4mnWzPVQZJ",
+    "z9xavmmNq7xvNqzpnJ3HFXx",
+    "zgpG2pyVtsVgvoXTj1dfDU",
+    "z3uFvLFRt8ognrjd6ADZMJc",
+    "zCajfeVzLxpqtCzvF7jXVVy",
+    "zLYGz27y8Ba6wbQLJbqyXkr",
+    "zDG6oSEj3Z6x5eLuAZcDWUH"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

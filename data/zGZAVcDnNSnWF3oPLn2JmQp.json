@@ -1,0 +1,63 @@
+{
+  "slug": "zGZAVcDnNSnWF3oPLn2JmQp",
+  "title": "Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers",
+  "contentMarkdown": "# Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers\n\n[[zJSUEFHrJLVspreiCpnAnKJ:::The mnemonic medium may help scaffold prompt-writing through author-provided prompts]], but sometimes it’s particularly important that the reader write their own prompts—e.g. particularly when the impact is personal rather than intellectual, as in [[z9AH3dD42uGiJzR1WH1eo7n:::Spaced repetition may be a helpful tool to develop or change habits]]. In these situations, what if the author could help the reader write their own prompts? Perhaps they could provide a set of prompt templates to remix, interleaved directly into the reading experience as in this sketch:\n\n![](BearImages/7DF6BB1F-8530-4D5D-9D4C-B30107A20E2D/habit%20demo%202.png)\n\nThis mechanism will depend heavily on good answers to [[z3BAzmUnG7hvAmfhKytuCWF:::How might the mnemonic medium adapt to readers’ differing backgrounds and goals?]]. This is the kind of thing which could readily feel quite irritating.\n\nPerhaps the typing interaction should be pulled out “above” the prompt itself, so that several prompts can be generated from a single response; e.g. “What frictions do I feel when trying to [do daily exercise]?” and “What’s one (new) thing I might try to make it easier to [do daily exercise]?”, with both templates’ blanks filled in with the chosen habit.\n\nA variant of this mechanism could be framed as a multi-part prompt (the card unfolding like origami?): “At this moment, what habit do you instinctively feel you want to make more reliable?” / “What frictions do you feel when trying to do that habit?” / “How might you ease those frictions or make it easier to do that habit?” With this type of multi-part prompt, a typing interaction may not be necessary: the later prompts can simply speak to the earlier ones.\n\nA related possibility: [[z7LZJhZfyquCEdjA3Rscp2G:::Reflection prompts can record and accumulate responses over time]]\n\n---\n\n## References\n\nConversation with Taylor Rogalski, 2020-05-10\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may help scaffold prompt-writing through author-provided prompts",
+      "linkingNoteSlug": "zJSUEFHrJLVspreiCpnAnKJ",
+      "contextBlocks": [
+        "A more active variation: [[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium enable readers in genres outside platform knowledge?",
+      "linkingNoteSlug": "z6eSdsLVZLGWuR7m3WQGgAY",
+      "contextBlocks": [
+        "[[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What if the mnemonic medium were reframed as a means to engage more deeply with a text?",
+      "linkingNoteSlug": "zSKTbk3MzrCU4Dv9nFUrqS7",
+      "contextBlocks": [
+        "A related potential mechanism: [[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Negative visualization exercise",
+      "linkingNoteSlug": "zTpi6fFg9qJZTYR5FqpCTA4",
+      "contextBlocks": [
+        "This kind of exercise seems like a good candidate for [[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Would people feel more invested in answering mnemonic medium prompts if they input an answer?",
+      "linkingNoteSlug": "zKw85xakkREDvKF17Yo5HmA",
+      "contextBlocks": [
+        "Related to [[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJSUEFHrJLVspreiCpnAnKJ",
+    "z9AH3dD42uGiJzR1WH1eo7n",
+    "z3BAzmUnG7hvAmfhKytuCWF",
+    "z7LZJhZfyquCEdjA3Rscp2G"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

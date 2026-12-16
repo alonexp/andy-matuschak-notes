@@ -1,0 +1,48 @@
+{
+  "slug": "zL3dp2Zri9y1wHKC5NZNA53",
+  "title": "Writing one’s own spaced repetition prompts seems to promote understanding",
+  "contentMarkdown": "# Writing one’s own spaced repetition prompts seems to promote understanding\n\n==TODO==\n\nPart of what’s going on here is likely the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]. See e.g. [[z3X7hMWZcQnyMdgNevS5BBq:::Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards]], which finds benefits of d=0.45 and d=0.29 for self-authored definition and application questions.\n\nRelated: [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]\n\n---\n\n## References\n\n[[z3X7hMWZcQnyMdgNevS5BBq:::Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards]]\n\nNielsen, M. (2019, January). Using spaced repetition systems to see through a piece of mathematics. <http://cognitivemedium.com/srs-mathematics>\n\nMatuschak, A., & Nielsen, M. (2019, October 0). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft>\n\n> One of us has previously asserted that in spaced-repetition memory systems, users need to make their own cards. The reasoning is informal: users often report dissatisfaction and poor results when working with cards made by others. The reason seems to be that making the cards is itself an important act of understanding, and helps with committing material to memory. When users work with cards made by others, they lose those benefits.\n> *Quantum Country* violates this principle, since users are not making the cards. This violation was a major concern when we began working on *Quantum Country*. However, preliminary user feedback suggests it has worked out adequately. A possible explanation is that, as noted above, making good cards is a difficult skill to master, and so what users lose by not making their own cards is made up by using what are likely to be much higher-quality cards than they could have made on their own. In future, it’s worth digging deeper into this issue, both to understand it beyond informal models, and to explore ways of getting the benefits of active card making.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Studying another person’s spaced repetition memory prompts is usually ineffective",
+      "linkingNoteSlug": "zAPNwLWboaoymgEAPyUwjnT",
+      "contextBlocks": [
+        "Related: [[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "The fix in such instances is simple: break the question down into multiple simpler questions. Then, perhaps, add another question which integrates those two simpler questions. (This seems like an opportunity for [[zU1bKxJc9hY14jVWFXgPTJL:::Spaced repetition and knowledge modeling]]). The process of writing questions which focus precisely on one idea does seem to help sharpen my focus on the key elements of a topic (one angle on [[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The limiting factor in spaced repetition system capacity is writing enough good prompts",
+      "linkingNoteSlug": "z2ySBuuMjHwuewNBi65YmXD",
+      "contextBlocks": [
+        "For instance, I find that I can handle about 40 new prompts per day while still keeping my sessions a reasonable length. And if I spend an hour or two reading per day, I’ve probably consumed enough material to warrant 40 prompts. But writing 40 prompts will add 30-60 minutes of effortful work to otherwise casual reading sessions, so I may write only a handful. That might be better in some ways: maybe I shouldn’t continue to engage with material I don’t care enough about to write prompts about. But my instinct is that we’re not at the efficient frontier. There is material for which I wouldn’t write prompts myself, but for which I’d benefit from reviewing prompts. And the process could be made less effortful for the material I *would* prompts about (modulo [[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "[[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]], and writing cloze deletions is much less effortful."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z26C6ing3sqiZMHRVFuT6xn",
+    "z3X7hMWZcQnyMdgNevS5BBq",
+    "z26C6ing3sqiZMHRVFuT6xn",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "z3X7hMWZcQnyMdgNevS5BBq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

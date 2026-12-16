@@ -1,0 +1,21 @@
+{
+  "slug": "zJVL2EaAnPYiaMdJ17rjvtu",
+  "title": "LLaMa",
+  "contentMarkdown": "# LLaMa\n\nA [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] trained by [[zLgcAJuipRnXzF3bwHLsZAU:::FAIR]] and released in early 2023. Model weights leaked almost immediately.\n\nQ. Llama 3.1 pre-training used how many FLOPS?\nA. $3.8 \\\\times 10^{25}$ [☉](orbit://task/YJtxPh1MSFup3gx4_8AaAg)\n\nQ. When was Llama 3.1 released?\nA. July 2024 [☉](orbit://task/30W_IESFS4us5nIOA08OCg)\n\nQ. Size of the largest Llama 3.1 model?\nA. 405B [☉](orbit://task/-XySFo2UTV25X4MB-xsFeQ)\n\nQ. Compare Llama 3.1’s MMLU performance to that of the original GPT-4.\nA. 405B outperforms it (+2pp at 88.6); 70B is roughly even! (-0.4pp at 86.0) [☉](orbit://task/T7w4QyuZRNaCUeSgh-Dgyg)\n\nQ. Compare Llama 3.1’s HumanEval performance to that of the original GPT-4.\nA. Even the 8B model significantly outperforms (+5.6pp at 72.6); 405B: +22pp at 89.0. [☉](orbit://task/IR9ByniZSXCZ3EmMpAMXmg)\n\nQ. Timeline for open-weight model matching GPT-4 in MMLU, GSM8K, HumanEval?\nA. ~16 months. (GPT-4 in Mar ’23; Llama 3.1 in Jul ’24) [☉](orbit://task/Vkks-ZK1SkGv6vMevVok1Q)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Preventing AI proliferation seems hard",
+      "linkingNoteSlug": "z9jGtMYQjAiLqf6v9JiViBA",
+      "contextBlocks": [
+        "[[zJVL2EaAnPYiaMdJ17rjvtu:::LLaMa]]’s weights leaked in roughly a week. And [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]] thinks that was good, [wants to open-source Llama’s weights](https://twitter.com/jeremyphoward/status/1644045374078988289) ([original](https://twitter.com/ylecun/status/1643945742850031616))."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA",
+    "zLgcAJuipRnXzF3bwHLsZAU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

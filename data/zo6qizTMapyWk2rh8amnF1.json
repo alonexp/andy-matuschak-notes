@@ -1,0 +1,29 @@
+{
+  "slug": "zo6qizTMapyWk2rh8amnF1",
+  "title": "Most explanatory media place heavy metacognitive demands on participants",
+  "contentMarkdown": "# Most explanatory media place heavy metacognitive demands on participants\n\n[[zBwPoJqo3vzLwzGSa4Tcgma:::Learning requires metacognition]]. When learning something new from a text, readers must constantly ask themselves: did I understand that? what questions can I ask myself to check my understanding? should I reread that passage? should I consult a reference for background on that? etc.\n\nIn other words, readers have to run their own feedback loops. When readers are focused on challenging object-level material, they may not be able to effectively perform this kind of metacognition; conversely, too much effort spent on evaluation, planning, and executive control may make it difficult to engage with difficult object-level material.\n\nThe situation is perhaps slightly worse in video formats. In books, readers are in complete control of the pace, but in videos, there’s a default pace, and viewers must actively decide to subvert it.\n\nMy theory as to why this is true: [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]].\n\n---\n\n## References\n\nMatuschak, A. (2019). Why books don’t work. Retrieved from  <https://andymatuschak.org/books> \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium may push readers to read more slowly and attentively",
+      "linkingNoteSlug": "z5aepnaCuu6XiPqB4LgBDkH",
+      "contextBlocks": [
+        "Related: [[zo6qizTMapyWk2rh8amnF1:::Most explanatory media place heavy metacognitive demands on participants]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Eckhart Tolle’s pause symbol",
+      "linkingNoteSlug": "zGoV53S3PbYbJGjYCkNSV4Q",
+      "contextBlocks": [
+        "An interesting counterpoint to [[zo6qizTMapyWk2rh8amnF1:::Most explanatory media place heavy metacognitive demands on participants]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBwPoJqo3vzLwzGSa4Tcgma",
+    "zADYGiM6rnN6iTBHqVa6kiu"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

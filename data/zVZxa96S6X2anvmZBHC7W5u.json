@@ -1,0 +1,30 @@
+{
+  "slug": "zVZxa96S6X2anvmZBHC7W5u",
+  "title": "Shape Up - Singer",
+  "contentMarkdown": "# Shape Up - Singer\n\n[Shape Up: Stop Running in Circles and Ship Work that Matters](https://basecamp.com/shapeup/webbook)\nby [[zFQLMpveorBVNADH3bNroqX:::Ryan Singer]]\n\nQ. Distinctive visual approach used for text in fat-marker drawings?\nA. Squiggles, *not* straight lines. [☉](orbit://task/9JEFPY-jQLmG3ZjzZ3JStQ)\n\nQ. Advantage of using squiggles over straight lines for text in fat-marker drawings?\nA. Distinguishes text from lines used for strokes. [☉](orbit://task/IAbvF-caSLGP5P0cmftZng)\n\n## Thoughts on mnemonic medium adaptation\n\n*   No `robots.txt` or forbidding copyright notices…\n*   I’ve already read this book, and I think its concepts really do need some support to internalize and remember. I have trouble remembering almost any of the fine details a year later.\n*   It’s a fairly popular book in the tech community, so it’s something that would probably “play” well with my audience.\n*   I don’t think the author would object; he’d probably find it interesting.\n*   It’s a small enough book that I feel confident about writing prompts for the whole thing myself.\n*   \\+/-: I think much of the benefit of adding prompts to a book like this would lie in extending the medium’s types—e.g. to experiment with [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]] ideas, [[z7LZJhZfyquCEdjA3Rscp2G:::Reflection prompts can record and accumulate responses over time]], etc. The upside of working with this text is that it could be a testing ground for that kind of thing. The downside is that it might feel kind of hollow to adapt with a heavy focus on memory.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ryan Singer",
+      "linkingNoteSlug": "zFQLMpveorBVNADH3bNroqX",
+      "contextBlocks": [
+        "Product strategist, formerly of Basecamp. Author of [[zVZxa96S6X2anvmZBHC7W5u:::Shape Up - Singer]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ryan Singer screened workshop participants for Shape Up to find hungry, motivated people",
+      "linkingNoteSlug": "zC4dA1sBimraEiNARLziMuA",
+      "contextBlocks": [
+        "[[zFQLMpveorBVNADH3bNroqX:::Ryan Singer]] used a workshop to push him to write [[zVZxa96S6X2anvmZBHC7W5u:::Shape Up - Singer]] ([[z9Ks9E6UseNapjj9scwpFjo:::Talks and classes provide pressure and emotional fuel for understanding]]). To make sure he got good feedback from the workshop, he screened candidates with a lengthy application form asking them to describe stories of their product development woes, so that he can find “the best possible audience for getting feedback: hungry and motivated with skin in the game.” To that end, he also charged $1,000 for it."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFQLMpveorBVNADH3bNroqX",
+    "zAb9R6nYuTyN6PBC4rQY9aY",
+    "z7LZJhZfyquCEdjA3Rscp2G"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

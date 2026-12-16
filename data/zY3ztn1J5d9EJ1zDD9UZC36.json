@@ -1,0 +1,28 @@
+{
+  "slug": "zY3ztn1J5d9EJ1zDD9UZC36",
+  "title": "reMarkable",
+  "contentMarkdown": "# reMarkable\n\nThe reMarkable is an e-ink-based tablet meant for reading and writing.\n\n*   Reading and annotating PDFs on the beach is really amazing. This is the high-order bit.\n\n![](BearImages/FB7676B0-E667-42A2-AA71-8EA3BD06D1B5/EBC2E7F5-F633-47CD-9CBA-D4F459350B27_1_105_c.jpeg)\n\n*   It’s wonderful to be able to read and annotate full-page PDFs rather than EPUBs.\n*   The device incredibly slow, exacerbating [[zVx3t4nDyk9tyuWQiBzsSDT:::Poor performance disrupts nonlinear reading in digital reading]]\n*   The workflow for doing anything with annotations made on-device is abysmal. On-device, one can’t search or quickly navigate among them. On a computer, they’re simply flattened into the PDF. And there’s no automatic syncing whatsoever. Shockingly bad.\n*   The EPUB reader implementation is truly awful: incredibly slow, painful navigation, etc.\n*   Getting books onto it requires breaking using a computer and breaking DRM.\n*   The form factor’s great: light, a good size, good materials.\n*   Poor but tolerable battery life.\n*   Quite expensive at $500… but was discounted to $279 in May 2020! I returned mine but bought another at the lower price.\n\n## Syncing\n\nI’d like very much to sync my on-disk library with the reMarkable. I imagine I’ll have to set aside a day or two and just build that functionality.\n\nThere’s a Typescript implementation of the cloud API: [reMarkable-typescript/src at master · Ogdentrod/reMarkable-typescript · GitHub](https://github.com/Ogdentrod/reMarkable-typescript/tree/master/src)\n\nDocumentation of the API here: [Storage · splitbrain/ReMarkableAPI Wiki · GitHub](https://github.com/splitbrain/ReMarkableAPI/wiki/Storage)\n\nOnce I download the lines files, I can convert them to SVG using this script: [maxio/rm_tools at master · lschwetlick/maxio · GitHub](https://github.com/lschwetlick/maxio/tree/master/rm_tools)\n\nQ. Valuation as of May 2022?\nA. $1B [☉](orbit://task/zcVGDdNbQUmnWZHxq_mYOw)\n\nQ. Devices sold as of May 2022?\nA. 1M [☉](orbit://task/wNb9dr6PSUaWffUZhTxOUQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "My computer feels aversive",
+      "linkingNoteSlug": "z5Vg36PMQMvZs2dzqM7fVz1",
+      "contextBlocks": [
+        "Writing good notes and prompts about books is hard! So much easier to just read on the [[zY3ztn1J5d9EJ1zDD9UZC36:::reMarkable]] without any extra work."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Backlit displays limit computers to interiors",
+      "linkingNoteSlug": "zDN6nH4MHc78Tq6opuSaRmw",
+      "contextBlocks": [
+        "E-ink displays are an exciting alternative, but they haven’t yet been used to seriously solve this problem. Even if considered only as a reading device, the Kindle fares terribly; see: [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]. [[zY3ztn1J5d9EJ1zDD9UZC36:::reMarkable]] is one promising (but unfortunately quite handicapped) attempt."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVx3t4nDyk9tyuWQiBzsSDT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

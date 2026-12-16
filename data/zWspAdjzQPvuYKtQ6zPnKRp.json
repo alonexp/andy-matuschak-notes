@@ -1,0 +1,38 @@
+{
+  "slug": "zWspAdjzQPvuYKtQ6zPnKRp",
+  "title": "AI-centric personal computing paradigm",
+  "contentMarkdown": "# AI-centric personal computing paradigm\n\nHow might the fundamental primitives of personal computing want to change in the presence of frontier AI? For instance, is there some alternative to the WIMP paradigm which becomes possible?\n\nWe’ve had voice assistants for quite a while now; they’ve incrementally augmented our pre-existing workflows without substantially replacing them. What else is possible?\n\n*   [[zBmgU9c2rjvApZvTa68YfAr:::Dot]]\n*   [[zA168aoKhaJgTHukw9SbF7n:::Humane]]\n\nOne probable element: [[z8hrCBZfAzbJ8G6E13oPM3g:::AI-generated UIs]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dot",
+      "linkingNoteSlug": "zBmgU9c2rjvApZvTa68YfAr",
+      "contextBlocks": [
+        "Project by new.computer from [[zCda2HasLdjEuRSNTpmjxCt:::Jason Yuan]] and Sam Whitmore, an entrant into [[zWspAdjzQPvuYKtQ6zPnKRp:::AI-centric personal computing paradigm]]. Mostly an elaborated virtual assistant, an augmented ChatGPT."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "From Imran and Bethany and [[z45NrQmpg3cqqTws1ufzXaL:::Ken Kocienda]] and friends, a new personal computer which de-emphasizes screens and direct interaction in favor of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] ideas and AI-centrism ([[zWspAdjzQPvuYKtQ6zPnKRp:::AI-centric personal computing paradigm]]). The company’s first product is the “[Ai Pin](https://hu.ma.ne/aipin)”, announced [[2023-11-09]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI-generated UIs",
+      "linkingNoteSlug": "z8hrCBZfAzbJ8G6E13oPM3g",
+      "contextBlocks": [
+        "Related: [[zWspAdjzQPvuYKtQ6zPnKRp:::AI-centric personal computing paradigm]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBmgU9c2rjvApZvTa68YfAr",
+    "zA168aoKhaJgTHukw9SbF7n",
+    "z8hrCBZfAzbJ8G6E13oPM3g"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

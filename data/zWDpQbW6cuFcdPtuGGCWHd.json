@@ -1,0 +1,57 @@
+{
+  "slug": "zWDpQbW6cuFcdPtuGGCWHd",
+  "title": "Ubiquitous computing",
+  "contentMarkdown": "# Ubiquitous computing\n\n*   [[zC19qWHvd5Ln8mauXu5HDoP:::Weiser - 1999 - computer for the 21st century]]\n\n## Related\n\n*   [[z8GnHvaCgd77ZgMs3v5EZhX:::Ambient computing]]\n*   [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Weiser - 1999 - computer for the 21st century",
+      "linkingNoteSlug": "zC19qWHvd5Ln8mauXu5HDoP",
+      "contextBlocks": [
+        "The central claim is that powerful technologies disappear, become woven into our environments—like motors, electricity, plastics. Computers (in 1991) were still quite overt, separate places and things. Weiser (and his [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]) colleagues propose a vision of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] in which rooms contain hundreds of computational objects, with varying capabilities, which function either in isolation or collaboratively over a network. Activities can be freely moved from large displays (“pads” or “boards”) to small “tabs” which can be pocketed and easily moved around like other household objects.",
+        "Q. How does Weiser claim that [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] would “reverse the unhealthy forces” that [[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]] would introduce?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ambient computing",
+      "linkingNoteSlug": "z8GnHvaCgd77ZgMs3v5EZhX",
+      "contextBlocks": [
+        "This term, as used in [[Human-computer interaction]] circles, is an extension of [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]]’s vision of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] emphasizing continuous context-aware personalization and unobtrusiveness via ideas from [[zRjguCrsEK2Yh31J1vjXKMu:::Calm technology]]. It’s not as widely used as those two other phrases, and as far as I know there isn’t a canonical paper articulating this phrase as a distinct concept."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "From Imran and Bethany and [[z45NrQmpg3cqqTws1ufzXaL:::Ken Kocienda]] and friends, a new personal computer which de-emphasizes screens and direct interaction in favor of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] ideas and AI-centrism ([[zWspAdjzQPvuYKtQ6zPnKRp:::AI-centric personal computing paradigm]]). The company’s first product is the “[Ai Pin](https://hu.ma.ne/aipin)”, announced [[2023-11-09]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mark Weiser",
+      "linkingNoteSlug": "zVcte8ZVoK9FeLQweJvRW4U",
+      "contextBlocks": [
+        "[[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]] researcher, best known for [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Vision Pro",
+      "linkingNoteSlug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "contextBlocks": [
+        "**Ubiquitous computing, spatial computational objects:** The Vision Pro is “spatial computing”, insofar as windows are arranged in space around you. But it diverges from the classic visions along these lines ([[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]], [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]) in that the computation lives in virtual windows, without more than a loose spatial connection to anything physical in the world. What if programs live in places, live in physical objects in your space? For instance, you might place all kinds of computational objects in your kitchen: timers above your stove; knife work reference overlays above your cutting board; a representation of your fridge’s contents; a catalog of recipes organized by season; etc. Books and notes live not in a virtual 2D window but “out in space”, on my coffee table (solving problems of [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]). When physical, they’re augmented—with cross-references, commentary from friends, practice activities, etc. Some are purely digital. But both signal their presence clearly from the table while I’m wearing the headset. My memory system is no longer stuck inside an abstract practice session; practice activities appear in context-relevant places, ideally integrating with “real” activities in my environment, as I perform them.",
+        "Speaking of Dynamicland, I realize that an important advantage it (and other [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]]) systems have over these HMDs is: the camera has a fixed, calibrated world position. (Also the table/wall surface can usually be assumed to have known planar world coordinates). These HMD systems are simultaneously estimating the world positions of the tracked object *and* the user’s head. Poor things. No wonder there’s error. ",
+        "[[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zC19qWHvd5Ln8mauXu5HDoP",
+    "z8GnHvaCgd77ZgMs3v5EZhX",
+    "zDpmsw9zxmk2eXsoHVUqidf"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "z4ULp2KUgq3hBCJMWTUnLDX",
+  "title": "The dominant culture around spaced repetition memory systems is fixated on meaningless goals",
+  "contentMarkdown": "# The dominant culture around spaced repetition memory systems is fixated on meaningless goals\n\n[[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but retention is not valuable for its own sake. Memory is valuable insofar as it helps people do whatever gives their lives meaning: [[zKtYU4Uk7aTCGyqHr9Ca3Sb:::Tools for thought should be evaluated in the context of intrinsically meaningful purposes]]. Unfortunately, the dominant culture around memory systems veers heavily toward memory for its own sake.\n\nIf you spend time on /r/anki, you’ll see people swapping tips about how to memorize all the capitals in Africa, or all the U.S. presidents, as if they were learning to perform party tricks. These people are often fastidiously concerned with the performance and efficiency of the memory systems—optimization for its own sake, serving memory for its own sake.\n\nYou’ll also see people who try to remember every detail of everything they read (“just in case”), but without seriously engaging with the texts in any other way. One gets the sense that they’re terrified of ever “losing” anything (contra [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]). This obsession drives much of the [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]] culture as well, stretching back to Ted Nelson.\n\nThis is a hazard for my work. I don’t want to serve or expand this culture. Early adopters for my work will often come from this culture. I must be careful to filter what they say through this lens. [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]. Time spent in deliberate practice with a memory system is helpful insofar as it removes barriers from doing something actually meaningful. [[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]].\n\nA significant exception to this observation is the community of medical students using memory systems to accelerate their studies. Of course, many (most?) of them view it as a way to help them pass a difficult test, rather than a way to, say, improve patient care. But it’s a step in the right direction.\n\nAnother significant exception can be found in communities of language learners. Many of these people are using memory systems to help them engage more deeply with a new culture that’s very meaningful to them. Of course, many are, say, memorizing 10,000 kanji just because it seems like a fun challenge or like something they “should” do.\n\nSee also:\n\n*   [[What’s the big-picture impact of the mnemonic medium on readers?]]\n*   [[zEmEnm29YT9Lp4mnWzPVQZJ:::Memory system practice sessions are too disconnected from activities you actually care about]]\n*   [[zQT9UFGCjoZ9RLPtuHzMGhd:::Recall rates are a misleading proxy for more meaningful goals of the mnemonic medium]]\n*   [[The mnemonic medium should be developed in a context where people really need fluency]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Current conception of Orbit is overly memory-focused; where’s the poetry?",
+      "linkingNoteSlug": "zCTE5aQmFCnq5mXsDfMpe6B",
+      "contextBlocks": [
+        "[[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Differences in my approach to spaced repetition systems",
+      "linkingNoteSlug": "zHfGyWHe5JaMW3874CHqf69",
+      "contextBlocks": [
+        "I want to push spaced repetition systems to amplify the most meaningful things you do in life, contra [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might we situate tools for thought within intrinsically meaningful contexts?",
+      "linkingNoteSlug": "zGD1FxbDZd7WnH7NrhRaVyC",
+      "contextBlocks": [
+        "What if “practice sessions” for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] could be excised completely, instead structuring one’s authentic environment so that “practice” naturally occurs through daily actions? e.g. [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]; [[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]. Related: [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Building a better memory system - Michael Nielsen",
+      "linkingNoteSlug": "z2QzqNwnFdhaLHv7XoYz5Ki",
+      "contextBlocks": [
+        "Some very thoughtful comments from [[Michael Nielsen]] unpacking unusual directions for design research in memory systems. Particularly valuable are the background remarks, which emphasize meaning ([[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]); depth of understanding, emotional connection ([[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]]), sociality ([[zTLbubuUTz75EDoYizxCSXg:::Think harder about sociality and memory systems]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Recall rates are a misleading proxy for more meaningful goals of the mnemonic medium",
+      "linkingNoteSlug": "zQT9UFGCjoZ9RLPtuHzMGhd",
+      "contextBlocks": [
+        "The existing [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] culture’s fixation on often-meaningless memorization makes this failure mode particularly common: [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Commercially-successful spaced repetition memory systems are all machine-graded",
+      "linkingNoteSlug": "zVfRmgwJ9Ybny2fnGf3gm3H",
+      "contextBlocks": [
+        "I feel instinctively that there’s some relationship here with [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]: the marketing around these tools centers very much around “achieving learning outcomes,” and that creates an expectation (probably on both sides) of “getting a grade,” seeing accuracy numbers go up, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSTqsQ4ATXB61k3Z43TforN",
+    "zKtYU4Uk7aTCGyqHr9Ca3Sb",
+    "zQm6XAB3XXrXLHzF7gahpJ2",
+    "zGKtrhpZ3hS8bw8UGL8hMTP",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "zPiRwRHQxGfF9Zej765PB8M",
+    "What’s the big-picture impact of the mnemonic medium on readers?",
+    "zEmEnm29YT9Lp4mnWzPVQZJ",
+    "zQT9UFGCjoZ9RLPtuHzMGhd",
+    "The mnemonic medium should be developed in a context where people really need fluency"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

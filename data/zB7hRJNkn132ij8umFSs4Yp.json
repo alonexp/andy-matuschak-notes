@@ -1,0 +1,13 @@
+{
+  "slug": "zB7hRJNkn132ij8umFSs4Yp",
+  "title": "Mnemonic major system",
+  "contentMarkdown": "# Mnemonic major system\n\n<https://en.wikipedia.org/wiki/Mnemonic_major_system>\n\n![](BearImages/51EAC21F-2740-48AA-A5B7-F0347D04CBC1/image.png)\n\nFun little experiment morning of [[2023-11-22]]: with some feedback and guidance, I could get [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] to generate good mnemonic phrases for numbers I want to remember. e.g. the permittivity of free space is 8.85x10^-12 F/m. It suggested “vaffle dino”. A dinosaur made of waffle! Great image! Was able to generate a pretty good visualization too, though it had trouble iterating in the way I wanted.\n\nSomething like this would be good for [[zNpHay3Eyohdk2mnjHvqNPC:::Cell Biology by the Numbers]] and similar.\n\nQ. Mnemonic for 0?\nA. /s/, /z/ (*zero* starts with /z/) [☉](orbit://task/s-4IMhedSyKu-qPk7Ihgkw)\n\nQ. Mnemonic for 1?\nA. /t/, /d/, /th/ (T and D have one vertical stroke each) [☉](orbit://task/BiTRprlwTFa2Sz8yzlMbJw)\n\nQ. Mnemonic for 2?\nA. /n/ (N has two vertical strokes and two points on the baseline) [☉](orbit://task/3oEyDjZdScyvyk5QoSzQRg)\n\nQ. Mnemonic for 3?\nA. /m/ (m has three vertical strokes and three points on the baseline) [☉](orbit://task/ACn9Z4TRRCeyiuhTw3MFOw)\n\nQ. Mnemonic for 4?\nA. /r/ (“four” ends with ‘r’) [☉](orbit://task/w0eCNWw2Qci17uR0zSqxmQ)\n\nQ. Mnemonic for 5?\nA. /l/ (L is the roman numeral for *5*0; left hand makes an “L”) [☉](orbit://task/4hf_luc4ReuQiqr7nY9K3g)\n\nQ. Mnemonic for 6?\nA. soft ‘g’, ch, j, sh, ch, tsch (G looks like 6) [☉](orbit://task/l6oXhLvvQJS83F4qoWmTYQ)\n\nQ. Mnemonic for 7?\nA. k, hard c, hard g; (K looks like two small 7’s on their sides) [☉](orbit://task/cYjJLw3jS5SrGcWlrHErvA)\n\nQ. Mnemonic for 8?\nA. f, ph, v (cursive ‘f’ looks like a figure 8) [☉](orbit://task/vPhj-lJDRC2fV56fRmqyuQ)\n\nQ. Mnemonic for 9?\nA. p, b (P looks like 9 flipped horizontally, b looks like 9 turned 180°) [☉](orbit://task/x8Rs1BL_R6OAMB5h10pa2A)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "2023-11-22",
+    "zd4676MfH9HmGKhuneoHTZ",
+    "zNpHay3Eyohdk2mnjHvqNPC"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

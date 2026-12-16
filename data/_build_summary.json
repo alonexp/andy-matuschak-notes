@@ -1,0 +1,14 @@
+{
+  "note_count": 2003,
+  "manifest_alias_count": 5862,
+  "manifest_unique_slugs": 3918,
+  "manifest_unavailable": 1915,
+  "unresolved_wikilink_targets": 317,
+  "internal_occurrences": 5956,
+  "resolved_occurrences": 5367,
+  "unresolved_occurrences": 589,
+  "external_unique_urls": 2392,
+  "assets_mirrored": 464,
+  "assets_missing": 2,
+  "assets_total_bytes": 484151503
+}

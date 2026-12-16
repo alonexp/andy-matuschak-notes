@@ -1,0 +1,20 @@
+{
+  "slug": "zV3f15LvoL8G74yfoPX3fo7",
+  "title": "Redis Labs",
+  "contentMarkdown": "# Redis Labs\n\nRedis Labs builds and offers services around Redis, an in-memory data store. They have a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] business model.\n\nIn {February 2019}, they raised a {$60M} series {E}. At that time, they were not yet cash-flow positive, though they had {>8,500} customers. [☉](orbit://task/dCkZrOjtTECx9uwwzOyY4g)\n\n---\n\n## References\n\n[Redis Labs raises a $60M Series E round – TechCrunch](https://techcrunch.com/2019/02/19/redis-labs-raises-a-60m-series-e-round/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Commercial open-source software",
+      "linkingNoteSlug": "z8eC2mAbCzijcsYbCveu7Hd",
+      "contextBlocks": [
+        "[[zH7d1Yn4i8wKWBzQMxM6Qh8:::Elastic]], [[z7DGPsvD623pt383cn1ZsZx:::GitLab]], [[zV3f15LvoL8G74yfoPX3fo7:::Redis Labs]], and [[zQ2vjssuHu3869yDHpTmYbm:::Confluent]] all offer a core version of their product under a permissive open-source license, then offer many extra features (particularly those which might be interesting to enterprise customers) under proprietary licenses. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8eC2mAbCzijcsYbCveu7Hd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

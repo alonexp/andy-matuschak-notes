@@ -1,0 +1,48 @@
+{
+  "slug": "zVdX3T4ZCsgeHa3nsd5sKZD",
+  "title": "Forgotten spaced repetition prompts should probably be reviewed the next day",
+  "contentMarkdown": "# Forgotten spaced repetition prompts should probably be reviewed the next day\n\nMy intuition as an Anki user was that it was much too conservative about lapses, completely resetting the prompt interval. So for [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] and [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s schedulers, I just made the item “step back” in its progression instead.\n\nWith a couple years of data, I can see that this was pretty clearly a mistake. Assuming that we want to maintain a retrievability rate of 85-90%, we probably do in fact want to next review that prompt on the following day.\n\nThe effect is steeper with more lapses, as you’d expect.\n![](BearImages/E7D92C21-348E-4F0A-8CE8-F6ADDA9DF364/0E3465C7-DBE7-43D8-89F0-0263A48ED222.png)\n\nAlso, the longer intervals on these plots have had more repetitions (since the post-lapse interval is a fraction of the previous interval). If you could compare repetition-for-repetition performance, I expect the curve would be even steeper.\n\nRelated/unfortunately: [[zKmMYFJ7xhbddLaxTfLYgdB:::Simple spaced repetition algorithms mistreat expected failures]]\n\nThis seems also to be true for Quantum Country: [[Quantum Country users who forget in-essay exhibit sharp forgetting curves]] (n.b. this analysis covers just the first lapse—I should look at subsequent lapses, too…)\n\nRelatedly: [[zWCjuY1mFfjVkj5D58Mpte8:::Forgotten spaced repetition prompts should probably have smaller future spacing intervals]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Optimizing spaced repetition system schedules",
+      "linkingNoteSlug": "zYK41LaWjuWkRmv3ZGnNmoF",
+      "contextBlocks": [
+        "[[zVdX3T4ZCsgeHa3nsd5sKZD:::Forgotten spaced repetition prompts should probably be reviewed the next day]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "SRS retry mechanism",
+      "linkingNoteSlug": "zHkEUb5tTkCJSYgmbDFqcMq",
+      "contextBlocks": [
+        "A related analysis in my [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] data: [[zVdX3T4ZCsgeHa3nsd5sKZD:::Forgotten spaced repetition prompts should probably be reviewed the next day]] (even with a retry repetition, the subsequent repetition wants to be soon). A similar analysis in Quantum Country: [[Quantum Country users who forget in-essay exhibit sharp forgetting curves]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forgotten spaced repetition prompts should probably have smaller future spacing intervals",
+      "linkingNoteSlug": "zWCjuY1mFfjVkj5D58Mpte8",
+      "contextBlocks": [
+        "In the second row, there was one lapse. We can see in the first column that [[zVdX3T4ZCsgeHa3nsd5sKZD:::Forgotten spaced repetition prompts should probably be reviewed the next day]]. But also: notice that the recall rates *fall* with each repetition since the lapse. That’s strong evidence that a 2.3 factor is too large for these prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual information may have much slower optimal spaced repetition schedules",
+      "linkingNoteSlug": "zPJXUmNVuoMtkn4E1CZzRrZ",
+      "contextBlocks": [
+        "However! Even for conceptual material, [[zVdX3T4ZCsgeHa3nsd5sKZD:::Forgotten spaced repetition prompts should probably be reviewed the next day]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "zDRdgSZguFsSj49gtbf1dJg",
+    "zKmMYFJ7xhbddLaxTfLYgdB",
+    "Quantum Country users who forget in-essay exhibit sharp forgetting curves",
+    "zWCjuY1mFfjVkj5D58Mpte8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

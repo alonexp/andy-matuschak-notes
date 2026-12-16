@@ -1,0 +1,39 @@
+{
+  "slug": "zRSkLa2CGXbyKJ6uxWSYbkD",
+  "title": "Cloze deletions can be used to create typical two-sided flashcards",
+  "contentMarkdown": "# Cloze deletions can be used to create typical two-sided flashcards\n\nA typical [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] represents a [[zG9hDg1vtEAZUnzreuqT738:::Cloze deletion]] card differently from front/back flashcards, but it’s interesting to observe that you can think of typical flashcards as a special case of cloze deletions.\n\nThat is, a front/back flashcard can be constructed as a cloze deletion prompt with the back contents as cloze.\n\nI’ve been taking advantage of this observation in [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]]; see [[Log: personal mnemonic medium]] and e.g. \n![](BearImages/C5F3A134-DA19-4CDD-991E-23F227A98DDA/25AD38E5-BDDA-4FFC-A3E5-DB42D2A328EC.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cloze deletion",
+      "linkingNoteSlug": "zG9hDg1vtEAZUnzreuqT738",
+      "contextBlocks": [
+        "[[zRSkLa2CGXbyKJ6uxWSYbkD:::Cloze deletions can be used to create typical two-sided flashcards]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "On the other hand, cloze deletions are an extremely efficient way to produce new prompts, and [[z2ySBuuMjHwuewNBi65YmXD:::The limiting factor in spaced repetition system capacity is writing enough good prompts]]. If the choice is between cloze prompts and nothing at all, the cloze prompts are definitely better! They’re also more general: [[zRSkLa2CGXbyKJ6uxWSYbkD:::Cloze deletions can be used to create typical two-sided flashcards]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-3 can transform cloze deletion prompts into question-answer prompts",
+      "linkingNoteSlug": "zD2WjXZBgbYhQambBLt1N1t",
+      "contextBlocks": [
+        "See also: [[zRSkLa2CGXbyKJ6uxWSYbkD:::Cloze deletions can be used to create typical two-sided flashcards]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zG9hDg1vtEAZUnzreuqT738",
+    "z6sX7ZcYdPiya3SzQ5segaq",
+    "Log: personal mnemonic medium"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

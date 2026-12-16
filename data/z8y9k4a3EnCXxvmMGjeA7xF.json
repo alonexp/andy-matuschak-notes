@@ -1,0 +1,32 @@
+{
+  "slug": "z8y9k4a3EnCXxvmMGjeA7xF",
+  "title": "Chicken",
+  "contentMarkdown": "# Chicken\n\n*   [[zKHK7iqpjVdMKi4cHfokWNo:::Roast chicken]]\n*   Breast:\n    *   [[z68hfbEBLbibpinU28HZ8w1:::Chicken marsala]]\n    *   [[zWTUREfJWM84DATh6ofgBng:::Chicken parmesan]]\n*   Legs:\n    *   [[z2pdR8ra1kchWbaNd3cYNB5:::Chicken cacciatore]]\n    *   [[zGfEZwhAcLh7XQCtCRB9Qeh:::Chicken scarpariello]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Roast chicken",
+      "linkingNoteSlug": "zKHK7iqpjVdMKi4cHfokWNo",
+      "contextBlocks": [
+        "To roast a [[z8y9k4a3EnCXxvmMGjeA7xF:::Chicken]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chicken stock",
+      "linkingNoteSlug": "zBXX64xmuaN7VqUqFreQWRn",
+      "contextBlocks": [
+        "2 lbs [[z8y9k4a3EnCXxvmMGjeA7xF:::Chicken]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKHK7iqpjVdMKi4cHfokWNo",
+    "z68hfbEBLbibpinU28HZ8w1",
+    "zWTUREfJWM84DATh6ofgBng",
+    "z2pdR8ra1kchWbaNd3cYNB5",
+    "zGfEZwhAcLh7XQCtCRB9Qeh"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

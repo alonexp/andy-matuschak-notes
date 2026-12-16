@@ -1,0 +1,20 @@
+{
+  "slug": "zH7d1Yn4i8wKWBzQMxM6Qh8",
+  "title": "Elastic",
+  "contentMarkdown": "# Elastic\n\nElastic builds and sells services around {Elasticsearch} (a scalable search engine) using a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] business model. [☉](orbit://task/gTcL7E1VVNSfoudMBiLRTQ)\n\nIt IPO’d in {2018} at a {$2.5B} valuation. In Feb 2020 its market cap was at {$5B}. Its 2020 revenues are expected at around {$415M} with an expected margin of around {-23%}. At that time, its revenues were growing at {63%} year-over-year, with {~8,100} customers. [☉](orbit://task/OtsN0kuySg-iWyPmbKeAvw)\n\n---\n\n## References\n\n[Elastic N.V. Reports Strong Second Quarter Fiscal 2020 Financial Results | Elastic](https://ir.elastic.co/news-events/press-releases/press-releases-details/2019/Elastic-NV-Reports-Strong-Second-Quarter-Fiscal-2020-Financial-Results/default.aspx)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Commercial open-source software",
+      "linkingNoteSlug": "z8eC2mAbCzijcsYbCveu7Hd",
+      "contextBlocks": [
+        "[[zH7d1Yn4i8wKWBzQMxM6Qh8:::Elastic]], [[z7DGPsvD623pt383cn1ZsZx:::GitLab]], [[zV3f15LvoL8G74yfoPX3fo7:::Redis Labs]], and [[zQ2vjssuHu3869yDHpTmYbm:::Confluent]] all offer a core version of their product under a permissive open-source license, then offer many extra features (particularly those which might be interesting to enterprise customers) under proprietary licenses. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8eC2mAbCzijcsYbCveu7Hd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

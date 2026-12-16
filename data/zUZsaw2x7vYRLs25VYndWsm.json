@@ -1,0 +1,12 @@
+{
+  "slug": "zUZsaw2x7vYRLs25VYndWsm",
+  "title": "Engraft",
+  "contentMarkdown": "# Engraft\n\n[[z4iBV91CTiU4KWsGakDgExy:::Josh Horowitz]]\n\n## Questions\n\n*   One way to think about the “live programming” problem space is in terms of augmenting traditional programmers, helping them see and work more effectively. But the first example, “Randompedia”, is motivated by a non-programmer artist wanting to make a custom web site. This sounds a lot like “[[zHHb2miuBGsUFYM9kFTh9K7:::End-user programming]]” to me! How do you parse the difference between the aspirations of live programming and end-user programming, both generally, and for your project in particular?\n*   When does it make sense to use a 2D notebook canvas, rather than a linear 1D notebook?\n    *   When might it make sense to embed contrasting live environments?\n*   Where is the Engraft program created with `useLiveTool` stored?\n*   Can you talk more about “Chain”?\n*   More about Future Work and serious contexts of use.\n*   As a provocation, what might it look like to define a canvas-based authoring environment with Engraft, where the tools are defined by Engraft programs?\n*   Must Engraft be non-textual?\n*   What sorts of tools might support the creation of interactive GUIs?\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z4iBV91CTiU4KWsGakDgExy",
+    "zHHb2miuBGsUFYM9kFTh9K7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

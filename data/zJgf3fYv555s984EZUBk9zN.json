@@ -1,0 +1,30 @@
+{
+  "slug": "zJgf3fYv555s984EZUBk9zN",
+  "title": "Web books",
+  "contentMarkdown": "# Web books\n\n*   Full-length web-first textbooks\n    *   [Linear Algebra by Jim Hefferon](http://hefferon.net/linearalgebra/index.html)\n    *   Neural Networks and Deep Learning\n    *   [Sustainable Energy - Without the Hot Air](https://www.withouthotair.com/)\n    *   [Programming Language Foundations in Agda](https://plfa.github.io)\n    *   [Introduction to Modern Statistics](https://openintro-ims.netlify.app/data-hello.html)\n    *   [Crafting Interpreters](https://craftinginterpreters.com)\n    *   [Game Programming Patterns](https://gameprogrammingpatterns.com)\n    *   [The Nature of Code](https://natureofcode.com/book/)\n    *   [Eloquent JavaScript](https://eloquentjavascript.net)\n    *   [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)\n    *   [R for Data Science](https://r4ds.had.co.nz) (CC-BY-BC-ND)\n    *   [Exploring JS: JavaScript books for programmers](https://exploringjs.com)\n    *   [Learn to Program the World’s Most Bodacious Language with Clojure for the Brave and True](https://www.braveclojure.com/clojure-for-the-brave-and-true/)\n    *   [Chess Tactics Explained in English: Ward Farnsworth’s Predator at the Chessboard](https://www.chesstactics.org)\n    *   [The Book of Shaders](https://thebookofshaders.com)\n    *   [Software Foundations](https://softwarefoundations.cis.upenn.edu/current/index.html)\n    *   [Dive into Deep Learning — Dive into Deep Learning 0.16.2 documentation](http://d2l.ai/index.html)\n    *   [HyperPhysics Concepts](http://hyperphysics.phy-astr.gsu.edu/hbase/index.html) amazing hypertext physics book\n    *   [Core Econ](https://www.core-econ.org/the-economy/book/text/0-3-contents.html) (CC-BY-BC-ND)\n    *   [Physically Based Rendering: From Theory to Implementation](https://www.pbr-book.org/) (CC-BY-NC-ND)\n*   Published books republished online\n    *   How to Design Programs\n    *   [[zNpHay3Eyohdk2mnjHvqNPC:::Cell Biology by the Numbers]]\n    *   [The Shape of Design](https://shapeofdesignbook.com)\n    *   [Feynman Lectures](https://www.feynmanlectures.caltech.edu)\n    *   [Natural Language Processing with Python](https://www.nltk.org/book/)\n    *   [Byrne’s Euclid](https://www.c82.net/euclid/)\n    *   [3D Math Primer for Graphics and Game Development](https://gamemath.com)\n*   Shorter guides\n    *   [Circles Sines and Signals - Introduction](https://jackschaedler.github.io/circles-sines-signals/)\n    *   [Butterick’s Practical Typography](https://practicaltypography.com)\n    *   [In the Cells of the Eggplant | Meta-rationality](https://metarationality.com) (work in progress)\n    *   [Resilient Web Design](https://resilientwebdesign.com)\n    *   Holloway guides\n    *   [Shape Up: Stop Running in Circles and Ship Work that Matters](https://basecamp.com/shapeup/webbook)\n    *   [World After Capital](https://worldaftercapital.org)\n    *   [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]\n    *   [How to Make Sense of Any Mess](http://www.howtomakesenseofanymess.com)\n    *   [color vision](https://www.handprint.com/LS/CVS/color.html)\n    *   [Learn TLA+](https://learntla.com/book/)\n    *   [Atomic Design by Brad Frost](https://atomicdesign.bradfrost.com)\n    *   [Starting & Sustaining](https://startingandsustaining.com) (on running SaaS applications)\n    *   [Learning Synths](https://learningsynths.ableton.com) (Ableton)\n    *   [Immersive Linear Algebra](http://immersivemath.com/ila/index.html)\n    *   [How software is eating the world](https://breakingsmart.com/en/season-1/)\n    *   [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/index.html)\n*   More lists\n    *   [Open Library](https://exohood.com/open-library/)\n    *   [I asked on Twitter](https://mobile.twitter.com/andy_matuschak/status/1473450143387062274) for best online textbooks\n    *   [e-texts](https://raindrop.io/maxk/e-texts-11829853) from [[Max Krieger]]\n\n## References\n\n<https://twitter.com/andy_matuschak/status/1246937718283624449>\n\n> There are surprisingly few serious “web books”! I don’t even mean “fancy new media books”—just: written primarily for and read primarily on the web.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mass adoption of the mnemonic medium seems to require mass adoption of web publishing",
+      "linkingNoteSlug": "z7qAUiBvoBGrsXVdxH7tj1M",
+      "contextBlocks": [
+        "The most straightforward strategy for scaling the mnemonic medium—[[zW94dg4Wym9QNwo471EaKpV:::Turning any web page into the mnemonic medium]]—can’t be applied to most texts (even new ones) because they’re not published as [[zJgf3fYv555s984EZUBk9zN:::Web books]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Bureau Books",
+      "linkingNoteSlug": "zJ4KUDcyu4FgxVnYtA5XWGQ",
+      "contextBlocks": [
+        "The Russian design agency Bureau is producing some very well-crafted [[zJgf3fYv555s984EZUBk9zN:::Web books]], characterized by custom “spreads” which are partially flexible but which retain fixed layout structures."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNpHay3Eyohdk2mnjHvqNPC",
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "Max Krieger"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

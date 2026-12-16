@@ -1,0 +1,18 @@
+{
+  "slug": "zHtXtHk8G7FSMYLugzerbKY",
+  "title": "Fred Brooks",
+  "contentMarkdown": "# Fred Brooks\n\nAmerican early computer scientist, perhaps best known as the author of The Mythical Man Month.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Brooks - 1977 - computer \"scientist\" as toolsmith",
+      "linkingNoteSlug": "z435zhcckw5vv4gfxyURGBA",
+      "contextBlocks": [
+        "[[zHtXtHk8G7FSMYLugzerbKY:::Fred Brooks]] argues that “computer science” was misnamed, and that in fact it’s a kind of engineering. He sees his role as a tool-maker, necessarily in service to others’ problems, and successful only insofar as he’s solved them."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

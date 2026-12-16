@@ -1,0 +1,23 @@
+{
+  "slug": "zKq6HTNzSFCPucsDhP8SQtk",
+  "title": "Aligned AI still poses terrible risk",
+  "contentMarkdown": "# Aligned AI still poses terrible risk\n\n[[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] might be part of our solution to the problem of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]], but it’s not enough to prevent catastrophe.\n\nFor example, there’s [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]]: an AI which is perfectly aligned with a terrorist’s values can still create a horrific bioweapon. To avoid this problem with alignment alone, we must ensure that AI remains aligned to, and absolutely and perfectly controlled by, some entity with desirable values. But [[z9jGtMYQjAiLqf6v9JiViBA:::Preventing AI proliferation seems hard]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI alignment",
+      "linkingNoteSlug": "zWdH18WY84nxY2YhLVyCyX6",
+      "contextBlocks": [
+        "This is often discussed interchangeably with “AI safety”, or as “the name for the solution to [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]”, but that’s obviously misleading. [[zKq6HTNzSFCPucsDhP8SQtk:::Aligned AI still poses terrible risk]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWdH18WY84nxY2YhLVyCyX6",
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zNFT9pJgVXDAFinFrynrBv7",
+    "z9jGtMYQjAiLqf6v9JiViBA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

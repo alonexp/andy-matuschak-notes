@@ -1,0 +1,56 @@
+{
+  "slug": "z9vSQjkBVL6dCVC6QhCu4Br",
+  "title": "Spaced repetition memory prompts should be concise",
+  "contentMarkdown": "# Spaced repetition memory prompts should be concise\n\nRelated to but distinct from [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]], it’s generally best to keep [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts concise.\n\nFor example, Wozniak (1999) gives this example of improving a prompt:\n\n> (before)\n> Q: Aldus invented desktop publishing in 1985 with PageMaker. Aldus had little competition for years, and so failed to improve. Then Denver-based … blew past. PageMaker, now owned by Adobe, remains No. 2\n> A: Quark\n> (after)\n> Q: PageMaker lost ground to…\n> A. Quark\n\nOne key reason for this is simply that it maintains a light, fluid rhythm in review sessions. “Heavy”-feeling questions can make concentration difficult, but perhaps more importantly, they can contribute to review sessions feeling like a chore: [[zPiRwRHQxGfF9Zej765PB8M:::The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents]].\n\nI don’t understand it, but concise wording often seems to help me remember answers in fewer repetitions. This might be because long questions make it hard to focus on the most important retrieval details. Or maybe it’s just because long questions reduce my concentration.\n\nAs a prompt becomes longer, it becomes more likely that it’ll include a word or texture which will trigger the answer, but without meaningful connection to the answer (“pattern matching”): [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]].\n\n---\n\n## References\n\n[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be written to discourage shallow “pattern matching”",
+      "linkingNoteSlug": "zSiuztCZ594AZuCweRghcXT",
+      "contextBlocks": [
+        "I’ve noticed in my own practice that shorter prompts are somewhat less susceptible to this problem, perhaps because there’s less detail to pattern match on. This is another reason [[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "Wozniak (1999) supplies a good example (also demonstrating [[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]):"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "[[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]], but cloze deletions are usually narrative prose, which includes lots of words that aren’t necessarily relevant to the prompt’s specifics."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should unambiguously produce a specific answer",
+      "linkingNoteSlug": "zTYDjcneyTby8DhVGMU3zvc",
+      "contextBlocks": [
+        "When writing prompts for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s easy to accidentally write a question which has correct answers besides the one you intend. You must include enough context that reasonable alternative answers are clearly wrong, while not including so much context that you violate concision ([[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]) or encourage pattern matching ([[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFgK9ArxAXq57iMukRsVVE9",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zPiRwRHQxGfF9Zej765PB8M",
+    "zSiuztCZ594AZuCweRghcXT",
+    "z96Xr88dMaAGrn3CobJnMUD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

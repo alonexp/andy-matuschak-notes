@@ -1,0 +1,64 @@
+{
+  "slug": "zCaVdAEo3YDwAbuxLeW9JZ7",
+  "title": "Pre-testing effect",
+  "contentMarkdown": "# Pre-testing effect\n\nTaking practice tests *before* information has been learned may cause improved learning performance. Presumably this occurs through a different mechanism than [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] / [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]].\n\nThe [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] literature explored this before the [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] literature, so there’s some discussion here: [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]].\n\nI haven’t read much about this effect. Next up, this new review:\n\n*   Pan, S. C., & Carpenter, S. (2023). Prequestioning and Pretesting Effects: A Review of Empirical Research, Theoretical Perspectives, and Applications [Preprint]. PsyArXiv. <https://doi.org/10.31234/osf.io/9rqpm>\n*   ~Prequestioning Enhances Undergraduate Students Learning in an Environmental Chemistry Course~\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Adjunct questions",
+      "linkingNoteSlug": "zSoTbuyrXFnDHibaSeEzPRx",
+      "contextBlocks": [
+        "Questions inserted into a reading experience. These may be presented either before or after the content being tested. When placed after, these produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] on the specific information being tested, as one would expect. But they also produce a more general effect: [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]. And there appear to be a [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adjunct questions improve comprehension of related but untested content",
+      "linkingNoteSlug": "z4m9Gat7zi9YUmZzQRR7pwt",
+      "contextBlocks": [
+        "For related-but-untested material, the effect appears to apply both backwards (e.g. inducing additional processing of related-but-untested material you just read)—a somewhat generalized [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—and forwards (e.g. by priming relevant prior knowledge)—a [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forward testing effect",
+      "linkingNoteSlug": "zEUB3Np7RmXsEuun75iXU3r",
+      "contextBlocks": [
+        "Related to the [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]], presumably, but I’m not yet sure how."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Keeping the big picture in mind while reading helps one learn",
+      "linkingNoteSlug": "zNCTwAT5bkVehRPYy7ePFNm",
+      "contextBlocks": [
+        "This effect, if it exists, may relate to [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]], though my understanding is that the latter are generally much more specific (rather than “big-picture”)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Advance organizer",
+      "linkingNoteSlug": "zEKjyJzYTbKEVyuKwY89EVh",
+      "contextBlocks": [
+        "this is like the [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]], but without testing."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Motz et al. - 2025 - Some Assembly Required",
+      "linkingNoteSlug": "zTcGTShzVJth6jtjHGwYBBb",
+      "contextBlocks": [
+        "Experiment compares post-test memory and inference performance of students under [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]] and [[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]] conditions (using fairy tales as materials). They find that pre-testing produces better results on memory tests, but self-explanation produces better results on inference tests. This comparison seems somewhat unnatural to me. I’d be more interested in a comparison between [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]] in this kind of experiment. And probably with conceptual material (like McNamara’s circulatory system explanation used in prior papers), rather than fairy tales."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "zSoTbuyrXFnDHibaSeEzPRx",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "z4m9Gat7zi9YUmZzQRR7pwt"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

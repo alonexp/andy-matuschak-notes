@@ -1,0 +1,112 @@
+{
+  "slug": "zDXBGEWk7msyonQ2Ngnrf8h",
+  "title": "A reading inbox to capture possibly-useful references",
+  "contentMarkdown": "# A reading inbox to capture possibly-useful references\n\nTo avoid a proliferation of anxiety-inducing browser tabs and a terrifying folder of PDFs, it’s important to have an automatic procedure for capturing references to readings which might prove useful.\n\nOnce captured, each item in the inbox either:\n\n1.  gets trashed (doesn’t look like it’s worth a detailed read after all)\n2.  gets read in a serious fashion (i.e. [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]])\n3.  gets read shallowly and filed in the reference library\n4.  (maybe) gets added to some other list like “recipes to be cooked”\n\nImportantly, this isn’t a “someday maybe” list. It doesn’t accumulate indefinitely, because then it wouldn’t be a reliable way to [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]].\n\nSo, when constructing a reading inbox, the important considerations are:\n\n1.  zero-friction capture for books, articles, web pages (to easily close that loop)\n2.  zero-friction to view the reading corresponding to an inbox item\n3.  zero-friction listing across item type\n4.  the inbox should encourage lingering items to be removed (e.g. it should be obvious when one has been passed over many times)\n\nInterestingly, no existing “read later” or reference management system fits these criteria. They’re usually siloed by content type, and none of them encourages lingering items to be removed. See also: [[zL2SPWGitsD4TruNYBzSZ7s:::Beware automatic import into the reading inbox]].\n\nThe reading inbox is an important release valve for things I encounter when on my smartphone (see [[z5WxoE5azJstBPkERETy5kv:::Use phones to collect and triage, not (usually) to read]]).\n\nRelated: [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]\n\n---\n\n## References\n\n[Note-Taking when Reading the Web and RSS • Zettelkasten Method](https://zettelkasten.de/posts/reading-web-rss-note-taking/)\n\n> The Inbox is the place to hold the items we either *want to* or *need to* pay attention to. A lot of stuff will never reach our inbox; we can shut off the noise outside.\n\n> Some things that found their way onto the reading lists turn out to be useless. Toss them. Putting items on the reading list is a tiny commitment only: we commit to pay attention to them later, but we don’t need to hold on to them if they don’t withstand a critical look.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes",
+      "linkingNoteSlug": "z5E5QawiXCMbtNtupvxeoEX",
+      "contextBlocks": [
+        "[[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "I use this concept to engage with my implementation of [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Close open loops",
+      "linkingNoteSlug": "zFuk9QqspNYHAgvzZc33ZGH",
+      "contextBlocks": [
+        "See also [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Incremental reading",
+      "linkingNoteSlug": "zHwr5v9VJGX3MzHyzz4V8wt",
+      "contextBlocks": [
+        "Related: [[zB92WZZ5baBHKZPPbWMbYEv:::Spaced repetition systems can be used to program attention]], [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Beware automatic import into the reading inbox",
+      "linkingNoteSlug": "zL2SPWGitsD4TruNYBzSZ7s",
+      "contextBlocks": [
+        "It’s easy to treat RSS subscriptions, email newsletters, etc as interchangeable with one’s reading inbox, but they should be clearly separated. (see [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Peripheral vision",
+      "linkingNoteSlug": "z4geAr5cERWdJPrdhU5gy3N",
+      "contextBlocks": [
+        "This is a big issue with the system described in [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition can lower the stakes around destructive inbox-maintenance operations",
+      "linkingNoteSlug": "zJ5Yzvba2729XKXivBBZ91J",
+      "contextBlocks": [
+        "If you recast the destructive operations as “not right now,” they feel completely different. That browser tab isn’t gone—it’ll come back later. Maybe it’s a day later at first, then if I skip it again, a few days later, then maybe a week, and so on, until “not right now” is effectively “close”… but it doesn’t feel nearly so stressful. This notion can be applied to task queues, reading lists ([[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]), email inboxes, etc. [[zM2KVgUySDFDqAZ7MoD3oZd:::Spaced repetition mechanics create a sense of effortlessness]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Use phones to collect and triage, not (usually) to read",
+      "linkingNoteSlug": "z5WxoE5azJstBPkERETy5kv",
+      "contextBlocks": [
+        "When I feel tempted to read something thoroughly on my phone, I should instead [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]] by using [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]. I can just add that thing to my queue and move on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My implementation of a reading inbox",
+      "linkingNoteSlug": "z4aipv9wyMg4qZGANaVjkrJ",
+      "contextBlocks": [
+        "This note describes the system which implements [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cookbooks may make good timeful texts",
+      "linkingNoteSlug": "zQnjf98LNYEQs9fxe58jRck",
+      "contextBlocks": [
+        "Cooking prompts like these could appear in general [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]] systems like [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]], but I’m not sure that seeing one at a time (flashcard-style) is the right interaction. Drawing a small “hand” of cards may be a more appropriate metaphor, like [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]] or [[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Inboxes and attention management",
+      "linkingNoteSlug": "zShQzFXDGrA1bTMCnbM9Qud",
+      "contextBlocks": [
+        "[[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zB74H9CuWrosEuqve7jZyCo",
+    "zFuk9QqspNYHAgvzZc33ZGH",
+    "zL2SPWGitsD4TruNYBzSZ7s",
+    "z5WxoE5azJstBPkERETy5kv",
+    "zHwr5v9VJGX3MzHyzz4V8wt"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

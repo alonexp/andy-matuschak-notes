@@ -1,0 +1,63 @@
+{
+  "slug": "z2oUypiCEtPaDqNjbUsawCj",
+  "title": "Supermemo",
+  "contentMarkdown": "# Supermemo\n\nThe original digital [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], created by [[zT8N3LTbePn2LVD7ZhJ5TLr:::Piotr Wozniak]]. Includes support for various related personal information management systems, such as [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "The first consumer system of this kind was [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], created by [[zT8N3LTbePn2LVD7ZhJ5TLr:::Piotr Wozniak]]. It adopted and popularized the term “spaced repetition”; prior literature had used a variety of terms (often referring to more specific facets of the underlying phenomenon).",
+        "Traditional: [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], [[zJJX5DtJFGkgWTtPmkgR3ih:::Mnemosyne]], [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Piotr Wozniak",
+      "linkingNoteSlug": "zT8N3LTbePn2LVD7ZhJ5TLr",
+      "contextBlocks": [
+        "Creator of [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] and popularizer of [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] and [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Two-component model of memory",
+      "linkingNoteSlug": "zCgYSHF9xQSEe71x9ML1NLB",
+      "contextBlocks": [
+        "Stability increases with each review, so that retrievability falls more slowly with each repetition (see [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]). Retrieval appears to increase stability more when retrievability is low: that is, [[zCyRxeMEg53C6mMfXYH2gxn:::Less accessible memories are more reinforced by retrieval]] (see also [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]). [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] [tries to characterize this relationship with an exponential curve](https://supermemo.guru/wiki/Spacing_effect_gain), but the model complexity is high enough that I’m skeptical."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Revuu",
+      "linkingNoteSlug": "zHFCJHPFLdVLSP2uHjEZAKY",
+      "contextBlocks": [
+        "An interactive command-line-based [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] focused on programming exercises, created by [[z9sb3qmSYYX4NRQjxYMmB7p:::Larry Sanger]]. Tasks are somewhat larger than in traditional contexts like [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] or [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]]; you’re asked to write a program which solves a particular problem. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Is overt retrieval practice more effective than covert?",
+      "linkingNoteSlug": "zNZma1KB7n87sB2tWGz8kDU",
+      "contextBlocks": [
+        "In the cognitive science literature, “thinking an answer to yourself” and “providing the answer explicitly” are called “covert” and “overt” retrieval practice, respectively. One might imagine that overt retrieval practice would better support long-term memory, since it might avoid self-grading mistakes/misdirections, and since it requires coupled motor action. [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]], [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], etc are covert by default (motivated at least in part by [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A-Factor (Supermemo)",
+      "linkingNoteSlug": "zJ8m1uxQW2MejrDY2xeFTid",
+      "contextBlocks": [
+        "In [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] algorithms before SM-17, a key parameter for each task is its “absolute factor” (A-Factor or AF). For recall tasks, this maps to an absolute measure of item difficulty: the estimated optimal increase in review interval between the first and second repetition."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zT8N3LTbePn2LVD7ZhJ5TLr",
+    "zHwr5v9VJGX3MzHyzz4V8wt"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

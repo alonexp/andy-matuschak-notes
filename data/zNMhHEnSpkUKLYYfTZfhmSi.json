@@ -1,0 +1,28 @@
+{
+  "slug": "zNMhHEnSpkUKLYYfTZfhmSi",
+  "title": "Broccolini",
+  "contentMarkdown": "# Broccolini\n\nSee also [[zFPZrrrN1stEXJ7eRm7eQT1:::Broccoli]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Broccoli",
+      "linkingNoteSlug": "zFPZrrrN1stEXJ7eRm7eQT1",
+      "contextBlocks": [
+        "See also [[zNMhHEnSpkUKLYYfTZfhmSi:::Broccolini]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chopped salad",
+      "linkingNoteSlug": "zHkhXt7oT7qFfQQpH5qzHhd",
+      "contextBlocks": [
+        "Early summer: little gems; [[z2Aa9nDVanEmt91nEAwpyEs:::Corn]], roasted [[zLxX1fZjvPAQeGuYGZ8MXfy:::Summer squash]], roasted [[zNMhHEnSpkUKLYYfTZfhmSi:::Broccolini]], cauliflower, [[zFeSnrrS1dWv8KijA2DTx8T:::Cucumber]]; stone fruit"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFPZrrrN1stEXJ7eRm7eQT1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

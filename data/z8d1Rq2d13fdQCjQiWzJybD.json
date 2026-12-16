@@ -1,0 +1,41 @@
+{
+  "slug": "z8d1Rq2d13fdQCjQiWzJybD",
+  "title": "A pattern language of prompt-writing",
+  "contentMarkdown": "# A pattern language of prompt-writing\n\nSomewhat distinct from [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]] is the issue of what the prompts should be about in the first place. How to digest different kinds of ideas into different kinds of prompts, given various contexts, levels of interest, levels of background, and so on? For example, what kinds of questions should one ask to reinforce a technical concept in the context of an introductory textbook?\n\nI’ve written so many prompts now that I feel I could start to sketch such a [[zPNnZCb1vC2dKQHYFBFjGJM:::Pattern language]], and perhaps contribute to it incrementally over time.\n\n## Related\n\n*   Some notes on “higher-level” prompt-writing: [[z4KxfCZPkVEf2R8nayLJZBG:::Spaced repetition memory systems can be used to prompt application, synthesis, and creation]]\n*   Some notes on “weird” prompts: [[z8v56RCUFx6Zp6sBG6mTL95:::Unusual applications of spaced repetition memory systems]]\n*   I mention this notion in [[z21VhT726p7bX8JcGM41QSA:::2023-05-31 Patreon letter - Fluid practice for fluid understanding]]\n*   We’ll need something like this for augmented or automated prompt-writing systems: [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]\n*   [How to write good prompts](https://andymatuschak.org/prompts) (2020) contains some comments about this.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[z8d1Rq2d13fdQCjQiWzJybD:::A pattern language of prompt-writing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompt variations are challenging to automate",
+      "linkingNoteSlug": "z3NDe3nR9hvqRqWWtvZdxe7",
+      "contextBlocks": [
+        "It probably *will* be valuable to notice the techniques we use as we generate application prompt variations, and to turn those into a kind of “playbook” for generating future variations; see e.g. [[z8d1Rq2d13fdQCjQiWzJybD:::A pattern language of prompt-writing]]. And maybe 2023-era [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] can help: [[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material",
+      "linkingNoteSlug": "zGkLPdiEs7Qohkesq7TNiBe",
+      "contextBlocks": [
+        "[[z8d1Rq2d13fdQCjQiWzJybD:::A pattern language of prompt-writing]] could probably give the models enough guidance to do a much better job."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9xavmmNq7xvNqzpnJ3HFXx",
+    "zPNnZCb1vC2dKQHYFBFjGJM",
+    "z4KxfCZPkVEf2R8nayLJZBG",
+    "z8v56RCUFx6Zp6sBG6mTL95",
+    "z21VhT726p7bX8JcGM41QSA",
+    "zGkLPdiEs7Qohkesq7TNiBe"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

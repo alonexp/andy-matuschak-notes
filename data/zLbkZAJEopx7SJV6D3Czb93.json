@@ -1,0 +1,26 @@
+{
+  "slug": "zLbkZAJEopx7SJV6D3Czb93",
+  "title": "Elinor Ostrom",
+  "contentMarkdown": "# Elinor Ostrom\n\n---\n\n## References\n\nOstrom, E. (2015). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press. <https://doi.org/10.1017/CBO9781316423936>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Rivalry",
+      "linkingNoteSlug": "zFWyTyHzXGmdUnCAbr81Shs",
+      "contextBlocks": [
+        "[[zLbkZAJEopx7SJV6D3Czb93:::Elinor Ostrom]] suggests that we should think about this as a continuous metric of *subtractability,* rather than a binary attribute."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Common good",
+      "linkingNoteSlug": "zGCnAzz1VXCcTM3gdnoRrt",
+      "contextBlocks": [
+        "[[zLbkZAJEopx7SJV6D3Czb93:::Elinor Ostrom]] called these “common-pool resources,” and in *Governing the Commons* she suggests a framework for their collective management under common property protocols which introduce some properties of excludability (particularly to individuals outside the community) and which align the resource’s ongoing provision with its appropriation."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

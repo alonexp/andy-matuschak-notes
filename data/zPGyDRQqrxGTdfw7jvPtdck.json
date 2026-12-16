@@ -1,0 +1,45 @@
+{
+  "slug": "zPGyDRQqrxGTdfw7jvPtdck",
+  "title": "Chaim Gingold",
+  "contentMarkdown": "# Chaim Gingold\n\nFormer member of [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]], author of [[z2ZwCbdjZEGX4X4GoUTUSej:::Earth Primer]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dynamicland",
+      "linkingNoteSlug": "zDpmsw9zxmk2eXsoHVUqidf",
+      "contextBlocks": [
+        "[[zPGyDRQqrxGTdfw7jvPtdck:::Chaim Gingold]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Shawn Douglas",
+      "linkingNoteSlug": "zExJhXA1doKnxyQQ4ZjX4dV",
+      "contextBlocks": [
+        "Has collaborated with [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]] and [[zPGyDRQqrxGTdfw7jvPtdck:::Chaim Gingold]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Earth Primer",
+      "linkingNoteSlug": "z2ZwCbdjZEGX4X4GoUTUSej",
+      "contextBlocks": [
+        "Novel interactive book by [[zPGyDRQqrxGTdfw7jvPtdck:::Chaim Gingold]] featuring explanations with supporting simulations focused on geology."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Explorable explanations",
+      "linkingNoteSlug": "zRXEyTA5YxgqiBP3UE3C6si",
+      "contextBlocks": [
+        "[[zPGyDRQqrxGTdfw7jvPtdck:::Chaim Gingold]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDpmsw9zxmk2eXsoHVUqidf",
+    "z2ZwCbdjZEGX4X4GoUTUSej"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

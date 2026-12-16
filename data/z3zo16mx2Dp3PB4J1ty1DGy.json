@@ -1,0 +1,79 @@
+{
+  "slug": "z3zo16mx2Dp3PB4J1ty1DGy",
+  "title": "Span of working memory",
+  "contentMarkdown": "# Span of working memory\n\nA person’s *span of working memory* is the theoretical maximum number of items ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]) they can remember simultaneously, without committing any to long-term memory.\n\n==TODO: I’m conflating “immediate memory” and “working memory” here, without fully understanding the relationship. Some researchers seem to treat these terms interchangeably, while others (Conway, 2005, p. 779) draw an intentional distinction I haven’t yet absorbed.==\n\nIt’s not a precisely measurable quantity: the definition of an item is fuzzy, and subjects’ spans vary somewhat depending on context and item type. Usually experimenters will talk about a more specific working memory span, like “reading span,” which refers to a task in which {subjects read a sequence of sentences and try to remember the last word in each} (see review of task types, Conway et al, 2005). [☉](orbit://task/IH0hVegsUhmRDnGoLCXUqg)\n\nWhile the value does vary by task and context, it appears to be surprisingly consistent. There’s considerable debate among cognitive psychologists about the mean. Early-to-mid-20th century experimenters (e.g. Crannell and Parrish, 1957) put the value around 5-7, but more recent experimenters suggest (e.g. Cowan, 2001) that the value is closer to {4}, and that higher values indicated subjects subtly recoding stimuli into larger chunks (see [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]]). [☉](orbit://task/1sAMUUK4UQG4eA-77JmQnA)\n\nRelated: [[z7JRyqSwVbW2a8U44w2RkR6:::Complex ideas may be hard to learn in part because their components overflow working memory]]\n\n---\n\n## References\n\nConway, A. R. A., Kane, M. J., Bunting, M. F., Hambrick, D. Z., Wilhelm, O., & Engle, R. W. (2005). Working memory span tasks: A methodological review and user’s guide. Psychonomic Bulletin & Review, 12(5), 769–786. <https://doi.org/10.3758/BF03196772>\n\nCowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24(1), 87–114. <https://doi.org/10.1017/S0140525X01003922>\n\nCrannell, C. W., & Parrish, J. M. (1957). A Comparison of Immediate Memory Span for Digits, Letters, and Words. The Journal of Psychology, 44(2), 319–327. <https://doi.org/10.1080/00223980.1957.9713089>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Miller - The magical number seven, plus or minus two",
+      "linkingNoteSlug": "zNCrrN6aGXeuiVXgnoiT7ND",
+      "contextBlocks": [
+        "We also have a finite [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“Chunks” in human cognition",
+      "linkingNoteSlug": "zXxUPAFZBthh97wAKBEj7Tq",
+      "contextBlocks": [
+        "When considering human information processing capacity, [[zAhASsrt9VhRDzh25hsLsyD:::Working memory span is mostly independent of item complexity]], so we must distinguish between the *number* of items being processed (a **”chunk”**, limited by [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]]) and the *complexity* of each item (separately limited by [[zMQK1sFXWbVMbSQAsjSTUvm:::Span of absolute judgment]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human channel capacity increases with bits-per-chunk",
+      "linkingNoteSlug": "zRTbHLYsFnL2hThAZL6tVqD",
+      "contextBlocks": [
+        "One common workaround for [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]] appears to be making a sequence of smaller observations, rather than a single complex absolute judgment. This only works if you can hold the sequence in your head, so it’s limited by your [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]]. Happily, [[zAhASsrt9VhRDzh25hsLsyD:::Working memory span is mostly independent of item complexity]]. So you can increase your effective channel capacity by increasing the number of bits in each observed chunk ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Working memory span is mostly independent of item complexity",
+      "linkingNoteSlug": "zAhASsrt9VhRDzh25hsLsyD",
+      "contextBlocks": [
+        "There are more than twice as many alphabetical letters as numeric digits, so you might expect that we could remember strings of digits about twice as long as strings of letters. But in fact, the typical [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]] is about {six} letters and about {seven} digits (e.g. Crannell and Parrish, 1957). [☉](orbit://task/LLgZb1ZYUcuyxvjKlCIVwg)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chase and Simon - Perception in chess",
+      "linkingNoteSlug": "zS64tidr4brqfuEo5xs2ySy",
+      "contextBlocks": [
+        "The authors suspect that de Groot’s results mean chess masters have an {ordinary limited} [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], but that they perceive chess boards with {larger “chunk” sizes ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]], [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]])}. The implication is that chess mastery comes from \u0004{internalizing increasingly sophisticated representations of the board ([[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]])}. [☉](orbit://task/YKmtG9zYUp6XQtzq-zqqDQ)",
+        "Using this technique, the data suggest that better players were able to recall both more chunks and larger chunks in each trial. The authors hypothesize that better players don’t really have larger [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], but they have a catalog of common configurations stored in long-term memory, and that some of the pauses represent some kind of hierarchical processing which relates the chunks to these memorized configurations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Naive approaches to practice rapidly plateau",
+      "linkingNoteSlug": "zALB77pBFKPZae7f5kD3ro1",
+      "contextBlocks": [
+        "In a series of experiments on [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], Chase and Ericsson report that subjects’ naive strategies—rehearsing digit sequences aloud—consistently lead to a plateau (1981, p. 146)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Performance plateaus often require a change in approach to surmount",
+      "linkingNoteSlug": "zS1N4F9fUeMQ1kYHVAvwVAU",
+      "contextBlocks": [
+        "In a series of experiments on [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], Chase and Ericsson report that their subject was stuck at a plateau until he replaced his initial strategy of rehearsal with a mnemonic technique (1981, p. 146–147)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many eminent thinkers need a writing surface to think",
+      "linkingNoteSlug": "zGEw4kJNMh8aK19aD2NyV6r",
+      "contextBlocks": [
+        "Many of the most effective people I know—alive and dead—seem unable to do serious thinking without a writing surface in front of them. It seems to extend cognition somehow: perhaps it effectively extends one’s [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], or perhaps moving the fingers somehow contributes to the thinking."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXxUPAFZBthh97wAKBEj7Tq",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "z7JRyqSwVbW2a8U44w2RkR6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

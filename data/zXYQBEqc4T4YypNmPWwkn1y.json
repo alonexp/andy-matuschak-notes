@@ -1,0 +1,64 @@
+{
+  "slug": "zXYQBEqc4T4YypNmPWwkn1y",
+  "title": "Roam Research",
+  "contentMarkdown": "# Roam Research\n\n## Interesting workflows\n\n*   <https://twitter.com/ARossP/status/1399872763335254017?s=20>\n    *   Step 1: Go through my outline and identify issues I’d like my intern to help with. I create a new block where the question falls in the outline, preface it with [[Intern Research]], and then type out the question I’m looking for an answer to.\n    *   Step 2: Create a new page titled “[[Intern Research]]: [[Intern Name]]” and share it my intern. I then look through the [[Intern Research]] references for questions to assign, and add them to the intern’s page as block references.\n    *   Step 3: The intern or RA reports findings, citations, etc., embedded under that the question block references. So all their work is happening in their assigned and shared page.\n    *   Step 4: Because their page contains block reference back to the questions in my outline, their findings automatically appear inline in my outline, right where they’re needed, as expandable block references.\n    *   I can think of questions I’d like research help on as I’m drafting the outline, writing them wherever needed in that outline, then easily assign them later, and have the finished research appear exactly where I need it, when I need it, for evaluation, follow-up, and application.\n*   [[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Networked note-writing software",
+      "linkingNoteSlug": "zJRmoVPc9vyv8QxSD5voijR",
+      "contextBlocks": [
+        "[[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Backlinks can be used to implicitly define nodes in knowledge management systems",
+      "linkingNoteSlug": "zL9q21MA7ygsKVfvn6FwBMq",
+      "contextBlocks": [
+        "I first noticed this in [[z48eS7SdFAGjDSA2jxopLac:::Conor White-Sullivan]]’s behavior with [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]. He wrote about our conversations in several notes throughout his system (ephemeral daily logs, feature lists, etc). As he was doing that, he wrote certain noun phrases (e.g. my name) as links. Those nodes had no content of their own, but as he did this across several days, they began to develop an implicit definition within his system, expressed through the backlinks."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "RemNote",
+      "linkingNoteSlug": "zvZiz35n9aN8RJSEoa4yE5",
+      "contextBlocks": [
+        "It has some [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] features (“portals”), so that concept hierarchies can be composed into different “documents.” Like [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]], the model encodes the belief that text blocks, structured in this model, can be made into reusable units. I’m worried about their composability: [[zBLUefAuJvhXq4p4HhXJqyK:::Transclusion is limited by the data model’s composability]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Athens Research",
+      "linkingNoteSlug": "zXq79C7aSnaoVv6riyVDqJM",
+      "contextBlocks": [
+        "Open-source clone of [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]. Has raised VC money—yikes. I suppose business-wise they’re going to focus on enterprise and multiplayer, while Roam is focused on single-player."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Logseq",
+      "linkingNoteSlug": "zL1spAm8YguH3xjcotd8CC9",
+      "contextBlocks": [
+        "Open-source local-first implementation of [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]], using an extended Markdown as its data format."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Peeking backlinks",
+      "linkingNoteSlug": "zpXGmjTGTXKfujTuQJ1L7j",
+      "contextBlocks": [
+        "[[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]] previews the peeked content in a sidebar"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Intern Research",
+    "Intern Research",
+    "Intern Name",
+    "Intern Research",
+    "zL9q21MA7ygsKVfvn6FwBMq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "z84mHH1ddxH3uThVSgVMHGj",
+  "title": "Nioche et al. - 2021 - Improving Artificial Teachers by Considering How People Learn and Forget",
+  "contentMarkdown": "# Nioche et al. - 2021 - Improving Artificial Teachers by Considering How People Learn and Forget\n\n```yaml\nreferenceArchiveUUID: \"3f3ce62d-45b6-456d-a81f-e061a1fcd7c2\"\nfullTitle: \"Improving Artificial Teachers by Considering How People Learn and Forget\"\nauthors: [\"Aurélien Nioche\",\"Pierre-Alexandre Murena\",\"Carlos de la Torre-Ortiz\",\"Antti Oulasvirta\"]\n```\n\nThis paper attempts to produce a better scheduler for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] by combining a model-based (per-student, per-item) estimator of student memory state, with a more holistic planning model which attempts to take students’ time constraints and test date into account.\n\nThey compare a simple Leitner model with a model-based recall estimator, and compares two planning approaches in the latter case: the first is a simple threshold based approach (like in [[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]]); the second is a holistic planning optimization. In a study of students learning Kanji, the former does better. This is awfully convenient, since it’s simpler to implement and more flexible!\n\nAnother key difference from Mozer and Lindsey (2016) is that they infer per-user, per-item parameters—so this is a much higher-dimensional model than the DASH model, which infers a single per-user and a single per-item parameter.\n\n---\n\nQ. What’s the primary conceptual difference in scheduling approach between this paper and Mozer/Lindsey (2016)?\nA. They take the students’ time constraints and test schedule into account. [☉](orbit://task/lHkKhFgiTxeCmGVwvfR92g)\n\nQ. Compare the dimensionality of this paper’s prediction model with that of Mozer/Lindsey (2016).\nA. This paper learns per-user/per-item parameters, while M/L learns separate “difficulty” and “ability” parameters—roughly square root as many. [☉](orbit://task/pWjyfHc4RnaoSYK63LJLTA)\n\nQ. What was the key result of this paper’s human study?\nA. A threshold-based (“myopic”) planner did better than a more complex holistic planner (and also better than a simple Leitner model). [☉](orbit://task/HyrfE_hdSOKvOzzmt9RjLw)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zGXgn3UjMpmMiTtFBxAa8GQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "zBzzyxdsc9WbM8NrdPtgDuK",
+  "title": "Reason+Act pattern",
+  "contentMarkdown": "# Reason+Act pattern\n\n<https://arxiv.org/abs/2210.03629>\n\nThis method gives [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] the ability to take action in the world by providing them with a set of tools they can elect to deploy by emitting appropriate special tokens in their output. For example, a language model can be given a four-function calculator, or the ability to query Wikipedia.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "The primary interaction pattern with the device is to press and hold its face plate, and to speak a query aloud. What distinguishes this interaction from Siri and its ilk? The query is evaluated not via POFAI-style heuristic trees, but rather via GPT-3.5 and [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]], with [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]] through appropriate contextual information like location and user data (calendar, messages, contacts, recent queries, etc). It also appears to implement something like the [[zBzzyxdsc9WbM8NrdPtgDuK:::Reason+Act pattern]], so that for instance information about music or specific locations can be supplied to response generation; the model can output action plans which include things like sending a message, playing a song, and so on.",
+        "Actions begin with natural-language queries, so there’s no traditional home screen or app switcher. Instead, the device appears to use something closer to the [blackboard pattern](https://en.wikipedia.org/wiki/Blackboard_%28design_pattern%29): various services can supply information and actions to the query, as contextually appropriate (again, presumably through a combination of [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]] and something like the [[zBzzyxdsc9WbM8NrdPtgDuK:::Reason+Act pattern]]). "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

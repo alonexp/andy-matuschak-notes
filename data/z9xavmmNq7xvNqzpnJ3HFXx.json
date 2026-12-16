@@ -1,0 +1,105 @@
+{
+  "slug": "z9xavmmNq7xvNqzpnJ3HFXx",
+  "title": "Important attributes of good spaced repetition memory prompts",
+  "contentMarkdown": "# Important attributes of good spaced repetition memory prompts\n\nThis note collects ideas about how to encode knowledge into [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts, both to support memory of facts but also to foster richer understanding ([[z9Vi7YVx7NzxU2wawNgsJbk:::Spaced repetition memory systems can be used to develop conceptual understanding]]).\n\nSee [How to write good prompts](https://andymatuschak.org/prompts) (2020) for a published manuscript on this topic.\n\nBasic attributes of prompt-writing:\n\n*   [[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]\n*   [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]\n*   [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]\n    *   [[z3whk8UxFRFLgUQX9f7Fr2o:::Spaced repetition memory prompts should connect and relate ideas]]\n*   [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]]\n    *   [[zPKBfnnCWUEb2F8SNCWzNn8:::Prompts must make clear what “shape” of answer they expect]]\n*   [[zENFxxXLVZqyJz2qaXxuy2p:::Spaced repetition memory prompts should ensure reviewers must retrieve answers from memory]]\n    *   [[z4jRNWgKHL9dq1fH9qq3JhM:::Avoid yes-no spaced repetition memory prompts]]\n*   [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]\n*   [[Beware set\\/enumeration SRS prompts]]\n*   [[zPJt42JTcoAPTTTa2vdDonV:::Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems]]\n*   [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]\n\n“Covering” material:\n\n*   [[z3uFvLFRt8ognrjd6ADZMJc:::Avoid orphan spaced repetition memory prompts]]\n\nMeta / mental models:\n\n*   [[z8d1Rq2d13fdQCjQiWzJybD:::A pattern language of prompt-writing]]\n*   [[zXteepWVP13Ch2snpGHHSSG:::Rule of thumb: write more spaced repetition prompts than seems natural]]\n*   [[z53zJy6y76MGuJuWW4Qvab9:::Spaced repetition prompt design is about designing tasks for your future self]]\n\nRelated: [[zVx1Fxg5nRVskwLA3q7Wwfa:::The “reflected essay” metaphor for the goal for the mnemonic medium]]\n\n## References\n\nMatuschak, A. (2020). How to write good prompts: using spaced repetition to create understanding. <https://andymatuschak.org/prompts>\n\nSee section [Improving the mnemonic medium: making better cards](https://numinous.productions/ttft/#improving-mnemonic-medium) in *How can we develop transformative tools for thought?* and Nielsen (2018, 2019).\n\nNielsen, M. (2018). Augmenting Long-term Memory. <http://augmentingcognition.com/ltm.html>\n\n[[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]\n\n[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]\n\n[[zB2cf1tzHqvLRg5Px4rBNbq:::Soren Bjornstad]]’s [patterns](https://zettelkasten.sorenbjornstad.com/#AnkiCardPatterns)\n\nFernando Boretti: [Effective Spaced Repetition](https://borretti.me/article/effective-spaced-repetition)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Writing good spaced repetition memory prompts is hard",
+      "linkingNoteSlug": "zKy4FsHTcf8LdkgXkMueeGL",
+      "contextBlocks": [
+        "For more, see: [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents",
+      "linkingNoteSlug": "zPiRwRHQxGfF9Zej765PB8M",
+      "contextBlocks": [
+        "Part of this is writing good prompts: [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]. But this isn’t enough. Review sessions need ongoing grooming to stay interesting. If you don’t add anything new for a while, your sessions will feel stale: [[zgpG2pyVtsVgvoXTj1dfDU:::Spaced repetition review sessions often become boring and detached without a steady stream of new prompts]]. If you often forget an answer, you must refactor the question or risk future eye-rolls."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "[[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]; writing good conceptual prompts is much more so. The techniques used to encode abstract, conceptual knowledge are not well or widely understood. See [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]] for more. Particularly relevant here: [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs may perform better when given prompt-writing principles",
+      "linkingNoteSlug": "zPXE9jtKyU7AQRBmAUQrbWQ",
+      "contextBlocks": [
+        "The [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] community has figured out a lot of [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]. When I provide those to [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]], it seems to do a better job at generating spaced repetition prompts. Chain-of-thought-style prompting with respect to those hints may also help (i.e. “explain how the prompt fulfills each principle…”)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A pattern language of prompt-writing",
+      "linkingNoteSlug": "z8d1Rq2d13fdQCjQiWzJybD",
+      "contextBlocks": [
+        "Somewhat distinct from [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]] is the issue of what the prompts should be about in the first place. How to digest different kinds of ideas into different kinds of prompts, given various contexts, levels of interest, levels of background, and so on? For example, what kinds of questions should one ask to reinforce a technical concept in the context of an introductory textbook?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What might constitute canonical uses of the mnemonic medium?",
+      "linkingNoteSlug": "zGi5kDHJWeKAi2QdPQpNasj",
+      "contextBlocks": [
+        "A canonical use must also be authored virtuosically, not just in the prose but also in the prompts. See [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AIQuizzes",
+      "linkingNoteSlug": "zSyZRPKD7ay2KPpHkLFYdDo",
+      "contextBlocks": [
+        "The prompts themselves strike me as quite poorly written (see [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]):"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z9Vi7YVx7NzxU2wawNgsJbk",
+    "z9vSQjkBVL6dCVC6QhCu4Br",
+    "zFgK9ArxAXq57iMukRsVVE9",
+    "zEm3fU6X2i4YViURG8cd3Zx",
+    "z3whk8UxFRFLgUQX9f7Fr2o",
+    "zTYDjcneyTby8DhVGMU3zvc",
+    "zPKBfnnCWUEb2F8SNCWzNn8",
+    "zENFxxXLVZqyJz2qaXxuy2p",
+    "z4jRNWgKHL9dq1fH9qq3JhM",
+    "zSiuztCZ594AZuCweRghcXT",
+    "Beware set\\/enumeration SRS prompts",
+    "zPJt42JTcoAPTTTa2vdDonV",
+    "z2pzGHXwct867CYxcBwUABg",
+    "z3uFvLFRt8ognrjd6ADZMJc",
+    "z8d1Rq2d13fdQCjQiWzJybD",
+    "zXteepWVP13Ch2snpGHHSSG",
+    "z53zJy6y76MGuJuWW4Qvab9",
+    "zVx1Fxg5nRVskwLA3q7Wwfa",
+    "zT8XEeFLdnpYheco8XxSicY",
+    "z96Xr88dMaAGrn3CobJnMUD",
+    "zB2cf1tzHqvLRg5Px4rBNbq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

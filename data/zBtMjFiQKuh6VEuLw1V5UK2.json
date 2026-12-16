@@ -1,0 +1,29 @@
+{
+  "slug": "zBtMjFiQKuh6VEuLw1V5UK2",
+  "title": "Lee & Anderson - 2013 - Student Learning",
+  "contentMarkdown": "# Lee & Anderson - 2013 - Student Learning\n\n```yaml\nreferenceArchiveUUID: \"f90d9b48-e222-473e-83e3-4a05d6e84723\"\nfullTitle: \"Student Learning: What Has Instruction Got to Do With It?\"\nauthors: [\"Hee Seung Lee\",\"John R. Anderson\"]\n```\n\nThoughtful review of empirical and mechanistic evidence or the efficacy of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] (vs. more explicit instruction), more balanced than [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]]. Broadly shows quite equivocal results, with many effects flipping sign in response to minor changes in experimental design. Lots and lots of details about how to probably optimize things, but as the authors note: “it is apparent that there is not a comprehensive understanding that would predict the outcome of different amounts of guidance across different learning situations.” Sometimes discovery methods win; sometimes direct instruction wins.\n\n![](BearImages/582717E0-7D4C-4D5C-BEE6-FA6087C79441/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Constructivism",
+      "linkingNoteSlug": "zWceTLNTjH3DQ7iVpy38ocq",
+      "contextBlocks": [
+        "[[zBtMjFiQKuh6VEuLw1V5UK2:::Lee & Anderson - 2013 - Student Learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "For another, more balanced review, see [[zBtMjFiQKuh6VEuLw1V5UK2:::Lee & Anderson - 2013 - Student Learning]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWceTLNTjH3DQ7iVpy38ocq",
+    "zUiDqjKiS3udc3wcvcFbcpc"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

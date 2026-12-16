@@ -1,0 +1,48 @@
+{
+  "slug": "zQeW31KRF1tk2zCPPGWc7UD",
+  "title": "Salience of improvement drives skill development",
+  "contentMarkdown": "# Salience of improvement drives skill development\n\nEveryone knows what virtuosic piano playing sounds like. When an amateur plays, he naturally compares himself to recording he’s heard—and may quite painfully feel how much improvement is possible! By contrast, when people make complex decisions, they usually lack a visceral sense that they’re an amateur. Military officers are trained to make strategic and decisive decisions, but that’s not particularly salient to a small business owner. Decision-making, as an abstract skill, wouldn’t appear on the “skill weightlifting” menu.\n\nI suspect that this is one key reason why [[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]], and in particular why [[zMX9Lfuz8sGfDUivWZcyWT:::Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do]]. If you’ve never heard of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s probably not obvious that memory can be made a solved problem. If you’ve never heard of [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], it’s probably not obvious that [[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Note-writing practices are generally ineffective",
+      "linkingNoteSlug": "zDfV5GX8kKScLkE8Dq1rFUk",
+      "contextBlocks": [
+        "In part because [[zUhd6Hb5dk35PPpnCHvd6bV:::Note-writing practices provide weak feedback]], people don’t even notice how ineffective their note-writing practices are. They develop some baseline level of note-writing skill and mostly stay there ([[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]]). Expert performance is not well-defined, so it’s not obvious that people aren’t performing well ([[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]). All this is true of other core knowledge work skills, too: [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do",
+      "linkingNoteSlug": "zMX9Lfuz8sGfDUivWZcyWT",
+      "contextBlocks": [
+        "By comparison, [[zMbCwoVdjsqPNyTRRr3phPN:::Knowledge work rarely involves deliberate practice]]. Knowledge workers seem surprisingly unserious about honing fundamental skills like reading ([[zL33c5cHy4bH7HvMcv2py9H:::People seem to forget most of what they read, and they mostly don’t notice]]), note-taking ([[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]), developing ideas over time ([[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]]). [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]], and knowledge workers generally don’t seem to pursue a serious program of improving in those core skills. I suspect that this is in large part because the possibility of improvement isn’t salient: [[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People generally develop skills to a plateau and then stop",
+      "linkingNoteSlug": "zDV9WUPTpX5MbZb4UJEwXr1",
+      "contextBlocks": [
+        "This happens because [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. Once that plateau is reached, it takes renewed effort to keep making progress: [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. At that point, the extra effort may not be worth it, or it might not be clear how to improve. Or the possibility of improvement may not be *salient:* [[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge workers usually have no specific methods for developing ideas over time",
+      "linkingNoteSlug": "zQUKGy9JpHnWRDJh7X6yP9t",
+      "contextBlocks": [
+        "My intuition is that most knowledge workers develop ideas intuitively, often using tacit processes, but that the process is largely undirected and based on hope that insight emerges at some point. They generally develop some provisional methods and rarely work to subsequently improve them ([[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]]). I suspect that this is mostly because it’s not obvious that this is an improvable skill ([[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDV9WUPTpX5MbZb4UJEwXr1",
+    "zMX9Lfuz8sGfDUivWZcyWT",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zQUKGy9JpHnWRDJh7X6yP9t"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

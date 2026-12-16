@@ -1,0 +1,36 @@
+{
+  "slug": "zGKvhgZ4hFNqMyzaEo2Gtvj",
+  "title": "Chang et al. - 2023 - CiteSee",
+  "contentMarkdown": "# Chang et al. - 2023 - CiteSee\n\n```yaml\nreferenceArchiveUUID: \"dd322dfd-7b14-4513-b878-198ec77d02b0\"\nfullTitle: \"CiteSee: Augmenting Citations in Scientific Papers with Persistent and Personalized Historical Context\"\nauthors: [\"Joseph Chee Chang\",\"Amy X. Zhang\",\"Jonathan Bragg\",\"Andrew Head\",\"Kyle Lo\",\"Doug Downey\",\"Daniel S. Weld\"]\n```\n\n<https://doi.org/10.1145/3544548.3580847>\n\nThis [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] project adds some special features to inline citations in papers:\n\n*   inline citations for papers you’ve already saved are colored purple\n    *   a tooltip shows the citing sentence from the paper where you saved it, to help you remember why you saved it\n*   inline citations for your own papers, and for papers you’ve cited in your own papers, are converted to special symbols\n*   my favorite design detail: papers cited in papers you’ve recently viewed are highlighted in progressively darker shades of yellow-orange as more “encounters” accumulate—a nice continuous representation for likely relevance![](BearImages/7C1D8FFB-80B8-498C-855F-6A1BD594F740/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zGKvhgZ4hFNqMyzaEo2Gtvj:::Chang et al. - 2023 - CiteSee]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719",
+      "linkingNoteSlug": "z4kayGbfikK87vCDdevq5a5",
+      "contextBlocks": [
+        "For an interface which elaborates traditional “reverse” inline citations, see also [[zGKvhgZ4hFNqMyzaEo2Gtvj:::Chang et al. - 2023 - CiteSee]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "STAR Paper Audit",
+      "linkingNoteSlug": "zVriTr48WgWkYoJB9ucBpWn",
+      "contextBlocks": [
+        "⭐ Rather than just showing a tooltip, like [[zGKvhgZ4hFNqMyzaEo2Gtvj:::Chang et al. - 2023 - CiteSee]], shows the “support relation”—i.e. is the claim being paraphrased from the ref, deduced with an assumption, etc?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

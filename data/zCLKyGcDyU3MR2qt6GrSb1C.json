@@ -1,0 +1,31 @@
+{
+  "slug": "zCLKyGcDyU3MR2qt6GrSb1C",
+  "title": "Graham - 1999 - The reader's helper",
+  "contentMarkdown": "# Graham - 1999 - The reader's helper\n\n```yaml\nreferenceArchiveUUID: \"3724e1a6-dc24-4c89-83ed-e60e00321bce\"\nfullTitle: \"The reader's helper: a personalized document reading environment\"\nauthors: [\"Jamey Graham\"]\n```\n\n<https://doi.org/10.1145/302979.303139>\n\nAn [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] intended to help people read “horizontally”, rather than “vertically”—i.e. skimming across many documents to find relevant information (see [[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]], [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]). Key design elements include:\n\n*   a scoring model which helps readers decide which papers might be most relevant to their interests\n*   automatic highlighting of passages in a paper which might be most important, or relevant to reader interest\n*   a minimap which allows rapid navigation and orientation with respect to those highlights (or readers’ own)\n*   simple automatic summarization of a document as it relates to a specific quer\n\nSimilar core ideas recapitulated later, using modern transformer models, in [[z7PvB1dwdm48sLP3Q3YKhAD:::Fok et al. - 2023 - Scim]].\n\n![](BearImages/5BC75900-87FD-4D70-95B7-1DF1E82A51EB/image.png)\n\nCurious to note that the author, Jamey Graham, now works at Apple (doing ML stuff…)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zCLKyGcDyU3MR2qt6GrSb1C:::Graham - 1999 - The reader's helper]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skillful reading is often non-linear",
+      "linkingNoteSlug": "zGyuqjqaSGWzT9ndJJVxiaw",
+      "contextBlocks": [
+        "[[zCLKyGcDyU3MR2qt6GrSb1C:::Graham - 1999 - The reader's helper]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3",
+    "z7KmgKeGAQVJ9SGujpZ9f3i",
+    "zGyuqjqaSGWzT9ndJJVxiaw",
+    "z7PvB1dwdm48sLP3Q3YKhAD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

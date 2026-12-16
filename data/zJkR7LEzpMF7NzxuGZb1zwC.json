@@ -1,0 +1,30 @@
+{
+  "slug": "zJkR7LEzpMF7NzxuGZb1zwC",
+  "title": "Twitter threads could be an interesting context for the mnemonic medium",
+  "contentMarkdown": "# Twitter threads could be an interesting context for the mnemonic medium\n\nTim Rooney made a [[zMxXQHmTuLN9mKA46RPpqJs:::Mochi]] deck representing the content of another Twitter thread he found interesting, then published that deck on [[zNJqkMRE6arYvEtMEJN5kUo:::Twitter]]: [Tim Rooney on Twitter: “Experiment: https://t.co/0UaVll6ImV for Twitter threadsI built a flashcard deck to help retain this fantastic Qatar thread (~70 tweets long)https://t.co/4mxrPgDSOg”](https://twitter.com/tjrwriting/status/1205958684221853702)\n\nThere’s a huge amount of friction to that workflow, and it’s way too out-of-band, but it’s a fun design prompt:\n\n*How might we allow anyone to remember the details of a Twitter thread, almost effortlessly?*\n\nEach tweet could contain a URL pointing to cards capturing that tweet’s info. Or a final tweet in a tweet storm could include a URL for the entire thread. Either approach requires navigating away from Twitter, which is a bit unfortunate. A browser extension could allow inline display of flashcards, akin to some of the strategies described in [[zLcjaBnM5J2VdvfYVHKSEfF:::How might we adapt existing texts to the mnemonic medium, without participation of the author?]]\n\n---\n\n## References\n\n[Tim Rooney on Twitter: “Experiment: https://t.co/0UaVll6ImV for Twitter threadsI built a flashcard deck to help retain this fantastic Qatar thread (~70 tweets long)https://t.co/4mxrPgDSOg”](https://twitter.com/tjrwriting/status/1205958684221853702)\nvia Michael Nielsen, 2019/12/14\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zJkR7LEzpMF7NzxuGZb1zwC:::Twitter threads could be an interesting context for the mnemonic medium]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium enable readers in genres outside platform knowledge?",
+      "linkingNoteSlug": "z6eSdsLVZLGWuR7m3WQGgAY",
+      "contextBlocks": [
+        "Twitter threads: [[zJkR7LEzpMF7NzxuGZb1zwC:::Twitter threads could be an interesting context for the mnemonic medium]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMxXQHmTuLN9mKA46RPpqJs",
+    "zNJqkMRE6arYvEtMEJN5kUo",
+    "zLcjaBnM5J2VdvfYVHKSEfF"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "zWoEKdbmtbSgAp1tZjU4usY",
+  "title": "The testing effect may be diminished or inverted for immediate tests",
+  "contentMarkdown": "# The testing effect may be diminished or inverted for immediate tests\n\nAs reviewed in [[zGfjkW1ociSmSUCLcpbhKjf:::Roediger & Karpicke - 2006 - The Power of Testing Memory]], experiments which successfully demonstrate the testing effect usually use retention intervals of several days or longer. When tests are administered immediately, more studying may be better than more testing (see also [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]).\n\n## References\n\n[[zGfjkW1ociSmSUCLcpbhKjf:::Roediger & Karpicke - 2006 - The Power of Testing Memory]]\n\n[[zR7pUgEqqBEPq2eZvMpRrHX:::Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect]] in experiments 1 and 2, they find an inverted testing effect when testing is immediate\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "[[zWoEKdbmtbSgAp1tZjU4usY:::The testing effect may be diminished or inverted for immediate tests]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect",
+      "linkingNoteSlug": "zR7pUgEqqBEPq2eZvMpRrHX",
+      "contextBlocks": [
+        "In their first two experiments, they find an inverted testing effect, but students are tested immediately ([[zWoEKdbmtbSgAp1tZjU4usY:::The testing effect may be diminished or inverted for immediate tests]]).  In experiment 3, the retention interval is extended to one week, and they find a slightly positive testing effect (not stat sig, though Rawson argues (see [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]) that it would be significant if they’d used a one-sided test, which would be justified given the prior literature)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGfjkW1ociSmSUCLcpbhKjf",
+    "zD8D8PPRBDEFk3JeM2vaWrn",
+    "zGfjkW1ociSmSUCLcpbhKjf",
+    "zR7pUgEqqBEPq2eZvMpRrHX"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

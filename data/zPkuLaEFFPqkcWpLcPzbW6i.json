@@ -1,0 +1,59 @@
+{
+  "slug": "zPkuLaEFFPqkcWpLcPzbW6i",
+  "title": "The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing",
+  "contentMarkdown": "# The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing\n\n[[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]], but the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] removes that barrier to adopting a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] by supplying author-written prompts, which allow the readers to retain the material without writing their own.\n\n[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]], but we believe the mnemonic medium can solve this by taking prompt-writing much more seriously and by embedding them in a narrative structure ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]). A key problem with this approach: [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]].\n\nNote also that these prompts don’t appear in isolation: [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]].\n\nWhen scaled up, this approach may help solve [[z2ySBuuMjHwuewNBi65YmXD:::The limiting factor in spaced repetition system capacity is writing enough good prompts]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Writing good spaced repetition memory prompts is hard",
+      "linkingNoteSlug": "zKy4FsHTcf8LdkgXkMueeGL",
+      "contextBlocks": [
+        "One solution: [[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]]. Or, maybe [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium should give readers control over the prompts they collect",
+      "linkingNoteSlug": "z8kPkXQZ3wVR5DfJ79uhnuz",
+      "contextBlocks": [
+        "I’d like to swing the vibe aggressively more in the reader-centric direction. This will be tough to do while maintaining other important properties of the medium. Expert-authored prompts really do contribute a great deal of value ([[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]]). We want to reap that value (or perhaps even enhance it!) while also providing fluidity, *malleability*. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts are interleaved into the reading experience",
+      "linkingNoteSlug": "zTzb8spnoqzxs3mkvPKprmn",
+      "contextBlocks": [
+        "A [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]]-style implementation of the idea described in [[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]] would deliver the prompts separately from the text itself. For instance, perhaps you read a text, and then some days later you’re quizzed on its contents. Or perhaps the prompts are supplied at the end of an article, after you’ve read it at all. Our design for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] differs from these approaches by interleaving the prompts into the reading experience at a finer granularity."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may help scaffold prompt-writing through author-provided prompts",
+      "linkingNoteSlug": "zJSUEFHrJLVspreiCpnAnKJ",
+      "contextBlocks": [
+        "[[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]], which helps ameliorate [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]. But by including the prompts, we also help readers who want to write some prompts of their own. They get to see expert examples of prompt-writing, which they can use as templates for their own prompts."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKy4FsHTcf8LdkgXkMueeGL",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zAPNwLWboaoymgEAPyUwjnT",
+    "z8e98xn7t5QNHr5cf8oqjbJ",
+    "zR5H2t4iYJECveXmu1DnYvS",
+    "zTzb8spnoqzxs3mkvPKprmn",
+    "z2ySBuuMjHwuewNBi65YmXD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

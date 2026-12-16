@@ -1,0 +1,40 @@
+{
+  "slug": "z2kS2Sj5WMfc3QqwoohbEGB",
+  "title": "Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks",
+  "contentMarkdown": "# Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks\n\n```yaml\nreferenceArchiveUUID: \"fce9e209-128f-42ef-bcf0-09d9ae0a5281\"\nfullTitle: \"Effects of incorporating retrieval into learning tasks: The complexity of the tasks matters\"\nauthors: [\"Julian Roelle\",\"Kirsten Berthold\"]\n```\n\nThe authors demonstrate that making [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] function as [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] (i.e. via closed-book testing) is a double-edged strategy: closed-book practice improves recall, but it also lowers immediate performance. When adjunct questions are complex, the impact on immediate performance is enough to produce an **inverted** [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. i.e: “a closed-book implementation style can substantially moderate the superiority of high complexity adjunct questions.” This is an interesting answer to [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]].\n\nn.b: students weren’t given knowledge of results or any other kind of feedback on the adjunct questions. I’d guess these findings would be attenuated if they were.\n\nQ. Main findings?\nA. Open-book study produces more forgetting, but enables better initial performance on high-complexity questions, and so open-book/high-complexity produced the best performance on delayed questions. Closed-book questions (no feedback) produced the same performance irrespective of complexity. Low-complexity/open-book performed worst. [☉](orbit://task/3lxyO3YmRt-7FORcUUqiKg)\n\n![](BearImages/0E298AFB-DC34-4D75-B406-22674E2E7154/image.png)\n![](BearImages/0E298AFB-DC34-4D75-B406-22674E2E7154/image%202.png)\n\nSee also [[zXj6XXj1iJWsmHHKTCdNa1H:::Agarwal et al. - 2008 - Examining the testing effect with open- and closed-book tests]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "van Gog & Sweller - 2015 - Not New, but Nearly Forgotten",
+      "linkingNoteSlug": "zMjGz9ddgwjxadBRxQCnnWY",
+      "contextBlocks": [
+        "## Criticism in [[z2kS2Sj5WMfc3QqwoohbEGB:::Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How complex should tasks be for test-enhanced learning?",
+      "linkingNoteSlug": "z4jkVxd8nCgsfsz5mYGPU4z",
+      "contextBlocks": [
+        "[[z2kS2Sj5WMfc3QqwoohbEGB:::Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2008 - Examining the testing effect with open- and closed-book tests",
+      "linkingNoteSlug": "zXj6XXj1iJWsmHHKTCdNa1H",
+      "contextBlocks": [
+        "Note that [[z2kS2Sj5WMfc3QqwoohbEGB:::Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks]] continues this inquiry and finds an important interaction between adjunct question complexity and open/closed-book."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSoTbuyrXFnDHibaSeEzPRx",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z4jkVxd8nCgsfsz5mYGPU4z",
+    "zXj6XXj1iJWsmHHKTCdNa1H"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

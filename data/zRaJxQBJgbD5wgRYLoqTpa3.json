@@ -1,0 +1,20 @@
+{
+  "slug": "zRaJxQBJgbD5wgRYLoqTpa3",
+  "title": "Prefer labeled associations",
+  "contentMarkdown": "# Prefer labeled associations\n\nEdges linking nodes in information systems (e.g. [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) should themselves be labeled in some way which contextualizes the association. It’s often not enough to say “X is related to Y”: better to say “X goes into more detail about Y in the context of Z.”\n\nThe extra context will be a cue for your memory or evaluation of the linked material, which will help you effectively navigate the knowledge graph and retrace your former thought processes.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Tags are an ineffective association structure",
+      "linkingNoteSlug": "zojJRcfGstU2Ss6JRMzd15",
+      "contextBlocks": [
+        "And sometimes, it would be very helpful to have a few words of context about *why* an item relates to a particular tag. We should [[zRaJxQBJgbD5wgRYLoqTpa3:::Prefer labeled associations]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zF8xCU4BwXwbmSyp7tmff9i"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

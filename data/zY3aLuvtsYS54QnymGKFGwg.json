@@ -1,0 +1,96 @@
+{
+  "slug": "zY3aLuvtsYS54QnymGKFGwg",
+  "title": "Powerful enabling environments focus on expert use",
+  "contentMarkdown": "# Powerful enabling environments focus on expert use\n\nBecause an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] can help people do new things, it’s tempting to design environments which aspire to help novices enter a discipline, perhaps through simplified versions of its activities. This approach is usually quite limited.\n\n[[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]. Those purposes are usually best served by enabling experts. From that position, environments may also include structures to help novices pursue those same purposes.\n\nWhen environments focus on enabling simplified versions of an activity, the goal often becomes skill-building itself. This tends to subvert its own purpose (see [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]). Environments designed for e.g. solving important problems in a field will almost automatically avoid this trap.\n\nRepresentation design is one of the most important parts of designing enabling environments ==TODO write note==. Representations designed specifically for simplified versions of an activity usually won’t also enable expert practice. That means these representations have limited power. (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]]) Worse: they’ll often be *discontiguous* with representations used by experts. But representations designed for experts often can service novices. When apprentices are building their skills in environments of authentic practice, they may use simplified representations. But because those representations were conceived in the context of expert practice, they’re often contiguous with expert representations so they can evolve smoothly. (See also [[zU6upTVz687icnQegpMhLY8:::Most dynamic representations developed for communication aren’t very enabling]])\n\n## Examples and counter-examples\n\nResearch labs can be powerful enabling environments. They may include lots of structures which help junior scholars develop: reading groups, colloquiums, writing workshops, etc. When they’re working well, these activities are all about producing better research—not simply to build skills. Many of these activities (e.g. colloquiums) may actually be more important for experienced scholars. They were created for that purpose, and then perhaps additional structures were added to make them more accessible to junior faculty. Participation in these activities is participation in the discipline, for everyone. These activities grow with their participants.\n\nMathematica enables high-school students to visualize and manipulate the data from simple experiments. But more importantly, it helps professional scientists do their work more effectively. A tool designed primarily for the students probably wouldn’t help the pros do better science; this tool, designed for the pros, also helps the students do better science—and it grows with them to the frontiers of knowledge.\n\nSimCity is fun—at least skill-building is not its primary purpose—but its representations encode many assumptions so fundamentally that they can’t be smoothly evolved to the representations of experts. If your goal is to do urban planning, SimCity will not help you much.\n\nLikewise, Logo enables children to access ideas in differential geometry. This is wonderful! But professional geometers don’t seem to find Logo’s representations relevant for their research. So the children can only be said to be *doing* differential geometry in a limited sense because to *do* math is to ask and answer original questions, and this environment doesn’t seem to help much with that. Papert wasn’t interested in helping differential geometers first and foremost, and he didn’t necessarily have the expertise to do so, but it’s interesting to imagine an alternative Logo designed around powerful computational representations *for geometers?*\n\n---\n\n## References\n\nEmail with Michael Nielsen, 2019/08/23. [Re: Transcending the Primer](message:%3CFE203BA7-18E7-4561-B96D-43409E588C53@michaelnielsen.org%3E)\n\n> If you create Mathematica you’ll certainly be enabling people. But it’ll be secondary to doing kick-ass mathematics / theoretical physics.\n\nEmail with Michael Nielsen, 2019/09/03. [Re: ❲FYI❳ Some notes on enabling environments / anti-educationalism](message:%3C6839D9B8-BE46-4878-AE1E-D765C667EC33@michaelnielsen.org%3E)\n\n[Alan Kay’s ideas about SimCity for OLPC | Don Hopkins](https://web.archive.org/web/20130904163228/https://www.donhopkins.com/drupal/node/134)\n\n> Scalability and non-scalability of ideas are interesting. Rocky’s Boots is still one of the best ever games that provide profound learning experiences. The extension of this to Robot Odyssey didn’t work because the logic and wires programming didn’t scale well enough — the bang per effort dropped off precipitously\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "Enabling environments are generally authored, but [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]. [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]; that often means [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "[[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Effective system design requires insights drawn from serious contexts of use",
+      "linkingNoteSlug": "z7EQ2nVGus5B1rS9CqT18g6",
+      "contextBlocks": [
+        "[[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Another limitation: [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]. Educational game developers usually focus on designing representations to serve novices, but this often creates chasms between the concepts players learn and the concepts experts use (e.g. SimCity), and it leads to representations with low ceilings on their power."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer isn’t a viable enabling environment",
+      "linkingNoteSlug": "z9R3ho4NmDFScAohj3J8J3Y",
+      "contextBlocks": [
+        "[[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]], but [[zEziFE7j2q9sn3gwJQKoGQM:::The Primer doesn’t make experts better at anything]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?",
+      "linkingNoteSlug": "zFS2bUsK1vzv1M7cYcMFdCV",
+      "contextBlocks": [
+        "How far can you break down the wall between the [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]] and professional practice? ([[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamic mediums usually lack an authored time dimension",
+      "linkingNoteSlug": "z611NYK3NCXzSWMbdZmuqXK",
+      "contextBlocks": [
+        "It’s interesting to consider flipping that dynamic, just as video games center on the environment and present narrative as a transitory overlay. Instead of an article on programming with small embedded playground environments floating alongside the text, a programming environment with natural affordances for narrative. (e.g. [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]]) This might both resolve some of the narrative issues described above. More importantly, it makes serious use the primary consideration when designing the dynamic representation ([[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Designing new enabling environments can be framed as designing a University++",
+      "linkingNoteSlug": "zyjePyZ77P2BfdkRBuQB2x",
+      "contextBlocks": [
+        "The best ones are centered around professors’ research, rather than instruction ([[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]; [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer doesn’t make experts better at anything",
+      "linkingNoteSlug": "zEziFE7j2q9sn3gwJQKoGQM",
+      "contextBlocks": [
+        "This is a limited approach: [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps deliver enabling environments in a mass medium",
+      "linkingNoteSlug": "z2V9HnsFTZAKMHmoMsWboHx",
+      "contextBlocks": [
+        "Though these apps present easily-digestible forms of traditional practices, meditation methods are defined by the practice of experts, not of novices (e.g. contra grade school math): [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "z2huUCj3ko99HdzFcmEDfZD",
+    "z2pjEUvJy7Ge6yDaBo66zEu",
+    "zRHGYaDyQDBypztBaFYZgtR",
+    "zU6upTVz687icnQegpMhLY8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

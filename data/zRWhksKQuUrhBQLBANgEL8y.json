@@ -1,0 +1,41 @@
+{
+  "slug": "zRWhksKQuUrhBQLBANgEL8y",
+  "title": "Simple application prompts can be presented the same way as recall prompts in the mnemonic medium",
+  "contentMarkdown": "# Simple application prompts can be presented the same way as recall prompts in the mnemonic medium\n\n[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. Such prompts share many features with our existing recall prompts:\n\n*   They can be completed in &lt; 20 seconds\n*   They won’t feel terribly effortful\n*   They can be self-graded\n*   A binary grade is probably sufficient\n*   They benefit from the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] (albeit possibly with a different schedule)\n*   “Progress” can be reasonably characterized as “providing correct answers repeatedly and with increasing intervals of non-study”\n*   While [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]], those variations can reasonably be grouped as a single “prompt”/“exercise” entity which accrues progress as its constituents are completed.\n    *   Note that this requires variations to be mostly fungible—conceptually measuring the same hidden variable.\n*   A single prompt won’t be terribly useful, but progress over a few dozen will  meaningful learning\n*   They benefit from shuffling and batching (again, possibly with different parameters)\n\nBecause the experiences of these question types have so much overlap, solutions to the design problems of memory prompts should mostly apply to the design problems of simple application prompts. This suggests that simple application prompts can be presented with little adaptation in the existing review environment of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]].\n\n## Functional differences from recall prompts\n\nFrom a system perspective, application prompts differ in a few ways from memory prompts:\n\n*   The system should present different question/answer pairs each time ([[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]), grouped within a single “prompt”/“exercise” entity that accrues progress.\n*   Such prompts will sometimes need to provide an explanation of how the answer was produced. The explanation’s not “part” of the answer: readers should understand that they’re not meant to make their answer as incorrect if they found it a different way.\n*   If readers fail to answer an application prompt, they shouldn’t be asked to retry it in the same session. To maintain variation, the retry attempt would need to show a different question. This would either place a much greater burden on the author or would make the variations cycle much more quickly. Relatedly: unless the grouped “prompt”/“exercise” entity is given its own clear identity, the user will likely interpret the retry prompt as a separate problem, not an opportunity to reattempt a prior problem.\n\nNone of these differences is terribly significant.\n\n## Narrative implications for the mnemonic medium\n\nThough the functional differences are relatively small, these prompts force us to change how we describe the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], how we frame our calls to action, how we narratize progress, and so on.\n\nIn practice, this has meant:\n\n*   modifying “almost effortlessly remember what you read” to “almost effortlessly remember and apply what you read”\n*   using more general wording in the user journey copy, e.g.:\n    *   “you remembered” -> “you were able to answer”\n    *   “remember” -> “correctly answer”\n    *   “reinforce your memory of the material” -> “reinforce your grasp of the material”\n    *   etc\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can help readers apply what they’ve learned through simple application prompts",
+      "linkingNoteSlug": "zJoWJEpRvrjnm2zL3gdxBjg",
+      "contextBlocks": [
+        "[[zRWhksKQuUrhBQLBANgEL8y:::Simple application prompts can be presented the same way as recall prompts in the mnemonic medium]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium could include prompts which support near transfer",
+      "linkingNoteSlug": "zS5Zs5eThXhh4onMEYamBAY",
+      "contextBlocks": [
+        "There are many “near transfer” tasks which would satisfy many of the assumptions described in [[zRWhksKQuUrhBQLBANgEL8y:::Simple application prompts can be presented the same way as recall prompts in the mnemonic medium]], but they’ll probably want a different mechanism. The role of repetition is different with these questions: with application prompts, repeated variations build familiarity with a single skill; with near transfer prompts, the variations must be non-fungible by definition."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompts can systematically test combinations of details in the text",
+      "linkingNoteSlug": "zDj8fr7QG4TQP4MPdD6kiq8",
+      "contextBlocks": [
+        "These prompts would share many of the same conclusions described in [[zRWhksKQuUrhBQLBANgEL8y:::Simple application prompts can be presented the same way as recall prompts in the mnemonic medium]], but fungibility of variants is considerably muddied. This kind of question would probably benefit from ITS-style knowledge graph analysis, using inferences to identify which detail is particularly weak."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJoWJEpRvrjnm2zL3gdxBjg",
+    "z4KScVkQCD2XmVwvSDUbZtn",
+    "zSisETSpZBCgZH4rFNHRcnC",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zSisETSpZBCgZH4rFNHRcnC",
+    "zKPv6qkSErdRGqyryvgS2wS"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

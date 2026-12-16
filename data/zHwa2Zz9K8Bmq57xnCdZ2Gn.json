@@ -1,0 +1,39 @@
+{
+  "slug": "zHwa2Zz9K8Bmq57xnCdZ2Gn",
+  "title": "Public good",
+  "contentMarkdown": "# Public good\n\nA **public good** is a resource which is non-excludable ([[zEui2XWZHT9MeeLinujV2ft:::Excludability]]) and non-rivalrous ([[zFWyTyHzXGmdUnCAbr81Shs:::Rivalry]], like knowledge, street lighting, and public libraries.\n\nSee also: [[zGCnAzz1VXCcTM3gdnoRrt:::Common good]].\n\nQ. What’s a (new) example of a public good?\nA. (e.g. public defense, lighthouses, clean air, a national forest) [☉](orbit://task/EIKaFcThWhigsjOQXqtnyA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Novel user interface ideas are public goods",
+      "linkingNoteSlug": "zMikabAu6jHsU6MzpuEGXZ9",
+      "contextBlocks": [
+        "One core challenge for [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] is that their core insights are generally expensive to produce but cheap to duplicate. For example, Adobe developed countless interactions and metaphors in Photoshop and Illustrator which Sketch and Figma could copy and improve without paying for years of R&D. Apple spent years developing modern multi-touch interfaces; Google copied them in under a year and suffered little in the ensuing lawsuits. A novel interface idea is roughly a [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]]: they’re  non-excludable ([[zEui2XWZHT9MeeLinujV2ft:::Excludability]]), modulo the relatively smaller costs for a competitor to duplicate the idea. Happily (for society), such ideas are non-rivalrous ([[zFWyTyHzXGmdUnCAbr81Shs:::Rivalry]]) or even anti-rivalrous."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Patrons buy future production",
+      "linkingNoteSlug": "z98rvt2tKARdsfz3VznuRc7",
+      "contextBlocks": [
+        "Authors of an online [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]] will often add a “donate” button with language like “if you enjoyed this (free) content, please consider showing your appreciation with a donation.” Sometimes it’ll be framed in a slightly forward-facing way, but still a sort of quid-pro-quo: “If you enjoyed this content, please continue supporting my future work with a contribution.” But I don’t think patronage is motivated by paying for consumption of past work. Instead, they’re altruistically contributing to the production of future work.",
+        "In its most compelling form, a patron’s purchase *causes future work to be produced which would not have been produced without it*. Perhaps without that patron’s contribution, the creator must spend some of their time freelancing to pay the bills, so their projects were limited in scope; but with that patron’s contribution, they can work full-time on much more ambitious projects. Or maybe they can hire a freelance artist to illustrate their game, etc. This is like a Kickstarter crowdfunding campaign, except in an ongoing fashion instead of for a one-time effort. This type of behavior will still typically be altruistic in nature, if what is being produced is a [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retroactive public goods funding",
+      "linkingNoteSlug": "zGxVf7sRgT7B4wRUcXhmJfJ",
+      "contextBlocks": [
+        "Programs like [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] attempt to distribute funds for [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]] projects according to people’s estimates of how valuable the project will be. But people are often much more sure in hindsight how valuable a project was. So Optimism (an [[zCTeFQfhW4JMiPvpLAvK7wz:::Ethereum]]-centric company) and [[zDiSJ3LS2ESqC9L9o3a2XbD:::Vitalik Buterin]] propose that retroactive public goods funding, in which a “Results Oracle” commits to rewarding projects recognized to have delivered value."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zEui2XWZHT9MeeLinujV2ft",
+    "zFWyTyHzXGmdUnCAbr81Shs",
+    "zGCnAzz1VXCcTM3gdnoRrt"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

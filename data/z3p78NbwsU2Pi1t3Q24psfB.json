@@ -1,0 +1,65 @@
+{
+  "slug": "z3p78NbwsU2Pi1t3Q24psfB",
+  "title": "Recoding can increase chunk size",
+  "contentMarkdown": "# Recoding can increase chunk size\n\n[[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]]. But we don’t need to rely on the “intrinsic” chunk size of a stimulus. It’s possible to increase the effective chunk size of stimuli by *recoding* them—that is, mentally regrouping them into chunks representing larger patterns. These chunk schemas are also called [[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]].\n\nFor example, when trying to memorize a sequence of binary digits, one can instead memorize them as octets (e.g. 010 = 2, 101 = 5, etc), which will roughly triple your capacity (Miller, 1956). Chase and Ericsson (1982) used this technique to build a student’s digit span to 80 digits, via hierarchical recoding into 4-decimal-digit chunks.\n\nThis process is important not just because it helps us remember useful information, but because it’s likely the key to how anyone processes any kind of complex material (in particular, [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]). A pianist initially reads individual notes (C, E, G—ah, a C chord!) but later sees that shape as a single chord (ah, a C major triad). It’s not possible to sight-read music of any real complexity with the former-approach.\n\nThese patterns (e.g. the shape of a major triad) can only be used as “chunks” once they’re stored in long-term memory.\n\n[[zS64tidr4brqfuEo5xs2ySy:::Chase and Simon - Perception in chess]] record experimental data suggesting that chess masters use larger chunk sizes (and possibly hierarchical chunk configurations).\n\nRelated: [[z7JRyqSwVbW2a8U44w2RkR6:::Complex ideas may be hard to learn in part because their components overflow working memory]]\n\n---\n\n## References\n\nChase, W. G., & Ericsson, K. A. (1982). Skill and Working Memory. In G. H. Bower (Ed.), Psychology of Learning and Motivation (Vol. 16, pp. 1–58). Academic Press. <https://doi.org/10.1016/S0079-7421(08)60546-0>\n\nMiller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97. <https://doi.org/10.1037/h0043158> [[zNCrrN6aGXeuiVXgnoiT7ND:::Miller - The magical number seven, plus or minus two]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Miller - The magical number seven, plus or minus two",
+      "linkingNoteSlug": "zNCrrN6aGXeuiVXgnoiT7ND",
+      "contextBlocks": [
+        "Early experiment reported in this paper: [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“Chunks” in human cognition",
+      "linkingNoteSlug": "zXxUPAFZBthh97wAKBEj7Tq",
+      "contextBlocks": [
+        "Critically: [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]] and [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learning increasingly complex ideas may amount to forming larger effective chunk sizes",
+      "linkingNoteSlug": "zV7JyZE547zrC5Wkm1iymGg",
+      "contextBlocks": [
+        "[[z7JRyqSwVbW2a8U44w2RkR6:::Complex ideas may be hard to learn in part because their components overflow working memory]]. But [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], and [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]. So when you’re finally able to learn something that’s eluded you, it may be because you’ve finally encoded large enough chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]) representing the constituents."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expertise requires building sophisticated chunk recoding schemes",
+      "linkingNoteSlug": "zK3Qi3FKpVtNp5Ss47d8136",
+      "contextBlocks": [
+        "In many fields, experts become experts mostly by developing more sophisticated mental representations ([[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]), which amounts to increasing the size of their mental chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]). This increases their information processing capacity ([[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]). This happens through practice: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chase and Simon - Perception in chess",
+      "linkingNoteSlug": "zS64tidr4brqfuEo5xs2ySy",
+      "contextBlocks": [
+        "The authors suspect that de Groot’s results mean chess masters have an {ordinary limited} [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], but that they perceive chess boards with {larger “chunk” sizes ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]], [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]])}. The implication is that chess mastery comes from \u0004{internalizing increasingly sophisticated representations of the board ([[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]])}. [☉](orbit://task/YKmtG9zYUp6XQtzq-zqqDQ)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Efficient chunk schemas usually encode domain-specific attributes",
+      "linkingNoteSlug": "zDg4aPkDSdzDCNNetyitsr7",
+      "contextBlocks": [
+        "As people develop more efficient chunks for some domain ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]), they often incorporate abstract, domain-specific attributes into their encodings. For instance, a chess master perceives chessboards in terms of “Pawn chains” and “attacking files” (Chase and Simon, 1973, p. 80)—rather than a bunch of positions of pieces. Their mental representation of the state of a game of chess is abstract, high-variance, high-dimensional, and relatively illegible to a novice. An improvising musician might think in terms of “tension” and “anticipation.”"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "zSQhVMNeFNGfggB9Pg6MMDX",
+    "zK3Qi3FKpVtNp5Ss47d8136",
+    "zS64tidr4brqfuEo5xs2ySy",
+    "z7JRyqSwVbW2a8U44w2RkR6",
+    "zNCrrN6aGXeuiVXgnoiT7ND"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

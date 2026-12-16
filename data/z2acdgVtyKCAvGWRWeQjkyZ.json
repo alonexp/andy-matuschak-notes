@@ -1,0 +1,28 @@
+{
+  "slug": "z2acdgVtyKCAvGWRWeQjkyZ",
+  "title": "Choice of intervention in a spaced repetition memory system must depend on reason for failure",
+  "contentMarkdown": "# Choice of intervention in a spaced repetition memory system must depend on reason for failure\n\n[[z2hjUxMumvaotoFbPNdrg5W:::How might spaced repetition memory systems intervene when the student struggles with material?]] There are many possibilities, but the choice must depend on the nature of the reader’s struggles.\n\nIf the reader is simply failing to remember something which they’re meant to memorize, there’s no need for extensive interventions: knowledge of correct answer plus more practice should be enough.\n\nIf the reader’s inability to answer reflects holes in their conceptual understanding, explanation and elaboration might be best. \n\nIf the reader struggles with procedural knowledge, it may not be because they’ve failed to memorize the procedure. Instead, it may be that they’ve not internalized when, where, how, and why the procedure is to be applied.\n\nIf the reader explicitly believes something that’s incorrect, more elaborate diagnosis and intercession might be necessary.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "How might spaced repetition memory systems intervene when the student struggles with material?",
+      "linkingNoteSlug": "z2hjUxMumvaotoFbPNdrg5W",
+      "contextBlocks": [
+        "But, critically: [[z2acdgVtyKCAvGWRWeQjkyZ:::Choice of intervention in a spaced repetition memory system must depend on reason for failure]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly",
+      "linkingNoteSlug": "z58xEZ2ojjRjm1sMcih4bfQ",
+      "contextBlocks": [
+        "That said, I’ve gotten many reports from readers which imply that it’s often *unpleasant* to have comprehension gaps identified in this way. The relevant prompts often feel arbitrary and capricious. It often doesn’t feel like a failure of understanding—rather, it feels like the question is confusing or poorly worded, or it’s not clear why the answer is meaningful or true. And there isn’t a natural intervention available in current systems ([[z2acdgVtyKCAvGWRWeQjkyZ:::Choice of intervention in a spaced repetition memory system must depend on reason for failure]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2hjUxMumvaotoFbPNdrg5W"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

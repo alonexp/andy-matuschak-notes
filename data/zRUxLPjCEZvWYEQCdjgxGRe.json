@@ -1,0 +1,46 @@
+{
+  "slug": "zRUxLPjCEZvWYEQCdjgxGRe",
+  "title": "Eliezer Yudkowsky",
+  "contentMarkdown": "# Eliezer Yudkowsky\n\nCreated [[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]] and a primary instigator of the modern [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] scene. Focused on catastrophic [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]].\n\nIn his younger days, was trying to do this via a programming language: <https://flarelang.sourceforge.net>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Rationalist",
+      "linkingNoteSlug": "z5mmLbwPhvLXnuoLDrsW91T",
+      "contextBlocks": [
+        "[[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] ([[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "LessWrong",
+      "linkingNoteSlug": "zLRiYzByxCoaND1X1X9gqvM",
+      "contextBlocks": [
+        "In its original incarnation, [LessWrong](https://lesswrong.com) was a group blog mostly authored by [[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] about thinking more clearly, with emphasis on topics like the AI alignment problem, life extension, and Bayesian reasoning."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "[[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] doesn’t sign because it’s not nearly strong enough: [The Only Way to Deal With the Threat From AI? Shut It Down | Time](https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cheerful price, after Eliezer Yudkowsky",
+      "linkingNoteSlug": "zBbXqkVM9RBenxGaENo2PFW",
+      "contextBlocks": [
+        "A fun coinage from [[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]]: in a social setting, when making a substantial request which might drain social capital, harm the relationship, or feel like an imposition, you might ask for someone’s “cheerful price.” That is, the price at which they’d feel an internal instinctive “yay” about doing the thing. Not a “yay” only after calculating the *need* for the money—just an instinctive “yay.” It’s also the price at which the relationship isn’t harmed by performing the request."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLRiYzByxCoaND1X1X9gqvM",
+    "z5mmLbwPhvLXnuoLDrsW91T",
+    "z9paiurgKkNxYEXXH8PU8E4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

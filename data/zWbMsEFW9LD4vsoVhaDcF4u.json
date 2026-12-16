@@ -1,0 +1,72 @@
+{
+  "slug": "zWbMsEFW9LD4vsoVhaDcF4u",
+  "title": "Evergreen note maintenance approximates spaced repetition",
+  "contentMarkdown": "# Evergreen note maintenance approximates spaced repetition\n\nBecause writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] with dense associative structure (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) requires that we constantly reread and revise our past writing, this type of note-taking approximates spaced repetition.\n\nIn particular, the spaced repetition follows your present interests. If you stop reading or writing about a given topic, you’ll mostly never revisit it. If you’re regularly reading or writing about a topic, you’ll revisit that prior material fairly constantly.\n\nThis isn’t an efficient spaced repetition, memory-wise: you’re not really taking advantage of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. But it does take advantage of something like the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], and it may be a useful lens to think about managing your attention across the corpus of ideas you accumulate over time. Specifically, this practice will encourage you to repeatedly give attention to past ideas which seem relevant to your present work. And because you may find yourself revising your notes on those past ideas, the attention may be quite effortful.\n\nThis same effect occurs when maintaining systems which involve [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]].\n\n---\n\n## References\n\nAhrens, S. (2017). *How to Take Smart Notes: One Simple Technique to Boost Writing, Learning and Thinking – for Students, Academics and Nonfiction Book Writers*.\n\n> We learn something not only when we connect it to prior knowledge and try to understand its broader implications (elaboration), but also when we try to retrieve it at different times (spacing) in different contexts (variation), ideally with the help of chance (contextual interference) and with a deliberate effort (retrieval). The slip-box not only provides us with the opportunity to learn in this proven way, it forces us to do exactly what is recommended just by using it.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes should be densely linked",
+      "linkingNoteSlug": "zF8xCU4BwXwbmSyp7tmff9i",
+      "contextBlocks": [
+        "Finding the right links requires reading old notes, so it’s also an organic mechanism for intermittently reviewing the notes we’ve written ([[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]). This may lead to surprising discoveries ([[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "[[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can be extended to one’s personal notes",
+      "linkingNoteSlug": "zWWh96dE6YZYmDCoo37977X",
+      "contextBlocks": [
+        "In using a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], you’ll fill it with notes on what you’re learning, observing, and thinking. Unfortunately, [[zMXZQANJPzCDUFPrUAYAFrn:::Existing spaced repetition systems discourage evergreen notes]]. A memory system will help you retain and continuously engage with what you write, but it won’t much help you build on those ideas over time. An [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] system will help you build on your ideas over time, but it won’t help you retain and continuously engage with those notes (outside of [[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]). So you’re stuck either duplicating your efforts messily in two separate systems, or giving up one system’s benefits."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might we situate tools for thought within intrinsically meaningful contexts?",
+      "linkingNoteSlug": "zGD1FxbDZd7WnH7NrhRaVyC",
+      "contextBlocks": [
+        "What if “practice sessions” for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] could be excised completely, instead structuring one’s authentic environment so that “practice” naturally occurs through daily actions? e.g. [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]; [[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]. Related: [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to Take Smart Notes - Ahrens",
+      "linkingNoteSlug": "zH7AVUkqYYK7xmoAn8PTpAV",
+      "contextBlocks": [
+        "[[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]], but in a more natural context."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Inboxes and attention management",
+      "linkingNoteSlug": "zShQzFXDGrA1bTMCnbM9Qud",
+      "contextBlocks": [
+        "[[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zF8xCU4BwXwbmSyp7tmff9i",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z26C6ing3sqiZMHRVFuT6xn",
+    "zVLVGffrkZiYmahXqFPQtP4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

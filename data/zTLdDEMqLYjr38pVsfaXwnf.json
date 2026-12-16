@@ -1,0 +1,11 @@
+{
+  "slug": "zTLdDEMqLYjr38pVsfaXwnf",
+  "title": "Reif et al. - 2021 - Recipe For Arbitrary Text Style Transfer with Large Language Models",
+  "contentMarkdown": "# Reif et al. - 2021 - Recipe For Arbitrary Text Style Transfer with Large Language Models\n\n```yaml\nreferenceArchiveUUID: \"c42bd86d-ab05-4138-9474-43ef8e1b9aa6\"\nfullTitle: \"A Recipe For Arbitrary Text Style Transfer with Large Language Models\"\nauthors: [\"Emily Reif\",\"Daphne Ippolito\",\"Ann Yuan\",\"Andy Coenen\",\"Chris Callison-Burch\",\"Jason Wei\"]\n```\n\n<https://arxiv.org/abs/2109.03910v1>\n\n{Augmented zero-shot learning}: perform arbitrary transformations using language models by {providing several known-good rewrite examples, then making your request}. [☉](orbit://task/UYaVDqLORVGdopBByk9PGA)\n\nSurprisingly general performance for arbitrary style transfer tasks in [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]]!\n\n![](BearImages/D54B0D72-9912-4A42-A937-5DD1A82318F0/E19B7060-C8CD-4891-AADA-836B6BBB1C8A.png)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

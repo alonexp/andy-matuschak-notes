@@ -1,0 +1,28 @@
+{
+  "slug": "zRWFTbAvXoJTcRYxrhJoHBw",
+  "title": "Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity",
+  "contentMarkdown": "# Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity\n\n```yaml\nreferenceArchiveUUID: \"8369b089-3537-4141-a88c-509ddcda8283\"\nfullTitle: \"Benefits from retrieval practice are greater for students with lower working memory capacity\"\nauthors: [\"Pooja K. Agarwal\",\"Jason R. Finley\",\"Nathan S. Rose\",\"Henry L. Roediger\"]\n```\n\n166 college students engage in a relatively standard three-phase [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] study design, varying the second phase (re-study vs. test), retention interval (10 minutes, 2 days), and feedback (present, absent). Before phase two, students completed a working memory span test. Material studied was general knowledge trivia.\n\nThe main finding was that retrieval practice produced a slightly larger effect for students with lower working memory span scores, who received feedback, two days later.\n\nQ. For what condition did the authors find a slightly larger retrieval practice effect?\nA. Students with lower working memory span, who received feedback, two days later. [☉](orbit://task/5VKujzMbT2yVIOV0SDUfxA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+      "linkingNoteSlug": "zS33ebqMsefTfnh8cwgHYFR",
+      "contextBlocks": [
+        "[[zRWFTbAvXoJTcRYxrhJoHBw:::Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pooja Agarwal",
+      "linkingNoteSlug": "zX5XZn5xwaR74RXAa4gjDtV",
+      "contextBlocks": [
+        "[[zRWFTbAvXoJTcRYxrhJoHBw:::Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXA8c6XtMLgRCGwJFGnZUvw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

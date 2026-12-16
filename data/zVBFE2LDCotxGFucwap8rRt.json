@@ -1,0 +1,32 @@
+{
+  "slug": "zVBFE2LDCotxGFucwap8rRt",
+  "title": "Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers",
+  "contentMarkdown": "# Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers\n\nUnfortunately, [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]. Maybe that’s part of why [[zAn6GLgoqoEtTpNQzVBK4jU:::E-reading popularity sharply trails all book-reading]].\n\nThere are challenges on the authoring side, too:\n\n*   [[z7qAUiBvoBGrsXVdxH7tj1M:::Mass adoption of the mnemonic medium seems to require mass adoption of web publishing]].\n*   [[z4ST9gz1Youz5x19f4Nfr8r:::Authors may make more from print sales (when also selling ebooks)]]\n\nAlternately, one might consider [[z2vMujPz4bgD3BwtwbU9U9B:::Methods for bringing dynamic mediums to physical reading contexts]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Reading texts on computers is unpleasant",
+      "linkingNoteSlug": "z2bSwDuxY2Jbv1ntLKB3SL1",
+      "contextBlocks": [
+        "This is an important problem because [[zVBFE2LDCotxGFucwap8rRt:::Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers]] (or else we need [[z2vMujPz4bgD3BwtwbU9U9B:::Methods for bringing dynamic mediums to physical reading contexts]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mass adoption of the mnemonic medium seems to require mass adoption of web publishing",
+      "linkingNoteSlug": "z7qAUiBvoBGrsXVdxH7tj1M",
+      "contextBlocks": [
+        "See general comments in [[zVBFE2LDCotxGFucwap8rRt:::Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2bSwDuxY2Jbv1ntLKB3SL1",
+    "zAn6GLgoqoEtTpNQzVBK4jU",
+    "z7qAUiBvoBGrsXVdxH7tj1M",
+    "z4ST9gz1Youz5x19f4Nfr8r",
+    "z2vMujPz4bgD3BwtwbU9U9B"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

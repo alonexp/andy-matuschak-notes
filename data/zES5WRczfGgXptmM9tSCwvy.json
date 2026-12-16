@@ -1,0 +1,94 @@
+{
+  "slug": "zES5WRczfGgXptmM9tSCwvy",
+  "title": "Comprehension - Kintsch",
+  "contentMarkdown": "# Comprehension - Kintsch\n\nA (1998) monograph on a theory for a [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] model for comprehension, mostly in the context of [[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]].\n\nI’ve just done [[zTqMd4acQkC6dmrigEhWoE:::Inspectional reading]] so far. Chapter 8 (on long-term short-term memory) seems particularly interesting and relevant to my work. The rest is probably a notch too low-level for my purposes, though it looks very interesting. Chapter 9 is quite relevant, too: it tries to provide a more mechanistic definition of deep and shallow understanding.\n\nKintsch, W. (1998). Comprehension: A paradigm for cognition. Cambridge University Press.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive load theory",
+      "linkingNoteSlug": "zKPm7dRfoX7TPXR9KvBCAeM",
+      "contextBlocks": [
+        "Q. Surprising primary conflict between the split-attention effect and other cognitivist findings?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-explanation",
+      "linkingNoteSlug": "zCQYRYZTQRmrR4bFGCzCMkR",
+      "contextBlocks": [
+        "Interventions for self-explanation most consistently yield benefits at the level of the textbase, rather than the situation model (see [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]). Students with lower domain knowledge seem to benefit disproportionately. There’s some confusion here: [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]] finds no impact on inference questions and no impact on high-domain-knowledge students; [[zNMAn8KebWV3xqABt5etG2i:::McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART]] finds that self-explanation training improves performance on inference questions (only) for skilled readers."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Understanding requires effortful engagement",
+      "linkingNoteSlug": "z8ccRLda8BqJafNxjQBpzis",
+      "contextBlocks": [
+        "From a [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] perspective, a common explanation is that this kind of engagement is necessary to a) infer propositions which aren’t explicitly stated or demonstrated; and b) to connect new observations with prior knowledge. (see e.g. [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rich understanding is about connection",
+      "linkingNoteSlug": "zWuE8Qfbqzthu52QGwUb2NJ",
+      "contextBlocks": [
+        "See e.g. [[zBHPw9pNzXjh84EutqH25o1:::Kintsch - 1994 - Text comprehension, memory, and learning]]; [[zEhhkJX9v4jSdcBx7X9Quxk:::Understanding by Design - Wiggins and McTighe]]; [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Walter Kintsch",
+      "linkingNoteSlug": "z4iLYNrW4FT34UpFsPZtR9h",
+      "contextBlocks": [
+        "[[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The “reflected essay” metaphor for the goal for the mnemonic medium",
+      "linkingNoteSlug": "zVx1Fxg5nRVskwLA3q7Wwfa",
+      "contextBlocks": [
+        "This is quite related to the distinction between the textbase and the situation model as articulated in [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Construction-integration model",
+      "linkingNoteSlug": "zHTLU2rAxAo8i1xBGVQPPcr",
+      "contextBlocks": [
+        "See [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "STAR Paper Audit",
+      "linkingNoteSlug": "zVriTr48WgWkYoJB9ucBpWn",
+      "contextBlocks": [
+        "⭐ Roughly makes the case of “Why Books Don’t Work”, with a lot more cogpsy theory grounding (centrally, [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]!)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Translating text to propositions",
+      "linkingNoteSlug": "zFo76if2AUeWkExSCKZtm5g",
+      "contextBlocks": [
+        "e.g. for construction–integration analysis ([[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“Putting a text into your own words” is in some sense the literal process of learning from text",
+      "linkingNoteSlug": "zTnjFc5SoGEAQxrnq934FLZ",
+      "contextBlocks": [
+        "What I mean is: if [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]] is right about the way that learning from text works, then when you initially decode a passage, you construct a textbase network representing the words the author has used. Then you integrate that textbase into your prior knowledge to the extent that you linking important propositions to elements you already possess. That more or less *is* the process of putting a text “into your own words”."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5h4qfsMg1t1vC9EnfiAdK1",
+    "zMybAxZcdkJHKSATuSZbEhz",
+    "zTqMd4acQkC6dmrigEhWoE"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "zPDNGzz9zuEhFgrvEUZ4XfE",
+  "title": "Remembrance Agent",
+  "contentMarkdown": "# Remembrance Agent\n\n![](BearImages/B3E31664-A0BE-4840-893F-1522A46E37F9/ra.small.gif) \nA plugin for Lisp which constantly displays suggestions of material which might be relevant to the current context (a la [[z7fZTHRYf5QXKoqTUeH8uf4:::Context-aware computing]]).\n\nQ. What are the sources used?\nA. Email, notes files [☉](orbit://task/VLu9GnUZTzKV_nDFLuy3Gg)\n\nQ. How does RA handle scope for the query?\nA. Offers three user-customizable scopes: last 10, 50, 1000 words around the cursor. [☉](orbit://task/XTRWRFbsTM-v8J-8KcG7Zg)\n\nThe authors suggest that atomic documents ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) work better as suggestions because:\n\n1.  They’re more likely to be legible as one-liners.\n2.  They’re more likely to be a good hit.\n3.  If the user needs to open the suggested document, they can peruse it quickly.\n    ## References\n    Rhodes, B. J., & Starner, T. (1996). *Remembrance Agent: A Continuously Running Automated Information Retrieval System*.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Context-aware computing",
+      "linkingNoteSlug": "z7fZTHRYf5QXKoqTUeH8uf4",
+      "contextBlocks": [
+        "[[zPDNGzz9zuEhFgrvEUZ4XfE:::Remembrance Agent]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Budzik, J., & Hammond, K. J. (2000). User interactions with everyday applications as context for just-in-time information access. Proceedings of the 5th International Conference on Intelligent User Interfaces, 44–51",
+      "linkingNoteSlug": "zGLp1jjnHUTkYeKy3EW6GV2",
+      "contextBlocks": [
+        "An attempt at implementing [[z7fZTHRYf5QXKoqTUeH8uf4:::Context-aware computing]] in the context of text documents, akin to [[zPDNGzz9zuEhFgrvEUZ4XfE:::Remembrance Agent]] but where search results are external documents on the web, not just drawn from your own notes. The core frame is: *automated search queries constructed and executed on your behalf.* POFAI techniques for text analysis, clustering, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7fZTHRYf5QXKoqTUeH8uf4",
+    "zNUaiGAXp21eorsER1Jm9yU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

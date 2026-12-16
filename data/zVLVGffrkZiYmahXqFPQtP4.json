@@ -1,0 +1,60 @@
+{
+  "slug": "zVLVGffrkZiYmahXqFPQtP4",
+  "title": "Transclusion",
+  "contentMarkdown": "# Transclusion\n\n*   [[zBLUefAuJvhXq4p4HhXJqyK:::Transclusion is limited by the data model’s composability]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Transclusion is limited by the data model’s composability",
+      "linkingNoteSlug": "zBLUefAuJvhXq4p4HhXJqyK",
+      "contextBlocks": [
+        "On Wikipedia, you can include one article’s subsection into another. In Xanadu, you can include arbitrary text blocks into another document. In Roam, you can include subtrees in other subtrees. The expressive capacity of [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] is hugely dependent on how composable the transcludable objects are."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note maintenance approximates spaced repetition",
+      "linkingNoteSlug": "zWbMsEFW9LD4vsoVhaDcF4u",
+      "contextBlocks": [
+        "This same effect occurs when maintaining systems which involve [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "RemNote",
+      "linkingNoteSlug": "zvZiz35n9aN8RJSEoa4yE5",
+      "contextBlocks": [
+        "It has some [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] features (“portals”), so that concept hierarchies can be composed into different “documents.” Like [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]], the model encodes the belief that text blocks, structured in this model, can be made into reusable units. I’m worried about their composability: [[zBLUefAuJvhXq4p4HhXJqyK:::Transclusion is limited by the data model’s composability]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We lack UI patterns for linked representations for arrangements on a 2D canvas",
+      "linkingNoteSlug": "zXo7vt8C47Wj8Wh2ZNfozZ",
+      "contextBlocks": [
+        "[[zTTKcEY5M9mb8Gc1yovh6wM:::Linked representations]] are an essential design pattern of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]]. [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] often link representations between multiple figures; tools like Descript link audio and textual representations; [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] links text when simultaneously presented in several contexts. Tools like these let us make sense of information by moving interactively between several ways of presenting the same content, or between several levels of abstraction (see e.g. [[zT6QcspwtJ55KAasV5jHwjJ:::Up and Down the Ladder of Abstraction - Bret Victor]]). But we lack good linking patterns when one of the representations is an arrangement on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Philip Tchernavskij",
+      "linkingNoteSlug": "zKqEP8Fr7pfC2zcHgxtZGxX",
+      "contextBlocks": [
+        "Master’s thesis (2016) on [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] at [[zCQnbpZkL8n35tsmxJNZw4c:::Aarhus University]] (to read)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose et al. - 2015 - Webstrates",
+      "linkingNoteSlug": "zR6q9f6Cf5rb5pTkKmx9WWE",
+      "contextBlocks": [
+        "Q. How do webstrates compose?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBLUefAuJvhXq4p4HhXJqyK"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

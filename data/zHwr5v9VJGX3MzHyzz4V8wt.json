@@ -1,0 +1,85 @@
+{
+  "slug": "zHwr5v9VJGX3MzHyzz4V8wt",
+  "title": "Incremental reading",
+  "contentMarkdown": "# Incremental reading\n\n==TODO==\n\n[Incremental reading - SuperMemopedia](http://supermemopedia.com/wiki/Incremental_reading)\n[SuperMemo: Incremental learning (SuperMemo 16)](http://super-memory.com/help/il_full.htm)\n\nRelated: [[zB92WZZ5baBHKZPPbWMbYEv:::Spaced repetition systems can be used to program attention]], [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "A reading inbox to capture possibly-useful references",
+      "linkingNoteSlug": "zDXBGEWk7msyonQ2Ngnrf8h",
+      "contextBlocks": [
+        "Related: [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "[[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Piotr Wozniak",
+      "linkingNoteSlug": "zT8N3LTbePn2LVD7ZhJ5TLr",
+      "contextBlocks": [
+        "Creator of [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] and popularizer of [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] and [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Supermemo",
+      "linkingNoteSlug": "z2oUypiCEtPaDqNjbUsawCj",
+      "contextBlocks": [
+        "The original digital [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], created by [[zT8N3LTbePn2LVD7ZhJ5TLr:::Piotr Wozniak]]. Includes support for various related personal information management systems, such as [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic texts could be serialized in small sections over time, timed to reader recall",
+      "linkingNoteSlug": "zJaSxZHpWr5fq7vQtHUVuMp",
+      "contextBlocks": [
+        "This relates to [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]], but with the author exerting somewhat more control over the session composition."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chessable MoveTrainer",
+      "linkingNoteSlug": "zDr94hP6bG3jJYrdYy8B5hx",
+      "contextBlocks": [
+        "You can sign up for multiple courses, each of which is essentially the digitization of a chess book. You can then make your way through those courses incrementally, with the system remembering your progress and quizzing you on the material you’ve learned. This is a very simple form of [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]] system."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons are quite short",
+      "linkingNoteSlug": "zLnMMGiCT6xDjMfMurTzKjs",
+      "contextBlocks": [
+        "See also [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A-Factor (Supermemo)",
+      "linkingNoteSlug": "zJ8m1uxQW2MejrDY2xeFTid",
+      "contextBlocks": [
+        "A-Factors are also used for topics and tasks in SuperMemo (e.g. for [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]). In this context, the A-Factor represents subjective priority."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zB92WZZ5baBHKZPPbWMbYEv",
+    "zDXBGEWk7msyonQ2Ngnrf8h"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "zT6KEBUbkS4yrBKciQh1xtY",
+  "title": "Brainscape",
+  "contentMarkdown": "# Brainscape\n\nA commercial, web-based [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] along the lines of [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]]. No significant new ideas as far as I can tell. Heavily focused on shared decks. Seems pretty unserious about the science, or maybe that’s just a distortion created by their marketing team.\n\nBusiness model is to charge $5/mo to remove some limitations of the free version (uploading images, import/export, remixing others’ cards).\n\nSeems to have the typical problems described in [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]]; e.g. this is, somehow, the *primary* screenshot for the MCAT deck!\n![](BearImages/D34B8E94-7718-4484-9A41-3BCE1F48F409/inactive_icon_full.png)\n\nAnother bad screenshot from that deck ([[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]])\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zNeYdw8ag4qijewtZ3BEc9J",
+    "zAPNwLWboaoymgEAPyUwjnT",
+    "zTYDjcneyTby8DhVGMU3zvc"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

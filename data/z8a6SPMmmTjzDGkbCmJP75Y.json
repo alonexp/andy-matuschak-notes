@@ -1,0 +1,41 @@
+{
+  "slug": "z8a6SPMmmTjzDGkbCmJP75Y",
+  "title": "Spaced repetition memory systems don’t rapidly demonstrate their benefits",
+  "contentMarkdown": "# Spaced repetition memory systems don’t rapidly demonstrate their benefits\n\n[[z64yjxVfMvJTSAjWFpyEtnA:::Spaced repetition memory systems are extremely efficient]], but the curves start shallow. So a new user’s experience with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is front-loaded in terms of effort… and delayed in terms of powerful results. Initially, it seems no better than a trivial flashcard system which they might have used in school. And the long-term benefit is very non-obvious: [[zFTNCRPoNgwrxyF5H5VdNM8:::Spaced repetition yields (what feel like) exponential returns for small increases in effort]], but almost nothing else does, and [[z8iUiQ4ZpX6yfZ3hb23w83g:::People have poor intuitions for exponentials]].\n\nWorse: even after the reader’s made significant progress, it’s not obvious that this is happening. You mostly don’t interact with the material you’ve now durably memorize, so you don’t viscerally feel that you’ve memorized hundreds of items. Instead, your attention is drawn to the prompts you’re likely to have forgotten: [[z7eDbmw9aUV7FCYYVstUQz4:::Spaced repetition memory systems make you feel like your memory is worse than it really is]].\n\nGiven all this, system designers should consider supplementing the “natural” experience to combat this issue. Up front, coaching about the exponential may help people see that the required effort will quickly fall. It may also be useful to surface overall progress in review sessions (as [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] does), so that users don’t over-index on the prompts in that one session to get a sense of their progress.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[z8a6SPMmmTjzDGkbCmJP75Y:::Spaced repetition memory systems don’t rapidly demonstrate their benefits]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z8a6SPMmmTjzDGkbCmJP75Y:::Spaced repetition memory systems don’t rapidly demonstrate their benefits]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Regular spaced repetition memory practice is an onerous habit to adopt",
+      "linkingNoteSlug": "z3DiwZKDuLxMV17mt2nWH7y",
+      "contextBlocks": [
+        "So a successful [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] must deliver significant personal value immediately to overcome this barrier to adoption. Most systems don’t: they’re an empty box meant for the user to fill. But [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]], so most users’ initial review sessions will comprise a small number of mediocre prompts. And [[z8a6SPMmmTjzDGkbCmJP75Y:::Spaced repetition memory systems don’t rapidly demonstrate their benefits]]. So people churn."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z64yjxVfMvJTSAjWFpyEtnA",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zFTNCRPoNgwrxyF5H5VdNM8",
+    "z8iUiQ4ZpX6yfZ3hb23w83g",
+    "z7eDbmw9aUV7FCYYVstUQz4",
+    "zNVVrcxnkjk7pCabiBvaic1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

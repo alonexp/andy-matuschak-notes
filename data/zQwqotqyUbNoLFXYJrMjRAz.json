@@ -1,0 +1,28 @@
+{
+  "slug": "zQwqotqyUbNoLFXYJrMjRAz",
+  "title": "Restful vacation time doesn’t add linearly",
+  "contentMarkdown": "# Restful vacation time doesn’t add linearly\n\nThree two-day holidays are not nearly as restorative as a single six-day holiday.\n\nThis is partially due to transaction costs—there’s always lots of obligation, scheduled stuff, and stressors at the start/end. But it seems to also stem from the fact that restfulness comes from a significant change in routine, which takes some time to fall into place.\n\nOn the other hand, [[zLT3P53ZWZMGC3ZCwt9na5J:::Short vacations can somewhat postpone the need for a longer vacation]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Short vacations can somewhat postpone the need for a longer vacation",
+      "linkingNoteSlug": "zLT3P53ZWZMGC3ZCwt9na5J",
+      "contextBlocks": [
+        "[[zQwqotqyUbNoLFXYJrMjRAz:::Restful vacation time doesn’t add linearly]], but if the next opportunity for a long vacation is far away, a few 1-3 day restful trips can incrementally extend one’s period of well-charged operation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Theory of vacation",
+      "linkingNoteSlug": "z6smX7pT8y6cNnhRXiRPzv3",
+      "contextBlocks": [
+        "[[zQwqotqyUbNoLFXYJrMjRAz:::Restful vacation time doesn’t add linearly]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLT3P53ZWZMGC3ZCwt9na5J"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

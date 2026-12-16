@@ -1,0 +1,37 @@
+{
+  "slug": "zYNAcyhCgCn1tR6wMy4jrtE",
+  "title": "Heer - 2019 - Agency plus automation",
+  "contentMarkdown": "# Heer - 2019 - Agency plus automation\n\n```yaml\nreferenceArchiveUUID: \"db9b0492-7f51-4f9a-bdbc-719ab0d6e266\"\nfullTitle: \"Agency plus automation: Designing artificial intelligence into interactive systems\"\nauthors: [\"Jeffrey Heer\"]\n```\n\nLovely paper suggesting a key design principle for designing for IA ([[zD5BLDcGws4iKTuNYdGASjT:::IA vs AI]]): shared representations which can be created by either human or machine. This allows the machine to suggest possible domain actions which can be fluidly adapted/adopted by the user, and for the user’s actions to be understood in the same terms by the ML system.\n\nContains discussion of a particularly thoughtful mixed-initiative translation interface:\n![](BearImages/FDFFD8AA-73FC-40B5-A857-D9F6B069813F/0F6081EB-2431-4E9A-97EB-854685E163D9.png)\n\n---\n\nQ. What key principle does Heer (2019) identify for designing ML-supported IA-style interfaces?\nA. Shared representations for domain actions which can be created by either human or machine, fluidly adapted by the former, understood by the latter. [☉](orbit://task/PcJ6JpomTkO_RIJZbmyIcA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium should give readers control over the prompts they collect",
+      "linkingNoteSlug": "z8kPkXQZ3wVR5DfJ79uhnuz",
+      "contextBlocks": [
+        "I notice that there’s a connection here with the ideas in [[zYNAcyhCgCn1tR6wMy4jrtE:::Heer - 2019 - Agency plus automation]]: just as a collaborative human/AI interface requires a coextensive data canvas, a collaborative human/author interface requires something similar.",
+        "Q. Unexpected connection between the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] and [[zYNAcyhCgCn1tR6wMy4jrtE:::Heer - 2019 - Agency plus automation]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "IA vs AI",
+      "linkingNoteSlug": "zD5BLDcGws4iKTuNYdGASjT",
+      "contextBlocks": [
+        "[[zYNAcyhCgCn1tR6wMy4jrtE:::Heer - 2019 - Agency plus automation]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to maintain design artifacts across different levels of fidelity",
+      "linkingNoteSlug": "zQnC2TAkng7HtDYgqmpqKqQ",
+      "contextBlocks": [
+        "Another approach might be to lighten the burden involved in creating each of these stages from the last. It’s enough of a hassle to make a conceptual model or wireframe that designers often don’t bother—even though it’s “good for them.” For instance, [[Taylor Rogalski]] prototyped a [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] prompt which generates a conceptual model (in [[z3JSXAyTsK4XGWX8hbWEhsB:::Mermaid]]) from a high-level textual description of a program. The machine doesn’t need to get it totally right, so long as the provisional model is fludily editable by the designer afterwards. (see [[zYNAcyhCgCn1tR6wMy4jrtE:::Heer - 2019 - Agency plus automation]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zD5BLDcGws4iKTuNYdGASjT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

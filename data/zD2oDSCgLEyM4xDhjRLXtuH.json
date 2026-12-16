@@ -1,0 +1,45 @@
+{
+  "slug": "zD2oDSCgLEyM4xDhjRLXtuH",
+  "title": "Switching costs are high between software development and research thinking",
+  "contentMarkdown": "# Switching costs are high between software development and research thinking\n\n[[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]]. Worse: at least in my experience, it’s quite costly to switch between those two mental states. I’ve not had much success dividing up my days or even my weeks into “building” and “thinking” times. This makes bricolage particularly difficult, contra [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Insight through making prefers bricolage to big design up front",
+      "linkingNoteSlug": "zT2CnA38ERsCY2NKGw2thSL",
+      "contextBlocks": [
+        "A key challenge: [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mental states of deep software development and deep research thinking are mutually exclusive",
+      "linkingNoteSlug": "z7RGGgVdDVHXkzJ6BVFKws8",
+      "contextBlocks": [
+        "[[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] in [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] requires developing new software interfaces which express domain theories, then studying those interfaces and their usage to improve your theories. In practice, it’s quite difficult to think deeply about theories while in the midst of a significant software development project. And it’s hard to build momentum on software development when spending much of one’s day in reflection and writing. Worse: [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Focused software development work is self-abnegating",
+      "linkingNoteSlug": "zPgc12cKuwjrRzEnbr2a8uK",
+      "contextBlocks": [
+        "I’m not quite sure what to do about this. I can avoid this effect by spending less time on engineering per-day, but then it’s hard to build momentum ([[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]). Back when engineering was my primary focus, this didn’t really bother me. So maybe serious engineering work is best left to people who don’t mind this effect."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought collaboration seems to prefer either part-time contractor help, or deep full-time partners, with a big chasm between",
+      "linkingNoteSlug": "zCPXepV6zuoDDGosHBY62ai",
+      "contextBlocks": [
+        "A key problem for developing [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] is that [[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]], and [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]. A natural response is to hire help—designers, engineers, project managers, etc. But a challenge I’ve noticed here is that because [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]], it’s very difficult to externalize a long runway of legible work which can be accomplished by a typical contractor or intern. Most of the time I can only see a short distance ahead of myself. I’m sure I could get better at looking around corners, but I suspect there’s some immutable component of this too."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7RGGgVdDVHXkzJ6BVFKws8",
+    "zT2CnA38ERsCY2NKGw2thSL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "zV1xNteVY4otyHP5gCcanVN",
+  "title": "Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning",
+  "contentMarkdown": "# Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning\n\n```yaml\nreferenceArchiveUUID: \"9dc4f943-452b-4b01-b8b1-dadd856f1100\"\nfullTitle: \"Retrieval Practice Consistently Benefits Student Learning: a Systematic Review of Applied Research in Schools and Classrooms\"\nauthors: [\"Pooja K. Agarwal\",\"Ludmila D. Nunes\",\"Janell R. Blunt\"]\n```\n\nA systematic review from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] and colleagues examining “apples-to-apples” comparisons of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] versus “business as usual” practice in classroom, typically lecture, but including any activities which don’t qualify as retrieval (including [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]], see [[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]). Highly focused on single-measure quantitative outcomes. Covers 50 experiments across 37 publications.\n\nIncluded only studies which actually performed retrieval practice on relevant course materials, contra e.g. [[zY8vCSPtPwJW48VnATQKbxD:::Spitzer - 1939 - Studies in retention]]; see [[zSpH2JJ636oT9zLw1SskCTX:::Most (especially early) experimental literature on the spacing effect involves inauthentic learning environments]]\n\nUnsurprisingly, the effects are generally quite large:\n\n> In other words, 28 out of 49 Cohen’s ds were greater than 0.50.\n\n![](BearImages/E2E20291-37FB-4A21-AE9C-6F60CD94D7B9/EA56D0B2-0DB6-49C0-B927-D27132C5BF2A.png)\n\nRoughly {1/3} of studies showed d>0.8; roughly {1/4} showed 0.5&lt;d&lt;0.8; roughly {40}% of studies showed d&lt;0.5. [☉](orbit://task/7PVEfe68TwWYFMD8qxufHA)\n\nBy education level, {middle school} students seemed to receive the greatest gains, and {undergraduates} the least, but there’s a lot of noise in this data. [☉](orbit://task/DgIE9es-TsSpo-Z1ZI6CWg)\n\n![](BearImages/E2E20291-37FB-4A21-AE9C-6F60CD94D7B9/E4EBB6AB-7769-4ABB-96BB-F89B445C2CD5.png)\n\nIncludes one study (McDermott, 2014) which has d=2.19!\n\n[[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]: “Effect sizes were generally smaller for experiments with rephrased questions compared to experiments with verbatim or repeated questions.” They didn’t plot or analyze this data, but [Adam Comella kindly did](https://twitter.com/rigdern/status/1450568586422935554) ([notebook](https://github.com/rigdern/2021-agarwal-notebook/blob/9e512585feab4001cebadd1933a1db43769d0f82/plots.ipynb)). Looks like a real, though likely “small” effect.\n![](BearImages/E2E20291-37FB-4A21-AE9C-6F60CD94D7B9/FCF0Z0SUYAQxfON.jpg)\n\n*   [[zyvKN4BdHujBNpez2uZjYx:::Retrieval practice may be less effective without feedback]]\n*   some new evidence in favor of [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]\n\n## Follow-up queue\n\n*   Transfer: see [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]\n*   Dosage\n    *   [ ] Consider rereading Dunlosky, 2013… and actually take notes this time!\n\n---\n\nQ. This systematic review includes papers comparing performance of retrieval practice to what?\nA. Any kind of non-retrieval “business as usual” practice, including lecture, re-studying, etc. [☉](orbit://task/cGoKgtQxQtqXm6LI_bqhIg)\n\nQ. What finding was made w.r.t. rephrased vs. verbatim test questions?\nA. Effects of retrieval practice were smaller when questions were rephrased on the test, by a relatively small amount. [☉](orbit://task/78p0lB2PREG6zC3Oe57_AQ)\n\nQ. Key finding from this paper on retrieval practice vs. testing modality?\nA. Matching modalities produced ~2x effect sizes; choice of (matched) modality not terribly important. [☉](orbit://task/csP_POITQr2O2KN9XQzhZg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "A few cites to follow up on here from [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]:",
+        "[[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Transfer-appropriate processing",
+      "linkingNoteSlug": "z6TYDg3hS2xeHNjpQdNHxss",
+      "contextBlocks": [
+        "[[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]] find that retrieval practice effects are largest when retrieval practice format (multiple choice, short answer) matches test format—non-matching formats may as much as halve the effect size."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice may be less effective without feedback",
+      "linkingNoteSlug": "zyvKN4BdHujBNpez2uZjYx",
+      "contextBlocks": [
+        "[[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most (especially early) experimental literature on the spacing effect involves inauthentic learning environments",
+      "linkingNoteSlug": "zSpH2JJ636oT9zLw1SskCTX",
+      "contextBlocks": [
+        "Over time, a small number of studies have interceded directly in a course’s curriculum and tested the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] (and often also the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) in that context. These studies are probably more instructive w.r.t. implications of these effects on [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]]. See e.g. systematic review [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]].",
+        "Collecting papers to read about undergraduates or adult learners (drawn from [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]):"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Does concept mapping involve implicit retrieval practice?",
+      "linkingNoteSlug": "z3J3QxG3TkZfqkKWTx9cBvi",
+      "contextBlocks": [
+        "Naively, I would expect this activity to evoke [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]], but [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]] find otherwise, and so does Kornell (2012) (as cited in [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pooja Agarwal",
+      "linkingNoteSlug": "zX5XZn5xwaR74RXAa4gjDtV",
+      "contextBlocks": [
+        "[[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zX5XZn5xwaR74RXAa4gjDtV",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "z2crTaHNqd6APCtmzXk7x6W",
+    "z3J3QxG3TkZfqkKWTx9cBvi",
+    "zY8vCSPtPwJW48VnATQKbxD",
+    "zSpH2JJ636oT9zLw1SskCTX",
+    "zRTw8KaPErhSCyC2NYGHyP7",
+    "zyvKN4BdHujBNpez2uZjYx",
+    "z6TYDg3hS2xeHNjpQdNHxss",
+    "zRTw8KaPErhSCyC2NYGHyP7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

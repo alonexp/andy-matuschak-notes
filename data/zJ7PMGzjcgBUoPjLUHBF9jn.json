@@ -1,0 +1,30 @@
+{
+  "slug": "zJ7PMGzjcgBUoPjLUHBF9jn",
+  "title": "GPT-4 can probably estimate whether two flashcards are functionally equivalent",
+  "contentMarkdown": "# GPT-4 can probably estimate whether two flashcards are functionally equivalent\n\nIn my simple tests so far, it seems that [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] could be used to assess [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]]-generated prompts versus a human benchmark (i.e. for [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]]).\n\n    I’m going to provide you with the text of two spaced repetition flashcards, which we’ll call A and B. Please provide a Likert rating for the following statement: “Practice of Flashcard A and Flashcard B will promote retrieval of the same knowledge.”\n\n    Flashcard A:\n    Q. Explain the relationship between the role of Newton's second law and the Schrödinger equation.\n    A. Just as Newton's law lets us solve x(t) given initial conditions, the S.E. lets us solve for the wave function. Both are used to tell us essential properties of the particle's behavior (but we don't understand this well yet).\n\n    Flashcard B:\n    Q. How does the Schrödinger equation's role in quantum mechanics compare to Newton's second law's role in classical mechanics?\n    A. Both are logically analogous, as they determine the future state of a system given initial conditions.\n\n    ---\n\n    Likert rating: 5 - Strongly agree. Both Flashcard A and Flashcard B focus on the comparison between the Schrödinger equation and Newton's second law, highlighting their roles in determining the future state of a system given initial conditions. Practicing these flashcards will promote retrieval of the same knowledge, as they address the same core concept.\n\nThis will need some refinement to e.g. test whether the two prompts expect the same answer. These two flashcards will probably result in the same retrieval, but the answer of the first one is off target relative to the second, so it won’t do the same job in practice of reinforcing that answer.\n\n    Flashcard A:\n    Q. Explain the relationship between the role of Newton's second law and the Schrödinger equation.\n    A. They’re both important equations for students to memorize in classical and quantum physics courses, respectively.\n\n    Flashcard B:\n    Q. How does the Schrödinger equation's role in quantum mechanics compare to Newton's second law's role in classical mechanics?\n    A. Both are logically analogous, as they determine the future state of a system given initial conditions.\n\nHere’s one try at a refinement:\n\n    I’m going to provide you with the text of two spaced repetition flashcards, which we’ll call A and B. Please provide a Likert rating for the following statement: “Practice of Flashcard A and Flashcard B will promote retrieval of the same knowledge; the feedback provided by comparing one’s own answer to the answers to A and B will reinforce the same knowledge.”\n\nThe original prompt gets a Likert rating of 4; the revised one gets a 2.\n\nRefining again:\n\n    I’m going to provide you with the text of two spaced repetition flashcards, which we’ll call A and B. Please provide a Likert rating for the following two statements:\n    S1. “Practice of Flashcard A and Flashcard B will promote retrieval of the same knowledge”\n    S2. “The feedback provided by comparing one’s own answer to the answers to A and B will reinforce the same knowledge.”\n\nInexplicably, this produces 4/4. Clearly this will need some iteration, and I’ll want to do some validation with manual ratings to make sure I consistently agree with its assessment.s\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zJ7PMGzjcgBUoPjLUHBF9jn:::GPT-4 can probably estimate whether two flashcards are functionally equivalent]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A dataset of expert-written prompts would help development of prompt generation systems",
+      "linkingNoteSlug": "zAetJawFYvTkJHubeyCbevq",
+      "contextBlocks": [
+        "For that matter, now that I’m using [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] and my own prototype to do much of my prompt-writing about explanatory text, I should consider creating a pipeline which automatically attempts to generate prompts from the same highlights in the same textual context. I can evaluate them with [[zJ7PMGzjcgBUoPjLUHBF9jn:::GPT-4 can probably estimate whether two flashcards are functionally equivalent]] (assuming I get that to work). It’ll also help me determine how often it’s true that [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]], since these prompts won’t have those special annotations."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zd4676MfH9HmGKhuneoHTZ",
+    "zBe9vHWwqLoyaeA7eJfLnBA",
+    "zBjh9jUahGSm7VpFtEjvKqT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

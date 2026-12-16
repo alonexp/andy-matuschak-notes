@@ -1,0 +1,124 @@
+{
+  "slug": "zKubRcJXKjiCDPsPgJWckkP",
+  "title": "Enacted experiences can bootstrap active participation in enabling environments",
+  "contentMarkdown": "# Enacted experiences can bootstrap active participation in enabling environments\n\n[[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]], but [[zPrYC99kH227c1otipAefyQ:::Novices in enabling environments often can’t do what’s enabled]]. A well-designed [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]] can allow participants to immediately experience *doing* what an environment enables.\n\nFor instance, say a software company has special testing infrastructure which enables their engineers to make large changes confidently. A manager might introduce a new engineer to that infrastructure by assigning him a feature which the manager knows will require modifying well-tested code. The engineer will see that adjacent code includes references to the testing framework and will integrate his new feature accordingly. Code review might create useful discussions about the tests. The testing infrastructure enables the engineer to land his new feature confidently. Because of this experience, he can test future features with ease.\n\nBy comparison, imagine that the manager hadn’t done this. Someone else asks the engineer to extend a feature which doesn’t already use the special testing infrastructure. The engineer might not think to use it. Someone might point it out to him in code review and send him some introductory documentation, but reading that is an activity *about* his goal, so he’s less connected to it. He tries to just dive in, but he finds the testing infrastructure challenging to integrate, since his module has no examples to modify.\n\nUnfortunately, [[z8r1EZL3sFrFe7brjiwFbFN:::Enacted experiences are hard to author]] and [[zGNVRh1q5gGeF88PbmYu4BB:::Enacted experiences are hard to distribute]]. Still, [[z984ZZLbG4wREM6HAZAovMB:::Enacted experiences have incredible potential as a mass medium]]. I see this as the central promise of media like the Primer: [[zP7xzHHLs9rLZudGvGjmD9k:::The Primer++ is embedded in a field, bootstrapping participation through enacted experience]].\n\n[[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]] argues a subtle point about what I’m describing here: it’s important that the activity is *legitimate*. The manager’s assigning a feature which really does need to get built, primarily because they want help building it—not primarily as a “training exercise”. The (somewhat implicit) claim is that these sorts of activities will produce more effective transfer and greater identity transformation.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enacted experience",
+      "linkingNoteSlug": "z92TGMiBsnraf5KXxSTNkBJ",
+      "contextBlocks": [
+        "[[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences have incredible potential as a mass medium",
+      "linkingNoteSlug": "z984ZZLbG4wREM6HAZAovMB",
+      "contextBlocks": [
+        "I believe it’s possible to create an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]] with the primary purpose of communicating ideas, values, and practices—akin to doing the “job” of a book. This is a powerful proposition because [[zJxSaJaCeXZsY7pH2Q6t89t:::Enacted experiences can create intense personal connection to authored targets]] and [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Y Combinator",
+      "linkingNoteSlug": "z9MxCsvv8DcHndqRECbxrRi",
+      "contextBlocks": [
+        "Y Combinator is also an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. By structuring their lives around the dinners, milestones, talks, and office hours, founders fairly consistently absorb a certain set of practices and values, and at events like Demo Day, they fairly consistently experience a certain set of emotional experiences. But many of these experiences don’t feel “forced” from the outside; many of the experiences feel like something the founders brought about—even though they wouldn’t have been accessible outside the context of YC ([[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]). These activities aren’t framed as “practice.” They’re framed as *doing* ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences are hard to distribute",
+      "linkingNoteSlug": "zGNVRh1q5gGeF88PbmYu4BB",
+      "contextBlocks": [
+        "That’s a shame because I see them as a key element of [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] design: [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Novices in enabling environments often can’t do what’s enabled",
+      "linkingNoteSlug": "zPrYC99kH227c1otipAefyQ",
+      "contextBlocks": [
+        "It’s often possible to improve an environment’s design to support more immediate participation (e.g. with [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]). One powerful design approach: [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences are hard to author",
+      "linkingNoteSlug": "z8r1EZL3sFrFe7brjiwFbFN",
+      "contextBlocks": [
+        "There may be techniques and processes which underlie both these fields’ practices and which may yield general approaches for creating enacted experiences. This would be exciting because [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer++ is embedded in a field, bootstrapping participation through enacted experience",
+      "linkingNoteSlug": "zP7xzHHLs9rLZudGvGjmD9k",
+      "contextBlocks": [
+        "[[z9R3ho4NmDFScAohj3J8J3Y:::The Primer isn’t a viable enabling environment]]—but it does suggests a promising direction.  One challenge with creating enabling environments (like, say, a scientific field) is that [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]], but that’s often impossible for novice participants, so they end up mired in abstract introductory materials. One promising approach: [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]. Unfortunately, [[z8r1EZL3sFrFe7brjiwFbFN:::Enacted experiences are hard to author]] and [[zGNVRh1q5gGeF88PbmYu4BB:::Enacted experiences are hard to distribute]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games try to teach through enacted experiences",
+      "linkingNoteSlug": "zB3bu9n53v6UCnqUYKxdAtG",
+      "contextBlocks": [
+        "Even when the experiences do feel enacted (e.g. maybe in *Oregon Trail*), they don’t meaningfully succeed in enabling players: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]. But they may build enthusiasm for a domain or begin to instill its values—weak forms of [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Designing new enabling environments can be framed as designing a University++",
+      "linkingNoteSlug": "zyjePyZ77P2BfdkRBuQB2x",
+      "contextBlocks": [
+        "Universities use rituals, culture, structured timelines, titles, and physical space to (weakly) create an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]], demonstrating [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "Even though you don’t know what you’re doing as a founder ([[zPrYC99kH227c1otipAefyQ:::Novices in enabling environments often can’t do what’s enabled]]), YC’s systems give you enough support to participate authentically and hone your skills in this intense context:  [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]",
+        "activities in the Primer are much closer to an authentic enabling environment [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons are quite short",
+      "linkingNoteSlug": "zLnMMGiCT6xDjMfMurTzKjs",
+      "contextBlocks": [
+        "(in particular [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences of intellectual discovery could foster Nell’s curiosity and interest (dubious)",
+      "linkingNoteSlug": "zMBNgBSjs2yKGU4Aduda1zn",
+      "contextBlocks": [
+        "Enacted experiences like these might helpfully scaffold Nell’s values so that she can more immediately participate in an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] like scientific culture (see [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]). A real star’s aberration might be hard to notice with the naked eye, so Nell might never have had this experience. But for the purposes of this enacted experience, the author could choose to make it fairly prominent to pique Nell’s curiosity (see also [[zQ9BWTY2JK6eJvCSqupc7UF:::Enacted experiences amplify the power of narrative]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps deliver enabling environments in a mass medium",
+      "linkingNoteSlug": "z2V9HnsFTZAKMHmoMsWboHx",
+      "contextBlocks": [
+        "[[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]; meditation apps do this: [[zN7KLBKWMTmFqthmFPVSNbP:::Guided meditation apps deliver enacted experiences in a mass medium]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2etsLyP1LJUwNDPCwvRdUG",
+    "zPrYC99kH227c1otipAefyQ",
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "z8r1EZL3sFrFe7brjiwFbFN",
+    "zGNVRh1q5gGeF88PbmYu4BB",
+    "z984ZZLbG4wREM6HAZAovMB",
+    "zP7xzHHLs9rLZudGvGjmD9k",
+    "zMhuu3pPa6FeNGYn3VfGCar"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

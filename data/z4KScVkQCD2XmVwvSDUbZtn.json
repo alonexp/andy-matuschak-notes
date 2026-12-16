@@ -1,0 +1,202 @@
+{
+  "slug": "z4KScVkQCD2XmVwvSDUbZtn",
+  "title": "Spacing effect",
+  "contentMarkdown": "# Spacing effect\n\nYou’ll remember material more reliably if you study it on separate occasions, with some space in between—rather than if you spend the same amount of time cramming it all in one evening.\n\nTo put this another way, successive reinforcements flatten the [[z26AXzY1oNUMSENevADMhGV:::Forgetting curve]], so you can wait longer and longer between each review. Well-timed spacings flatten that curve to a greater degree.\n\n[[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] algorithms taken advantage of this to implement efficient learning systems.\n\n## Optimal spacing\n\nThe intersession intervals shouldn’t be increased without bound, since that decreases the likelihood that you’ll remember the material when reviewing, which in turn diminishes the reinforcement effect on your memory. The optimal ISI depends on the retention interval (RI)—the time between the final study session and the test.\n\nMozer and Lindsey (2016) derive this power-law relationship for individual study sessions from various empirical data sets:\nOptimal ISI = 0.097 \\* RI^0.812\nWhich has this shape:\n![](BearImages/1ADE9679-8C1D-4CD9-847E-C277B84AB47B/16CD74F1-BD28-485D-9BAE-A4C240829927.png)\nIt looks roughly linear to me, honestly. Their data sets don’t include anything outside of a 1 year RI, so we shouldn’t trust the function beyond this range.\n\nAlso, this function doesn’t seem to fit Cepeda et al 2008’s data very well:\n![](BearImages/1ADE9679-8C1D-4CD9-847E-C277B84AB47B/9966CFC2-C6BF-4A9E-A7C2-6282AADB8EA7.png)\ne.g. they found that OISI ~= 5 for RI = 35, but the power law fit finds OISI = 1.8, which empirically performed much worse in that study.\n\n## Collected empirical evidence\n\nKornel (2009), in an experiment involving GRE-type vocabulary:\n\n> Combining the three experiments, 90% of participants learned more in the spaced conditions than the massed conditions, whereas only 6% of participants showed the reverse pattern.\n\n## Possible explanatory theories for the spacing effect\n\n1.  “Encoding variability”: spacing varies the context, which leads to richer, more diverse encodings representing those contexts\n2.  Spacing demands less concentrated effort and focus than massed study.\n3.  [[zCyRxeMEg53C6mMfXYH2gxn:::Less accessible memories are more reinforced by retrieval]], which may enhance learning via [[zCgYSHF9xQSEe71x9ML1NLB:::Two-component model of memory]]\n4.  “Predictive-utility”: if an item is typically retrieved on a short interval, your mind assumes it’s no longer needed after that interval elapses; longer intervals establish longer periods of need.\n\n---\n\nQ. What term is used in spacing effect studies to refer to the time between sessions?\nA. Intersession interval (ISI) [☉](orbit://task/3SwDoWAaWMWtOSmPrc_0jw)\n\nQ. What does ISI stand for in spacing effect papers?\nA. Intersession interval. [☉](orbit://task/UmwSmo52WNu0wAiRKwNocA)\n\nQ. What term is used in spacing effect studies to refer to the time between the final study session and the test?\nA. Retention interval (RI) [☉](orbit://task/VWeRMtK8WMKI6P5AbwuS7A)\n\nQ. Distinguish “intersession interval” and “retention interval” in spacing effect studies.\nA. The former refers to time between study sessions and the latter to the time between the last study session and the test. [☉](orbit://task/IlwADXzlVTi8xEPzYsnOYQ)\n\nQ. What’s the “spacing function” refer to in spacing effect literature?\nA. Recall accuracy as a function of intersession interval [☉](orbit://task/gIaYv5CLWQaURjBVx45bYQ)\n\nQ. What’s the characteristic shape of the spacing function?\nA. A hill: a relatively sharp initial increase in accuracy followed by a slow decline. [☉](orbit://task/fvb2iU0oWLiBn9-_lGRyHA)\n\nQ. What’s the “optimal ISI” refer to relative to the spacing effect?\nA. The peak of the spacing function: the ISI which produces the highest recall accuracy. [☉](orbit://task/pTHIIr3oWl2vyKBgBcr50Q)\n\nQ. The optimal ISI depends strongly on what other interval?\nA. The retention interval (Cepeda et al, 2006; via Mozer et al, 2009) [☉](orbit://task/XCb3-cpQVC21RoVyJ0LOnQ)\n\nQ. What’s the central claim of encoding variability theories for the spacing effect?\nA. Spacing produces better recall because it encodes memory traces with a wider variety of psychological contexts, providing more opportunities for overlap with recall contexts. [☉](orbit://task/D8-wHHLjV2iBG2-sMAys8g)\n\nQ. Why would having memory traces involving a wider variety of psychological contexts lead to more reliable recall?\nA. Encoding specificity principle [☉](orbit://task/rFGNB80kUC2JdW9lfNLUSA)\n\nQ. In encoding variability theory, why not increase the ISI without bound to get maximum context variability?\nA. As ISI increases, retrieval becomes lossier because each study context overlaps less with the next. [☉](orbit://task/vv9QvUraXQ6AFziFve6c1A)\n\nQ. What’s the central claim of predictive utility theories for the spacing effect?\nA. The mind “learns” how long memories are needed according to their access patterns; longer study intervals encourage longer storage. [☉](orbit://task/bVVd6tUaWwKdOMJm0Vu9ZQ)\n\n---\n\n## References\n\nBranwen, G. (2009). Spaced Repetition for Efficient Learning. Retrieved December 16, 2019, from <https://www.gwern.net/Spaced-repetition>\n\nKornell, N. (2009). Optimising learning using flashcards: Spacing is more effective than cramming. Applied Cognitive Psychology, 23(9), 1297–1317. <https://doi.org/10.1002/acp.1537>\n\n[[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "A spaced-repetition memory system combines the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] to enable efficient memorization of many thousands of facts ([[z64yjxVfMvJTSAjWFpyEtnA:::Spaced repetition memory systems are extremely efficient]]). Some people also use them for a broader set of tasks (see below). [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but they’re not just for rote facts: [[z9Vi7YVx7NzxU2wawNgsJbk:::Spaced repetition memory systems can be used to develop conceptual understanding]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zCtk2teEZ9Rcu25hx6TEJuh:::Interleaved practice]], which in this instance would involve both [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] and the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]], produces markedly improved results on a delayed transfer test."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hermann Ebbinghaus",
+      "linkingNoteSlug": "zXUmVzxexnpvtmR6zpKBxUp",
+      "contextBlocks": [
+        "Discovered the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]], one of the founders of experimental psychology and the methodology which preceded [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]; see [[zLzssGrAzNxttF37QcvbH2W:::Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)]] for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Two-component model of memory",
+      "linkingNoteSlug": "zCgYSHF9xQSEe71x9ML1NLB",
+      "contextBlocks": [
+        "Stability increases with each review, so that retrievability falls more slowly with each repetition (see [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]). Retrieval appears to increase stability more when retrievability is low: that is, [[zCyRxeMEg53C6mMfXYH2gxn:::Less accessible memories are more reinforced by retrieval]] (see also [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]). [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] [tries to characterize this relationship with an exponential curve](https://supermemo.guru/wiki/Spacing_effect_gain), but the model complexity is high enough that I’m skeptical."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems are extremely efficient",
+      "linkingNoteSlug": "z64yjxVfMvJTSAjWFpyEtnA",
+      "contextBlocks": [
+        "Using a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], you can memorize the answers thousands of questions in just a few minutes a day. This is the unintuitive consequence of an exponential at work in the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]: [[zFTNCRPoNgwrxyF5H5VdNM8:::Spaced repetition yields (what feel like) exponential returns for small increases in effort]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roediger & Karpicke - 2006 - The Power of Testing Memory",
+      "linkingNoteSlug": "zGfjkW1ociSmSUCLcpbhKjf",
+      "contextBlocks": [
+        "On the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rohrer et al. - 2020 - randomized controlled trial of interleaved mathematics practice.",
+      "linkingNoteSlug": "zHvJf88XUgLPMhdTigkoiUR",
+      "contextBlocks": [
+        "Interleaved practice creates a natural context for the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most (especially early) experimental literature on the spacing effect involves inauthentic learning environments",
+      "linkingNoteSlug": "zSpH2JJ636oT9zLw1SskCTX",
+      "contextBlocks": [
+        "An important early paper establishing the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] was [[zY8vCSPtPwJW48VnATQKbxD:::Spitzer - 1939 - Studies in retention]]; in this paper students study unrelated materials.",
+        "Over time, a small number of studies have interceded directly in a course’s curriculum and tested the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] (and often also the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) in that context. These studies are probably more instructive w.r.t. implications of these effects on [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]]. See e.g. systematic review [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved practice",
+      "linkingNoteSlug": "zCtk2teEZ9Rcu25hx6TEJuh",
+      "contextBlocks": [
+        "This seems to provide substantial benefits in classroom environments; this is likely in part due to incidental activation of the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Nate Kornell",
+      "linkingNoteSlug": "zKjPPnk9zCkXvvAekpbxL8b",
+      "contextBlocks": [
+        "Professor of cognitive psychology at Williams College. A student of [[zYPeHVeq311Jh4whSstyeFX:::Robert A. Bjork]]. Lots of research around [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "SRS retry mechanism",
+      "linkingNoteSlug": "zHkEUb5tTkCJSYgmbDFqcMq",
+      "contextBlocks": [
+        "Interestingly, the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] suggests that such rapid retry is unlikely to work as well as e.g. simply re-presenting the prompt in the next review session. But my instinct (and increasingly, our evidence) suggests that the retry intervention really does help. I haven’t yet read any literature on the spacing effect which separates out performance based on initial response success (though again, I imagine that such studies do exist)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mozer et al. - 2009 - Predicting the Optimal Spacing of Study",
+      "linkingNoteSlug": "zUmDmZLaCb8DsJp8dGrNVM8",
+      "contextBlocks": [
+        "This paper proposes a model which can fit the spacing function (i.e. of the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]) and the [[z26AXzY1oNUMSENevADMhGV:::Forgetting curve]] of empirical learning data (e.g. from a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]).",
+        "It’s inspired by two prior models which attempt to capture and explain the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]: the search of associative memory (SAM) model, which is predicated on an encoding-variability theory; and the multiple-time scale (MTS) model, which is predicated on a predictive-utility theory."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "simple definitions for terms of art, little of my own added; e.g. [[zMQK1sFXWbVMbSQAsjSTUvm:::Span of absolute judgment]], [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mass mediums mostly lack an authored time dimension beyond a day",
+      "linkingNoteSlug": "zBcm1RNbzedjDMTt8rRxoWt",
+      "contextBlocks": [
+        "Books often take weeks or months to read. But books almost never have an *authored* time dimension like that of films or plays. The days, weeks, and months aren’t usually specified by the author in the way the minutes are by a filmmaker. Lots of ideas take time to sink in: [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] aside, people must engage with them on many occasions before their real meaning becomes clear."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Simple application prompts can be presented the same way as recall prompts in the mnemonic medium",
+      "linkingNoteSlug": "zRWhksKQuUrhBQLBANgEL8y",
+      "contextBlocks": [
+        "They benefit from the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] (albeit possibly with a different schedule)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual information may have much slower optimal spaced repetition schedules",
+      "linkingNoteSlug": "zPJXUmNVuoMtkn4E1CZzRrZ",
+      "contextBlocks": [
+        "Almost all the prior literature on the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and on naturalistic applications of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] concern declarative information like word pairs, term definitions, or simple property values. I suspect that conceptual information, densely linked to prior and related knowledge, will exhibit very different memory dynamics."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most experimental psychology on learning involves people learning things they don’t care about",
+      "linkingNoteSlug": "zaDSgGYrcUSuQty6WSMm2H",
+      "contextBlocks": [
+        "Head-to-head relative effects, like the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], are probably safer from this objection than absolute measures, like [[zAjmbn5vyb2HskGDLBBR3aP:::Pressley et al. - 1990 - Sometimes Adults Miss the Main Ideas and Do Not Realize It]]. But I’d expect the magnitude of relative effects often to attenuate when intrinsic interest is greater."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How does the mnemonic medium’s efficacy vary across platform-knowledge-style topics?",
+      "linkingNoteSlug": "zWhT8vaBTMNbStwKE9z8JpC",
+      "contextBlocks": [
+        "There’s ample experimental data that the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] applies across many topics, and there’s anecdotal data that a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] can effectively encode material across many topics. We may need  domain-specific problem-solving to establish how to encode each topic’s knowledge into prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson & Schunn - 2000 - Implications of the ACT-R Learning Theory",
+      "linkingNoteSlug": "zARS7ixzXqcRupCJhXHoV6X",
+      "contextBlocks": [
+        "degree of initial learning matters much more than anything else about *conditions* of initial learning (they allow a possible exception for the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)",
+      "linkingNoteSlug": "zLzssGrAzNxttF37QcvbH2W",
+      "contextBlocks": [
+        "He closes the chapter with a critical observation about spaced-vs-masse practice. In chapter 6, he found that a 12-syllable series learned with 68 repetitions needed 7 repetitions the following day to re-learn. But in this experiment, he found that 38 repetitions spaced out over three days produced the same result on the fourth day: 7 repetitions to re-learn. That’s a very exciting result, and it suggests that large differences in effort may be required with different schedules (i.e. the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Loss of retrieval strength may be a function of competition rather than time",
+      "linkingNoteSlug": "zVdCJRQWJhScwKaeb9DmNPt",
+      "contextBlocks": [
+        "The [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] is typically framed as “memory fades over time, so we should study when it’s faded.” But this decline over time may be not be a natural time-dependent decay, but rather decay attributable to competition—the result of studying other material."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Marr’s levels of analysis",
+      "linkingNoteSlug": "zQnTUMfm4YPLyi8GFA1Ym1e",
+      "contextBlocks": [
+        "an **algorithmic** analysis might discern that based on a computational theory of the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], a spaced study schedule would be a good procedure for learning"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z26AXzY1oNUMSENevADMhGV",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zCyRxeMEg53C6mMfXYH2gxn",
+    "zCgYSHF9xQSEe71x9ML1NLB",
+    "zGXgn3UjMpmMiTtFBxAa8GQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

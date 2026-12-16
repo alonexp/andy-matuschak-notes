@@ -1,0 +1,37 @@
+{
+  "slug": "zWG9EgWoprv9cbXXkhg8YNS",
+  "title": "Voice-based interface",
+  "contentMarkdown": "# Voice-based interface\n\ne.g. Siri, Alexa, etc; as instantiated in dedicated devices, e.g. AirPods, HomePod, etc.\n\nSee also:\n\n*   [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]]\n*   [[zJxuTHe8PCELxMWhvzVxT8t:::Specifying book passages with a few spoken words]]\n\nQ. [[Taylor Rogalski]]’s observation on design difficulties with voice-based interfaces?\nA. They have no affordances! [☉](orbit://task/d9gABmD6QbiFuZB-XeKsLQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Silent speech interface",
+      "linkingNoteSlug": "zFNrLkCqVyTK22wRfDKDsqy",
+      "contextBlocks": [
+        "Silent speech interfaces attempt to discern speech without any (or with very little) audible utterance. They’re a form of [[zWG9EgWoprv9cbXXkhg8YNS:::Voice-based interface]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Methods for bringing dynamic mediums to physical reading contexts",
+      "linkingNoteSlug": "z2vMujPz4bgD3BwtwbU9U9B",
+      "contextBlocks": [
+        "[[zWG9EgWoprv9cbXXkhg8YNS:::Voice-based interface]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Specifying book passages with a few spoken words",
+      "linkingNoteSlug": "zJxuTHe8PCELxMWhvzVxT8t",
+      "contextBlocks": [
+        "[[zWG9EgWoprv9cbXXkhg8YNS:::Voice-based interface]] offers one avenue for [[z2vMujPz4bgD3BwtwbU9U9B:::Methods for bringing dynamic mediums to physical reading contexts]]. Many dynamic interactions involving a text will require you to indicate a passage of interest in the text, or to know what you’re looking at. For instance, maybe you’d like to make a note about a passage, or highlight it, or add a memory system prompt about it. How to do that with voice?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFNrLkCqVyTK22wRfDKDsqy",
+    "zJxuTHe8PCELxMWhvzVxT8t"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

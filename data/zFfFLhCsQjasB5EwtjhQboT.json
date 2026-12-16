@@ -1,0 +1,18 @@
+{
+  "slug": "zFfFLhCsQjasB5EwtjhQboT",
+  "title": "Sörqvist et al. - 2012 - Disruption of writing processes by the semanticity of background speech",
+  "contentMarkdown": "# Sörqvist et al. - 2012 - Disruption of writing processes by the semanticity of background speech\n\n```yaml\nreferenceArchiveUUID: \"683bfde5-14de-4767-a0a7-5e0da0f8ff71\"\nfullTitle: \"Disruption of writing processes by the semanticity of background speech: Speech impairs writing processes\"\nauthors: [\"Patrik Sörqvist\",\"Anatole Nöstl\",\"Niklas Halin\"]\n```\n\nExperimentally testing the impact of background speech on writing quality and speed. When people heard speech in the background, they wrote more slowly, made more errors and generated fewer propositions in a fifteen minute test.\n\n![](BearImages/76B70AA3-46CC-431D-8C86-702CE4450C66/4E478F48-EB28-485E-8CF3-7AFDF43B9403.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Impact of background music on cognition",
+      "linkingNoteSlug": "zTAu7LhA42PZvSAgzfBW5gR",
+      "contextBlocks": [
+        "[[Ransdell, S. E., & Gilroy, L. (2001). The effects of background music on word processed writing. *Computers in Human Behavior*, 8.]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

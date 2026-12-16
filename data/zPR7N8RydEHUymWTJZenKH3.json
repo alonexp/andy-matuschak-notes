@@ -1,0 +1,20 @@
+{
+  "slug": "zPR7N8RydEHUymWTJZenKH3",
+  "title": "CRDT",
+  "contentMarkdown": "# CRDT\n\nCRDTs are data structures which can be stable merged—i.e. there’s some join function which is idempotent, associative, etc.\n\nIncreasingly replacing [[zJUCbeiea6aRkW75tTZZbSK:::Operational transformations]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Operational transformations",
+      "linkingNoteSlug": "zJUCbeiea6aRkW75tTZZbSK",
+      "contextBlocks": [
+        "An approach to collaborative data structure synchronization. Increasingly superseded by the more general and flexible [[zPR7N8RydEHUymWTJZenKH3:::CRDT]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJUCbeiea6aRkW75tTZZbSK"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

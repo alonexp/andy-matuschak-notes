@@ -1,0 +1,29 @@
+{
+  "slug": "zLZ3jitQiJenfFnnb33vNKo",
+  "title": "Mnemonic medium prompts signal what the author finds important",
+  "contentMarkdown": "# Mnemonic medium prompts signal what the author finds important\n\n[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]], not just supplied afterwards. One way this changes the reading experience is that it gives the author an opportunity to emphasize the details they find most important. This subtly pushes me to pay more attention to certain details, and gives me permission to pay less attention to others. It may also cause me to re-read if I felt I didn’t grasp the angle emphasized in the prompts. (See also: [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]])\n\nYuanting Mao:\n\n> They remind me of important implications I was missing (which I think often happens: Tacit knowledge works both ways. Readers often overlook important skills and facts, which the author could then remind them using prompts)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts are interleaved into the reading experience",
+      "linkingNoteSlug": "zTzb8spnoqzxs3mkvPKprmn",
+      "contextBlocks": [
+        "[[zLZ3jitQiJenfFnnb33vNKo:::Mnemonic medium prompts signal what the author finds important]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading",
+      "linkingNoteSlug": "zWQxgb82VhMqsuL71KGWHpW",
+      "contextBlocks": [
+        "**Questions vs. review statements:** questions perform better than mere statements expressing the most important things to remember (related:  [[zLZ3jitQiJenfFnnb33vNKo:::Mnemonic medium prompts signal what the author finds important]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTzb8spnoqzxs3mkvPKprmn",
+    "z5aepnaCuu6XiPqB4LgBDkH"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "z8e98xn7t5QNHr5cf8oqjbJ",
+  "title": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts",
+  "contentMarkdown": "# The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts\n\n[[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]], but the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] gives the prompts order and embeds them in a larger whole by embedding them in a prose narrative. This context allows readers to build understanding in an authored, structured manner. When readers return to the prompts, the review is anchored in that narrative experience: [[zAwYPQGGGv2rPXVWRuHNgij:::Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)]]. When you answer those questions, you’re recalling the details in the context of the larger narrative.\n\nThe narrative also gives the prompts a more salient purpose, which is important because [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]].\n\nSee also the discussion in [Expanding the scope of memory systems: what types of understanding can they be used for?](https://numinous.productions/ttft/#expanding-memory-system-scope) within *How can we develop transformative technologies for thought?*\n\n## Interleaved practice may help anchor the prompts in the narrative\n\nIn [[Project - spring 2022 demo - a peritextual mnemonic medium]] and subsequent projects, I’ve been developing a new iteration of the mnemonic medium which emphasize interactions in the marginalia. Naively, one might imagine this design would strengthen the effect I describe in this note: the prompts are *more* strongly embedded in the prose narrative because they’re appearing immediately alongside that prose.\n\nBut these designs also de-emphasize interleaved review ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]), focusing on the task of helping readers save prompts they find interesting to review later. I worry that the interleaved review may actually be quite important to the effect described in this note. Without it, the prompts saved while reading may feel atomized, similar to those in downloadable SRS decks: [[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]].\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019 0). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can be extended to one’s personal notes",
+      "linkingNoteSlug": "zWWh96dE6YZYmDCoo37977X",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] solved a similar problem for published prose: [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]. One can use the same approach to give structure to one’s personal spaced repetition prompts, within one’s personal notes. We can call this a {**personal mnemonic medium**}. [☉](orbit://task/BVxC_GJjUZCpeQ8Lu-svuA)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing",
+      "linkingNoteSlug": "zPkuLaEFFPqkcWpLcPzbW6i",
+      "contextBlocks": [
+        "[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]], but we believe the mnemonic medium can solve this by taking prompt-writing much more seriously and by embedding them in a narrative structure ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]). A key problem with this approach: [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts alone are a poor communications medium",
+      "linkingNoteSlug": "zHV9RymMTYzjYv8ioA3xaAs",
+      "contextBlocks": [
+        "This observation is one of the primary motivations for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]: [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Differences in my approach to spaced repetition systems",
+      "linkingNoteSlug": "zHfGyWHe5JaMW3874CHqf69",
+      "contextBlocks": [
+        "[[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]], but those problems may be solvable by embedding the mechanics in a richer context ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Traditional spaced repetition memory prompts are atomized",
+      "linkingNoteSlug": "zCjyEsQTBSY7MJf6KxXKXb9",
+      "contextBlocks": [
+        "See also: [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual information may have much slower optimal spaced repetition schedules",
+      "linkingNoteSlug": "zPJXUmNVuoMtkn4E1CZzRrZ",
+      "contextBlocks": [
+        "Early experiments with [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] exhibit much slower forgetting curves than those reported in the literature, at least for many questions: [[QCVC questions are initially forgotten at very different rates]]; [[Quantum Country users rarely forget after demonstrating five-day retention]]. This may be in part because of the information is conceptual, interconnected, and introduced within the context of a narrative ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]). But another explanation: [[Quantum Country’s high recall accuracy rates may mask forgetting because of cuing]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "They’re so atomized as to make it very difficult to see the whole. ([[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]], vs. [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zHV9RymMTYzjYv8ioA3xaAs",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zAwYPQGGGv2rPXVWRuHNgij",
+    "zPMRGaKwPXyo4qaPdcXQA5Z",
+    "Project - spring 2022 demo - a peritextual mnemonic medium",
+    "zTzb8spnoqzxs3mkvPKprmn",
+    "zCjyEsQTBSY7MJf6KxXKXb9"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

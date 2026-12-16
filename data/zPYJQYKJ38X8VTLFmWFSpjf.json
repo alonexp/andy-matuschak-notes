@@ -1,0 +1,28 @@
+{
+  "slug": "zPYJQYKJ38X8VTLFmWFSpjf",
+  "title": "Gary Klein",
+  "contentMarkdown": "# Gary Klein\n\nSeeing What Others Don’t, naturalistic decision making, [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]]…\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Klein et al. - 2006 - Making Sense of Sensemaking 1",
+      "linkingNoteSlug": "z69cLJC3ZbCk39DM4B9zgmo",
+      "contextBlocks": [
+        "[[zPYJQYKJ38X8VTLFmWFSpjf:::Gary Klein]] et al review the literature on [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] from the perspective of [[Human-computer interaction]] (in particular human-centered computing). They point out that the term has become quite diffuse, and it’s not at all clear that the solutions people gesture will actually help with the actual problem as people encounter it."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What kinds of learning will be valuable in a world with powerful AI?",
+      "linkingNoteSlug": "z87oraZZE1ibHPZBJ81KQdo",
+      "contextBlocks": [
+        "Relatedly, attention is significantly modulated by things like knowledge. [[zPYJQYKJ38X8VTLFmWFSpjf:::Gary Klein]]’s framing studies of intelligence officers find that when they’re thinking with different framings, they notice very different things in their datasets; and expert officers get their improved performance in large part from the larger repertoire of frames they work with."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMdKRBZStQ4tCJJhomSYxvG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

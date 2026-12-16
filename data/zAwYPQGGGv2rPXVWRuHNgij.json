@@ -1,0 +1,36 @@
+{
+  "slug": "zAwYPQGGGv2rPXVWRuHNgij",
+  "title": "Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)",
+  "contentMarkdown": "# Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)\n\nSee also [[zTXJ65qqaMUbMi95Ak4a3mu:::Joe Edelman]] course example: read the narrative about an interpersonal exercise; use that to support doing a real-world interview; use that experience to anchor prompts\n\nThread mode vs. document mode\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts",
+      "linkingNoteSlug": "z8e98xn7t5QNHr5cf8oqjbJ",
+      "contextBlocks": [
+        "[[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]], but the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] gives the prompts order and embeds them in a larger whole by embedding them in a prose narrative. This context allows readers to build understanding in an authored, structured manner. When readers return to the prompts, the review is anchored in that narrative experience: [[zAwYPQGGGv2rPXVWRuHNgij:::Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)]]. When you answer those questions, you’re recalling the details in the context of the larger narrative."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium enable readers in genres outside platform knowledge?",
+      "linkingNoteSlug": "z6eSdsLVZLGWuR7m3WQGgAY",
+      "contextBlocks": [
+        "[[zNpHay3Eyohdk2mnjHvqNPC:::Cell Biology by the Numbers]] is in between in an interesting way… it’s also like an augmented spreadsheet, but the expository prose adds much richness, akin to [[zAwYPQGGGv2rPXVWRuHNgij:::Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learn before you memorize",
+      "linkingNoteSlug": "z7nmQ12agpmDmFoonENsQQN",
+      "contextBlocks": [
+        "Mechanistically, I think this is true because [[zAwYPQGGGv2rPXVWRuHNgij:::Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)]]. The prompts you review don’t fully “cover” the topic—not enough to learn from them anew—but when you review each prompt, you also reinforce (less strongly) other “nearby” information, which collectively covers much more of the topic. But this is only possible if you understood the topic well enough before reviewing to form well-connected knowledge. Without that, you’re just reinforcing the details you’re reviewing, in isolation."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTXJ65qqaMUbMi95Ak4a3mu"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

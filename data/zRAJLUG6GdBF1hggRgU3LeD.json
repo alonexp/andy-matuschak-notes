@@ -1,0 +1,20 @@
+{
+  "slug": "zRAJLUG6GdBF1hggRgU3LeD",
+  "title": "Wiki",
+  "contentMarkdown": "# Wiki\n\nCrowd-editable hypertext system, invented by [[zTqQQKSAyVmQWdw4WfSiTBJ:::Ward Cunningham]], originally for the Portland Pattern Repository.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Federated wiki",
+      "linkingNoteSlug": "z6sssnA9A7qUseuWxeoxeoL",
+      "contextBlocks": [
+        "An evolution of the [[zRAJLUG6GdBF1hggRgU3LeD:::Wiki]], intended to support the dissemination of ideas across the web. While wikis encourage canonicalization—i.e. many editors working to converge on a single best version—the federated wiki attempts to create a fluid way for ideas to “start” on an individual basis, then to propagate through social networks to people who might build on them."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTqQQKSAyVmQWdw4WfSiTBJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "z2cqApsmXfT4gQ678JLXXNr",
+  "title": "Mathematica",
+  "contentMarkdown": "# Mathematica\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Computational notebook",
+      "linkingNoteSlug": "zFayZce5hFs4k8Ya699XnmP",
+      "contextBlocks": [
+        "[[z2cqApsmXfT4gQ678JLXXNr:::Mathematica]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought should be evaluated in the context of intrinsically meaningful purposes",
+      "linkingNoteSlug": "zKtYU4Uk7aTCGyqHr9Ca3Sb",
+      "contextBlocks": [
+        "We don’t evaluate [[z2cqApsmXfT4gQ678JLXXNr:::Mathematica]] by asking how many students use it, by asking about its impact on test scores, or by measuring how much faster it helps people solve problems. Those are all relevant proxies, to varying degrees, but they’re not the tool’s actual purpose. Mathematica was created as part of Wolfram’s research into symbolic manipulation and automata, then eventually expanded to empower mathematicians and scientists in general. Its utility function is, roughly: how many powerful insights does it enable on the margin?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jupyter, not Mathematica, is the executable notebook for collaboration",
+      "linkingNoteSlug": "z161qhTG25pnV7ew8hTRQgW",
+      "contextBlocks": [
+        "Even though [[z2cqApsmXfT4gQ678JLXXNr:::Mathematica]] has been around for decades, [[zC1rCKRuwyZixzuoDdnrNxQ:::Jupyter]] and its contemporaries have rapidly become a popular medium for collaboration among researchers. Mathematica never really had that property."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

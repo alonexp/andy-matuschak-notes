@@ -1,0 +1,21 @@
+{
+  "slug": "zGcRbnmAGTciYq6fMbxssBN",
+  "title": "Delayed feedback may produce more learning than immediate feedback",
+  "contentMarkdown": "# Delayed feedback may produce more learning than immediate feedback\n\nI’ve heard this mentioned in a variety of learning science papers but I haven’t dug into the claim myself. I should read some reviews on this subject, because if it’s a substantial effect, it’s worth wondering: how could one create a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] which takes advantage of this effect?\n\n## References\n\n[[zYNgdfkzMAT6LuiN154ZoYC:::Make it Stick - Brown, Roediger, McDaniel]] (ch 2… discussed very briefly)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Make it Stick - Brown, Roediger, McDaniel",
+      "linkingNoteSlug": "zYNgdfkzMAT6LuiN154ZoYC",
+      "contextBlocks": [
+        "[[zGcRbnmAGTciYq6fMbxssBN:::Delayed feedback may produce more learning than immediate feedback]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zYNgdfkzMAT6LuiN154ZoYC"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "zSKDgWnzy5yfR2hKedBDHu7",
+  "title": "Apparatus",
+  "contentMarkdown": "# Apparatus\n\n<http://aprt.us>\n\nVery interesting direct-manipulation dynamic visualization design tool. Roughly speaking, combines the semantics of Visicalc-style declarative cells with an Illustrator-like vector tool.\n\nCreated by [[zSePqgJcCjomeLY8iafnKtd:::Toby Schachman]], with significant work from [[z4iBV91CTiU4KWsGakDgExy:::Josh Horowitz]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Josh Horowitz",
+      "linkingNoteSlug": "z4iBV91CTiU4KWsGakDgExy",
+      "contextBlocks": [
+        "Former researcher at [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]. Major contributor to [[zSKDgWnzy5yfR2hKedBDHu7:::Apparatus]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Toby Schachman",
+      "linkingNoteSlug": "zSePqgJcCjomeLY8iafnKtd",
+      "contextBlocks": [
+        "Designer and researcher. Creator of [[zSKDgWnzy5yfR2hKedBDHu7:::Apparatus]]. Now working on Cuttle, a sort of productionized continuation of Apparatus focused on CAD for a 3D printing context."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSePqgJcCjomeLY8iafnKtd",
+    "z4iBV91CTiU4KWsGakDgExy"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

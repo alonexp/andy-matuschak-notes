@@ -1,0 +1,9 @@
+{
+  "slug": "zDPyE5qWzyomXmusoUSSop6",
+  "title": "Write-only Twitter interfaces",
+  "contentMarkdown": "# Write-only Twitter interfaces\n\n<https://twitter.com/andy_matuschak/status/1388202710852423688>\n\n> I’d like a “brain-streaming”-safe Twitter client:\n> no timeline\n> can write and publish tweets/threads, including offline\n> no like/retweet counts\n> shows replies/qts/DMs from mutuals, batches others for mass triage\n>\n> etc. Basically: “safe” to keep open to share during the day.\n\nMy practical solution:\n\n*   TweetDeck\n*   configured to show only replies / QTs from mutuals, and DMs\n*   with notifications disabled\n*   in a dedicated browser with Twitter Demetricator installed\n\nSome responses:\n\n*   <https://typefully.app>, a webapp for editing drafts of tweet storms.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

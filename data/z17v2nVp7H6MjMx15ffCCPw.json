@@ -1,0 +1,29 @@
+{
+  "slug": "z17v2nVp7H6MjMx15ffCCPw",
+  "title": "Feature binding",
+  "contentMarkdown": "# Feature binding\n\nThe {binding problem} refers to {the puzzle of how the brain reunites perceptual features processed by parallel systems}. [☉](orbit://task/OVCROweiSyiEhp6jqjHodw)\n\nIt seems that the brian encodes related attributes using {neural synchrony}; that is: if a line is moving vertically, neurons detecting a vertical edge and those detecting vertical movement might {fire in synchrony}. [☉](orbit://task/bsTpsgQKSjmUVtT3KvLAfA)\n\n{Feature integration theory} proposes that {feature binding} occurs in two stages: a {preattentive} stage in which {features are analyzed separately} and a {focused attention} stage in which {features are combined to create whole-object percepts}. [☉](orbit://task/yRgdKUPVRNC4mQVaaZQXvQ)\n\nErrors in feature binding are called {conjunction errors}: for example, someone shown a blue ‘H’ and a red ’T’ might report {seeing a blue ’T’ and a red ‘H’}. [☉](orbit://task/eGx6vlFQRjO45gHF4fChwQ)\n\n## References\n\n[[z978NSCu3SfmCRvFrfzxcqH:::Cognition - Reisberg]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Human perception",
+      "linkingNoteSlug": "zDpsPyKLRFGZowYaHoDpWnJ",
+      "contextBlocks": [
+        "[[z17v2nVp7H6MjMx15ffCCPw:::Feature binding]]",
+        "[[z17v2nVp7H6MjMx15ffCCPw:::Feature binding]] seems to be a key component of recognition: it takes much longer to perform a visual search for {objects with combinations of features than for those with a single feature}."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "COGS 101B - Lecture 13 - Attention",
+      "linkingNoteSlug": "z4ojEem7zj1GpYx5kzYNnin",
+      "contextBlocks": [
+        "[[z17v2nVp7H6MjMx15ffCCPw:::Feature binding]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z978NSCu3SfmCRvFrfzxcqH"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

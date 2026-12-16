@@ -1,0 +1,42 @@
+{
+  "slug": "zUMr5mF3jwF3EG592NswPVM",
+  "title": "Issa Rice",
+  "contentMarkdown": "# Issa Rice\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cloze deletions often create frustrations in non-technical mnemonic texts",
+      "linkingNoteSlug": "zLH8T1q526KdPKayK2G52jj",
+      "contextBlocks": [
+        "[[zUMr5mF3jwF3EG592NswPVM:::Issa Rice]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expert response heuristic, after Issa Rice",
+      "linkingNoteSlug": "z2pzGHXwct867CYxcBwUABg",
+      "contextBlocks": [
+        "[[zUMr5mF3jwF3EG592NswPVM:::Issa Rice]] [suggests](https://wiki.issarice.com/wiki/Expert_response_heuristic_for_prompt_writing) that one useful heuristic for writing prompts for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] (and in particular for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]) is that someone who’s already an expert in that topic should be able to answer the prompt without referring to a specific mnemonic essay or source."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Avoid yes-no spaced repetition memory prompts",
+      "linkingNoteSlug": "z4jRNWgKHL9dq1fH9qq3JhM",
+      "contextBlocks": [
+        "I noticed while watching [[zUMr5mF3jwF3EG592NswPVM:::Issa Rice]] write prompts for Terence Tao’s Analysis book that one way to solve this problem may be to write several related yes/no prompts with different answers, to force more careful attention."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Donella Meadows - Leverage Points: Places to Intervene in a System",
+      "linkingNoteSlug": "zXGiNw6CA98ZLPjgU9vsL98",
+      "contextBlocks": [
+        "Converted into the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] by [[zUMr5mF3jwF3EG592NswPVM:::Issa Rice]]: [Leverage Points: Places to Intervene in a System - The Donella Meadows Project](https://files.issarice.com/leverage-points/) ([archived locally](file:///Users/andym/Work/Archive/Meadows%20-%20Leverage%20Points/files.issarice.com/leverage-points/index.html))"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

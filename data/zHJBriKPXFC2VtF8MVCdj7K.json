@@ -1,0 +1,22 @@
+{
+  "slug": "zHJBriKPXFC2VtF8MVCdj7K",
+  "title": "Execute Program’s progress mechanics emphasize completing new lessons over increasing recall duration",
+  "contentMarkdown": "# Execute Program’s progress mechanics emphasize completing new lessons over increasing recall duration\n\nLessons on [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] have four states:\n\n1.  Locked (when one or more prerequisites is not Learned; see [[zHLWyC5LVXZLWE9RmoC1gua:::Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites]])\n2.  Unlocked (when all prerequisites are Learned but you haven’t worked through that lesson yet)\n3.  Active (when you’ve worked through a lesson but haven’t reviewed it)\n4.  Learned (when you’ve reviewed a lesson at least once)\n\nThe presentation tops out at “Learned,” which is achieved when the reader has reviewed a lesson only once. It makes no distinction between demonstrated retention of one month and one day.\n\nThis is the course dashboard on Execute Program:\n![](BearImages/83F88DB7-82EB-4A07-88D4-F90CD52B6EA6/1F58F4DA-1552-49BD-B204-F4B977FEF54A.png)\n\nThat top circle represents the proportion of lessons in the course which are Learned. So you “finish” the course when all lessons are Learned, even if their SRS interval is just a day or two.\n\nThis makes for an interesting contrast with [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], in which progress is all about reaching increasing levels of recall durability.\n\nOne interesting consequence of this framing is that when users have reviewed all lessons in a course once, they broadly feel like they’re “done.” They’re still getting review notifications, but the UI doesn’t associate any meaningful goal to those reviews, so many users are likely to churn at that point.\n\n---\n\nQ. What constitutes “finishing” a lesson on Execute Program?\nA. Working through it and reviewing it at least once. [☉](orbit://task/GQ2xBHD-VSmp-Fa6DnipHg)\n\nQ. How does the emphasis of Execute Program’s progress mechanic differ from that of Quantum Country?\nA. It emphasizes initial progress through the course’s lessons over long-tail progress increasing SRS intervals. [☉](orbit://task/ZSoCcGxwQ620yXraJ45IbQ)\n\n---\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Execute Program",
+      "linkingNoteSlug": "zSsjk5UvNPGrYp8B6DEFCMS",
+      "contextBlocks": [
+        "[[zHJBriKPXFC2VtF8MVCdj7K:::Execute Program’s progress mechanics emphasize completing new lessons over increasing recall duration]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "zHLWyC5LVXZLWE9RmoC1gua",
+    "zNVVrcxnkjk7pCabiBvaic1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "zPpaHZYKuBPyoDtgcsiZ9RV",
+  "title": "Programmable attention",
+  "contentMarkdown": "# Programmable attention\n\n[[Michael Nielsen]] has suggested that the review sessions of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] don’t just help you remember things: it orchestrates your repeated attention over time across hundreds of tiny tasks, too many to manage by hand. Systems like these are a form of *programmable attention*.\n\nMore generally, environments can be designed to modify their occupants attention by e.g. lowering executive overhead, mitigating unhelpful habits or biases, orchestrating the attention of multiple people in concert, distributing known-good attentional strategies, etc. You use simpler forms of programmable attention all the time: inboxes with snooze and alarm features; bots which remind you of things; [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]. What is the core properties of such systems? What is their potential reach?\n\nSuch systems are often focused on productivity, but I believe they can be used to support creative work—reading, thinking, expressing, problem-solving.\n\nFor more, seen specifically through the lens of spaced repetition: [[zB92WZZ5baBHKZPPbWMbYEv:::Spaced repetition systems can be used to program attention]]\n\nThis term is evocative, but it has unfortunate connotations of roboticism and alienation. I think I’ll ultimately want to find another.\n\n*   computer-supported attention? computer-augmented attention? (vague)\n*   attention playbooks (too static in implication)\n*   cybernetic attention (slightly more accurate, maybe, but also with unpleasant connotations)\n*   Michael has also suggested “designed attention” / “designer attention” and ([[2022-11-15]]) “algorithmic attention.”\n    *   I like that “designer attention” evokes “designer drugs”—altered states of consciousness, superpowers—in addition to implying a wide possibility space for inventing arrangements of attention.\n    *   “Algorithmic attention” places emphasis on the authored *arrangement* of the attention—the attention *algorithm*. Relative to other terms, “algorithm” also imples a more hands-off relationship, and perhaps opacity.\n\nMaybe it’s better to focus on finding great terms for specific instantiations of programmable attention—e.g. “coordinated attention” for ideas around collective intelligence, etc.\n\nAnd: [[Beyond programmable attention]]\n\n---\n\n## References\n\nThe concept and term come from [[Michael Nielsen]], in conversations from ~2018—I’ve forgotten the details, unfortunately.\n\nCorrespondence with Igor Dvorkin, 2020-05-12\n\n> Coaching is paying someone to program your attention\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "[[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but the computerized component’s value lies specifically in dynamically scheduling and selecting questions to be reviewed. In some sense, the efficacy of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] comes from its power to *program your attention* ([[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]]). Think: “{cron} for your mind.” [☉](orbit://task/N8M3aTNNUmmbRPMvQ3iE-Q)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Orbit",
+      "linkingNoteSlug": "zDRdgSZguFsSj49gtbf1dJg",
+      "contextBlocks": [
+        "My platform for experiments in [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]], etc. <https://withorbit.com>"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced everything",
+      "linkingNoteSlug": "z9hscgkG2TeqgUtu3vAEW3U",
+      "contextBlocks": [
+        "Alternative term for [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]] as implemented via spaced-repetition-style systems; see [[zB92WZZ5baBHKZPPbWMbYEv:::Spaced repetition systems can be used to program attention]] for main article."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Perhaps “practice systems”, not “memory systems”",
+      "linkingNoteSlug": "zUdBBp4QwMGcUujgfbyBZcC",
+      "contextBlocks": [
+        "[[Michael Nielsen]] suggests that we should [[zKa9YkyLmK8ynFKCWZBDBpk:::Prefer “memory system” to “spaced repetition system”]], because spaced repetition is one idea among many which will make for a powerful memory system. But I wonder if even “memory” is too narrow a frame. What I’m really doing is creating a daily routine for *practice.* Systematized, orchestrated attention given to ideas I find interesting ([[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]]). Often, that really is memory-centric: I’m just maintaining certain declarative facts I’ve learned. But when I’m using these systems well, I’m often making new connections, thinking new thoughts, putting ideas to use. My instinct is that the more I do the latter, the more interesting and valuable those sessions get."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Twitter is a kind of programmable attention",
+      "linkingNoteSlug": "zYHvjdAHV8eKdtFh18LavmM",
+      "contextBlocks": [
+        "When you choose whom to follow on [[zNJqkMRE6arYvEtMEJN5kUo:::Twitter]], you’re choosing what types of mindsets and aesthetics to expose yourself to on a regular basis. You’re choosing what types of conversations to have. You’re choosing to be reminded regularly of certain things, and not of others. This is a kind of [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§What’s top of mind",
+      "linkingNoteSlug": "zPKTSiU725W9WQCqoVPBcxm",
+      "contextBlocks": [
+        "[[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]] / [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Funnels, tubes, and fields, after Joe Edelman",
+      "linkingNoteSlug": "zTRVzSCySa91sbEBcgsFj97",
+      "contextBlocks": [
+        "Joe’s description of fields highlights one key deficiency of my ideas around [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]]: {they’re still single-player-centric (see [[zTLbubuUTz75EDoYizxCSXg:::Think harder about sociality and memory systems]])}. [☉](orbit://task/fNbG91jdQLuq0rR2Jf8Mew)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Michael Nielsen",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zYHvjdAHV8eKdtFh18LavmM",
+    "zB92WZZ5baBHKZPPbWMbYEv",
+    "2022-11-15",
+    "Beyond programmable attention",
+    "Michael Nielsen"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

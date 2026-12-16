@@ -1,0 +1,20 @@
+{
+  "slug": "zFJo4Xj8Lo4kjrustUjqh6S",
+  "title": "Building local-first apps",
+  "contentMarkdown": "# Building local-first apps\n\n… is incredibly difficult!\n\n*   [Local-first Software (Ink & Switch)](https://www.inkandswitch.com/local-first.html)\n\n*   [[zL5L1tWgzqjwVSH6d2Y95nk:::CouchDB]]\n\n*   [Dolt](https://github.com/dolthub/dolt), a SQL database with Git-style versioning\n\n## Event sourcing approaches\n\n*   [Building offline-first web and mobile apps using event-sourcing – Living structure – Blog by @flpvsk](https://flpvsk.com/blog/2019-07-20-offline-first-apps-event-sourcing/)\n*   [Building a collaborative React app with Flushout | William Saar’s dev blog](https://saarw.github.io/dev/2020/03/02/building-a-collaborative-react-app-with-flushout.html)\n*   [Blog post on Superhuman’s approach](https://blog.superhuman.com/architecting-a-web-app-to-just-work-offline-part-1/)\n*   [Blog post on Quip’s approach](https://blog.superhuman.com/architecting-a-web-app-to-just-work-offline-part-1/)\n*   [Detailed Design | Replicache Docs](https://doc.replicache.dev/design)\n\n## “0data”\n\ni.e. an approach which advocates for data stored entirely locally, and in servers under your control.\n\n*   [Zero Data App](https://0data.app/glance/)\n*   [rosano (Rosano) · GitHub](https://github.com/rosano)\n*   [remoteStorage.js — remoteStorage.js 2.0.0-beta.0 documentation](https://remotestoragejs.readthedocs.io/en/latest/index.html)\n\n## Just using the file system\n\n*   speed of lstat\n    *   [Git Speed · GitHub](https://gist.github.com/emanuelez/1758346)\n    *   was able to stat 50k files on my computer in &lt;200ms!\n    *   writing 50k small files took 6.3s\n*   [GitHub - paulmillr/chokidar: Minimal and efficient cross-platform file watching library](https://github.com/paulmillr/chokidar)\n*   [directory structure - Why does git store objects in directories with the first two characters of the hash? - Stack Overflow](https://stackoverflow.com/questions/18731887/why-does-git-store-objects-in-directories-with-the-first-two-characters-of-the-h)\n*   Storage via GCS:\n    *   $0.05 / 10k writes or lists\n    *   $0.004 / 10k reads\n\n## Storage\n\nOne challenge is that it’s very useful to have a SQL database, but browsers just provide a NoSQL store (IndexedDB).\n\n*   [sql.js](https://sql.js.org) is Emscripten-ified SQLite, but can’t persist changes.\n    *   to persist: [GitHub - jlongster/absurd-sql: sqlite3 in ur indexeddb (hopefully a better backend soon)](https://github.com/jlongster/absurd-sql)\n*   [nanoSQL](https://nanosql.io) offers an isomorphic interface abstracting several DB layers\n    *   last updated in ’17?  or ’19?\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Hybrid logical clock",
+      "linkingNoteSlug": "zNyYBEFKUqVLXYnH9i75cM1",
+      "contextBlocks": [
+        "The causation property allows these clocks to be used for space-efficient syncing mechanisms when [[zFJo4Xj8Lo4kjrustUjqh6S:::Building local-first apps]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zL5L1tWgzqjwVSH6d2Y95nk"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

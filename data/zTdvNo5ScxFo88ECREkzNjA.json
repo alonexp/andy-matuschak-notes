@@ -1,0 +1,46 @@
+{
+  "slug": "zTdvNo5ScxFo88ECREkzNjA",
+  "title": "Self-graded spaced repetition memory systems are more efficient than machine-graded systems",
+  "contentMarkdown": "# Self-graded spaced repetition memory systems are more efficient than machine-graded systems\n\n[[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]], so a machine-graded [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] impose greater costs on their users. If the user is meant to type in the answer, that can easily 2-4x the amount of time spent on each task.\n\nSome machine-graded systems dodge the input cost by making their prompts multiple-choice. But this transforms a generation task into a discrimination task—much less effective for memory encoding; see [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Transfer-appropriate processing",
+      "linkingNoteSlug": "z6TYDg3hS2xeHNjpQdNHxss",
+      "contextBlocks": [
+        "But then: who cares? The test isn’t what matters. Authentic performance is what matters. So, if we’re looking at [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] results, in authentic settings, do we see better results with heterogenous [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] formats? And are those better results worth the experience / authorship costs of multiple choice? e.g. see [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-grading vs. machine-grading in spaced repetition memory systems",
+      "linkingNoteSlug": "zScaVuH9r2pwo24iD3f39bU",
+      "contextBlocks": [
+        "[[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium’s design relies on light-weight prompts",
+      "linkingNoteSlug": "zCfJ4TfWWa24aKoRS7dpNc5",
+      "contextBlocks": [
+        "**One-tap marking:** Because the prompts are self-graded, the interaction itself is quite lightweight: just one tap. No need to precisely target: the buttons each cover half the screen. See also [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Is overt retrieval practice more effective than covert?",
+      "linkingNoteSlug": "zNZma1KB7n87sB2tWGz8kDU",
+      "contextBlocks": [
+        "In the cognitive science literature, “thinking an answer to yourself” and “providing the answer explicitly” are called “covert” and “overt” retrieval practice, respectively. One might imagine that overt retrieval practice would better support long-term memory, since it might avoid self-grading mistakes/misdirections, and since it requires coupled motor action. [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]], [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], etc are covert by default (motivated at least in part by [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z179DabP631i5Mjf2DBMwoS",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z26C6ing3sqiZMHRVFuT6xn"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

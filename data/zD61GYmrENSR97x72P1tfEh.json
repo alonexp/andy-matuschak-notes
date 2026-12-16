@@ -1,0 +1,29 @@
+{
+  "slug": "zD61GYmrENSR97x72P1tfEh",
+  "title": "Smalltalk",
+  "contentMarkdown": "# Smalltalk\n\nHistoric GUI and programming language developed by [[zFBZqhTcPEXWpvTLYjgb9qG:::Alan Kay]] and associates at [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "[[zD61GYmrENSR97x72P1tfEh:::Smalltalk]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Direct manipulation",
+      "linkingNoteSlug": "zCBTcn2pWTgk7axwHUAdoEc",
+      "contextBlocks": [
+        "Direct manipulation was a hallmark of [[zD61GYmrENSR97x72P1tfEh:::Smalltalk]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFBZqhTcPEXWpvTLYjgb9qG",
+    "zDJ7GjZDcsc6d33FBWJPxyc"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

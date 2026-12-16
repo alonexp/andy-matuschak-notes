@@ -1,0 +1,21 @@
+{
+  "slug": "zUbz83wq7djxG9xaFhceZE4",
+  "title": "August et al. - 2023 - Paper Plain",
+  "contentMarkdown": "# August et al. - 2023 - Paper Plain\n\n```yaml\nreferenceArchiveUUID: \"6fcff135-b732-49b8-969f-41ccafcaa51b\"\nfullTitle: \"Paper Plain: Making Medical Research Papers Approachable to Healthcare Consumers with Natural Language Processing\"\nauthors: [\"Tal August\",\"Lucy Lu Wang\",\"Jonathan Bragg\",\"Marti A. Hearst\",\"Andrew Head\",\"Kyle Lo\"]\n```\n\n<https://doi.org/10.1145/3589955>\n\n[[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface intended to make papers written for domain experts accessible to interested individuals. Especially for healthcare consumers who want to engage with medical and biological literature.\n\nSome features:\n\n*   tooltips for definitions of common terms\n*   section summaries provided in a popover (accessible with a special glyph) at the start of each section\n*   a sidebar displays key questions like “what did the paper find?”, links to where that might be answered, and summaries of answers\n\nImplemented using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zUbz83wq7djxG9xaFhceZE4:::August et al. - 2023 - Paper Plain]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3",
+    "z91LGyZrzQLmANq92jrcxL5"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

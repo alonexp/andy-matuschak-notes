@@ -1,0 +1,40 @@
+{
+  "slug": "zSQhVMNeFNGfggB9Pg6MMDX",
+  "title": "Mental representations, after Ericsson and Pool",
+  "contentMarkdown": "# Mental representations, after Ericsson and Pool\n\nEricsson and Pool (2016) use the term “mental representations” as vernacular shorthand for the chunking schema ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]) a person uses in some domain ([[zDg4aPkDSdzDCNNetyitsr7:::Efficient chunk schemas usually encode domain-specific attributes]]).\n\nMental representations matter because information processing capacity varies with their complexity. [[z86ZRZ5s5ykUzGD8v8d33ro:::Human channel capacity increases with stimulus dimensionality]] and [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]].\n\n> … mental representations … make it possible to process large amounts of information quickly, despite the limitations of short-term memory … one could define a mental representation as a conceptual structure designed to sidestep the usual restrictions that short-term memory places on mental processing.\n\n(Ericsson and Pool, 2016, p. 61)\n\n---\n\n## References\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "The titular concept: [[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Recoding can increase chunk size",
+      "linkingNoteSlug": "z3p78NbwsU2Pi1t3Q24psfB",
+      "contextBlocks": [
+        "[[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]]. But we don’t need to rely on the “intrinsic” chunk size of a stimulus. It’s possible to increase the effective chunk size of stimuli by *recoding* them—that is, mentally regrouping them into chunks representing larger patterns. These chunk schemas are also called [[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expertise requires building sophisticated chunk recoding schemes",
+      "linkingNoteSlug": "zK3Qi3FKpVtNp5Ss47d8136",
+      "contextBlocks": [
+        "In many fields, experts become experts mostly by developing more sophisticated mental representations ([[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]), which amounts to increasing the size of their mental chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]). This increases their information processing capacity ([[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]). This happens through practice: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXxUPAFZBthh97wAKBEj7Tq",
+    "zDg4aPkDSdzDCNNetyitsr7",
+    "z86ZRZ5s5ykUzGD8v8d33ro",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

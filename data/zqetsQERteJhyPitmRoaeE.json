@@ -1,0 +1,61 @@
+{
+  "slug": "zqetsQERteJhyPitmRoaeE",
+  "title": "Effects of the mnemonic medium on reader memory",
+  "contentMarkdown": "# Effects of the mnemonic medium on reader memory\n\n*   [[zuCfBJSkm5BnqC1qw1bLH2:::What is the causal impact of the mnemonic medium’s review sessions on reader retention?]]\n    *   [[zRxhtQqHvLpatPLB4BvzMRB:::Quantum Country readers reliably develop detailed retention for embedded questions]]\n*   How efficiently can the mnemonic medium deliver reliable retention?\n    *   [[z4biJ7i6da3exh3qmXXohjh:::Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead]]\n    *   [[Quantum Country readers get faster with each repetition]]\n    *   [[QCVC questions are initially forgotten at very different rates]]\n*   To what extent do these results generalize?\n    *   [[z2jgbaqpYG45xhBwxgJMyYW:::How does the mnemonic medium’s performance vary across different platform knowledge topics?]]\n    *   [[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]]\n\nThe story I’d like to be able to tell:\n\n1.  If you complete the review sessions, you’ll remember what you read reliably.\n2.  … and you would remember much less without those review sessions.\n3.  … and it won’t cost you that much time.\n4.  … and this effect generalizes to many domains.\n\nWithin [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], we have strong evidence of 1, moderate evidence of 3, and emerging evidence of 2. We have no evidence of 4 yet.\n\nBut see also: [[What’s the big-picture impact of the mnemonic medium on readers?]]\n\n## Quantum Country user behavior\n\n*   [[In 2019H1, 29% of QCVC readers who finished the in-text level finished the 1 month level]]\n*   As of 2020Q1, several hundred users have demonstrated 1+ month of retention for QCVC\n\n## Reader perceptions\n\n*   “I’ve only done your first quantum country course (so far) but I find it remarkable that I can view the proof and follow it, knowing what everything means. It’s almost like Neo in The Matrix telling Morpheus, ‘I know quantum computing’” [source](https://twitter.com/KeithMansfield/status/1132031824513966080)\n*   “Doing the review sessions gives me what it promises to do, I guess. It is the confidence that I will remember the material and will be able to juggle the facts effortlessly. Although I already had a little prior experience with quantum computing, I benefited from the essays a lot. It went smooth and solidified my knowledge which was previously quite shaky and had too much white spots before. I’m very grateful for this mnemonic essays experiment existence.” — Dmitry Urbanovich  [Re: Hello from Quantum Country!](message:%3CCAGx-bFjOPgwATapCsVvEW1pJ4Afmg2K44dBfdhWpcwOjrHXpnQ@mail.gmail.com%3E)\n*   “Unlike other ways to learn, I am not worried about forgetting what I\n\nlearned in the future, because I know there’s someone who will always\nremind me to review the key parts at the right time points. And it’s\nnot just a feeling. According to the result of reviewing, I think I do\nhave memorized most of them reliably.” — [Kevin](message:%3CCA+K0mv6x37cDg98ey5AnCS0DcKuVqX-3T5yQ1H0TECcPbDHgNQ@mail.gmail.com%3E)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quantum Country",
+      "linkingNoteSlug": "zNVVrcxnkjk7pCabiBvaic1",
+      "contextBlocks": [
+        "[[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aggressively scaling the mnemonic medium in 2020 is premature",
+      "linkingNoteSlug": "zAMGD5ZWBpmzRD3tMgVqfg1",
+      "contextBlocks": [
+        "Because [[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]], it’s extremely tempting to scale it up. Yet the arguments described in [[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]] suggest that platformization and generalization must be carefully timed."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How does the mnemonic medium’s efficacy vary across platform-knowledge-style topics?",
+      "linkingNoteSlug": "zWhT8vaBTMNbStwKE9z8JpC",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] may be effective for [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers, but to what extent do [[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]] generalize to “platform knowledge” on other topics? Do we observe surprising domain-specific barriers or possibilities?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zuCfBJSkm5BnqC1qw1bLH2",
+    "zRxhtQqHvLpatPLB4BvzMRB",
+    "z4biJ7i6da3exh3qmXXohjh",
+    "Quantum Country readers get faster with each repetition",
+    "QCVC questions are initially forgotten at very different rates",
+    "z2jgbaqpYG45xhBwxgJMyYW",
+    "z6eSdsLVZLGWuR7m3WQGgAY",
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "What’s the big-picture impact of the mnemonic medium on readers?",
+    "In 2019H1, 29% of QCVC readers who finished the in-text level finished the 1 month level"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "zPgXrAJFwMCMLBTZiKaPtvD",
+  "title": "John Sweller",
+  "contentMarkdown": "# John Sweller\n\n[[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] researcher, known for his role in introducing [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]].\n\n*   [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]\n*   [[zBjmQuuhR8d1WsimXGX7srF:::Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design]]\n*   [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]\n\nHe’s part of the big flame war against [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] ([[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]])\n\nAnd he’s suggested that the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] has limited application for complex material: [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], contra [[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] and others.\n\nQ. How was I introduced to the work of John Sweller?\nA. [[Worked example effect]] and [[Cognitive load theory]] literature. [☉](orbit://task/bCHVc_4nQia6VsbeOHGPCw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive load theory",
+      "linkingNoteSlug": "zKPm7dRfoX7TPXR9KvBCAeM",
+      "contextBlocks": [
+        "Originated by [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]. See also [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Element interactivity",
+      "linkingNoteSlug": "zBk3AaWYp4spoTbc1f5aYvC",
+      "contextBlocks": [
+        "Q. What does [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] mean by “element interactivity”?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "We have limited working memory, but those limits don’t really apply to long-term memory (see [[z3cyjdSxNTAH6nTuJ738YK5:::Ericsson & Kintsch - 1995 - Long-term working memory]]); when relying on working memory to solve a problem, we can’t actually learn; see author [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]’s articles e.g. [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra",
+      "linkingNoteSlug": "zYHdLJ7TFdpcwGtqDChMNbm",
+      "contextBlocks": [
+        "The first paper to suggest [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] (AFAICT), by [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] and Graham Cooper. The paper predates [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] but its claims are clearly starting to point in that direction."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1985 - Intelligent Tutoring Systems",
+      "linkingNoteSlug": "zJVYdtDqVvFbBDaF1fbW5ZT",
+      "contextBlocks": [
+        "To learn something in ACT\\* is to “acquire” a new production rule, through a process called “knowledge compilation”. (This rhymes a lot with [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]’s notion of schema acquisition; see [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]). The authors claim that “new productions are formed only during problem solving”, and so “instruction is effective to the degree that it can be integrated with problem-solving.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller - 1988 - Cognitive load during problem solving",
+      "linkingNoteSlug": "z9oJyCh2UgEHU1LrkqNGDxm",
+      "contextBlocks": [
+        "Foundational paper introducing [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] from [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]. Also central to the literature on the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog & Sweller - 2015 - Not New, but Nearly Forgotten",
+      "linkingNoteSlug": "zMjGz9ddgwjxadBRxQCnnWY",
+      "contextBlocks": [
+        "Review article opening a special issue of the journal on the limitations of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] with high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material. With [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design",
+      "linkingNoteSlug": "zBjmQuuhR8d1WsimXGX7srF",
+      "contextBlocks": [
+        "[[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] asks: what makes some problems harder than others? What makes some material harder to understand than other material? He suggests that [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] can help us understand."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "Senior author: [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect",
+      "linkingNoteSlug": "zR7pUgEqqBEPq2eZvMpRrHX",
+      "contextBlocks": [
+        "[[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] and colleagues run three experiments intended to explore the hypothesis that the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] may not hold for high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] tasks; students who study more worked examples may prevail (i.e. a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5h4qfsMg1t1vC9EnfiAdK1",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "z9oJyCh2UgEHU1LrkqNGDxm",
+    "zBjmQuuhR8d1WsimXGX7srF",
+    "zYHdLJ7TFdpcwGtqDChMNbm",
+    "zWceTLNTjH3DQ7iVpy38ocq",
+    "zUiDqjKiS3udc3wcvcFbcpc",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "zMjGz9ddgwjxadBRxQCnnWY",
+    "z6d4D1bSzhdaGpnAKGBX3FT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

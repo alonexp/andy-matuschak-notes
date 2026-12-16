@@ -1,0 +1,33 @@
+{
+  "slug": "zKqEP8Fr7pfC2zcHgxtZGxX",
+  "title": "Philip Tchernavskij",
+  "contentMarkdown": "# Philip Tchernavskij\n\n*   Thesis (2019): [[z7AJjX3SLiFNRHy7Kxu6rWu:::Tchernavskij, P. (2019). Designing and Programming Malleable Software (Doctoral dissertation). Université Paris-Saclay]]\n*   Master’s thesis (2016) on [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] at [[zCQnbpZkL8n35tsmxJNZw4c:::Aarhus University]] (to read)\n*   BS 2014 [[zCQnbpZkL8n35tsmxJNZw4c:::Aarhus University]]\n*   Interested in [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]].\n*   2022: post-doc at [[zCQnbpZkL8n35tsmxJNZw4c:::Aarhus University]]\n*   <https://tcher.tech>\n*   <http://twitter.com/ptchernavskij>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Tchernavskij, P. (2019). Designing and Programming Malleable Software (Doctoral dissertation). Université Paris-Saclay",
+      "linkingNoteSlug": "z7AJjX3SLiFNRHy7Kxu6rWu",
+      "contextBlocks": [
+        "Doctoral thesis of [[zKqEP8Fr7pfC2zcHgxtZGxX:::Philip Tchernavskij]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?",
+      "linkingNoteSlug": "zH1bZwLyBbHHT7yDpahUgN5",
+      "contextBlocks": [
+        "[[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]] and [[zKqEP8Fr7pfC2zcHgxtZGxX:::Philip Tchernavskij]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7AJjX3SLiFNRHy7Kxu6rWu",
+    "zVLVGffrkZiYmahXqFPQtP4",
+    "zCQnbpZkL8n35tsmxJNZw4c",
+    "zCQnbpZkL8n35tsmxJNZw4c",
+    "zGL5Kx3PXVwb6b8h2xUKqNd",
+    "zCQnbpZkL8n35tsmxJNZw4c"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

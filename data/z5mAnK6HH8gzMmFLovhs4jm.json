@@ -1,0 +1,18 @@
+{
+  "slug": "z5mAnK6HH8gzMmFLovhs4jm",
+  "title": "Alan Cooper",
+  "contentMarkdown": "# Alan Cooper\n\nInterface design pioneer. Coined “interaction design”; published *The Inmates Are Running the Asylum* and *About Face*.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "It’s hard to maintain design artifacts across different levels of fidelity",
+      "linkingNoteSlug": "zQnC2TAkng7HtDYgqmpqKqQ",
+      "contextBlocks": [
+        "You write a context scenario (a la [[z5mAnK6HH8gzMmFLovhs4jm:::Alan Cooper]]) or user story; you use that to write a conceptual model (a la Johnson and Henderson); you use that to create a wireframe; you use that to make increasingly high-fidelity comps. But design isn’t a waterfall model. With each step of fidelity, you often revise your conception of the more foundational model. The trouble is that we usually don’t bother to update the conceptual model when we figure something out in the wireframing stage. This can lead to overwhelm (have to keep everything in your head); to trouble seeing clearly (since the more foundational documents are no longer reliable guides); and to obvious communication/collaboration challenges."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

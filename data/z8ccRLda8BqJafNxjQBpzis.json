@@ -1,0 +1,87 @@
+{
+  "slug": "z8ccRLda8BqJafNxjQBpzis",
+  "title": "Understanding requires effortful engagement",
+  "contentMarkdown": "# Understanding requires effortful engagement\n\nIf you want to really understand an idea, you have to grapple with it.\n\nYou can’t just read something, listen to a lecture, or hear a notion in a conversation. You’ve got to wonder: where does this apply and where does it not? What are the implications? What are the assumptions? Whose view is represented here? What does this refute? etc.\n\nAs Stephen Kosslyn notably says,\n\n> The first maxim is “Think it through.” The key idea is very simple: the more you think something through, paying attention to what you are doing, the more likely you are to remember it.\n\nFrom a [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] perspective, a common explanation is that this kind of engagement is necessary to a) infer propositions which aren’t explicitly stated or demonstrated; and b) to connect new observations with prior knowledge. (see e.g. [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]\n\nThis notion is a core idea of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], and it’s why naive transmissionism doesn’t work.\n\nAnd Schopenhauer:\n\n> When we read, another person thinks for us: we merely repeat his mental process. … For the more one reads the fewer are the traces left of what one has read; the mind is like a tablet that has been written over and over. Hence it is impossible to reflect; and it is only by reflection that one can assimilate what one has read if one reads straight ahead without pondering over it later, what has been read does not take root, but is for the most part lost. Indeed, it is the same with mental as with bodily food: scarcely the fifth part of what a man takes is assimilated; the remainder passes off in evaporation, respiration, and the like.\n\n[[zWy4kCZkWZFxRYjW7fi6Egw:::Grant Sanderson]] (2019-11-28):\n\n> You need to make eye contact with the idea.\n\n---\n\n## References\n\nKosslyn, S. M. (2017). The Science of Learning: Mechanisms and Principles. In S. M. Kosslyn & B. Nelson (Eds.), *Building the Intentional University: Minerva and the Future of Higher Education* (1 edition, pp. 149–164). Cambridge, MA: The MIT Press.\n\nSchopenhauer, A. (2015). On reading and books. In C. Janaway (Ed.), & A. Del Caro (Trans.), *Parerga and Paralipomena: Short Philosophical Essays* (Vol. 2). <https://doi.org/10.1017/CBO9781139016889> (Original work published 1851)\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes should be densely linked",
+      "linkingNoteSlug": "zF8xCU4BwXwbmSyp7tmff9i",
+      "contextBlocks": [
+        "If we push ourselves to add lots of links between our notes, that makes us think expansively about what other concepts might be related to what we’re thinking about. It creates pressure to think carefully about how ideas relate to each other (see [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]] and [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]). It’ll also help you internalize the ideas more deeply through [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Write about what you read to internalize texts deeply",
+      "linkingNoteSlug": "zB74H9CuWrosEuqve7jZyCo",
+      "contextBlocks": [
+        "because [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes should be concept-oriented",
+      "linkingNoteSlug": "z2hQEhqWkdRLL9JUwfawZZx",
+      "contextBlocks": [
+        "It’s not just about accumulation. There’s also no pressure to synthesize your new ideas on the concept with your prior thoughts about it. Is there tension between them? Is some powerful distillation only visible when all these ideas are considered simultaneously? [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deep understanding requires (and is a result of) intense personal connection",
+      "linkingNoteSlug": "zPMRGaKwPXyo4qaPdcXQA5Z",
+      "contextBlocks": [
+        "Learning matters insofar as it influences our future thoughts and actions. In fact, because [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], learning is only a *consequence* of a rich tapestry of thoughts and actions woven with those concepts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may push readers to read more slowly and attentively",
+      "linkingNoteSlug": "z5aepnaCuu6XiPqB4LgBDkH",
+      "contextBlocks": [
+        "In interviews, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers have variously told us that the embedded [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]) push them to read more carefully, or that the questions help them notice when their focus isn’t sharp (see also [[z58xEZ2ojjRjm1sMcih4bfQ:::Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly]]). Leaving aside the direct effect of the prompts on memory, the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s questions may simply help readers slow down and pay attention when they read. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], so this effect may produce deeper understanding. Or more simply, it may promote basic reading comprehension ([[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collecting material feels more useful than it usually is",
+      "linkingNoteSlug": "zQm6XAB3XXrXLHzF7gahpJ2",
+      "contextBlocks": [
+        "Accumulating tabs, saving PDFs, and making bookmarks feels like progress, but we systematically overrate its value. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]; you are not likely to draw much understanding from a folder of barely-skimmed PDFs."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Participatory environments support learning",
+      "linkingNoteSlug": "zU3Cw3dParuur9TFVNJMiqS",
+      "contextBlocks": [
+        "[[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]. One way to support that effort is to create a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] whose activities naturally produce that kind of effortful engagement. For example, an art camp might involve lots of painting and drawing activities which would create effortful engagement with color theory."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved mnemonic medium prompts promote a feeling of safety",
+      "linkingNoteSlug": "zWDbxJ2Ffc2EtFqvXMZEkte",
+      "contextBlocks": [
+        "This feeling is partially misleading. It’s easy to lean too hard on the intermittent review areas, relying on them to ensure that I’ve learned the material as intended. But [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]; if I’m not really engaging with the ideas as I’m reading, I’ll only absorb some disconnected details reinforced by the prompts, rather than a full network."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5h4qfsMg1t1vC9EnfiAdK1",
+    "zES5WRczfGgXptmM9tSCwvy",
+    "zWceTLNTjH3DQ7iVpy38ocq",
+    "zWy4kCZkWZFxRYjW7fi6Egw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

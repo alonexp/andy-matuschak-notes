@@ -1,0 +1,32 @@
+{
+  "slug": "zX95uZHiGWNiNTDF3wETWtq",
+  "title": "All desktop EPUB readers are awful",
+  "contentMarkdown": "# All desktop EPUB readers are awful\n\nIt’s pretty shocking how bad e-book readers are on the desktop. \n\nI spent some time evaluating a bunch of them as part of a larger program to [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]]. I tried:\n\n*   Apple Books\n*   Kindle\n*   Calibre ebook-viewer\n*   ClearView\n*   Adobe Digital Editions\n*   FBReader (doesn’t really work at all)\n*   Kobo (basically doesn’t work at all)\n\nThere’s no solution which both supports annotations and also the ability to jump to durable locations. That’s… pretty awful.\n\n## Referring to pages and locations\n\nThese apps have no ability to jump to a specific location:\n\n*   Apple Books\n*   FBReader\n*   Kobo\n\nKindle lets you jump to either a specific location or page, depending on the book. Either way, it’ll make sure it’s durable.\n\nCalibre will let you jump to a durable location (meaningful only within Calibre). It has no notion of page numbers.\n\nClearView and ADE let you jump only to page numbers which depend on the window’s size (not durable).\n\n### Page number support\n\nNone of these readers supports the EPUB 3 standard for mapping physical book page numbers onto the e-book page numbers. Kindle supports a proprietary variant of this standard.\n\n### Scriptability\n\nOf these, only Calibre supports jumping to a location programmatically, so it’s not possible to make direct links into books in these other readers.\n\nClearView has a private API for jumping to a page, but the pages aren’t durable, so that’s not great.\n\n## Annotation support\n\nCalibre and FBReader don’t support annotation at all. The others support basic annotations, but of those, only ClearView offers export. None of them stores the annotations in a fashion which other programs can easily access programmatically. At the UI level, only Apple Books has a decent implementation.\n\n## Multiple windows\n\nNone of these editors supports multiple views on a single book. It’s not possible to look at multiple pages at once in any of them. Madness. [[zBeBbzwU8LAyi2D5jqBJpS:::Parallel reading is mostly impossible in digital reading]]\n\n## Syncing\n\nOnly Kindle and Apple Books sync across devices. Kindle’s implementation is very limited: it will sync books across Kindle hardware and iOS devices, but not with the Mac. And it won’t sync highlights or metadata at all. Apple Books’s sync implementation is pretty perfect.\n\n# Notes on individual readers\n\n*   Clearview X\n    *   Sort of a decent Mac citizen, reasonably snappy\n    *   Acts as a document viewer—doesn’t insist on being a “library”\n    *   Keyboard shortcuts for annotations\n    *   Marginal notes are hidden: [[zGsRWkonFv1KGAsWwiYA3he:::Few digital reading environments support marginal notes]]\n    *   Can manually export highlights / notes as RTF\n    *   No AppleScript, Shortcuts, or URL scheme support for scriptability\n    *   Has page numbers / “go to page number”, not clear how they’re implemented\n    *   Poor typography, as usual\n*   [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] Reader\n    *   Okay typography!\n    *   Has marginal notes! contra [[zGsRWkonFv1KGAsWwiYA3he:::Few digital reading environments support marginal notes]]\n    *   Graceful highlighting / note-taking interaction; nice keyboard support\n    *   Doesn’t function as a native app, have to upload epubs to the cloud first\n    *   Unacceptably slow response to markup interactions\n    *   Doesn’t seem to respect the ebook’s page layout markup\n*   MarginNote 3\n    *   Non-native styling and interaction model; clunky\n    *   Awful typography\n    *   Actually supports marginal notes\n*   Calibre\n    *   QT abomination; awful typography\n    *   No marginal notes\n*   FBReader\n    *   Cross-platform abomination UI; awful typography\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Few digital reading environments support marginal notes",
+      "linkingNoteSlug": "zGsRWkonFv1KGAsWwiYA3he",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] and MarginNote are the only exceptions which come to mind. Note that neither supports EPUB! [[zX95uZHiGWNiNTDF3wETWtq:::All desktop EPUB readers are awful]] More recently, [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] Reader has added marginal notes. And they support EPUB—a rarity. Unfortunately, the PDF support is quite clunky."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My implementation of a reading inbox",
+      "linkingNoteSlug": "z4aipv9wyMg4qZGANaVjkrJ",
+      "contextBlocks": [
+        "I read e-books in Clearview, but I hate it (c.f. [[zX95uZHiGWNiNTDF3wETWtq:::All desktop EPUB readers are awful]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zB74H9CuWrosEuqve7jZyCo",
+    "zBeBbzwU8LAyi2D5jqBJpS",
+    "zGsRWkonFv1KGAsWwiYA3he",
+    "zAt1K9ARQYguinoHH8cfaqQ",
+    "zGsRWkonFv1KGAsWwiYA3he"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

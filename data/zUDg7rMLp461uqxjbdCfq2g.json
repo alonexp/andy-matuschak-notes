@@ -1,0 +1,9 @@
+{
+  "slug": "zUDg7rMLp461uqxjbdCfq2g",
+  "title": "Exploratory data analysis: 4 - Case study",
+  "contentMarkdown": "# Exploratory data analysis: 4 - Case study\n\nURL:: <https://openintro.shinyapps.io/ims-02-explore-04/>\n\n\n\n## Highlights\n\nQ. Write an R expression which quickly checks whether any `students` have `age > 10`.\nA. e.g. `sum(students$age > 10)` or `students %>% mutate(old = age > 10) %>% summarize(sum(old))` [↗](https://hyp.is/fPiLSGhWEeysjQNdhmSK-g/openintro.shinyapps.io/ims-02-explore-04/) [☉](orbit://task/Lm6YKUHAQIClJk7BA-12EA)\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

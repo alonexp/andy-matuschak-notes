@@ -1,0 +1,20 @@
+{
+  "slug": "zFPZrrrN1stEXJ7eRm7eQT1",
+  "title": "Broccoli",
+  "contentMarkdown": "# Broccoli\n\nSee also [[zNMhHEnSpkUKLYYfTZfhmSi:::Broccolini]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Broccolini",
+      "linkingNoteSlug": "zNMhHEnSpkUKLYYfTZfhmSi",
+      "contextBlocks": [
+        "See also [[zFPZrrrN1stEXJ7eRm7eQT1:::Broccoli]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNMhHEnSpkUKLYYfTZfhmSi"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

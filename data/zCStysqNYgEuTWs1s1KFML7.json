@@ -1,0 +1,22 @@
+{
+  "slug": "zCStysqNYgEuTWs1s1KFML7",
+  "title": "Computer-supported thinking",
+  "contentMarkdown": "# Computer-supported thinking\n\n==todo==\n\ne.g. \n\n*   [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]\n*   [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]]\n*   [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Backlit displays limit computers to interiors",
+      "linkingNoteSlug": "zDN6nH4MHc78Tq6opuSaRmw",
+      "contextBlocks": [
+        "I don’t need a whole workstation: I’d be thrilled if I could do even simple tasks like reading and writing documents outside. One could use physical documents, of course, but that excludes [[zCStysqNYgEuTWs1s1KFML7:::Computer-supported thinking]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zR6RRbCfY5rFkiimFnaJZKB",
+    "zTn3g4wTm1hbkNFUvLLjpev"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

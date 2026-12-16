@@ -1,0 +1,33 @@
+{
+  "slug": "zUdBBp4QwMGcUujgfbyBZcC",
+  "title": "Perhaps “practice systems”, not “memory systems”",
+  "contentMarkdown": "# Perhaps “practice systems”, not “memory systems”\n\n[[Michael Nielsen]] suggests that we should [[zKa9YkyLmK8ynFKCWZBDBpk:::Prefer “memory system” to “spaced repetition system”]], because spaced repetition is one idea among many which will make for a powerful memory system. But I wonder if even “memory” is too narrow a frame. What I’m really doing is creating a daily routine for *practice.* Systematized, orchestrated attention given to ideas I find interesting ([[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]]). Often, that really is memory-centric: I’m just maintaining certain declarative facts I’ve learned. But when I’m using these systems well, I’m often making new connections, thinking new thoughts, putting ideas to use. My instinct is that the more I do the latter, the more interesting and valuable those sessions get.\n\nThis seems particularly true when I think about [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]: my experience really has been that I need to do a bunch of application and problem solving to get transferrable understanding. So maybe it’s better to frame these systems as a venue for “practice”, rather than “memory”.\n\nOne side benefit of this notion is that it may help overcome [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]. People are used to practicing things they want to get better at. But they’re not used to thinking about memory so centrally. I wouldn’t want to over-index on that; it may well be that people just need to learn to understand the role of memory in difficult intellectual work. But I think their instinctive aversion to rote, unchanging retrieval is not totally misplaced (related: [[z7wCFe7MP9VeCVApcBLC7SN:::Idea-centric memory system]])\n\nOr… maybe “learning systems”, rather than “practice systems”? Too broad, really—connotes that instruction is included, too (and maybe it should be…). “Practice” keeps the focus on the daily ritual, the motion, the steady improvement. But it steers away from reflection, digestion, internalization—that’s less good.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zKa9YkyLmK8ynFKCWZBDBpk:::Prefer “memory system” to “spaced repetition system”]]; [[zUdBBp4QwMGcUujgfbyBZcC:::Perhaps “practice systems”, not “memory systems”]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer “memory system” to “spaced repetition system”",
+      "linkingNoteSlug": "zKa9YkyLmK8ynFKCWZBDBpk",
+      "contextBlocks": [
+        "[[Michael Nielsen]] points out (e.g. in [[z6yDMhNY6M7tp6UtnRBhe6G:::How to make memory systems widespread? - Michael Nielsen]]) that [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] inappropriately emphasizes one specific mechanism. The exciting prospect is for memory systems (and, indeed, *practice* systems—[[zUdBBp4QwMGcUujgfbyBZcC:::Perhaps “practice systems”, not “memory systems”]]) in general. Spaced repetition is one idea (well—really—several) of many which will be important in creating powerful such systems. For example, different methods of encoding of ideas into [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] prompts likely have more impact than details of spacing. The feeling of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is substantially defined by initial review—[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]] (i.e. no spacing, no repetition!)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Michael Nielsen",
+    "zKa9YkyLmK8ynFKCWZBDBpk",
+    "zPpaHZYKuBPyoDtgcsiZ9RV",
+    "zRTw8KaPErhSCyC2NYGHyP7",
+    "z3R2EmEqQz6CVZifHWYMB7B",
+    "z7wCFe7MP9VeCVApcBLC7SN"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

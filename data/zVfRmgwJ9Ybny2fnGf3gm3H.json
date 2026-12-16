@@ -1,0 +1,23 @@
+{
+  "slug": "zVfRmgwJ9Ybny2fnGf3gm3H",
+  "title": "Commercially-successful spaced repetition memory systems are all machine-graded",
+  "contentMarkdown": "# Commercially-successful spaced repetition memory systems are all machine-graded\n\nAnki, Mnemosyne, and SuperMemo are self-graded. [[zPKTfTLmK2LQEYQmzgV2JRw:::Duolingo]], Memrise, and [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] (for the most part) are machine-graded. The [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] products with widespread adoption and significant commercial success are all machine-graded.\n\nI had initially thought that might be because the commercial products’ revenue models all rely on selling to teachers, but that isn’t true: all three seem to draw their revenues primarily from users (though Duolingo and Memrise are not profitable as of early 2020).\n\nI feel instinctively that there’s some relationship here with [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]: the marketing around these tools centers very much around “achieving learning outcomes,” and that creates an expectation (probably on both sides) of “getting a grade,” seeing accuracy numbers go up, etc.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Self-grading vs. machine-grading in spaced repetition memory systems",
+      "linkingNoteSlug": "zScaVuH9r2pwo24iD3f39bU",
+      "contextBlocks": [
+        "Interestingly, [[zVfRmgwJ9Ybny2fnGf3gm3H:::Commercially-successful spaced repetition memory systems are all machine-graded]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPKTfTLmK2LQEYQmzgV2JRw",
+    "zNeYdw8ag4qijewtZ3BEc9J",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z4ULp2KUgq3hBCJMWTUnLDX"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

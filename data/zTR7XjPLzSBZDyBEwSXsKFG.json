@@ -1,0 +1,11 @@
+{
+  "slug": "zTR7XjPLzSBZDyBEwSXsKFG",
+  "title": "nbdev",
+  "contentMarkdown": "# nbdev\n\nA programming environment built on top of [[zC1rCKRuwyZixzuoDdnrNxQ:::Jupyter]] intended to smooth over the barrier between the exploratory development elements of notebook environments and the production programming elements of professional IDEs. It turns your Jupyter notebooks into “real” Python modules, allows bidirectional editing in external editors, adds support for testing, continuous integration, dependencies, version control, documentation export, and so on.\n\n[nbdev: use Jupyter Notebooks for everything · fast.ai](https://www.fast.ai/2019/12/02/nbdev/)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zC1rCKRuwyZixzuoDdnrNxQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

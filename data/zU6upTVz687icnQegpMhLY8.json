@@ -1,0 +1,34 @@
+{
+  "slug": "zU6upTVz687icnQegpMhLY8",
+  "title": "Most dynamic representations developed for communication aren’t very enabling",
+  "contentMarkdown": "# Most dynamic representations developed for communication aren’t very enabling\n\nInteractive diagrams and small embedded sandbox simulations in [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] may help the author get their point across, but they’re rarely useful as independent environments for the reader to think in. These elements’ main purpose is to help the reader more effectively understand the point the author wants to make.\n\nAuthors will often pay lip service to open-ended exploration and problem-solving. One common trope is giving the reader a sandbox at the end of an article. This rarely leads to anything interesting. That’s because such environments are primarily designed to help the author get their point across—rather than as a generally-useful environment to help the reader (or the author) think about problems in that domain. (See [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]] and [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]])\n\nI think this is part of why [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] and similar media don’t seem to add up to creating an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] for readers, even though dozens have now been created. They’re striking, they’re often more *interesting* to read than normal articles, and the dynamic elements  often make it easier to understand the author, but one doesn’t walk away from the article with the dynamic environment in one’s pocket, so to speak.\n\n“Applets” like [PhET’s](https://phet.colorado.edu/en/simulations/category/new) would seem to address this issue, but they fall in a deeper crack: too shallow for serious thought; too complex to communicate anything without narrative. (See [Narrated explorables: three mental models](https://medium.com/khan-academy-early-product-development/narrated-explorables-three-mental-models-e16e0d80e4c1) for more on that last point)\n\n## Specific examples\n\nEarth: A Primer is spectacular in many ways, but it still falls prey to this problem. Its geological simulations were designed to be playful and interesting and useful to communication. They weren’t designed to think about problems in geology. So they’re fun to play with, but not much more.\n\nMathematica notebooks and other [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]] take a different direction. Those environments are designed primarily for thinking about hard problems; communication is a secondary concern. It shows!\n\n[[zMjVwTZCK3vJmfxqexQVYYQ:::Cantor]] is another counter-example. Those number blocks were designed “sandbox-first,” to facilitate open-ended exploration about quantity. So when they’re embedded as interactive figures in an article, they need extra features layered on top (recorded interactions, voice-overs, etc) to be usable for communication.\n\n---\n\n## References\n\nTweetstorm about this: <https://twitter.com/andy_matuschak/status/1305264246331039744>\n\nFarrar, S., Khoe, M.-L., & Matuschak, A. (2017, August 31). Numbers at play: Dynamic toys make the invisible visible. Retrieved December 31, 2019, from <https://early.khanacademy.org/cantor/>\n\nGingold, C. (2015). *Earth: A Primer*. Retrieved from  [https://www.earthprimer.com](https://www.earthprimer.com/) \n\nMatuschak, A. (2018, October 27). Narrated explorables: Three mental models. Retrieved December 31, 2019, from <https://medium.com/khan-academy-early-product-development/narrated-explorables-three-mental-models-e16e0d80e4c1>\n\nConversation with Michael Nielsen, 2019-11-05\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Powerful enabling environments focus on expert use",
+      "linkingNoteSlug": "zY3aLuvtsYS54QnymGKFGwg",
+      "contextBlocks": [
+        "Representation design is one of the most important parts of designing enabling environments ==TODO write note==. Representations designed specifically for simplified versions of an activity usually won’t also enable expert practice. That means these representations have limited power. (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]]) Worse: they’ll often be *discontiguous* with representations used by experts. But representations designed for experts often can service novices. When apprentices are building their skills in environments of authentic practice, they may use simplified representations. But because those representations were conceived in the context of expert practice, they’re often contiguous with expert representations so they can evolve smoothly. (See also [[zU6upTVz687icnQegpMhLY8:::Most dynamic representations developed for communication aren’t very enabling]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[zU6upTVz687icnQegpMhLY8:::Most dynamic representations developed for communication aren’t very enabling]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRXEyTA5YxgqiBP3UE3C6si",
+    "z2huUCj3ko99HdzFcmEDfZD",
+    "z4wZFERkVVVVy6bN6BE8kQz",
+    "zRXEyTA5YxgqiBP3UE3C6si",
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "zLNcy2JiH3AGNaZjYkHzK9P",
+    "zMjVwTZCK3vJmfxqexQVYYQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

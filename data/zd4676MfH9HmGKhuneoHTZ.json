@@ -1,0 +1,102 @@
+{
+  "slug": "zd4676MfH9HmGKhuneoHTZ",
+  "title": "GPT-4",
+  "contentMarkdown": "# GPT-4\n\n[[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] from [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]], released March 2023.\n\nAs far as I can tell from the paper, it’s a (weak, amnesiac) AGI: its performance on basically any short-lived intellectual task can match or exceed a typical well-educated teen. Astonishing.\n\nQ. GPT-2 FLOPs?\nA. $1.5 \\\\times 10^21$ ([source](https://ourworldindata.org/grapher/artificial-intelligence-training-computation?time=2017-12-05..latest)) [☉](orbit://task/JEQugtVrSs2NS1eeOH5IrA)\n\nQ. GPT-3 FLOPs?\nA. $3.1 \\\\times 10^23$ ([source](https://ourworldindata.org/grapher/artificial-intelligence-training-computation?time=2017-12-05..latest)) [☉](orbit://task/fES7uJM7Q5q71pMt9Jtnww)\n\nQ. GPT-4 FLOPs?\nA. $2.1 \\\\times 10^25$ ([source](https://ourworldindata.org/grapher/artificial-intelligence-training-computation?time=2017-12-05..latest)) [☉](orbit://task/eMFlHG4jS9Gb4ZmUJ57B4g)\n\nQ. A100 FLOPs?\nA. $3.1 \\\\times 10^14$ (312 TFLOPs; FP32) [☉](orbit://task/qy-NTKpTR4KGHGJBu6Tv0Q)\n\nQ. H100 FLOPs?\nA. $9.9 \\\\times 10^14$ (989 TFLOPs; FP32; SXM) [☉](orbit://task/7ZLYXBT0Sl-wOhDoeE_0_Q)\n\nQ. M1 Max FLOPs?\nA. $10^13$ (10.4 TFLOPs; FP32) [☉](orbit://task/TKDivd2xSMiu7tU2CK7yPg)\n\nQ. Nvidia RTX 4090 FLOPs?\nA. $8.3 \\\\times 10^13$ (82.6 TFLOPS; FP32) [☉](orbit://task/WPG4NF09T4eTMUNg49nPbA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs may perform better when given prompt-writing principles",
+      "linkingNoteSlug": "zPXE9jtKyU7AQRBmAUQrbWQ",
+      "contextBlocks": [
+        "The [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] community has figured out a lot of [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]. When I provide those to [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]], it seems to do a better job at generating spaced repetition prompts. Chain-of-thought-style prompting with respect to those hints may also help (i.e. “explain how the prompt fulfills each principle…”)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-3 can transform cloze deletion prompts into question-answer prompts",
+      "linkingNoteSlug": "zD2WjXZBgbYhQambBLt1N1t",
+      "contextBlocks": [
+        "Trying again with [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] on [[2023-06-14]], I had immediate success with this prompt: [[zQeMonXoPn55MAr1v8Qu776:::20230614095308]]. Also worked pretty well with GPT-3.5-turbo, though results were slightly less good."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance",
+      "linkingNoteSlug": "zJRDpsHzhrx87XxabV5jqXg",
+      "contextBlocks": [
+        "By combining the following insights, I’ve had success with [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] in [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]], usually on the first try:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can probably estimate whether two flashcards are functionally equivalent",
+      "linkingNoteSlug": "zJ7PMGzjcgBUoPjLUHBF9jn",
+      "contextBlocks": [
+        "In my simple tests so far, it seems that [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] could be used to assess [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]]-generated prompts versus a human benchmark (i.e. for [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can probably estimate whether one prompt will spoil retrieval of another",
+      "linkingNoteSlug": "zK9Y15pCnRMLoxUahLCzdyc",
+      "contextBlocks": [
+        "Some quick experiments with [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] suggest that it can probably classify reasonably accurately whether two prompts “conflict” in this way. We could use this to “spread out” very similar prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "The primary interaction pattern with the device is to press and hold its face plate, and to speak a query aloud. What distinguishes this interaction from Siri and its ilk? The query is evaluated not via POFAI-style heuristic trees, but rather via GPT-3.5 and [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]], with [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]] through appropriate contextual information like location and user data (calendar, messages, contacts, recent queries, etc). It also appears to implement something like the [[zBzzyxdsc9WbM8NrdPtgDuK:::Reason+Act pattern]], so that for instance information about music or specific locations can be supplied to response generation; the model can output action plans which include things like sending a message, playing a song, and so on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI-generated UIs",
+      "linkingNoteSlug": "z8hrCBZfAzbJ8G6E13oPM3g",
+      "contextBlocks": [
+        "[[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] can generate and iterate on simple GUI applications on the fly from text specifications. It’s primitive, but it’s the beginning of something. In the future, will it become as common to create and use ad-hoc interfaces which perfectly suit one’s immediate needs as to use expert-designed “apps”?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "Rutherford (2003), on Benjamin (1988): “He suggested instead that cultural inertia, resistance to technology, or “simply old-fashioned resistance to change” (p. 711) contributed to the machine’s failure to thrive. He also noted the general failure of educational technologies (the teaching machine among them) that appear to invalidate the student-teacher bond — a bond that has traditionally been seen as an essential ingredient in the learning process.” On that latter point, see also [[zBpEx9YRNeGS6hSuE1ajWMd:::Dan Meyer]]’s comments on [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] in education; e.g. [It’s Pretty Clear That These Math Students Aren’t Interested in Learning From an AI Chatbot Tutor](https://danmeyer.substack.com/p/its-pretty-clear-that-these-math): “I can just say, as simply and emphatically as possible, that when K-12 students are in a classroom with other humans trying to learn mathematics, the majority of them do not wish to have a conversation with their computer. They wish to have conversations with the other humans. They do not wish to be complimented and seen as smart and successful by their computer. They wish to be complimented and seen as smart and successful by the humans in whom they have invested their social capital”."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic major system",
+      "linkingNoteSlug": "zB7hRJNkn132ij8umFSs4Yp",
+      "contextBlocks": [
+        "Fun little experiment morning of [[2023-11-22]]: with some feedback and guidance, I could get [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] to generate good mnemonic phrases for numbers I want to remember. e.g. the permittivity of free space is 8.85x10^-12 F/m. It suggested “vaffle dino”. A dinosaur made of waffle! Great image! Was able to generate a pretty good visualization too, though it had trouble iterating in the way I wanted."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What kinds of learning will be valuable in a world with powerful AI?",
+      "linkingNoteSlug": "z87oraZZE1ibHPZBJ81KQdo",
+      "contextBlocks": [
+        "I find it very helpful to focus my attention on hard boundaries on what an AI can do—boundaries which don’t really come from its reasoning ability. For instance, right now, when I ask [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] to translate code from Javascript to Python, it makes mistakes; so I need enough understanding of both those languages to supervise it. But that’s a parochial state of affairs. The model had all the information it needed to perform the task; there was an objective “right” answer; it just wasn’t “smart” enough. It could have been. (Though I suppose that theoretically, the halting problem means no program can always perform program translation 100% correctly.) So, maybe, the knowledge I need to supervise this translation won’t be needed in the future. But some knowledge is not like this:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "When is AGI likely?",
+      "linkingNoteSlug": "zFcfxfF6h9hXTQxzir28p8f",
+      "contextBlocks": [
+        "First off, I’ll express a somewhat controversial take: [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] *is* a weak, slow, amnesiac AGI. Based simply on its wide-ranging test performance, in almost all cases, if you give it a short-lived intellectual task, it will perform as well as or (often much) better than a typical well-educated teenager. To me, that’s obviously an artificial general intelligence of some kind, though of course still qualified with several meaningful asterisks.",
+        "\\[This test is no longer running, but it would require that the AI answer 20 consecutive questions and that judges can’t distinguish it from a human. [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] would fail this because it would divulge that it’s a bot, its personality is too obvious, and it (probably?) couldn’t keep up clarity for 20 questions. But it’s surprisingly close.]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA",
+    "zWBf9to9Ye3jBWqybfU1Q5w"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

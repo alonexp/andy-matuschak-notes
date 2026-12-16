@@ -1,0 +1,30 @@
+{
+  "slug": "zA1qR46oWJiAvef3zxVWki",
+  "title": "Grounded claims, after Qian et al",
+  "contentMarkdown": "# Grounded claims, after Qian et al\n\nWhen researchers synthesize knowledge (for instance by reading academic literature) they must assemble a densely connected web of “grounded claims”: precise statements including enough context (sources, evidence, scope, connections) to help the researcher practically use the claim in practice.\n\nThis construct is related to my practice of factoring notes so that they can have sharp titles acting like APIs ([[zDh1yhNFQNxDEre12B4zd8k:::Evergreen note titles are like APIs]]). Both notions emphasize atomicity and precision. Grounded claims emphasize evidence and provenance to a greater degree. Evergreen note titles have a somewhat broader scope, since they’re not necessarily trying to be statements of fact (e.g. [[z3CX38AdFzNGcujEwctVj5X:::To what extent is exceptional ability heritable?]]).\n\nThis figure (Qian et al, 2019) illustrates a claim with its grounding context:\n![](BearImages/01423556-BA73-4C5F-ACC6-4DF03F1D80EB/ABE6921F-3875-4A56-AE08-B8784E108A24.png)\n\n---\n\n## References\n\nQian, X., Erhart, M. J., Kittur, A., Lutters, W. G., & Chan, J. (2019). Beyond iTunes for Papers: Redefining the Unit of Interaction in Literature Review Tools. Conference Companion Publication of the 2019 on Computer Supported Cooperative Work and Social Computing, 341–346. <https://doi.org/10.1145/3311957.3359455> [[zMbjDnwkjqY1UKeUA73wMfZ:::Qian et al - Beyond iTunes for Papers - Redefining the Unit of Interaction in Literature Review Tools]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen note titles are like APIs",
+      "linkingNoteSlug": "zDh1yhNFQNxDEre12B4zd8k",
+      "contextBlocks": [
+        "Related: [[zA1qR46oWJiAvef3zxVWki:::Grounded claims, after Qian et al]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Qian et al - Beyond iTunes for Papers - Redefining the Unit of Interaction in Literature Review Tools",
+      "linkingNoteSlug": "zMbjDnwkjqY1UKeUA73wMfZ",
+      "contextBlocks": [
+        "Zotero and similar software orients literature review and knowledge synthesis around the {*paper*} as the fundamental unit, but {[[zA1qR46oWJiAvef3zxVWki:::Grounded claims, after Qian et al]]} may be a more suitable atom for cognitive supports. [☉](orbit://task/xHftEEQJW12VIlLOqSTePA)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDh1yhNFQNxDEre12B4zd8k",
+    "z3CX38AdFzNGcujEwctVj5X",
+    "zMbjDnwkjqY1UKeUA73wMfZ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

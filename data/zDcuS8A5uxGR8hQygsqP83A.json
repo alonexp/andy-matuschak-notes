@@ -1,0 +1,60 @@
+{
+  "slug": "zDcuS8A5uxGR8hQygsqP83A",
+  "title": "Zettelkasten",
+  "contentMarkdown": "# Zettelkasten\n\nThe 20th-century German sociologist Niklas Luhmann managed to publish 70 books. He credits much of his success to his Zettelkasten, or “slip box.” It’s an unusual system for developing ideas over long periods of time by slowly iterating on thousands of atomic slips of paper, all densely linked to each other. Over time, it evolved into what Luhmann considered to be an independent thought partner in his research, capable of carrying on a conversation with him and eliciting ideas which genuinely surprised him.\n\nThough Luhmann is often mentioned most in association with the concept, it apparently significantly predates him:\n\n> Born out of the commonplace tradition with modifications by Conrad Gessner (1516-1565) and descriptions by Johann Jacob Moser (1701–1785), the Zettelkasten, a German word translated as “slip box”, is generally a collection of highly curated atomic notes collected on slips of paper or index cards. \n\n—[Chris Aldrich](https://boffosocko.com/2021/07/03/differentiating-online-variations-of-the-commonplace-book-digital-gardens-wikis-zettlekasten-waste-books-florilegia-and-second-brains/)\n\nArno Schmidt, a modernist German author, used this method extensively and published a book called Zettels Traum (“Slip Dream”) which interpolates scholarly commentary (in a zettel-ish style) with a primary narrative. ([video](https://vimeo.com/6422567), [article](https://www.zinzin.com/observations/2013/who-was-arno-schmidt-and-what-is-zettels-traum-some-evidentiary-fragments/))\n\nSee also: [[zQvwwb95vzcHcpow3GWy5Wi:::Similarities and differences between evergreen note-writing and Zettelkasten]]\n\n---\n\n## References\n\nLuhmann, N. (1992). Communicating with Slip Boxes. In A. Kieserling (Ed.), & M. Kuehn (Trans.), Universität als Milieu: Kleine Schriften (pp. 53–61). Retrieved from <http://luhmann.surge.sh/communicating-with-slip-boxes>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes",
+      "linkingNoteSlug": "z5E5QawiXCMbtNtupvxeoEX",
+      "contextBlocks": [
+        "This concept is of course enormously indebted to the notion of a [[zDcuS8A5uxGR8hQygsqP83A:::Zettelkasten]]. See [[zQvwwb95vzcHcpow3GWy5Wi:::Similarities and differences between evergreen note-writing and Zettelkasten]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "My practice of writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] is heavily inspired by Niklas Luhmann’s [[zDcuS8A5uxGR8hQygsqP83A:::Zettelkasten]] practice and its contemporary advocates. I use a different term both because there are some distinctions and because I want to give myself space to explore ideas in this space apart from the culture surrounding Zettelkasten, which has its own prior values and proclivities."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People who write extensively about note-writing rarely have a serious context of use",
+      "linkingNoteSlug": "z51q8prEJzs5Jqa5WPThYoV",
+      "contextBlocks": [
+        "Luhmann, by contrast, barely wrote about his [[zDcuS8A5uxGR8hQygsqP83A:::Zettelkasten]]: he focused on his prolific research output, then published a couple small essays about his practices near the end of his career."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "introducing the [[zDcuS8A5uxGR8hQygsqP83A:::Zettelkasten]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Lila - Robert Pirsig",
+      "linkingNoteSlug": "z7bj6Y9joR2U7KhkazksegZ",
+      "contextBlocks": [
+        "This novel includes several vignettes of a [[zDcuS8A5uxGR8hQygsqP83A:::Zettelkasten]]-like system, with which the book itself was apparently written."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zDcuS8A5uxGR8hQygsqP83A:::Zettelkasten]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQvwwb95vzcHcpow3GWy5Wi"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

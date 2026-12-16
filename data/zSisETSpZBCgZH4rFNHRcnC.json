@@ -1,0 +1,79 @@
+{
+  "slug": "zSisETSpZBCgZH4rFNHRcnC",
+  "title": "Application prompts should vary when repeated",
+  "contentMarkdown": "# Application prompts should vary when repeated\n\n[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]], but [[zXAYq9zGTGq99CqwBtLwyGq:::Answers to application prompts shouldn’t be drawn from memory]]. Our simple solution is that we’ll ask readers different questions each time, so that readers are always computing the answer anew.\n\nAs a practical matter, there will only be a handful of variations, since they’re hand-authored: [[z3NDe3nR9hvqRqWWtvZdxe7:::Application prompt variations are challenging to automate]]. But because they’ll be presented across many weeks, readers will be unlikely to memorize the answers.\n\nWe’re targeting around 5 variations per prompt, but implementations should support variable variation counts.\n\n---\n\nQ. What happens if the question asked by an application prompt in the mnemonic medium doesn’t vary from session to session?\nA. The application prompt turns into a recall prompt. [☉](orbit://task/piz9xqLcSEuBwzRl68RsAQ)\n\n---\n\n## References\n\nConversation with Michael Nielsen, 2020-01-17\n\nConversation with Michael Nielsen, 2020-01-20\n\n> Given all this, I'm inclined to (a) write targetting 5 variations; (b) design it so the number of variations is allowed to be variable.  So, e.g., if sometimes I get lazy and just have 3 or 4 variations, that's fine. But if I'm sometimes inspired and write 8, that should be fine as well.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can help readers apply what they’ve learned through simple application prompts",
+      "linkingNoteSlug": "zJoWJEpRvrjnm2zL3gdxBjg",
+      "contextBlocks": [
+        "For example, in addition to prompts asking the reader to recall the matrix representation of the quantum  `X` gate, we might ask the reader to *apply* that knowledge by finding the output of a circuit with the `X` gate applied to `(|0> - |1>) / sqrt(2)`. And then next time, we might ask the reader `What is X(0.8|0> + 0.6|1>)?`: [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can be adapted to author an experience which unfolds over time",
+      "linkingNoteSlug": "zKRrv2DmKp3VyDEp3oXrKXQ",
+      "contextBlocks": [
+        "The initial instantiation of the medium in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] doesn’t do much with this, authorially. Readers see the same material every review session. Insofar as that material changes (e.g. via [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]), the evolutions aren’t constructed with calendar time specifically in mind."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Answers to application prompts shouldn’t be drawn from memory",
+      "linkingNoteSlug": "zXAYq9zGTGq99CqwBtLwyGq",
+      "contextBlocks": [
+        "The tasks described in [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]] push readers to *use* what they’ve learned to produce an answer. These prompts won’t do their job if readers can just memorize the answers: then they’ll become recall prompts. Our simple solution is [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s prompts act both as application prompts and recall prompts",
+      "linkingNoteSlug": "zUoZHzEPeQFKaUTYctg9fqq",
+      "contextBlocks": [
+        "This is like an application prompt in the sense that the reader is being asked to apply what they’ve learned (this prompt tests several notions, principally that `.` doesn’t match `\\n`). In the context of the lesson introducing that concept, this is very much an application prompt. But this is *unlike* an application prompt because it reappears verbatim the next day, and several days after that, and so on, contra [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]. [[zXAYq9zGTGq99CqwBtLwyGq:::Answers to application prompts shouldn’t be drawn from memory]], so the prompt *becomes* a recall prompt after the first presentation or two."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Simple application prompts can be presented the same way as recall prompts in the mnemonic medium",
+      "linkingNoteSlug": "zRWhksKQuUrhBQLBANgEL8y",
+      "contextBlocks": [
+        "While [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]], those variations can reasonably be grouped as a single “prompt”/“exercise” entity which accrues progress as its constituents are completed.",
+        "The system should present different question/answer pairs each time ([[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]), grouped within a single “prompt”/“exercise” entity that accrues progress."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompts are much harder to write than recall prompts",
+      "linkingNoteSlug": "z2EgZth9aD42QbGnFAggerw",
+      "contextBlocks": [
+        "[[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]. Generating those variations is costly, and [[z3NDe3nR9hvqRqWWtvZdxe7:::Application prompt variations are challenging to automate]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent can application prompts supplant recall prompts in the mnemonic medium?",
+      "linkingNoteSlug": "zMPNEnSC5ihp5MNMdxNJNdJ",
+      "contextBlocks": [
+        "If we gave them just this one question, I wouldn’t necessarily expect their declarative knowledge of `e` to end up solid: they’d likely end up memorizing the answer to this question. [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]], so imagine that instead we also ask a bunch of variants like:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quantum Country lacks a coherent spatial representation of the mnemonic medium’s cards as objects",
+      "linkingNoteSlug": "zPYQGQSsYZQbhhSe2R13xUM",
+      "contextBlocks": [
+        "The variations described in [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]] further complicate matters: the question variations belong to some unseen “whole” which is never represented as an object in the interface, instead seen through representations which shift over time."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJoWJEpRvrjnm2zL3gdxBjg",
+    "zXAYq9zGTGq99CqwBtLwyGq",
+    "z3NDe3nR9hvqRqWWtvZdxe7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

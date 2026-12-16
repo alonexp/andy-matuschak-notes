@@ -1,0 +1,34 @@
+{
+  "slug": "z2Nv3jADtpYcgbCXww7nSEG",
+  "title": "Most people read ineffectively",
+  "contentMarkdown": "# Most people read ineffectively\n\n*   [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]], but most reading does not\n    *   [[zL33c5cHy4bH7HvMcv2py9H:::People seem to forget most of what they read, and they mostly don’t notice]]\n    *   [[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]]\n    *   [[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]], but most people don’t write about what they read\n    *   Of those that do, [[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]\n    *   However! [[z12PGwFx275xTmGHazNgQbn:::The most effective readers and thinkers I know don’t take notes when reading]]\n*   [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]], but most people read linearly\n\n---\n\n## References\n\nMatuschak, A. (2019 0). *Why books don’t work*. <https://andymatuschak.org/books>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Write about what you read to internalize texts deeply",
+      "linkingNoteSlug": "zB74H9CuWrosEuqve7jZyCo",
+      "contextBlocks": [
+        "indeed: [[z2Nv3jADtpYcgbCXww7nSEG:::Most people read ineffectively]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Knowledge work as serious discipline",
+      "linkingNoteSlug": "zAVF3mepMcuTWVUJaeHTL77",
+      "contextBlocks": [
+        "[[z2Nv3jADtpYcgbCXww7nSEG:::Most people read ineffectively]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTn3g4wTm1hbkNFUvLLjpev",
+    "zL33c5cHy4bH7HvMcv2py9H",
+    "z59PYkSdPeznr95fco4GRQx",
+    "zKiPFE1KYieeAJs3cEaCtdf",
+    "zDfV5GX8kKScLkE8Dq1rFUk",
+    "z12PGwFx275xTmGHazNgQbn",
+    "zGyuqjqaSGWzT9ndJJVxiaw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

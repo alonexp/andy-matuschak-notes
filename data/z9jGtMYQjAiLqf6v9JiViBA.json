@@ -1,0 +1,30 @@
+{
+  "slug": "z9jGtMYQjAiLqf6v9JiViBA",
+  "title": "Preventing AI proliferation seems hard",
+  "contentMarkdown": "# Preventing AI proliferation seems hard\n\nI’m wary of solutions to [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] which involve a small number of organizations maintaining exclusive control over these systems:\n\n*   This seems like an unstable equilibrium prone to defection and slips.\n    *   [[zJVL2EaAnPYiaMdJ17rjvtu:::LLaMa]]’s weights leaked in roughly a week. And [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]] thinks that was good, [wants to open-source Llama’s weights](https://twitter.com/jeremyphoward/status/1644045374078988289) ([original](https://twitter.com/ylecun/status/1643945742850031616)).\n*   Steady algorithmic advances will continuously lower the barriers to training “indie models”.\n*   Massive security breaches of high-value computer systems occur somewhat routinely.\n*   What about all the ex-employees of the big AI labs?\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "Related: [[z9jGtMYQjAiLqf6v9JiViBA:::Preventing AI proliferation seems hard]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aligned AI still poses terrible risk",
+      "linkingNoteSlug": "zKq6HTNzSFCPucsDhP8SQtk",
+      "contextBlocks": [
+        "For example, there’s [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]]: an AI which is perfectly aligned with a terrorist’s values can still create a horrific bioweapon. To avoid this problem with alignment alone, we must ensure that AI remains aligned to, and absolutely and perfectly controlled by, some entity with desirable values. But [[z9jGtMYQjAiLqf6v9JiViBA:::Preventing AI proliferation seems hard]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zJVL2EaAnPYiaMdJ17rjvtu",
+    "zX5joMB2udc23Dd5WXkFvs3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

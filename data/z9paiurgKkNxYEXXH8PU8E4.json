@@ -1,0 +1,39 @@
+{
+  "slug": "z9paiurgKkNxYEXXH8PU8E4",
+  "title": "AI misalignment risk",
+  "contentMarkdown": "# AI misalignment risk\n\n[[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] due to an AI (generally people are worried about ASI here) acting against its operators’ wishes. Generally people worried about this worry about it causing our total extinction, though of course intermediate possibilities also exist. [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] is about preventing this risk.\n\nRelated:\n\n*   [[zDRCscv31zg2GBcWc8FDPuT:::Can humanity live with a misaligned ASI?]]\n\n## References\n\n[[zVr1sJb8tT32k571iJxUifZ:::Ngo et al. The Alignment Problem from a Deep Learning Perspective (2023)]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "[[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Eliezer Yudkowsky",
+      "linkingNoteSlug": "zRUxLPjCEZvWYEQCdjgxGRe",
+      "contextBlocks": [
+        "Created [[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]] and a primary instigator of the modern [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] scene. Focused on catastrophic [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Can humanity live with a misaligned ASI?",
+      "linkingNoteSlug": "zDRCscv31zg2GBcWc8FDPuT",
+      "contextBlocks": [
+        "Say that we get lucky and get a slow take-off, but we don’t figure out alignment very quickly, either. Can we learn how to live with the [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]] posed by this nascent super intelligence?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zWdH18WY84nxY2YhLVyCyX6",
+    "zDRCscv31zg2GBcWc8FDPuT",
+    "zVr1sJb8tT32k571iJxUifZ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

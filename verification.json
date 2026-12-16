@@ -1,0 +1,414 @@
+{
+  "generated_at": "2026-12-16T11:51:25Z",
+  "verdict": "PASS",
+  "failures": [],
+  "anomalies": [],
+  "warnings": [],
+  "summary": {
+    "notes": 2003,
+    "local_notes_checked": 2003,
+    "local_data_checked": 2003,
+    "local_hash_issues": 0,
+    "local_md_issues": 0,
+    "fetch_attempted": 2003,
+    "fetch_http_200_parsed": 2003,
+    "fetch_missing": 0,
+    "title_mismatches": 0,
+    "title_sha_mismatches": 0,
+    "content_sha_mismatches": 0,
+    "content_bytes_mismatches": 0,
+    "fresh_stats_mismatches": 0,
+    "sample_count": 18,
+    "sample_passed": 18,
+    "sample_failed": 0,
+    "unresolved_targets_reprobed": 317,
+    "unresolved_target_status_counts": {
+      "404": 317
+    },
+    "unresolved_targets_now_live": 0,
+    "manifest_unavailable_sample_reprobed": 20,
+    "manifest_unavailable_sample_status_counts": {
+      "404": 20
+    },
+    "assets_mirrored_verified": 464,
+    "assets_missing_recorded": 2,
+    "assets_total_bytes": 484151503,
+    "source_manifest_recheck": {
+      "status": 200,
+      "attempts": 1,
+      "error": null,
+      "sha256": "15604b4dbcef6d061f21866d64c39f4d4487dfb1c26b8ebb5f3bc3eac1a84fcb",
+      "entries": 5862,
+      "unique_slugs": 3918,
+      "stored_sha256": "15604b4dbcef6d061f21866d64c39f4d4487dfb1c26b8ebb5f3bc3eac1a84fcb",
+      "unchanged": true
+    }
+  },
+  "sample_results": [
+    {
+      "slug": "zWfAoTKF7wKKivTbh7kQLPK",
+      "title": "About these notes",
+      "md_chars": 1514,
+      "md_plain_chars": 1155,
+      "rendered_chars": 1155,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 205,
+      "rendered_tokens": 205,
+      "matched_tokens": 205,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "z6o812Byd7FbDk3t6bPTa5d",
+      "title": "PDF",
+      "md_chars": 10,
+      "md_plain_chars": 3,
+      "rendered_chars": 3,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 1,
+      "rendered_tokens": 1,
+      "matched_tokens": 1,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "z7EuuFrSgYUU9hykNZJJPUP",
+      "title": "CHI",
+      "md_chars": 10,
+      "md_plain_chars": 3,
+      "rendered_chars": 3,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 1,
+      "rendered_tokens": 1,
+      "matched_tokens": 1,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "title": "Vision Pro",
+      "md_chars": 48435,
+      "md_plain_chars": 45225,
+      "rendered_chars": 45221,
+      "ratio": 0.9999,
+      "coverage": 1.0,
+      "md_tokens": 7734,
+      "rendered_tokens": 7734,
+      "matched_tokens": 7734,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zPQ2ZZdMCQqRFF1E7nBKAM9",
+      "title": "Reflections on 2020 as an independent researcher",
+      "md_chars": 40672,
+      "md_plain_chars": 38807,
+      "rendered_chars": 38816,
+      "ratio": 1.0002,
+      "coverage": 1.0,
+      "md_tokens": 6602,
+      "rendered_tokens": 6605,
+      "matched_tokens": 6602,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [
+        [
+          "1",
+          1
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "3",
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "slug": "zAQj4GEE7PWDDcSreCGHTP9",
+      "title": "In the Cells of the Eggplant - Chapman",
+      "md_chars": 36654,
+      "md_plain_chars": 32937,
+      "rendered_chars": 32937,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 5351,
+      "rendered_tokens": 5351,
+      "matched_tokens": 5351,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "z4aHDptpw3omTUsaMq1wRpj",
+      "title": "Log: improve background domain knowledge",
+      "md_chars": 23055,
+      "md_plain_chars": 20793,
+      "rendered_chars": 20793,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 3281,
+      "rendered_tokens": 3281,
+      "matched_tokens": 3281,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zKPv6qkSErdRGqyryvgS2wS",
+      "title": "Mnemonic medium",
+      "md_chars": 8245,
+      "md_plain_chars": 5492,
+      "rendered_chars": 5492,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 844,
+      "rendered_tokens": 844,
+      "matched_tokens": 844,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zCAUiGe5aHakEY2F6YMdamU",
+      "title": "Self-Therapy - Earley",
+      "md_chars": 12125,
+      "md_plain_chars": 8218,
+      "rendered_chars": 8218,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 1511,
+      "rendered_tokens": 1511,
+      "matched_tokens": 1511,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zHuC7w2YnQrzoF44XwUKCoV",
+      "title": "Chapter 13 Inference with mathematical models | Introduction to Modern Statistics",
+      "md_chars": 23366,
+      "md_plain_chars": 13718,
+      "rendered_chars": 13759,
+      "ratio": 1.003,
+      "coverage": 0.997,
+      "md_tokens": 2355,
+      "rendered_tokens": 2361,
+      "matched_tokens": 2348,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [
+        [
+          "Z",
+          2
+        ],
+        [
+          "2",
+          2
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "x1x1x",
+          1
+        ],
+        [
+          "x2x2x",
+          1
+        ]
+      ],
+      "extra_tokens": [
+        [
+          "13",
+          1
+        ],
+        [
+          "foundations",
+          1
+        ],
+        [
+          "html",
+          1
+        ],
+        [
+          "x1x1x1",
+          1
+        ],
+        [
+          "x2x2x2",
+          1
+        ],
+        [
+          "Z1",
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "slug": "z4QXCRm7gfK3Rw7Zma5ETBd",
+      "title": "The capacity to be alone",
+      "md_chars": 1713,
+      "md_plain_chars": 1622,
+      "rendered_chars": 1622,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 286,
+      "rendered_tokens": 286,
+      "matched_tokens": 286,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zG2RNJeLaP4i6rk3PF6aRzN",
+      "title": "Deck of cards as non-fiction medium",
+      "md_chars": 359,
+      "md_plain_chars": 295,
+      "rendered_chars": 295,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 53,
+      "rendered_tokens": 53,
+      "matched_tokens": 53,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "z8VaTq89LUfrqdxFG2BrF8F",
+      "title": "Cherries",
+      "md_chars": 15,
+      "md_plain_chars": 8,
+      "rendered_chars": 8,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 1,
+      "rendered_tokens": 1,
+      "matched_tokens": 1,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zRjguCrsEK2Yh31J1vjXKMu",
+      "title": "Calm technology",
+      "md_chars": 2218,
+      "md_plain_chars": 1222,
+      "rendered_chars": 1222,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 183,
+      "rendered_tokens": 183,
+      "matched_tokens": 183,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zKMdUvghDYaHbMFa8xfLLuG",
+      "title": "Artichoke",
+      "md_chars": 16,
+      "md_plain_chars": 9,
+      "rendered_chars": 9,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 1,
+      "rendered_tokens": 1,
+      "matched_tokens": 1,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zJVYdtDqVvFbBDaF1fbW5ZT",
+      "title": "Anderson et al. - 1985 - Intelligent Tutoring Systems",
+      "md_chars": 4168,
+      "md_plain_chars": 3748,
+      "rendered_chars": 3744,
+      "ratio": 0.9989,
+      "coverage": 1.0,
+      "md_tokens": 602,
+      "rendered_tokens": 602,
+      "matched_tokens": 602,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zMjVwTZCK3vJmfxqexQVYYQ",
+      "title": "Cantor",
+      "md_chars": 424,
+      "md_plain_chars": 288,
+      "rendered_chars": 288,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 43,
+      "rendered_tokens": 43,
+      "matched_tokens": 43,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    },
+    {
+      "slug": "zT8UTKmMGm5n99i3brquHUm",
+      "title": "All-you-can-read subscription services",
+      "md_chars": 690,
+      "md_plain_chars": 294,
+      "rendered_chars": 294,
+      "ratio": 1.0,
+      "coverage": 1.0,
+      "md_tokens": 48,
+      "rendered_tokens": 48,
+      "matched_tokens": 48,
+      "tail_match": true,
+      "rendered_container_found": true,
+      "missing_tokens": [],
+      "extra_tokens": [],
+      "passed": true
+    }
+  ]
+}

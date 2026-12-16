@@ -1,0 +1,2016 @@
+# Andy Matuschak's Public Notes — Archive Index
+
+- Source: <https://notes.andymatuschak.org/>
+- Notes archived: **2003**
+- First note fetch: `2026-12-16T10:44:44Z`
+- Last note fetch: `2026-12-16T11:00:56Z`
+- Browseable raw Markdown files: `notes/<slug>.md`
+- Structured manifest: [`manifest.json`](manifest.json)
+- Link graph and unresolved targets: [`links.json`](links.json)
+- Verification report: [`VERIFICATION.md`](VERIFICATION.md)
+
+## All notes (alphabetical by title)
+
+- [Obsession as high-order bit](notes/zTYb9ysCATFYCnvay3V5sF2.md) — `zTYb9ysCATFYCnvay3V5sF2`
+- [10 GUI](notes/zTFkdL4jzcxs7sfSrwrQ8VR.md) — `zTFkdL4jzcxs7sfSrwrQ8VR`
+- [103 Bits of Advice I Wish I Had Known - Kevin Kelly](notes/zDb25iwC1DhVuy1139nsdHq.md) — `zDb25iwC1DhVuy1139nsdHq`
+- [2020-02-24 Patron update - Ratcheting progress in tools for thought](notes/zDp7XpZGSqCXHiatcYgqcxV.md) — `zDp7XpZGSqCXHiatcYgqcxV`
+- [2020-05-27 Patreon update - Bringing ideas into your Orbit](notes/z88DbhHNrGchNZSndjgw3sF.md) — `z88DbhHNrGchNZSndjgw3sF`
+- [2020-06-15 Patreon update - Armories for tool-maker / tool-user collaborations](notes/zWV2yPQUJWNm6MfbbxT1Tur.md) — `zWV2yPQUJWNm6MfbbxT1Tur`
+- [2020-07-28 - Timeful texts](notes/zWCmm4xBhzeviqd5XLkVpCW.md) — `zWCmm4xBhzeviqd5XLkVpCW`
+- [2020-08-20 Patreon update - “Skip”: exponential-backoff deferral mechanisms and fuzzy inboxes](notes/z2ufYgcpprzc4c6T6PVeWgH.md) — `z2ufYgcpprzc4c6T6PVeWgH`
+- [2020-09-11 Patreon update: The galaxy brain problem; speedrunning UIs](notes/z9yCyz6x4VRjaVD1Do6bJdq.md) — `z9yCyz6x4VRjaVD1Do6bJdq`
+- [2020-09-30 Patreon letter - The carrying capacity of a regular memory practice; deliberate practice and flow](notes/zNnqgX6wfsysYJr7vrUcrGc.md) — `zNnqgX6wfsysYJr7vrUcrGc`
+- [2020-11-06 Patreon update - Working with authors: text-writing requires prompt-writing requires text-writing](notes/z4kYXiGx4y2MpaSDg367vQ9.md) — `z4kYXiGx4y2MpaSDg367vQ9`
+- [2020-11-14 Patreon update - Liquid olives and iPhones; problem-solving and problem-finding; The Uncertainty Mindset](notes/zTS6PKbx1tuN55N3ssWBthj.md) — `zTS6PKbx1tuN55N3ssWBthj`
+- [2021-02-02 Patreon letter - In search of better questions](notes/zS2PKUE8b3AkpXnwa1HrtS.md) — `zS2PKUE8b3AkpXnwa1HrtS`
+- [2021-03-25 Patreon letter - Too easy to be effortless](notes/zN5g2TSTea99Xqi3RJ3amss.md) — `zN5g2TSTea99Xqi3RJ3amss`
+- [2021-05-04 Patron update - Crowdfunded research vs. the NSF CAREER grant; open-sourcing Orbit; new technical collaborators](notes/zXVJf7mY6QTWCusbevFDfn8.md) — `zXVJf7mY6QTWCusbevFDfn8`
+- [2021-08-24 Patreon letter - Revamping the mnemonic medium around reader control](notes/zNXS7UkMmGYTFRyJCeLnEoH.md) — `zNXS7UkMmGYTFRyJCeLnEoH`
+- [2021-09-30 Patreon letter - Architectures for a more flexible mnemonic medium](notes/z4RTpQqeT7JkxyaV7WwBJ2b.md) — `z4RTpQqeT7JkxyaV7WwBJ2b`
+- [2021-10-31 Patreon post - Doing-centric explanatory mediums: board game instruction manuals, and an unusual Figma document](notes/zaEHQwE8PM2yxLppv8XrTj.md) — `zaEHQwE8PM2yxLppv8XrTj`
+- [2021-11-30 Patreon letter - Quantum Country’s suspiciously flat forgetting curves](notes/zLMSaF4f9LoF9RR8HGxpyKN.md) — `zLMSaF4f9LoF9RR8HGxpyKN`
+- [20210223141905](notes/zJWQDQgwqKPfNbd6o3FN3wK.md) — `zJWQDQgwqKPfNbd6o3FN3wK`
+- [20210412091240](notes/zEG6CwhdaQYVC7oBcTYU1y7.md) — `zEG6CwhdaQYVC7oBcTYU1y7`
+- [2022-02-28 Patreon letter - Exponentials and forgetting in Quantum Country](notes/z93QR51f6HAUPLVDxE6KT1T.md) — `z93QR51f6HAUPLVDxE6KT1T`
+- [2022-03-31 Patreon update - Implicit practice - a sight reading parable](notes/zkjewjoFaCcm5VuFM1Enb9.md) — `zkjewjoFaCcm5VuFM1Enb9`
+- [2022-06-30 Patreon letter - The joyful surprises of user observation](notes/zKEj4ek9pYukS2sj5jZ1cGo.md) — `zKEj4ek9pYukS2sj5jZ1cGo`
+- [2022-07-30 Patreon post - Prospects for consumer silent speech interfaces](notes/zXFtAifqMKm6XQ91YPv7VQv.md) — `zXFtAifqMKm6XQ91YPv7VQv`
+- [2022-10-14 Patreon letter - Lessons from summer 2022’s mnemonic medium prototype](notes/zFcmVJAwG2YaEvJVxDM6Emc.md) — `zFcmVJAwG2YaEvJVxDM6Emc`
+- [2022-11-30 Patreon update - Cultivating depth and stillness in research](notes/z5411exwfs7LDbNHUJoL7vk.md) — `z5411exwfs7LDbNHUJoL7vk`
+- [2022-12-27 Patreon letter - Towards impact through intimacy in my memory system research](notes/zJPjY4na77Gq7fhK1JYdcHB.md) — `zJPjY4na77Gq7fhK1JYdcHB`
+- [20220208103440](notes/zTx6jXGK8Tp57LfxSCrgGkC.md) — `zTx6jXGK8Tp57LfxSCrgGkC`
+- [2023-01-31 Patreon letter - Three years of crowdfunded research](notes/z56v3sq3Cxz1HPZCMKjd1BZ.md) — `z56v3sq3Cxz1HPZCMKjd1BZ`
+- [2023-02-28 Patreon letter - Becoming a Wizard-of-Oz learning assistant](notes/zHvSKAg1fENkZwYsyuTVXq.md) — `zHvSKAg1fENkZwYsyuTVXq`
+- [2023-03-31 Patreon letter - Memory systems and problem-solving practice](notes/zM6bNwCLbGwMQFdHqoEYgfr.md) — `zM6bNwCLbGwMQFdHqoEYgfr`
+- [2023-04-30 Patreon post - Ethics of AI-based invention - a personal inquiry](notes/zLxhyG73UJVmnSAmoZYbJay.md) — `zLxhyG73UJVmnSAmoZYbJay`
+- [2023-05-31 Patreon letter - Fluid practice for fluid understanding](notes/z21VhT726p7bX8JcGM41QSA.md) — `z21VhT726p7bX8JcGM41QSA`
+- [2023-06-30 Patreon letter - Reading comprehension and memory systems](notes/zLButXjJvGCpWKHzqhXEhhm.md) — `zLButXjJvGCpWKHzqhXEhhm`
+- [2023-08-01 Patreon letter - Initial experiments in self-explanation support](notes/zURU4gC8m6fr2ybewgBpvpz.md) — `zURU4gC8m6fr2ybewgBpvpz`
+- [2023-08-31 Patreon letter - Studying myself studying linear algebra](notes/zCh4yPnzh6Y8WfCtUp9oWQw.md) — `zCh4yPnzh6Y8WfCtUp9oWQw`
+- [2023-09-30 Patreon letter - Highlight-driven practice and comprehension support](notes/zPNoWjs5jQ7iMDpxxBtjSbg.md) — `zPNoWjs5jQ7iMDpxxBtjSbg`
+- [2023-10-26 Patreon letter - On breadth vs. depth in learning](notes/zKW6NrH2Rq7qdgd1tsZiNwu.md) — `zKW6NrH2Rq7qdgd1tsZiNwu`
+- [2023-11-25 seminar on \[\[z8hrCBZfAzbJ8G6E13oPM3g:::AI-generated UIs\]\] and \[\[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software\]\]](notes/zRsk6385429Aob7c4nh1r7o.md) — `zRsk6385429Aob7c4nh1r7o`
+- [2023-11-30 Patreon letter - Initial results from highlight-driven prototype](notes/z9V2PxHVYB9p5DeCnQXcfJa.md) — `z9V2PxHVYB9p5DeCnQXcfJa`
+- [20230612112612](notes/zQTGTrV26Ka7iS3EwLzTk54.md) — `zQTGTrV26Ka7iS3EwLzTk54`
+- [20230614095308](notes/zQeMonXoPn55MAr1v8Qu776.md) — `zQeMonXoPn55MAr1v8Qu776`
+- [20230614100259](notes/zXXivCExZQX6jNYeN3r1D1V.md) — `zXXivCExZQX6jNYeN3r1D1V`
+- [20230614114329](notes/zNrbNY8yd2LYBRkqdcs5roJ.md) — `zNrbNY8yd2LYBRkqdcs5roJ`
+- [20230614123022](notes/zBSKRS5A7XtzLeJazV3jPc5.md) — `zBSKRS5A7XtzLeJazV3jPc5`
+- [2024-01-07 notes on synthesis with tool](notes/z7EqDX4JzykdBY5SfRf9JQN.md) — `z7EqDX4JzykdBY5SfRf9JQN`
+- [2024-01-18 Patreon letter - In praise of the particular, and other lessons from 2023](notes/z4Ye1YTb571wtsBaLbHMaCw.md) — `z4Ye1YTb571wtsBaLbHMaCw`
+- [2024-02-29 Patreon letter - What does spatial computing want to become?](notes/zXcuBDjdEoLiMBZLifxZwtT.md) — `zXcuBDjdEoLiMBZLifxZwtT`
+- [2024-03-02 spatial computing workshop](notes/z2mwkoxzufbyu7V5FhjLTwW.md) — `z2mwkoxzufbyu7V5FhjLTwW`
+- [2024-03-31 - Patreon letter - What’s worth learning if we have AGI?](notes/zDz6oLFJGB17Zu6vkcFxbRV.md) — `zDz6oLFJGB17Zu6vkcFxbRV`
+- [2024-04-30 Patreon letter - A spring flood of projects](notes/zBALn3MmRAicMBGVE8bLFqG.md) — `zBALn3MmRAicMBGVE8bLFqG`
+- [2024-05 Talk at UCSD - Problems](notes/z5rHGSoDQujZvNp511X7jp1.md) — `z5rHGSoDQujZvNp511X7jp1`
+- [2024-05-09 UCSD Thinking With Computers](notes/zGtAHdLyvES699tL27LR6Wy.md) — `zGtAHdLyvES699tL27LR6Wy`
+- [2024-06-06 Patreon letter - Exorcising us of the Primer](notes/zEz7KmRArkFFopmtuRevxMb.md) — `zEz7KmRArkFFopmtuRevxMb`
+- [2024-07-31 Patreon letter - Five years of evergreen notes](notes/zF9EB6KzWbt7mkNa7Zsk6M6.md) — `zF9EB6KzWbt7mkNa7Zsk6M6`
+- [2024-08-31 Patreon letter - On sitting down to study independently](notes/zT9AGaxoiYKujULMrnCbDS9.md) — `zT9AGaxoiYKujULMrnCbDS9`
+- [2024-09-30 Patron letter - What can malleable software learn from Realtalk?](notes/zBtwCJxkoK4p5WTH1mVNHwv.md) — `zBtwCJxkoK4p5WTH1mVNHwv`
+- [2024-10-31 Patreon letter - Towards scalable blip cultivation](notes/zF4GfLXRXQjMji8KPQW9X8p.md) — `zF4GfLXRXQjMji8KPQW9X8p`
+- [2024-11-24 Patreon letter - A primitive for enabling environments; early work on machine-generated prompts](notes/zQWAi61wRC5y8D7saNT92Yy.md) — `zQWAi61wRC5y8D7saNT92Yy`
+- [2024-12-31 Patron letter - Invention, influence, and impact](notes/z15W53cPyqx7RkcQVPiMxdd.md) — `z15W53cPyqx7RkcQVPiMxdd`
+- [2025-02-XX Patron letter - TODO title update on Ozzie project](notes/zP27NStk7vafEAzdoK5rzcW.md) — `zP27NStk7vafEAzdoK5rzcW`
+- [2025-03-31 Patron letter - A startling glimpse of malleable software: LLM-generated Obsidian plugins](notes/zDVogEnkifuDjZjnM7uDe6H.md) — `zDVogEnkifuDjZjnM7uDe6H`
+- [2025-11-17 Patreon letter - Doubling down on blips](notes/zXRNwHqojuLhPeuZHYGeMU2.md) — `zXRNwHqojuLhPeuZHYGeMU2`
+- [2026-02-27 Patreon letter - Interface invention and the accidental tyranny of programmers](notes/zCkDw4GqSCDWshv52PyyJAY.md) — `zCkDw4GqSCDWshv52PyyJAY`
+- [A bicycle for the mind, redux](notes/z489ofc5PDUekfHJ5kSJpfS.md) — `z489ofc5PDUekfHJ5kSJpfS`
+- [A dataset of expert-written prompts would help development of prompt generation systems](notes/zAetJawFYvTkJHubeyCbevq.md) — `zAetJawFYvTkJHubeyCbevq`
+- [A good way to find talent: recursively ask people who’s the best X they know](notes/zMw4p1wDafdRvqvsHhrGW89.md) — `zMw4p1wDafdRvqvsHhrGW89`
+- [A pattern language of prompt-writing](notes/z8d1Rq2d13fdQCjQiWzJybD.md) — `z8d1Rq2d13fdQCjQiWzJybD`
+- [A reading inbox to capture possibly-useful references](notes/zDXBGEWk7msyonQ2Ngnrf8h.md) — `zDXBGEWk7msyonQ2Ngnrf8h`
+- [A rigid fixation on “focus” can harm creative work](notes/z6tpWc9UuqskrUAVvwePuWV.md) — `z6tpWc9UuqskrUAVvwePuWV`
+- [A striking figure can be much more persuasive than lengthy prose](notes/z6GDbtzLRvdvfqVQnvd9V4P.md) — `z6GDbtzLRvdvfqVQnvd9V4P`
+- [A strong vision enables great creative work](notes/z32FBXxRBYgjRu6TEQkz2Wi.md) — `z32FBXxRBYgjRu6TEQkz2Wi`
+- [A Tacit Mental Model of Business Expertise](notes/zTdjiWTUAGNJgQpmp97gzxo.md) — `zTdjiWTUAGNJgQpmp97gzxo`
+- [A Vision of Metascience - Michael Nielsen and Kanjun Qiu](notes/z3b6uvLmSzXJjZZaE39bpvf.md) — `z3b6uvLmSzXJjZZaE39bpvf`
+- [A writing inbox for transient and incomplete notes](notes/zUP4GuzPF33dWkZPiu9N6V5.md) — `zUP4GuzPF33dWkZPiu9N6V5`
+- [A “skip” mechanism may help spaced repetition memory system sessions remain emotionally connected](notes/zCajfeVzLxpqtCzvF7jXVVy.md) — `zCajfeVzLxpqtCzvF7jXVVy`
+- [A-Factor (Supermemo)](notes/zJ8m1uxQW2MejrDY2xeFTid.md) — `zJ8m1uxQW2MejrDY2xeFTid`
+- [Aarhus University](notes/zCQnbpZkL8n35tsmxJNZw4c.md) — `zCQnbpZkL8n35tsmxJNZw4c`
+- [Aaron S. Benjamin](notes/zAmHEJyeMvn2KQ41vX4KDij.md) — `zAmHEJyeMvn2KQ41vX4KDij`
+- [About these notes](notes/zWfAoTKF7wKKivTbh7kQLPK.md) — `zWfAoTKF7wKKivTbh7kQLPK`
+- [Academic HCI over-emphasizes evaluation](notes/zT2S1f13Tg6Rmd3AMesGXox.md) — `zT2S1f13Tg6Rmd3AMesGXox`
+- [Academic HCI seems irrelevant to contemporary invention in computing](notes/z5QcPHGjhmbtLK3ykKJxToB.md) — `z5QcPHGjhmbtLK3ykKJxToB`
+- [Academic software interfaces generally aren’t suitable for serious use](notes/zEiXiw8qdUzdsEMemnwXn25.md) — `zEiXiw8qdUzdsEMemnwXn25`
+- [Academic work citing me](notes/z4WDhETyZyhgG8XDiSkgmEg.md) — `z4WDhETyZyhgG8XDiSkgmEg`
+- [ACT-R](notes/zRNMBFaUqDQCAnX9LKYzm85.md) — `zRNMBFaUqDQCAnX9LKYzm85`
+- [Active learning insights need memory support too](notes/zJhkUm4qnimLAY38KdaMg2R.md) — `zJhkUm4qnimLAY38KdaMg2R`
+- [Active Learning Online - Stephen Kosslyn](notes/zBK1xhNpdaYYipbK4LYVPRv.md) — `zBK1xhNpdaYYipbK4LYVPRv`
+- [Adam Mastroianni](notes/z9ynzuwXsiaNuq9Sfrehdox.md) — `z9ynzuwXsiaNuq9Sfrehdox`
+- [Adam Wiggins](notes/zLGg2MzYbnmmp5GR6q2gvab.md) — `zLGg2MzYbnmmp5GR6q2gvab`
+- [Adjunct questions](notes/zSoTbuyrXFnDHibaSeEzPRx.md) — `zSoTbuyrXFnDHibaSeEzPRx`
+- [Adjunct questions improve comprehension of related but untested content](notes/z4m9Gat7zi9YUmZzQRR7pwt.md) — `z4m9Gat7zi9YUmZzQRR7pwt`
+- [Adobe Photoshop](notes/z38y6P8ahLBTMx3NFBSWEAK.md) — `z38y6P8ahLBTMx3NFBSWEAK`
+- [Advance organizer](notes/zEKjyJzYTbKEVyuKwY89EVh.md) — `zEKjyJzYTbKEVyuKwY89EVh`
+- [Advantages and disadvantages of using notes to form associations in content](notes/zqX3qgwcs1XksYoyD5GpZx.md) — `zqX3qgwcs1XksYoyD5GpZx`
+- [Advice for ambitious teenagers](notes/zNfLcwXr81TBYNHRXFWgkTE.md) — `zNfLcwXr81TBYNHRXFWgkTE`
+- [Affero General Public License](notes/zMCZwtjWkzF7oFAr22nQ8r7.md) — `zMCZwtjWkzF7oFAr22nQ8r7`
+- [Against Interpretation - Susan Sontag](notes/zXtnX6pSLHYwvkS3jNydsdd.md) — `zXtnX6pSLHYwvkS3jNydsdd`
+- [Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy](notes/zCAASkbEEbYcDdG49n1HKVi.md) — `zCAASkbEEbYcDdG49n1HKVi`
+- [Agarwal et al. - 2008 - Examining the testing effect with open- and closed-book tests](notes/zXj6XXj1iJWsmHHKTCdNa1H.md) — `zXj6XXj1iJWsmHHKTCdNa1H`
+- [Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity](notes/zRWFTbAvXoJTcRYxrhJoHBw.md) — `zRWFTbAvXoJTcRYxrhJoHBw`
+- [Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning](notes/zV1xNteVY4otyHP5gCcanVN.md) — `zV1xNteVY4otyHP5gCcanVN`
+- [Agency](notes/zDCnLNnLZXTC524Yswjp76J.md) — `zDCnLNnLZXTC524Yswjp76J`
+- [Aggressively scaling the mnemonic medium in 2020 is premature](notes/zAMGD5ZWBpmzRD3tMgVqfg1.md) — `zAMGD5ZWBpmzRD3tMgVqfg1`
+- [AI alignment](notes/zWdH18WY84nxY2YhLVyCyX6.md) — `zWdH18WY84nxY2YhLVyCyX6`
+- [AI capabilities research seems to be outpacing AI alignment research](notes/zXoaAbgiD8FcLP4V6aqNGV8.md) — `zXoaAbgiD8FcLP4V6aqNGV8`
+- [AI misalignment risk](notes/z9paiurgKkNxYEXXH8PU8E4.md) — `z9paiurgKkNxYEXXH8PU8E4`
+- [AI misinformation risk](notes/zGiBnSUWMvw7HPH1dLddWu4.md) — `zGiBnSUWMvw7HPH1dLddWu4`
+- [AI misuse](notes/zNFT9pJgVXDAFinFrynrBv7.md) — `zNFT9pJgVXDAFinFrynrBv7`
+- [AI risk](notes/zJTdFxHeAbY5qUNcdtAohrJ.md) — `zJTdFxHeAbY5qUNcdtAohrJ`
+- [AI-centric personal computing paradigm](notes/zWspAdjzQPvuYKtQ6zPnKRp.md) — `zWspAdjzQPvuYKtQ6zPnKRp`
+- [AI-generated dynamic representations](notes/zDZuh98ayGhxuX2Gx9nfyKr.md) — `zDZuh98ayGhxuX2Gx9nfyKr`
+- [AI-generated illustration accompanying text](notes/zBeQHPuSqpbWTyNEG2MP2hH.md) — `zBeQHPuSqpbWTyNEG2MP2hH`
+- [AI-generated UIs](notes/z8hrCBZfAzbJ8G6E13oPM3g.md) — `z8hrCBZfAzbJ8G6E13oPM3g`
+- [AIQuizzes](notes/zSyZRPKD7ay2KPpHkLFYdDo.md) — `zSyZRPKD7ay2KPpHkLFYdDo`
+- [Aithal et al. - 2021 - Automatic question-answer pairs generation and question similarity mechanism in question answering system](notes/zJAsDX559bChJj1P2U2kPca.md) — `zJAsDX559bChJj1P2U2kPca`
+- [Akinetopsia](notes/zHk8SJdJsVa8q7T7tcgcHBP.md) — `zHk8SJdJsVa8q7T7tcgcHBP`
+- [Alan Cooper](notes/z5mAnK6HH8gzMmFLovhs4jm.md) — `z5mAnK6HH8gzMmFLovhs4jm`
+- [Alan Kay](notes/zFBZqhTcPEXWpvTLYjgb9qG.md) — `zFBZqhTcPEXWpvTLYjgb9qG`
+- [Alan Keahey](notes/z82Uyk5jmwcgADVzcsYKFGC.md) — `z82Uyk5jmwcgADVzcsYKFGC`
+- [Alexander - Reactionary Philosophy In An Enormous, Planet-Sized Nutshell](notes/z79ZUeU8cM3tmL9vrqMtE8c.md) — `z79ZUeU8cM3tmL9vrqMtE8c`
+- [Alexey Guzey](notes/zAgiS9VaDo969dpx9eDntgA.md) — `zAgiS9VaDo969dpx9eDntgA`
+- [Alexey Guzey - Every productivity thought I’ve ever had, as concisely as possible](notes/zEgA1anvs51Awv3hN2nsD9e.md) — `zEgA1anvs51Awv3hN2nsD9e`
+- [Aligned AI still poses terrible risk](notes/zKq6HTNzSFCPucsDhP8SQtk.md) — `zKq6HTNzSFCPucsDhP8SQtk`
+- [All desktop EPUB readers are awful](notes/zX95uZHiGWNiNTDF3wETWtq.md) — `zX95uZHiGWNiNTDF3wETWtq`
+- [All-you-can-read subscription services](notes/zT8UTKmMGm5n99i3brquHUm.md) — `zT8UTKmMGm5n99i3brquHUm`
+- [Allocation is a scarce resource for venture capitalists](notes/zL1P43J8eztNuqFXjMrxtQP.md) — `zL1P43J8eztNuqFXjMrxtQP`
+- [Allume (fka Muse)](notes/zNkVKKX7eR5dr6yzTKh7R4z.md) — `zNkVKKX7eR5dr6yzTKh7R4z`
+- [AlterEgo](notes/z9qN9FXjeUS42C3a1DkbihC.md) — `z9qN9FXjeUS42C3a1DkbihC`
+- [Ambient computing](notes/z8GnHvaCgd77ZgMs3v5EZhX.md) — `z8GnHvaCgd77ZgMs3v5EZhX`
+- [Amlund et al - Repetitive Reading and Recall of Expository Text](notes/zYC6VobiaBN2zDTd9otes7Y.md) — `zYC6VobiaBN2zDTd9otes7Y`
+- [An Easier Method for Extracting Tacit Knowledge](notes/zArTJrmEJzWtMGwByUkQCAu.md) — `zArTJrmEJzWtMGwByUkQCAu`
+- [An Insider’s Guide to Asking the Right Questions During Your PhD - Rishi Kulkarni](notes/zUT3vZthVckeenye9finyXG.md) — `zUT3vZthVckeenye9finyXG`
+- [An Interactive Guide to Flexbox](notes/zGR4VTsuQgkhD3pc3FSd4vF.md) — `zGR4VTsuQgkhD3pc3FSd4vF`
+- [An invitation to a secret society - \[\[zCfd3U3YeMQm4jxuBDeS9Th:::Experimental History\]\]](notes/zXCoKjE6kpNFTij4NFAgqig.md) — `zXCoKjE6kpNFTij4NFAgqig`
+- [Analyze prompt-writing guide prompts](notes/z2SQo8Jj8z7vUYAxMMtrKRU.md) — `z2SQo8Jj8z7vUYAxMMtrKRU`
+- [Anand Agarawala](notes/zLXY8Ru3EzeKyjhqoYgCJD7.md) — `zLXY8Ru3EzeKyjhqoYgCJD7`
+- [Anchored instruction](notes/zHZJPK2nrvAzRstzA6XdmoG.md) — `zHZJPK2nrvAzRstzA6XdmoG`
+- [Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading](notes/zWQxgb82VhMqsuL71KGWHpW.md) — `zWQxgb82VhMqsuL71KGWHpW`
+- [Anderson & Krathwohl - 2001 - A taxonomy for learning, teaching, and assessing](notes/zCrmaS6hMMivwczEumr22ZV.md) — `zCrmaS6hMMivwczEumr22ZV`
+- [Anderson & Millard - 2023 - Seven Hypertexts](notes/z6u1ngdUFcyreFFRhqZMBfW.md) — `z6u1ngdUFcyreFFRhqZMBfW`
+- [Anderson & Schunn - 2000 - Implications of the ACT-R Learning Theory](notes/zARS7ixzXqcRupCJhXHoV6X.md) — `zARS7ixzXqcRupCJhXHoV6X`
+- [Anderson et al. - 1974 - computer based study management system](notes/zFSbK7EzPkgZ2DgSve1d3rr.md) — `zFSbK7EzPkgZ2DgSve1d3rr`
+- [Anderson et al. - 1985 - Intelligent Tutoring Systems](notes/zJVYdtDqVvFbBDaF1fbW5ZT.md) — `zJVYdtDqVvFbBDaF1fbW5ZT`
+- [Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education](notes/zNYimPwCAD9FtQV6DTLj377.md) — `zNYimPwCAD9FtQV6DTLj377`
+- [Anderson et al. - 1996 - Situated Learning and Education](notes/zNwHYafJejVD1CBXNDSLqFS.md) — `zNwHYafJejVD1CBXNDSLqFS`
+- [Anderson et al. - 1997 - Situative Versus Cognitive Perspectives](notes/zQmSCJ2G8pw6ct6nJJR4Hhz.md) — `zQmSCJ2G8pw6ct6nJJR4Hhz`
+- [Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology](notes/zGUDT5KyGRkfacvBktdXj26.md) — `zGUDT5KyGRkfacvBktdXj26`
+- [Anki](notes/z9HA7vGGZbu1QBUKc41eYm1.md) — `z9HA7vGGZbu1QBUKc41eYm1`
+- [Anki seems to make it harder to “sketch” and revise prompts](notes/zXiWsZY761uNMUKeMEqNVqi.md) — `zXiWsZY761uNMUKeMEqNVqi`
+- [Annotated equations](notes/zWTfJbXQdoonLK7rR5S98iB.md) — `zWTfJbXQdoonLK7rR5S98iB`
+- [Answers to application prompts shouldn’t be drawn from memory](notes/zXAYq9zGTGq99CqwBtLwyGq.md) — `zXAYq9zGTGq99CqwBtLwyGq`
+- [Anthropic - Core Views on AI Safety: When, Why, What, and How](notes/zF3g5FjEexJGhAGH1n3Vrxb.md) — `zF3g5FjEexJGhAGH1n3Vrxb`
+- [Anthropic AI](notes/zBkj4qct8s9Z7bH6jUkGEdi.md) — `zBkj4qct8s9Z7bH6jUkGEdi`
+- [Anthropic is accountable for actions of other accelerated actors](notes/z7j12hJFwzrJXNK3KRR2ixa.md) — `z7j12hJFwzrJXNK3KRR2ixa`
+- [Anti-marketing, after Michael Nielsen](notes/zF9ywLHqHfN5rFuPApiyqmP.md) — `zF9ywLHqHfN5rFuPApiyqmP`
+- [Anti-spaced repetition](notes/zDT8D3PsJAnZDZttdvjDNfu.md) — `zDT8D3PsJAnZDZttdvjDNfu`
+- [Apollo Program](notes/zLMTk7kxxrNd16YmBN454JD.md) — `zLMTk7kxxrNd16YmBN454JD`
+- [Apparatus](notes/zSKDgWnzy5yfR2hKedBDHu7.md) — `zSKDgWnzy5yfR2hKedBDHu7`
+- [Apple Human Interface Guidelines (aka HIG, 1987)](notes/z6bJLt6YATxEKeh7Nz9SySs.md) — `z6bJLt6YATxEKeh7Nz9SySs`
+- [Application prompt variations are challenging to automate](notes/z3NDe3nR9hvqRqWWtvZdxe7.md) — `z3NDe3nR9hvqRqWWtvZdxe7`
+- [Application prompts are much harder to write than recall prompts](notes/z2EgZth9aD42QbGnFAggerw.md) — `z2EgZth9aD42QbGnFAggerw`
+- [Application prompts can systematically test combinations of details in the text](notes/zDj8fr7QG4TQP4MPdD6kiq8.md) — `zDj8fr7QG4TQP4MPdD6kiq8`
+- [Application prompts should vary when repeated](notes/zSisETSpZBCgZH4rFNHRcnC.md) — `zSisETSpZBCgZH4rFNHRcnC`
+- [Applications don’t reliably maintain scroll positions](notes/zRgBotHUaqo9kYqZhgYFcu9.md) — `zRgBotHUaqo9kYqZhgYFcu9`
+- [Apprenticeship](notes/z8aBPhjq7R6o8cwVNjzfDdr.md) — `z8aBPhjq7R6o8cwVNjzfDdr`
+- [Approaches for visualizing large graphs](notes/zKzxacem6kP5Ac8HKhH4ibR.md) — `zKzxacem6kP5Ac8HKhH4ibR`
+- [Approaches for visualizing navigation and history](notes/z78KXXKSNYfwP5QiK4URsC2.md) — `z78KXXKSNYfwP5QiK4URsC2`
+- [Arc (browser)](notes/z4W1MsJdQ7bk6rQhBZC2ssG.md) — `z4W1MsJdQ7bk6rQhBZC2ssG`
+- [Arcarae](notes/zBCTxGt34io7URnwEVWGTkm.md) — `zBCTxGt34io7URnwEVWGTkm`
+- [Are literature notes necessary if we have automatic universal backlinks?](notes/zKBhqUkoRWoNV72aG21GYst.md) — `zKBhqUkoRWoNV72aG21GYst`
+- [Argdown](notes/zDFYqgNK4VArEm2sXBPitGR.md) — `zDFYqgNK4VArEm2sXBPitGR`
+- [Argument maps](notes/zBLuc3gMaM6VqcxRkqrjoUw.md) — `zBLuc3gMaM6VqcxRkqrjoUw`
+- [Ari Bader-Natal](notes/zSzBjEejDYTcfFs1KSJXbLY.md) — `zSzBjEejDYTcfFs1KSJXbLY`
+- [Arnav Kapur](notes/zDaBAuDF7bsCxaRcrAMnRN6.md) — `zDaBAuDF7bsCxaRcrAMnRN6`
+- [Art scene vs. commercial scene per Joe Edelman](notes/z4sHHtMcmQ9nT6YXGi9zgmw.md) — `z4sHHtMcmQ9nT6YXGi9zgmw`
+- [Arthur C. Clarke](notes/zNJ3PwwTfW6JimBUmouEfr9.md) — `zNJ3PwwTfW6JimBUmouEfr9`
+- [Artichoke](notes/zKMdUvghDYaHbMFa8xfLLuG.md) — `zKMdUvghDYaHbMFa8xfLLuG`
+- [ASI existential risk - reconsidering alignment as a goal - Michael Nielsen](notes/z3FBGSzYQuHw19TTaP7cJ2D.md) — `z3FBGSzYQuHw19TTaP7cJ2D`
+- [Asparagus](notes/zSi9CeaXcCsWx6pFPkjbkXP.md) — `zSi9CeaXcCsWx6pFPkjbkXP`
+- [Assign unanswered letters their proper weight](notes/zBKXdaTBNLW6kPxUFwXhVsz.md) — `zBKXdaTBNLW6kPxUFwXhVsz`
+- [Astral Codex Ten](notes/z4tAmpzQbJwhQYwF8ZRGuM5.md) — `z4tAmpzQbJwhQYwF8ZRGuM5`
+- [Athens Research](notes/zXq79C7aSnaoVv6riyVDqJM.md) — `zXq79C7aSnaoVv6riyVDqJM`
+- [Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do](notes/zMX9Lfuz8sGfDUivWZcyWT.md) — `zMX9Lfuz8sGfDUivWZcyWT`
+- [Atlantis - W. H. Auden](notes/zVUPpMkXpyS2LdHw1Cb8M67.md) — `zVUPpMkXpyS2LdHw1Cb8M67`
+- [Attention is All you Need](notes/zEtWDPTM76aEnBknERyTbkS.md) — `zEtWDPTM76aEnBknERyTbkS`
+- [Audiobooks](notes/zG91aqpyGEiy8McMHAW7juq.md) — `zG91aqpyGEiy8McMHAW7juq`
+- [Audiobooks are produced under a wide variety of business models](notes/zEA34EPnKUA8kUdj2Yektc6.md) — `zEA34EPnKUA8kUdj2Yektc6`
+- [Audrey Watters](notes/zCznBNzinu3xBZzBLor4Wn8.md) — `zCznBNzinu3xBZzBLor4Wn8`
+- [Augmental](notes/zQjRoZhSh3GTHgNt8HUf1Eb.md) — `zQjRoZhSh3GTHgNt8HUf1Eb`
+- [Augmented reading](notes/z8DRL5y5vMuXA98uro9KeZ3.md) — `z8DRL5y5vMuXA98uro9KeZ3`
+- [Augmented reality](notes/zCTbQSbvZcetaunR2MEgKLW.md) — `zCTbQSbvZcetaunR2MEgKLW`
+- [Augmented reality and spaced repetition](notes/zJYErb52gGGzB417JYfSd7Q.md) — `zJYErb52gGGzB417JYfSd7Q`
+- [Augmented reality environment for situated learning](notes/z7vwT25ymfiJN9N4Dzp4uFd.md) — `z7vwT25ymfiJN9N4Dzp4uFd`
+- [August et al. - 2023 - Paper Plain](notes/zUbz83wq7djxG9xaFhceZE4.md) — `zUbz83wq7djxG9xaFhceZE4`
+- [Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.](notes/zd89Hw68oNc31Frr1EVr7f.md) — `zd89Hw68oNc31Frr1EVr7f`
+- [Authored environments are significantly colored by authors’ motivations](notes/z4wZFERkVVVVy6bN6BE8kQz.md) — `z4wZFERkVVVVy6bN6BE8kQz`
+- [Authors may make more from print sales (when also selling ebooks)](notes/z4ST9gz1Youz5x19f4Nfr8r.md) — `z4ST9gz1Youz5x19f4Nfr8r`
+- [Authors who use big boards to organize their work](notes/zQ3rqyoQbjiwbjzfPYt6rBA.md) — `zQ3rqyoQbjiwbjzfPYt6rBA`
+- [AutoTutor](notes/z3iR6PS6S8PMjJ9i2Xj9on5.md) — `z3iR6PS6S8PMjJ9i2Xj9on5`
+- [Avocado](notes/zSPwACQ6bs1Ub1hqoRxXhJv.md) — `zSPwACQ6bs1Ub1hqoRxXhJv`
+- [Avoid orphan spaced repetition memory prompts](notes/z3uFvLFRt8ognrjd6ADZMJc.md) — `z3uFvLFRt8ognrjd6ADZMJc`
+- [Avoid yes-no spaced repetition memory prompts](notes/z4jRNWgKHL9dq1fH9qq3JhM.md) — `z4jRNWgKHL9dq1fH9qq3JhM`
+- [B. F. Skinner](notes/zTSp2CfdD1wQWDW8jjiXqWr.md) — `zTSp2CfdD1wQWDW8jjiXqWr`
+- [Backlinks can be used to implicitly define nodes in knowledge management systems](notes/zL9q21MA7ygsKVfvn6FwBMq.md) — `zL9q21MA7ygsKVfvn6FwBMq`
+- [Backlit displays limit computers to interiors](notes/zDN6nH4MHc78Tq6opuSaRmw.md) — `zDN6nH4MHc78Tq6opuSaRmw`
+- [Badam et al. - 2019 - Vistrates](notes/zXhvBiW9pqLKJv8h7NvfL7S.md) — `zXhvBiW9pqLKJv8h7NvfL7S`
+- [Baked ziti](notes/zT7SEBnd8LzvLXSSWdQWgJC.md) — `zT7SEBnd8LzvLXSSWdQWgJC`
+- [Balaji Srinivasan](notes/z2aivbS2NFosHESapexx7ZE.md) — `z2aivbS2NFosHESapexx7ZE`
+- [Bartosz Ciechanowski](notes/zHa69gUkq82eCjNPjWx3FNj.md) — `zHa69gUkq82eCjNPjWx3FNj`
+- [BASC10101 - Basic Course Year 1, Autumn](notes/z9Ahx3X2p21w3NqCXmJNMEM.md) — `z9Ahx3X2p21w3NqCXmJNMEM`
+- [Basic cognitive tasks rely on memory](notes/zTQiLBRW9Kd8epZczkjWN7e.md) — `zTQiLBRW9Kd8epZczkjWN7e`
+- [Basti et al. - 2025 - CitePeek](notes/z61Dmzfo8JGFLNfLSgNCdQ9.md) — `z61Dmzfo8JGFLNfLSgNCdQ9`
+- [Bayesian hierarchical modeling](notes/zHV7km5ibfCFa88S1gnc76K.md) — `zHV7km5ibfCFa88S1gnc76K`
+- [Bayesian inference](notes/zTj4zy8bg7u88UQCLBkT4th.md) — `zTj4zy8bg7u88UQCLBkT4th`
+- [Bayes’ theorem](notes/zCn7vCE9jqGs63asqbtQAUV.md) — `zCn7vCE9jqGs63asqbtQAUV`
+- [Beef](notes/z5gkmtH2UhDgfe4UrbjrVHW.md) — `z5gkmtH2UhDgfe4UrbjrVHW`
+- [Beef stock](notes/zBV8Ty2zF96fLQovuaRbuvB.md) — `zBV8Ty2zF96fLQovuaRbuvB`
+- [Behaviorism](notes/zKiPNZsc9Eqk7Hvxx7TavqM.md) — `zKiPNZsc9Eqk7Hvxx7TavqM`
+- [Belief that a problem has a solution can make you more likely to solve it](notes/zR6uu79zJN5KEvvkT7CreFg.md) — `zR6uu79zJN5KEvvkT7CreFg`
+- [Bell pepper](notes/z9QZw5Hxx8sHYKemDc1cwGY.md) — `z9QZw5Hxx8sHYKemDc1cwGY`
+- [Ben Kuhn](notes/z5wSry2PF2Vyn2cmdxRyyCB.md) — `z5wSry2PF2Vyn2cmdxRyyCB`
+- [Ben Kurtz](notes/z9bVzopPLLQzy76czXSLg9A.md) — `z9bVzopPLLQzy76czXSLg9A`
+- [Ben Reinhardt](notes/zD86kdW9cFKsumdbszfpAQA.md) — `zD86kdW9cFKsumdbszfpAQA`
+- [Ben Shneiderman](notes/z6DtbPrtXusexrHwnhuzQBF.md) — `z6DtbPrtXusexrHwnhuzQBF`
+- [Benjamin S. Bloom](notes/z98ELwLd3gtzZxifJxoKzBH.md) — `z98ELwLd3gtzZxifJxoKzBH`
+- [Better without AI - David Chapman](notes/zMzWUhuWCLrEmpvLV7HhfUx.md) — `zMzWUhuWCLrEmpvLV7HhfUx`
+- [Beware a sense of “should”](notes/zAVYsmfhTamrvmGdTpXgUvk.md) — `zAVYsmfhTamrvmGdTpXgUvk`
+- [Beware automatic import into the reading inbox](notes/zL2SPWGitsD4TruNYBzSZ7s.md) — `zL2SPWGitsD4TruNYBzSZ7s`
+- [Beware set/enumeration SRS prompts](notes/zDYrYNprkxkdWbgcELpXw9e.md) — `zDYrYNprkxkdWbgcELpXw9e`
+- [Biofeedback](notes/zJ5p7ybM1x4yeL5ycpPYLtu.md) — `zJ5p7ybM1x4yeL5ycpPYLtu`
+- [Biomolecular design in Realtalk - Bret Victor](notes/z9C7piFz8mthkGUUd1W2CR.md) — `z9C7piFz8mthkGUUd1W2CR`
+- [Bird by Bird - Anne Lemott](notes/zHwdRYeK4L2vj5Q5eS5vhr5.md) — `zHwdRYeK4L2vj5Q5eS5vhr5`
+- [Black cod](notes/z4ou5CUcyQpjLAGGjDs553o.md) — `z4ou5CUcyQpjLAGGjDs553o`
+- [Bloom filter](notes/zRBrRyWmZrSWz56T7z7A9q3.md) — `zRBrRyWmZrSWz56T7z7A9q3`
+- [Bloom’s taxonomy](notes/zFFTdRczpgGBy1P5QgeP635.md) — `zFFTdRczpgGBy1P5QgeP635`
+- [Bloom’s three-phase model of talent development](notes/z7KDoK3pfGze6KfP6DPZd37.md) — `z7KDoK3pfGze6KfP6DPZd37`
+- [Blot](notes/zCM3diBBuCNDtu8TjYsHdD2.md) — `zCM3diBBuCNDtu8TjYsHdD2`
+- [Blunt & Karpicke - 2014 - Learning With Retrieval-Based Concept Mapping](notes/zKDWDVyZ7kBQLnq6Fq5KSj6.md) — `zKDWDVyZ7kBQLnq6Fq5KSj6`
+- [Boiko et al. - 2023 - Emergent autonomous scientific research capabilities of large language models](notes/zBWK6xRfQgkafVqRL48ciLh.md) — `zBWK6xRfQgkafVqRL48ciLh`
+- [Bongard problems](notes/zTzqPwejeQz3GVjki1PFbye.md) — `zTzqPwejeQz3GVjki1PFbye`
+- [Boogie Loops](notes/zRaRJRic8TiVjKqiebZs6ni.md) — `zRaRJRic8TiVjKqiebZs6ni`
+- [Books on user interface design](notes/zLRLMS1F877u3yfLGWGUcgS.md) — `zLRLMS1F877u3yfLGWGUcgS`
+- [Bootstrap Open Source License (BOSL)](notes/zVYtYLQkMVEV4zR9SF8i25k.md) — `zVYtYLQkMVEV4zR9SF8i25k`
+- [Boris Hanin](notes/zXyBbsWw1pcVYG3qD7eWBU9.md) — `zXyBbsWw1pcVYG3qD7eWBU9`
+- [Borowski et al. - 2018 - Codestrate Packages](notes/zNRANCJqdRyCaHuRW5TmwbT.md) — `zNRANCJqdRyCaHuRW5TmwbT`
+- [Borowski et al. - 2021 - Codestrates v2](notes/zHNVRcWGFTjwNsVESMYBD2B.md) — `zHNVRcWGFTjwNsVESMYBD2B`
+- [Borowski et al. - 2022 - Varv](notes/zGPJnJ4K7T34LghdgBTPgxd.md) — `zGPJnJ4K7T34LghdgBTPgxd`
+- [Botulinum](notes/zSMj9qpn8TDKM61SsK9ScWZ.md) — `zSMj9qpn8TDKM61SsK9ScWZ`
+- [Bouvin & Klokmose - 2016 - Classical Hypermedia Virtues on the Web with Webstrates](notes/zPef3p4uE2ekf3gmun9CEw1.md) — `zPef3p4uE2ekf3gmun9CEw1`
+- [Bowman - 2023 - Eight Things to Know about Large Language Models](notes/z7jNwtTKn3T5q2CMu749jpW.md) — `z7jNwtTKn3T5q2CMu749jpW`
+- [Brain-computer interface](notes/z7dxuJewoUHQZyoDMLodTGc.md) — `z7dxuJewoUHQZyoDMLodTGc`
+- [Brainscape](notes/zT6KEBUbkS4yrBKciQh1xtY.md) — `zT6KEBUbkS4yrBKciQh1xtY`
+- [Brainstorming may often substitute for missing insight accretion systems](notes/zGbMMKcybSmwFR4jLS12iY2.md) — `zGbMMKcybSmwFR4jLS12iY2`
+- [Bret response to Using Artificial Intelligence to Augment Human Intelligence](notes/zbkzU88Ae72KtD3rtZapSz.md) — `zbkzU88Ae72KtD3rtZapSz`
+- [Brian Eno](notes/z3HecPSXpzVtQ2phYLgLaLT.md) — `z3HecPSXpzVtQ2phYLgLaLT`
+- [Brian Tobal](notes/zV7tdLF8wT7YDsN7xuMfxJB.md) — `zV7tdLF8wT7YDsN7xuMfxJB`
+- [Bridge notes narrowly relate two adjacent terms](notes/zRxv4aMPUXowy5bPAiKPJEy.md) — `zRxv4aMPUXowy5bPAiKPJEy`
+- [Briggs et al. - 2023 - Large Effects of Artificial Intelligence on Economic Growth](notes/zWUnC7pPvtjvoA6QcCFeqx6.md) — `zWUnC7pPvtjvoA6QcCFeqx6`
+- [Brisket](notes/z2GnuAcnEE7RjpG5EinKxys.md) — `z2GnuAcnEE7RjpG5EinKxys`
+- [Broccoli](notes/zFPZrrrN1stEXJ7eRm7eQT1.md) — `zFPZrrrN1stEXJ7eRm7eQT1`
+- [Broccolini](notes/zNMhHEnSpkUKLYYfTZfhmSi.md) — `zNMhHEnSpkUKLYYfTZfhmSi`
+- [Brooks - 1977 - computer "scientist" as toolsmith](notes/z435zhcckw5vv4gfxyURGBA.md) — `z435zhcckw5vv4gfxyURGBA`
+- [Bruce Tognazzini](notes/zW4Y9SUA7frcVzw7cKn8KKL.md) — `zW4Y9SUA7frcVzw7cKn8KKL`
+- [Brussels sprouts](notes/zQeEfS91HMq1m3SF6SHfjki.md) — `zQeEfS91HMq1m3SF6SHfjki`
+- [Buddhism](notes/zWZzZPYQXoZgLWsHC8tcokm.md) — `zWZzZPYQXoZgLWsHC8tcokm`
+- [Budzik, J., & Hammond, K. J. (2000). User interactions with everyday applications as context for just-in-time information access. Proceedings of the 5th International Conference on Intelligent User Interfaces, 44–51](notes/zGLp1jjnHUTkYeKy3EW6GV2.md) — `zGLp1jjnHUTkYeKy3EW6GV2`
+- [Building a better memory system - Michael Nielsen](notes/z2QzqNwnFdhaLHv7XoYz5Ki.md) — `z2QzqNwnFdhaLHv7XoYz5Ki`
+- [Building local-first apps](notes/zFJo4Xj8Lo4kjrustUjqh6S.md) — `zFJo4Xj8Lo4kjrustUjqh6S`
+- [BumpTop](notes/zHztbCiRSE2LzMqkEN7HJiB.md) — `zHztbCiRSE2LzMqkEN7HJiB`
+- [Bureau Books](notes/zJ4KUDcyu4FgxVnYtA5XWGQ.md) — `zJ4KUDcyu4FgxVnYtA5XWGQ`
+- [Bush, V. (1945, July). As We May Think. Atlantic Monthly, 176, 101–108.](notes/z6bUWuEcwn7qiJGu4vnVmy9.md) — `z6bUWuEcwn7qiJGu4vnVmy9`
+- [Business Software License](notes/zAfURhpTyALiTNePRPpyTxY.md) — `zAfURhpTyALiTNePRPpyTxY`
+- [Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying](notes/zR5b3iqxVzWDbjmUuhrmY1X.md) — `zR5b3iqxVzWDbjmUuhrmY1X`
+- [Cabbage](notes/zTy6wPfJmQ4vUt7i3SpfpkR.md) — `zTy6wPfJmQ4vUt7i3SpfpkR`
+- [Cal Newport](notes/zLbcu9oqrVCF3qbVmHLQUnG.md) — `zLbcu9oqrVCF3qbVmHLQUnG`
+- [California Psychological Inventory](notes/zY25cEZM97Ak78qZZCAFv7Z.md) — `zY25cEZM97Ak78qZZCAFv7Z`
+- [Calm technology](notes/zRjguCrsEK2Yh31J1vjXKMu.md) — `zRjguCrsEK2Yh31J1vjXKMu`
+- [Camping](notes/zHiX2n5jhYnPjU9Bim2oaAw.md) — `zHiX2n5jhYnPjU9Bim2oaAw`
+- [Can humanity live with a misaligned ASI?](notes/zDRCscv31zg2GBcWc8FDPuT.md) — `zDRCscv31zg2GBcWc8FDPuT`
+- [Cantor](notes/zMjVwTZCK3vJmfxqexQVYYQ.md) — `zMjVwTZCK3vJmfxqexQVYYQ`
+- [Capgras syndrome](notes/zbWwqQKmwmqmAFUvZKYyNv.md) — `zbWwqQKmwmqmAFUvZKYyNv`
+- [Capturing interest, responding just in time](notes/zDDNuD9jcta76QyAabXF3Qi.md) — `zDDNuD9jcta76QyAabXF3Qi`
+- [Carbone recipes](notes/zTKTBpHoJPm5RwC2skjG4Vp.md) — `zTKTBpHoJPm5RwC2skjG4Vp`
+- [Carl Wieman](notes/z2Q9cP1QJJedKwNzfe7TkUF.md) — `z2Q9cP1QJJedKwNzfe7TkUF`
+- [Carrot](notes/zVBZpwVEPG1XZ4f1KmcBmZD.md) — `zVBZpwVEPG1XZ4f1KmcBmZD`
+- [Castle Infinity](notes/z94sdU67rdjwkftv6KbYoVf.md) — `z94sdU67rdjwkftv6KbYoVf`
+- [Cavez et al. - 2025 - EuterPen](notes/zDaykTsbtnUupz8PEUcaDVG.md) — `zDaykTsbtnUupz8PEUcaDVG`
+- [Celery](notes/zTn49xkpDBcWLgx9QsSbc49.md) — `zTn49xkpDBcWLgx9QsSbc49`
+- [Celery root](notes/z3ifCRp1iZYWbhKvgBMs7fv.md) — `z3ifCRp1iZYWbhKvgBMs7fv`
+- [Cell Biology by the Numbers](notes/zNpHay3Eyohdk2mnjHvqNPC.md) — `zNpHay3Eyohdk2mnjHvqNPC`
+- [Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension](notes/zV5b7Nezzjhy4pgRaGoDL7K.md) — `zV5b7Nezzjhy4pgRaGoDL7K`
+- [Chaim Gingold](notes/zPGyDRQqrxGTdfw7jvPtdck.md) — `zPGyDRQqrxGTdfw7jvPtdck`
+- [Chain-of-thought reasoning](notes/z4wArCCX2McNMcxRTWKgSzH.md) — `z4wArCCX2McNMcxRTWKgSzH`
+- [ChalkTalk](notes/zMeiNdikQgUWc9qqBkuKcLB.md) — `zMeiNdikQgUWc9qqBkuKcLB`
+- [Chang et al. - 2023 - CiteSee](notes/zGKvhgZ4hFNqMyzaEo2Gtvj.md) — `zGKvhgZ4hFNqMyzaEo2Gtvj`
+- [Channel capacity of humans as information processors](notes/zBy719GfxuM9x1FioHdUpNn.md) — `zBy719GfxuM9x1FioHdUpNn`
+- [Chanterelles](notes/zErchYmt3PpSh1GxY9CRbAQ.md) — `zErchYmt3PpSh1GxY9CRbAQ`
+- [Chapter 1 Hello data | Introduction to Modern Statistics](notes/z4cEu1VsT1WndLy3HdiBvqo.md) — `z4cEu1VsT1WndLy3HdiBvqo`
+- [Chapter 13 Inference with mathematical models | Introduction to Modern Statistics](notes/zHuC7w2YnQrzoF44XwUKCoV.md) — `zHuC7w2YnQrzoF44XwUKCoV`
+- [Chapter 2 Study design | Introduction to Modern Statistics](notes/zWGBqwQ46jTkHSv7iruM46B.md) — `zWGBqwQ46jTkHSv7iruM46B`
+- [Chapter 3 Applications: Data | Introduction to Modern Statistics](notes/zNA4EAMBTa5kkPidC3Wy1MG.md) — `zNA4EAMBTa5kkPidC3Wy1MG`
+- [Chapter 4 Exploring categorical data | Introduction to Modern Statistics](notes/zdkhWAJmNjdM8vyrpmLkRi.md) — `zdkhWAJmNjdM8vyrpmLkRi`
+- [Chapter 5 Exploring numerical data | Introduction to Modern Statistics](notes/zD5pwnhvsRFMVeFf56hWyBo.md) — `zD5pwnhvsRFMVeFf56hWyBo`
+- [Chapter 6 Applications: Explore | Introduction to Modern Statistics](notes/z2q7T2rmmepP2DtGsRWmZTs.md) — `z2q7T2rmmepP2DtGsRWmZTs`
+- [Chapter 7 Linear regression with a single predictor | Introduction to Modern Statistics](notes/zDT7QD5kjXPY196X1gLGHP7.md) — `zDT7QD5kjXPY196X1gLGHP7`
+- [Charles Gute - Revisions and Queries](notes/zUg3g9RojVJYJ8MkDafq6A5.md) — `zUg3g9RojVJYJ8MkDafq6A5`
+- [Chase and Simon - Perception in chess](notes/zS64tidr4brqfuEo5xs2ySy.md) — `zS64tidr4brqfuEo5xs2ySy`
+- [Cheerful price, after Eliezer Yudkowsky](notes/zBbXqkVM9RBenxGaENo2PFW.md) — `zBbXqkVM9RBenxGaENo2PFW`
+- [Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials](notes/z2kL5dsbU6myECcr4Cn7ZGc.md) — `z2kL5dsbU6myECcr4Cn7ZGc`
+- [Cheng Luo](notes/zJsHicBCsr6nBoSm74MU9Sj.md) — `zJsHicBCsr6nBoSm74MU9Sj`
+- [Cherries](notes/z8VaTq89LUfrqdxFG2BrF8F.md) — `z8VaTq89LUfrqdxFG2BrF8F`
+- [Chessable MoveTrainer](notes/zDr94hP6bG3jJYrdYy8B5hx.md) — `zDr94hP6bG3jJYrdYy8B5hx`
+- [Chestnuts](notes/zXczaAG69c8ZNYTPrKHccq1.md) — `zXczaAG69c8ZNYTPrKHccq1`
+- [CHI](notes/z7EuuFrSgYUU9hykNZJJPUP.md) — `z7EuuFrSgYUU9hykNZJJPUP`
+- [Chi et al. - 1989 - Self-explanations](notes/zEM6D2693bMZcQHJTozqn87.md) — `zEM6D2693bMZcQHJTozqn87`
+- [Chi et al. - 1994 - Eliciting self-explanations improves understanding](notes/zXnZ6uskmpYYVwxcij9upCF.md) — `zXnZ6uskmpYYVwxcij9upCF`
+- [Chicken](notes/z8y9k4a3EnCXxvmMGjeA7xF.md) — `z8y9k4a3EnCXxvmMGjeA7xF`
+- [Chicken cacciatore](notes/z2pdR8ra1kchWbaNd3cYNB5.md) — `z2pdR8ra1kchWbaNd3cYNB5`
+- [Chicken marsala](notes/z68hfbEBLbibpinU28HZ8w1.md) — `z68hfbEBLbibpinU28HZ8w1`
+- [Chicken parmesan](notes/zWTUREfJWM84DATh6ofgBng.md) — `zWTUREfJWM84DATh6ofgBng`
+- [Chicken scarpariello](notes/zGfEZwhAcLh7XQCtCRB9Qeh.md) — `zGfEZwhAcLh7XQCtCRB9Qeh`
+- [Chicken soup](notes/z9dCfYbUrptSmo3WZrJ7uWy.md) — `z9dCfYbUrptSmo3WZrJ7uWy`
+- [Chicken stock](notes/zBXX64xmuaN7VqUqFreQWRn.md) — `zBXX64xmuaN7VqUqFreQWRn`
+- [Chickpea](notes/zJzkzuwBDgiiHYhvXx3qeKg.md) — `zJzkzuwBDgiiHYhvXx3qeKg`
+- [Chip attrition will have little impact on covert ASI project threat](notes/zH6mjH7CjQrpHQ1BNQsa7vw.md) — `zH6mjH7CjQrpHQ1BNQsa7vw`
+- [Choice of intervention in a spaced repetition memory system must depend on reason for failure](notes/z2acdgVtyKCAvGWRWeQjkyZ.md) — `z2acdgVtyKCAvGWRWeQjkyZ`
+- [Chopped salad](notes/zHkhXt7oT7qFfQQpH5qzHhd.md) — `zHkhXt7oT7qFfQQpH5qzHhd`
+- [Chris Ferrie](notes/zHLXSyfU4EPxUimiCNw2rfK.md) — `zHLXSyfU4EPxUimiCNw2rfK`
+- [Chris Hecker](notes/zADKqoutkmiqJDqtQv46o2v.md) — `zADKqoutkmiqJDqtQv46o2v`
+- [Christopher Alexander](notes/zTPaMDGyScBfMwivhhBxnfA.md) — `zTPaMDGyScBfMwivhhBxnfA`
+- [Chunks can be organized hierarchically](notes/zSbygL1i54zMj32DFqSqmzv.md) — `zSbygL1i54zMj32DFqSqmzv`
+- [Citrus](notes/zXSFnAna5AWc7AaWaWG7d4M.md) — `zXSFnAna5AWc7AaWaWG7d4M`
+- [Citrus gastrique](notes/z2NfSrQ63HQwUCi973hS7cn.md) — `z2NfSrQ63HQwUCi973hS7cn`
+- [Clarke’s three laws](notes/zPrWcKG4baWjaacunLuK1UK.md) — `zPrWcKG4baWjaacunLuK1UK`
+- [Classical conditioning](notes/z7DEBj8tSRKL4jbwXQTi49b.md) — `z7DEBj8tSRKL4jbwXQTi49b`
+- [Clemens Klokmose](notes/zHjCNQ5JvPCd1Htwo38ChLf.md) — `zHjCNQ5JvPCd1Htwo38ChLf`
+- [Close open loops](notes/zFuk9QqspNYHAgvzZc33ZGH.md) — `zFuk9QqspNYHAgvzZc33ZGH`
+- [Cloud software architectures encourage user data siloing](notes/z8SJfaDYKU4mtqkzdfDtM8V.md) — `z8SJfaDYKU4mtqkzdfDtM8V`
+- [Cloze deletion](notes/zG9hDg1vtEAZUnzreuqT738.md) — `zG9hDg1vtEAZUnzreuqT738`
+- [Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems](notes/zPJt42JTcoAPTTTa2vdDonV.md) — `zPJt42JTcoAPTTTa2vdDonV`
+- [Cloze deletions can be used to create typical two-sided flashcards](notes/zRSkLa2CGXbyKJ6uxWSYbkD.md) — `zRSkLa2CGXbyKJ6uxWSYbkD`
+- [Cloze deletions often create frustrations in non-technical mnemonic texts](notes/zLH8T1q526KdPKayK2G52jj.md) — `zLH8T1q526KdPKayK2G52jj`
+- [CMU](notes/z9mte4V93SZNEM6vD3uXmoK.md) — `z9mte4V93SZNEM6vD3uXmoK`
+- [Co-Art - Artists on Creative Collaboration - Ellen Mara De Wachter](notes/zKfVsVRpekoJ3ECZJBPt3xU.md) — `zKfVsVRpekoJ3ECZJBPt3xU`
+- [Codex Active List Probe](notes/zXrAb6v676d3joB5eKCn8tx.md) — `zXrAb6v676d3joB5eKCn8tx`
+- [Codex Bear Theme Fixture](notes/zJSDWU5FLb66JSAJ4h6Prmq.md) — `zJSDWU5FLb66JSAJ4h6Prmq`
+- [Codex Deep Nested List Probe](notes/zBQ3c71Qpz66KQHJpbgihg3.md) — `zBQ3c71Qpz66KQHJpbgihg3`
+- [Codex Nested List Probe](notes/zUym1FhaVxVyQzbecgdMfXh.md) — `zUym1FhaVxVyQzbecgdMfXh`
+- [Cognition - Reisberg](notes/z978NSCu3SfmCRvFrfzxcqH.md) — `z978NSCu3SfmCRvFrfzxcqH`
+- [Cognitive apprenticeship](notes/zQgeXp15RWkzyiUv9WQsLtA.md) — `zQgeXp15RWkzyiUv9WQsLtA`
+- [Cognitive behavioral therapy](notes/zD5u69ppYDewUS5uLkoj1og.md) — `zD5u69ppYDewUS5uLkoj1og`
+- [Cognitive load theory](notes/zKPm7dRfoX7TPXR9KvBCAeM.md) — `zKPm7dRfoX7TPXR9KvBCAeM`
+- [Cognitive outsourcing makes me feel better about my creative work when I’m outsourcing commodity tasks](notes/zJgqNATmcbBw5vwwBEqwK8q.md) — `zJgqNATmcbBw5vwwBEqwK8q`
+- [Cognitive psychology](notes/z5h4qfsMg1t1vC9EnfiAdK1.md) — `z5h4qfsMg1t1vC9EnfiAdK1`
+- [Cognitive scaffolding](notes/zWSH2QNUsrTGP4V15JBaaEv.md) — `zWSH2QNUsrTGP4V15JBaaEv`
+- [Cognitive science](notes/z9S1FAfAadbdvdR5QWZyXug.md) — `z9S1FAfAadbdvdR5QWZyXug`
+- [Cognitive science researchers doing work related to spaced repetition memory systems](notes/zEJm2D7y88DvZ2rmn3PiA9d.md) — `zEJm2D7y88DvZ2rmn3PiA9d`
+- [Cognitive Tutor](notes/zQVrSw6FWAKUCee81YaaZjY.md) — `zQVrSw6FWAKUCee81YaaZjY`
+- [Cognitivism](notes/zCyoCsqj8ZNUR7vfYKVCUu7.md) — `zCyoCsqj8ZNUR7vfYKVCUu7`
+- [COGS 101B - Lecture 10 - Knowledge shapes perception](notes/zEEEE7wS88R7AuEL6KSbL5v.md) — `zEEEE7wS88R7AuEL6KSbL5v`
+- [COGS 101B - Lecture 11 - Knowledge shapes perception continued, attention](notes/zN2z1ZeeSQzPrJr4DqXsFyt.md) — `zN2z1ZeeSQzPrJr4DqXsFyt`
+- [COGS 101B - Lecture 12 - Attention](notes/zGFJoaUEiDWLjFxD1uqvo9o.md) — `zGFJoaUEiDWLjFxD1uqvo9o`
+- [COGS 101B - Lecture 13 - Attention](notes/z4ojEem7zj1GpYx5kzYNnin.md) — `z4ojEem7zj1GpYx5kzYNnin`
+- [COGS 101B - Lecture 14 - Attention](notes/zSVzuiunyCHSuUYhfzjzesQ.md) — `zSVzuiunyCHSuUYhfzjzesQ`
+- [COGS 101B - Lecture 16 - Short-term and Working Memory](notes/zDK4RcFQ8yU7UnpmCNBoYQQ.md) — `zDK4RcFQ8yU7UnpmCNBoYQQ`
+- [COGS 101B - Lecture 17 - Long-term Memory](notes/zBVpwKghqDGGgQs8SHQFuR8.md) — `zBVpwKghqDGGgQs8SHQFuR8`
+- [COGS 101B - Lecture 18 - Long-term Memory](notes/zRQf8XGhVJ6tJeZ4TZ5Utej.md) — `zRQf8XGhVJ6tJeZ4TZ5Utej`
+- [COGS 101B - Lecture 19 - Long-term Memory - Encoding, retrieval, consolidation](notes/zN9bjGab1tgSbSFFGzVAfZi.md) — `zN9bjGab1tgSbSFFGzVAfZi`
+- [COGS 101B - Lecture 21 - Eyewitness memory](notes/zGKZm9JKLBB7rQUSh7QCJwE.md) — `zGKZm9JKLBB7rQUSh7QCJwE`
+- [COGS 101B - Lecture 23 - Memory errors](notes/z5NePL23xDnvuRQHn4nXuvJ.md) — `z5NePL23xDnvuRQHn4nXuvJ`
+- [COGS 101B - Lecture 25 - Knowledge concepts and categories](notes/zM2ikywokud78swg5B6bZWx.md) — `zM2ikywokud78swg5B6bZWx`
+- [COGS 101B - Lecture 27 - Knowledge concepts and categories](notes/zNnZ83toMCbDNARr7jZGGvc.md) — `zNnZ83toMCbDNARr7jZGGvc`
+- [COGS 101B - Lecture 8 - Perception](notes/zE78SBRsaLAZvTU1uzSd3MU.md) — `zE78SBRsaLAZvTU1uzSd3MU`
+- [Cold Takes - Advice for wicked problems](notes/zJ2oG6kPmu2GoRojKyUAfP.md) — `zJ2oG6kPmu2GoRojKyUAfP`
+- [Collaborations between tool-makers and tool-users can best iterate via a sequence of different projects](notes/z2MeZGv57tNcz5rh64ebSNz.md) — `z2MeZGv57tNcz5rh64ebSNz`
+- [Collaborations between tool-makers and tool-users depend on building effective “armories” of tool ideas](notes/zJip1ikfjnqm8veu4GE4SmK.md) — `zJip1ikfjnqm8veu4GE4SmK`
+- [Collaborative knowledge management systems tend to decay](notes/zHcouiwcynak2Xu5wh8FbFj.md) — `zHcouiwcynak2Xu5wh8FbFj`
+- [Collard greens](notes/z9Lz3bSmdEjAUtakgMnEocF.md) — `z9Lz3bSmdEjAUtakgMnEocF`
+- [Collecting material feels more useful than it usually is](notes/zQm6XAB3XXrXLHzF7gahpJ2.md) — `zQm6XAB3XXrXLHzF7gahpJ2`
+- [Collison and Cowen - We Need a New Science of Progress](notes/zRXwxTCLdtu3cu9gN6Z8c2L.md) — `zRXwxTCLdtu3cu9gN6Z8c2L`
+- [Combi oven](notes/zHXVViwnxCjjNP3ne6ncsst.md) — `zHXVViwnxCjjNP3ne6ncsst`
+- [Commercial open-source software](notes/z8eC2mAbCzijcsYbCveu7Hd.md) — `z8eC2mAbCzijcsYbCveu7Hd`
+- [Commercial open-source software company index](notes/zQQudhEwfNHqJ7zrKfGjSxL.md) — `zQQudhEwfNHqJ7zrKfGjSxL`
+- [Commercially-successful spaced repetition memory systems are all machine-graded](notes/zVfRmgwJ9Ybny2fnGf3gm3H.md) — `zVfRmgwJ9Ybny2fnGf3gm3H`
+- [Commoditize your complement](notes/z7CtebFL3VG3KbLbr6xQbWp.md) — `z7CtebFL3VG3KbLbr6xQbWp`
+- [Common good](notes/zGCnAzz1VXCcTM3gdnoRrt.md) — `zGCnAzz1VXCcTM3gdnoRrt`
+- [Common-pool resource](notes/zKSo96y5DvFzMrWAtZV21WH.md) — `zKSo96y5DvFzMrWAtZV21WH`
+- [Commonplace books](notes/zQ6oSpDubYrrBB1WueNbzLb.md) — `zQ6oSpDubYrrBB1WueNbzLb`
+- [Commonplace Markers and Quotation Marks -- ArchBook: Architectures of the Book](notes/zH67bFfFyPdMPqUbeXCgVwA.md) — `zH67bFfFyPdMPqUbeXCgVwA`
+- [Communities of action often form around media artifacts](notes/z7X8C3Fy4wQ7nhQFaVx1aUD.md) — `z7X8C3Fy4wQ7nhQFaVx1aUD`
+- [Complex ideas may be hard to learn in part because their components overflow working memory](notes/z7JRyqSwVbW2a8U44w2RkR6.md) — `z7JRyqSwVbW2a8U44w2RkR6`
+- [Comprehension - Kintsch](notes/zES5WRczfGgXptmM9tSCwvy.md) — `zES5WRczfGgXptmM9tSCwvy`
+- [Computational notebook](notes/zFayZce5hFs4k8Ya699XnmP.md) — `zFayZce5hFs4k8Ya699XnmP`
+- [Computer-supported singing instruction](notes/zEJNLYrxXKk6rZYrDkKKMQr.md) — `zEJNLYrxXKk6rZYrDkKKMQr`
+- [Computer-supported thinking](notes/zCStysqNYgEuTWs1s1KFML7.md) — `zCStysqNYgEuTWs1s1KFML7`
+- [Concept - linters and generative decks for design process](notes/zCZzdma17o1Yr527hT5wRZm.md) — `zCZzdma17o1Yr527hT5wRZm`
+- [Concept handles, after Alexander](notes/z3b7sidNrEkNaY9qfGwZjwz.md) — `z3b7sidNrEkNaY9qfGwZjwz`
+- [Concept mapping](notes/z2crTaHNqd6APCtmzXk7x6W.md) — `z2crTaHNqd6APCtmzXk7x6W`
+- [Conceptual information may have much slower optimal spaced repetition schedules](notes/zPJXUmNVuoMtkn4E1CZzRrZ.md) — `zPJXUmNVuoMtkn4E1CZzRrZ`
+- [Conceptual knowledge](notes/zTKGyWczCfbRmom1Q9tZGiE.md) — `zTKGyWczCfbRmom1Q9tZGiE`
+- [Conceptual tools can only disseminate widely when their abstractions map clearly to the activities of practitioners](notes/zA3GebpsHbZsASQtBkpNGyj.md) — `zA3GebpsHbZsASQtBkpNGyj`
+- [Conditional probability](notes/z2uTyfzL7uZ3kkrMopp2WQ2.md) — `z2uTyfzL7uZ3kkrMopp2WQ2`
+- [Confluent](notes/zQ2vjssuHu3869yDHpTmYbm.md) — `zQ2vjssuHu3869yDHpTmYbm`
+- [Connected learning, after Mizuko Ito](notes/zXfk1wWCc1eMsb7aJvRs4iF.md) — `zXfk1wWCc1eMsb7aJvRs4iF`
+- [Connecting prose and its surrounding Twitter conversation](notes/zVYmgUqqnJD1hduFhHYTkKj.md) — `zVYmgUqqnJD1hduFhHYTkKj`
+- [Conor White-Sullivan](notes/z48eS7SdFAGjDSA2jxopLac.md) — `z48eS7SdFAGjDSA2jxopLac`
+- [Conscientiousness](notes/zPELxZ4fsZKoFFECgRAEZCS.md) — `zPELxZ4fsZKoFFECgRAEZCS`
+- [Consistent long-term trends defy common-sense reasoning](notes/zLEjZZuKKbSzodmtsXVmvkj.md) — `zLEjZZuKKbSzodmtsXVmvkj`
+- [Constraints as cognitive scaffolding](notes/z7TJeAJjP5FrruVXwUXheW4.md) — `z7TJeAJjP5FrruVXwUXheW4`
+- [Constraints often breed creativity](notes/zDbtYWz1F7MzeihPJvnTuD3.md) — `zDbtYWz1F7MzeihPJvnTuD3`
+- [Constructing richer readings](notes/zNJPhoVmTNyo9pVsbRFAF4m.md) — `zNJPhoVmTNyo9pVsbRFAF4m`
+- [Construction-integration model](notes/zHTLU2rAxAo8i1xBGVQPPcr.md) — `zHTLU2rAxAo8i1xBGVQPPcr`
+- [Constructivism](notes/zWceTLNTjH3DQ7iVpy38ocq.md) — `zWceTLNTjH3DQ7iVpy38ocq`
+- [Context-aware computing](notes/z7fZTHRYf5QXKoqTUeH8uf4.md) — `z7fZTHRYf5QXKoqTUeH8uf4`
+- [Contextual backlinks](notes/zQtMfVrh8x4paaZv7MTp1Em.md) — `zQtMfVrh8x4paaZv7MTp1Em`
+- [Continuous-scroll digital reading uncomfortably disrupts object permanence](notes/z9uM3R9kKGKfGowdMFWaSfH.md) — `z9uM3R9kKGKfGowdMFWaSfH`
+- [Conversation with others often emphasizes the most well-understood elements of an idea](notes/zUVSwsgstnaSQ5XfxzEjSnF.md) — `zUVSwsgstnaSQ5XfxzEjSnF`
+- [Conversations incorporating multiple discussants’ evergreen notes may promote collaborative sense-making](notes/z6Dd9qGVLLBchS8R9wow4sk.md) — `z6Dd9qGVLLBchS8R9wow4sk`
+- [Converting EPUBs to PDFs](notes/zBCdnTtNt2cwd31mvtKfgcq.md) — `zBCdnTtNt2cwd31mvtKfgcq`
+- [Cookbook queue](notes/zH6t692oLbZMxn3fzMJTaF5.md) — `zH6t692oLbZMxn3fzMJTaF5`
+- [Cookbooks may make good timeful texts](notes/zQnjf98LNYEQs9fxe58jRck.md) — `zQnjf98LNYEQs9fxe58jRck`
+- [Coordination inhibits restfulness on vacation](notes/zMvjNoKHvwWPVWQYjDmya1r.md) — `zMvjNoKHvwWPVWQYjDmya1r`
+- [Copying Better: How To Acquire The Tacit Knowledge of Experts](notes/zGwHsRvqVEnhpskmJanSLUx.md) — `zGwHsRvqVEnhpskmJanSLUx`
+- [Core practices in knowledge work are often ad-hoc](notes/zPFYKBrsvL88opKh28UYxWv.md) — `zPFYKBrsvL88opKh28UYxWv`
+- [Corn](notes/z2Aa9nDVanEmt91nEAwpyEs.md) — `z2Aa9nDVanEmt91nEAwpyEs`
+- [Corporate research](notes/z7M9GapdycLzwJdLgoD9SdC.md) — `z7M9GapdycLzwJdLgoD9SdC`
+- [Cosma Shalizi](notes/zL9m5Fvf5vgp2suWjp3eorT.md) — `zL9m5Fvf5vgp2suWjp3eorT`
+- [CouchDB](notes/zL5L1tWgzqjwVSH6d2Y95nk.md) — `zL5L1tWgzqjwVSH6d2Y95nk`
+- [Could streaming help convey tacit knowledge?](notes/z3kjeq9MUehXyKwhZn7EshT.md) — `z3kjeq9MUehXyKwhZn7EshT`
+- [COVID-19](notes/zMJ1FPeSg354W5ppRMPgwgv.md) — `zMJ1FPeSg354W5ppRMPgwgv`
+- [COVID-19 vaccine](notes/zHphBW6uvgTqR7HFTSLQB25.md) — `zHphBW6uvgTqR7HFTSLQB25`
+- [Craig Tashman](notes/zuRJiaGpo4F21nKcq8j9JQ.md) — `zuRJiaGpo4F21nKcq8j9JQ`
+- [Cranberries](notes/z3kivrPBRkzrHE1WZ86mxdd.md) — `z3kivrPBRkzrHE1WZ86mxdd`
+- [CRDT](notes/zPR7N8RydEHUymWTJZenKH3.md) — `zPR7N8RydEHUymWTJZenKH3`
+- [Create speculative outlines while you write](notes/z79rMNNuLrUj6R8q1CXSpDm.md) — `z79rMNNuLrUj6R8q1CXSpDm`
+- [Creative context](notes/z84z5vFVL9aqGFGGq7m7HKv.md) — `z84z5vFVL9aqGFGGq7m7HKv`
+- [Creatives generally must do their own detail work](notes/zNLRBrrgvKMGJeA9NavQThX.md) — `zNLRBrrgvKMGJeA9NavQThX`
+- [Cross-site interactive embedded widgets](notes/z6WUkXzWFM1LqeM8jXcuqer.md) — `z6WUkXzWFM1LqeM8jXcuqer`
+- [Crowdfunded open-source software](notes/z7bM7ZHjez8MyFSR1kd315a.md) — `z7bM7ZHjez8MyFSR1kd315a`
+- [Crowdfunded research growth seems to depend on consistent large-scale public work](notes/zM3DscpeVoYN63DAaXwYw3Z.md) — `zM3DscpeVoYN63DAaXwYw3Z`
+- [CSCW](notes/zE1htR3r4baYXA2aj1zaq55.md) — `zE1htR3r4baYXA2aj1zaq55`
+- [Cucumber](notes/zFeSnrrS1dWv8KijA2DTx8T.md) — `zFeSnrrS1dWv8KijA2DTx8T`
+- [Cultural transmission](notes/zEzBvnXaRdbVyHsxxU8gt55.md) — `zEzBvnXaRdbVyHsxxU8gt55`
+- [Culturally default behaviors fill spare time with others’ ideas](notes/zMmH3GBLKotdP4t1sdSvEQJ.md) — `zMmH3GBLKotdP4t1sdSvEQJ`
+- [Current conception of Orbit is overly memory-focused; where’s the poetry?](notes/zCTE5aQmFCnq5mXsDfMpe6B.md) — `zCTE5aQmFCnq5mXsDfMpe6B`
+- [Curse of knowledge](notes/zVxaEU3xth2npH9eK3duFAS.md) — `zVxaEU3xth2npH9eK3duFAS`
+- [Daily working log](notes/zXRs9fj5BuX5FmrQzPxqWUs.md) — `zXRs9fj5BuX5FmrQzPxqWUs`
+- [Dan Meyer](notes/zBpEx9YRNeGS6hSuE1ajWMd.md) — `zBpEx9YRNeGS6hSuE1ajWMd`
+- [Daniel Cook](notes/zDuFPECgNEreJth9tFvjWdk.md) — `zDuFPECgNEreJth9tFvjWdk`
+- [Danny Hernandez](notes/z6p7RATEeiV6sAGELysNSw2.md) — `z6p7RATEeiV6sAGELysNSw2`
+- [Dario Amodei](notes/zFYDGXi8dNvE5HQFGeJwHim.md) — `zFYDGXi8dNvE5HQFGeJwHim`
+- [Dark playground](notes/z4qPwaauXAxCmNzHW5tihWu.md) — `z4qPwaauXAxCmNzHW5tihWu`
+- [DARPA Digital Tutor](notes/zWAqJu2TEbirNZznpyn8ijJ.md) — `zWAqJu2TEbirNZznpyn8ijJ`
+- [Dashi](notes/zRCGzE2DqzsJGppjDWjeeib.md) — `zRCGzE2DqzsJGppjDWjeeib`
+- [Dasung Paperlike HD](notes/zGg4pGq7kkLtuFzDPquqaHC.md) — `zGg4pGq7kkLtuFzDPquqaHC`
+- [David Chapman](notes/z83F29TWgrsqBb531bdQRFS.md) — `z83F29TWgrsqBb531bdQRFS`
+- [David Holz](notes/zQbwXAXz6A7zQFVaUFxNV8S.md) — `zQbwXAXz6A7zQFVaUFxNV8S`
+- [David Holz’s iterative invention cycle](notes/z7LkE41xEbQ4AMvXWegTjZE.md) — `z7LkE41xEbQ4AMvXWegTjZE`
+- [David Perell](notes/z57t6yNnnc5ga98r7uWKsZJ.md) — `z57t6yNnnc5ga98r7uWKsZJ`
+- [Daylight savings time](notes/zUybynCZ3iZzfPSkYcotM2x.md) — `zUybynCZ3iZzfPSkYcotM2x`
+- [Dear Alice](notes/zA7oWbJ8wfeEYjzMdLZ6v6d.md) — `zA7oWbJ8wfeEYjzMdLZ6v6d`
+- [Decaf coffee](notes/zJD35NnzUPAdQLPeBaiUTNZ.md) — `zJD35NnzUPAdQLPeBaiUTNZ`
+- [Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture](notes/z4ipbCkPaf5wwDkpgqUFgTg.md) — `z4ipbCkPaf5wwDkpgqUFgTg`
+- [Deck of cards as non-fiction medium](notes/zG2RNJeLaP4i6rk3PF6aRzN.md) — `zG2RNJeLaP4i6rk3PF6aRzN`
+- [Decorated plaintext](notes/z2ibKZrbqX6TyxBri7t4rEp.md) — `z2ibKZrbqX6TyxBri7t4rEp`
+- [Deep collaborations between tool-makers and tool-users may support insight through making](notes/zG1S2XhBhJa7PWeSkKna2Y2.md) — `zG1S2XhBhJa7PWeSkKna2Y2`
+- [Deep focus comes more easily for me when developing ideas in a paper notebook, rather than with a computer](notes/z9BbAQGiGNhty2SPHSwUzKM.md) — `z9BbAQGiGNhty2SPHSwUzKM`
+- [Deep research requires a slower pace than tech industry work](notes/zGeqdWaGnGqP86hZBTUvTBm.md) — `zGeqdWaGnGqP86hZBTUvTBm`
+- [Deep understanding requires (and is a result of) intense personal connection](notes/zPMRGaKwPXyo4qaPdcXQA5Z.md) — `zPMRGaKwPXyo4qaPdcXQA5Z`
+- [Deep understanding requires detailed knowledge of fundamentals](notes/zDxwRLcf5pn3crwNN2EqSYM.md) — `zDxwRLcf5pn3crwNN2EqSYM`
+- [DeepMind](notes/zSg1DgZ8RcYQAuE5PVaLH2w.md) — `zSg1DgZ8RcYQAuE5PVaLH2w`
+- [Defaulting to boring food choices disrupts FOMO on vacation](notes/zGivk6Gq9pgjuCKW4dRJGdK.md) — `zGivk6Gq9pgjuCKW4dRJGdK`
+- [Delayed feedback may produce more learning than immediate feedback](notes/zGcRbnmAGTciYq6fMbxssBN.md) — `zGcRbnmAGTciYq6fMbxssBN`
+- [Delian Asparouhov](notes/zHwVZtEr26k8kEnHdvbpCsr.md) — `zHwVZtEr26k8kEnHdvbpCsr`
+- [Deliberate interrogation, after Michael Nielsen](notes/zWgwmUCbmyYSCtpAQf8s7iv.md) — `zWgwmUCbmyYSCtpAQf8s7iv`
+- [Deliberate practice](notes/zTkRoDEXnMQqwb6uDxyA8Us.md) — `zTkRoDEXnMQqwb6uDxyA8Us`
+- [Deliberate practice doesn’t have to be unenjoyable](notes/zTgkGMCSgQes6NL1kCFZpEC.md) — `zTgkGMCSgQes6NL1kCFZpEC`
+- [Delta Academy](notes/zMhb5XT6Bc5npmo4ESwNYge.md) — `zMhb5XT6Bc5npmo4ESwNYge`
+- [Dempster - 1988 - Case Study in the Failure to Apply the Results of Psychological Research](notes/zWJ5yPNNMYYisJ5dbS4urWg.md) — `zWJ5yPNNMYYisJ5dbS4urWg`
+- [Dendron](notes/zVyxT1GbaAHNcoyqHnhAoEU.md) — `zVyxT1GbaAHNcoyqHnhAoEU`
+- [Derek Sivers](notes/zNU4g8uSH3eYX3Uo8zgvs2w.md) — `zNU4g8uSH3eYX3Uo8zgvs2w`
+- [Deresiewicz, W. (2010, March 1). Solitude and Leadership. The American Scholar.](notes/zY2sfBpNp2NZKiA3d1CCRPX.md) — `zY2sfBpNp2NZKiA3d1CCRPX`
+- [Deschooling Society - Ivan Illich](notes/z3M21hHKkoGYbU3S8bcYBH3.md) — `z3M21hHKkoGYbU3S8bcYBH3`
+- [design rules by Jef Raskin @mprove](notes/zVhyX6nigjQtrHgXdxmZxY1.md) — `zVhyX6nigjQtrHgXdxmZxY1`
+- [Designing new enabling environments can be framed as designing a University++](notes/zyjePyZ77P2BfdkRBuQB2x.md) — `zyjePyZ77P2BfdkRBuQB2x`
+- [Desirable difficulties, after Bjork](notes/zYB7kwEFRu8QALcbzbcoy9T.md) — `zYB7kwEFRu8QALcbzbcoy9T`
+- [Desirable difficulty](notes/z5Qh1FtsmyfHooH4cCw5GKm.md) — `z5Qh1FtsmyfHooH4cCw5GKm`
+- [Desktop Neo](notes/zWroUe3yqkHnFngBCmuZ55e.md) — `zWroUe3yqkHnFngBCmuZ55e`
+- [Desmos](notes/zB6pvWqVfwdGBZn63hfkXnZ.md) — `zB6pvWqVfwdGBZn63hfkXnZ`
+- [Differences between my work on notes and a personal wiki](notes/zPHrLcZmWZLPQhLz3iDTcyJ.md) — `zPHrLcZmWZLPQhLz3iDTcyJ`
+- [Differences in my approach to spaced repetition systems](notes/zHfGyWHe5JaMW3874CHqf69.md) — `zHfGyWHe5JaMW3874CHqf69`
+- [Digital annotation is too formal](notes/zMHusNNzg8DveY5HJFbh1RU.md) — `zMHusNNzg8DveY5HJFbh1RU`
+- [Digital file systems don’t represent order](notes/zWeKSpkQvKaL3CZZZW8QUuz.md) — `zWeKSpkQvKaL3CZZZW8QUuz`
+- [Digital note-writing systems fixate on the presentation and manipulation of individual notes, mostly ignoring inter-note sense-making](notes/zsRuFxYgckGS81tr2eiBAP.md) — `zsRuFxYgckGS81tr2eiBAP`
+- [Direct Instruction](notes/zEmvW6adwLsMn6G3fDRL9VQ.md) — `zEmvW6adwLsMn6G3fDRL9VQ`
+- [Direct manipulation](notes/zCBTcn2pWTgk7axwHUAdoEc.md) — `zCBTcn2pWTgk7axwHUAdoEc`
+- [Disneyland](notes/zKDbF4BB6LNk4zCFGJk4SSN.md) — `zKDbF4BB6LNk4zCFGJk4SSN`
+- [Disneyland’s Star Wars rides compress design time to experienced time at an unusually high ratio](notes/zFwnhK3t1kER3aw7h2nBT8p.md) — `zFwnhK3t1kER3aw7h2nBT8p`
+- [Displacement activity](notes/zCqNh23PRvG8yYK18TC9QJG.md) — `zCqNh23PRvG8yYK18TC9QJG`
+- [Distill](notes/zXR8tJ2hgVSxqmUkd8vwE6r.md) — `zXR8tJ2hgVSxqmUkd8vwE6r`
+- [Distilled notes from France for Astera grant round](notes/z4cG8S9t5bHeP2HLJWUFwDW.md) — `z4cG8S9t5bHeP2HLJWUFwDW`
+- [Distributed identity system](notes/zUJyUCSCqwJktucjSru765k.md) — `zUJyUCSCqwJktucjSru765k`
+- [Distributed representation](notes/zRZjkRpzUL4h9Q85x5sga47.md) — `zRZjkRpzUL4h9Q85x5sga47`
+- [Distributed web](notes/z16saR7ZJv6f7nbMc2uM4Xk.md) — `z16saR7ZJv6f7nbMc2uM4Xk`
+- [Do your own thinking](notes/zLdprTyt7Ca2z2LUGLtFMSs.md) — `zLdprTyt7Ca2z2LUGLtFMSs`
+- [Does concept mapping involve implicit retrieval practice?](notes/z3J3QxG3TkZfqkKWTx9cBvi.md) — `z3J3QxG3TkZfqkKWTx9cBvi`
+- [Dolby Labs](notes/z9out15XmD7EMHh1iTKcdjp.md) — `z9out15XmD7EMHh1iTKcdjp`
+- [Domains involving tacit knowledge often rely on apprenticeship](notes/z8rFWKYKJHryb89TGGG7V4F.md) — `z8rFWKYKJHryb89TGGG7V4F`
+- [Donald Knuth](notes/zShC1oMTArnLEecxg7NpAkc.md) — `zShC1oMTArnLEecxg7NpAkc`
+- [Donella Meadows - Leverage Points: Places to Intervene in a System](notes/zXGiNw6CA98ZLPjgU9vsL98.md) — `zXGiNw6CA98ZLPjgU9vsL98`
+- [Don’t make me think - Krug](notes/zXNJTso2rYMJdX9smdQVSF8.md) — `zXNJTso2rYMJdX9smdQVSF8`
+- [Dot](notes/zBmgU9c2rjvApZvTa68YfAr.md) — `zBmgU9c2rjvApZvTa68YfAr`
+- [Douglas Engelbart](notes/z1fqh8txMVUJHREZLfq36U.md) — `z1fqh8txMVUJHREZLfq36U`
+- [drawabox](notes/z4P95H4mKdpiqB9SkoYmqmR.md) — `z4P95H4mKdpiqB9SkoYmqmR`
+- [Drosos & Guo - 2021 - Streamers Teaching Programming, Art, and Gaming](notes/zAPeEKEdVqv6QoZdC2W189k.md) — `zAPeEKEdVqv6QoZdC2W189k`
+- [Drucker's influential args that knowledge workers must be permitted to work autonomously have largely relegated performance in that sector to individual initiative, "personal productivity" (often ineffective)](notes/zDBt9HCyWWRU7xS9KR9EsHA.md) — `zDBt9HCyWWRU7xS9KR9EsHA`
+- [DSPy](notes/zGnNuxhdDYDNevzV3dDSm12.md) — `zGnNuxhdDYDNevzV3dDSm12`
+- [Duck breast](notes/zRaXKtdijQnsFUpSHp6V9ru.md) — `zRaXKtdijQnsFUpSHp6V9ru`
+- [Duck fat](notes/zRkxa5pbtREqPVBwazqChXp.md) — `zRkxa5pbtREqPVBwazqChXp`
+- [Duck leg](notes/zF9kUhkiPAhSg8dZa3WkGqe.md) — `zF9kUhkiPAhSg8dZa3WkGqe`
+- [Dullness](notes/zVNTDbWaVNxgTSPx3cNLDPc.md) — `zVNTDbWaVNxgTSPx3cNLDPc`
+- [Dullness and distraction in creative work may arise from the same causes as in meditation](notes/zG8RB9kAnBBzZ8fpfGh8Drp.md) — `zG8RB9kAnBBzZ8fpfGh8Drp`
+- [Duolingo](notes/zPKTfTLmK2LQEYQmzgV2JRw.md) — `zPKTfTLmK2LQEYQmzgV2JRw`
+- [Dylan Kane](notes/zSaSMg1s8wUssvsmrmxXi89.md) — `zSaSMg1s8wUssvsmrmxXi89`
+- [Dynalist](notes/z2HpY1yr2qYwgs6sZ1SKV1U.md) — `z2HpY1yr2qYwgs6sZ1SKV1U`
+- [Dynamic media work gets captured by education](notes/z3nnxGUdMKw1pugb6KXdLFQ.md) — `z3nnxGUdMKw1pugb6KXdLFQ`
+- [Dynamic medium](notes/zHYYdRPrLvyWy4xxXpNn4kE.md) — `zHYYdRPrLvyWy4xxXpNn4kE`
+- [Dynamic mediums usually lack an authored time dimension](notes/z611NYK3NCXzSWMbdZmuqXK.md) — `z611NYK3NCXzSWMbdZmuqXK`
+- [Dynamicland](notes/zDpmsw9zxmk2eXsoHVUqidf.md) — `zDpmsw9zxmk2eXsoHVUqidf`
+- [Dyson claims idleness is necessary to the best creative work](notes/zDVxH26siVXJXRnNgPASA3q.md) — `zDVxH26siVXJXRnNgPASA3q`
+- [E-book typesetting could be improved by laying out text to match the page number map](notes/zKnPPesvUSJkHPyW71pAFJ9.md) — `zKnPPesvUSJkHPyW71pAFJ9`
+- [E-reading popularity sharply trails all book-reading](notes/zAn6GLgoqoEtTpNQzVBK4jU.md) — `zAn6GLgoqoEtTpNQzVBK4jU`
+- [Early 2021 proof of memory experiment on 1729](notes/z7HFVGjcRSb5fAEEnsJyqak.md) — `z7HFVGjcRSb5fAEEnsJyqak`
+- [Early blindness appears to confer protection for schizophrenia](notes/zW7j5zs7y14mCjy7TngTE24.md) — `zW7j5zs7y14mCjy7TngTE24`
+- [Earth Primer](notes/z2ZwCbdjZEGX4X4GoUTUSej.md) — `z2ZwCbdjZEGX4X4GoUTUSej`
+- [Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)](notes/zLzssGrAzNxttF37QcvbH2W.md) — `zLzssGrAzNxttF37QcvbH2W`
+- [Eckhart Tolle’s pause symbol](notes/zGoV53S3PbYbJGjYCkNSV4Q.md) — `zGoV53S3PbYbJGjYCkNSV4Q`
+- [Ed Boyden](notes/z7F9gT66cFZJYL18QcfZPbi.md) — `z7F9gT66cFZJYL18QcfZPbi`
+- [Educational environments usually don’t involve original thought](notes/zQDtyijWebs1Su1Z8rZptot.md) — `zQDtyijWebs1Su1Z8rZptot`
+- [Educational game](notes/zPf3vk65fBYtn5iTWj3PTEE.md) — `zPf3vk65fBYtn5iTWj3PTEE`
+- [Educational games are a doomed approach to creating enabling environments](notes/zUVBJdPc4kBud5fsLmPFpbw.md) — `zUVBJdPc4kBud5fsLmPFpbw`
+- [Educational games try to teach through enacted experiences](notes/zB3bu9n53v6UCnqUYKxdAtG.md) — `zB3bu9n53v6UCnqUYKxdAtG`
+- [Educational objectives often subvert themselves](notes/z2pjEUvJy7Ge6yDaBo66zEu.md) — `z2pjEUvJy7Ge6yDaBo66zEu`
+- [Educational technology](notes/zDpsCF3Z9r2FJ5KLG7fKtKN.md) — `zDpsCF3Z9r2FJ5KLG7fKtKN`
+- [Edwards - 2005 - How to Read a Book](notes/zF3idWHy3CyBA7foes3nagx.md) — `zF3idWHy3CyBA7foes3nagx`
+- [Effective deep work depends on both time and intensity](notes/zWTgG8ddRz5h1WbNMYnrnqX.md) — `zWTgG8ddRz5h1WbNMYnrnqX`
+- [Effective system design requires insights drawn from serious contexts of use](notes/z7EQ2nVGus5B1rS9CqT18g6.md) — `z7EQ2nVGus5B1rS9CqT18g6`
+- [Effects of the mnemonic medium on reader memory](notes/zqetsQERteJhyPitmRoaeE.md) — `zqetsQERteJhyPitmRoaeE`
+- [Efficient chunk schemas usually encode domain-specific attributes](notes/zDg4aPkDSdzDCNNetyitsr7.md) — `zDg4aPkDSdzDCNNetyitsr7`
+- [Efficient review scheduling is in tension with gated course sequences](notes/zAFdUuHnU6tNTSTfSK6rJyn.md) — `zAFdUuHnU6tNTSTfSK6rJyn`
+- [Eggplant](notes/zAYfvtLtAPiGCY4B9obBjLn.md) — `zAYfvtLtAPiGCY4B9obBjLn`
+- [Eglington & Pavlik Jr - 2020 - Optimizing practice scheduling requires quantitative tracking of individual item performance](notes/zPUeU4kQVsK7sWak7ePBRCs.md) — `zPUeU4kQVsK7sWak7ePBRCs`
+- [Ehsan Noursalehi](notes/zPmfw6RqoPBFsPDjnAk3QwZ.md) — `zPmfw6RqoPBFsPDjnAk3QwZ`
+- [Einstein, A. (1918). Principles of Research](notes/z7qVgtTBzoGSdWT2EeKWfMZ.md) — `z7qVgtTBzoGSdWT2EeKWfMZ`
+- [Elaborative encoding](notes/z9Uq4yzBT1QaBU8twwyvm7P.md) — `z9Uq4yzBT1QaBU8twwyvm7P`
+- [Elaborative verbal rehearsal](notes/zUR6RM21Sa88cFDfC47svVv.md) — `zUR6RM21Sa88cFDfC47svVv`
+- [Elastic](notes/zH7d1Yn4i8wKWBzQMxM6Qh8.md) — `zH7d1Yn4i8wKWBzQMxM6Qh8`
+- [Electron](notes/zT5ig6GJpSBmaYtS3rhSiWq.md) — `zT5ig6GJpSBmaYtS3rhSiWq`
+- [Element interactivity](notes/zBk3AaWYp4spoTbc1f5aYvC.md) — `zBk3AaWYp4spoTbc1f5aYvC`
+- [Eleven Madison Park](notes/z2k9FRu99MGsB7xgPKM4iAm.md) — `z2k9FRu99MGsB7xgPKM4iAm`
+- [Elgharib et al. - 2020 - Egocentric videoconferencing](notes/zErnFZW6mtfdba5T1AQ2MzB.md) — `zErnFZW6mtfdba5T1AQ2MzB`
+- [Eliezer Yudkowsky](notes/zRUxLPjCEZvWYEQCdjgxGRe.md) — `zRUxLPjCEZvWYEQCdjgxGRe`
+- [Elinor Ostrom](notes/zLbkZAJEopx7SJV6D3Czb93.md) — `zLbkZAJEopx7SJV6D3Czb93`
+- [Emacs org-mode](notes/zTHTckubsQm5wB1a6YgFQDA.md) — `zTHTckubsQm5wB1a6YgFQDA`
+- [Embed.ly](notes/zNVJq9m6pmjwit5XzAzHWJ7.md) — `zNVJq9m6pmjwit5XzAzHWJ7`
+- [Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers](notes/zGZAVcDnNSnWF3oPLn2JmQp.md) — `zGZAVcDnNSnWF3oPLn2JmQp`
+- [Emergent capabilities of large foundation models often surprise their creators](notes/zRDdSNnfeT4joohJXpQnWkm.md) — `zRDdSNnfeT4joohJXpQnWkm`
+- [Emergent Ventures](notes/z97poFszN7sfpxE5RyLMEU7.md) — `z97poFszN7sfpxE5RyLMEU7`
+- [Emergent Ventures 2021 conference](notes/zHudmbU3Va5BbVddHPkeNsw.md) — `zHudmbU3Va5BbVddHPkeNsw`
+- [Emergent Ventures 2023 conference](notes/zPu5dnm16DeVAuAvr19wmnx.md) — `zPu5dnm16DeVAuAvr19wmnx`
+- [Enabling environment](notes/z492hGrHvRvJiEY9UfB4Mby.md) — `z492hGrHvRvJiEY9UfB4Mby`
+- [Enabling environments focus on creating opportunities for growth and action, not on skill-building](notes/z7d63BYfJrd81VFE25jkcDd.md) — `z7d63BYfJrd81VFE25jkcDd`
+- [Enabling environments focus on doing what’s enabled](notes/z2etsLyP1LJUwNDPCwvRdUG.md) — `z2etsLyP1LJUwNDPCwvRdUG`
+- [Enabling environments’ activities directly serve an intrinsically meaningful purpose](notes/z3PJFWDZ7gar2ttawQTmBek.md) — `z3PJFWDZ7gar2ttawQTmBek`
+- [Enacted experience](notes/z92TGMiBsnraf5KXxSTNkBJ.md) — `z92TGMiBsnraf5KXxSTNkBJ`
+- [Enacted experiences amplify the power of narrative](notes/zQ9BWTY2JK6eJvCSqupc7UF.md) — `zQ9BWTY2JK6eJvCSqupc7UF`
+- [Enacted experiences are hard to author](notes/z8r1EZL3sFrFe7brjiwFbFN.md) — `z8r1EZL3sFrFe7brjiwFbFN`
+- [Enacted experiences are hard to distribute](notes/zGNVRh1q5gGeF88PbmYu4BB.md) — `zGNVRh1q5gGeF88PbmYu4BB`
+- [Enacted experiences can bootstrap active participation in enabling environments](notes/zKubRcJXKjiCDPsPgJWckkP.md) — `zKubRcJXKjiCDPsPgJWckkP`
+- [Enacted experiences can create intense personal connection to authored targets](notes/zJxSaJaCeXZsY7pH2Q6t89t.md) — `zJxSaJaCeXZsY7pH2Q6t89t`
+- [Enacted experiences exist on a spectrum of participation and authorial control](notes/zLtfupzphX671R7XBMotwPy.md) — `zLtfupzphX671R7XBMotwPy`
+- [Enacted experiences have incredible potential as a mass medium](notes/z984ZZLbG4wREM6HAZAovMB.md) — `z984ZZLbG4wREM6HAZAovMB`
+- [Enacted experiences of intellectual discovery could foster Nell’s curiosity and interest (dubious)](notes/zMBNgBSjs2yKGU4Aduda1zn.md) — `zMBNgBSjs2yKGU4Aduda1zn`
+- [Enacted experiences require blocking on participant action](notes/z9QaU2pr6kdeXyLqL3F3Eof.md) — `z9QaU2pr6kdeXyLqL3F3Eof`
+- [Enacted experiences require participant-situated cause and effect](notes/zXEtC5KNkZ3kERSyyuJ9sy1.md) — `zXEtC5KNkZ3kERSyyuJ9sy1`
+- [Enacted experiences require tight action–feedback loops](notes/zAvwT2KsckdhrptGC6Xt7WJ.md) — `zAvwT2KsckdhrptGC6Xt7WJ`
+- [End-user programming](notes/zHHb2miuBGsUFYM9kFTh9K7.md) — `zHHb2miuBGsUFYM9kFTh9K7`
+- [Engraft](notes/zUZsaw2x7vYRLs25VYndWsm.md) — `zUZsaw2x7vYRLs25VYndWsm`
+- [Enterprise learning and development](notes/z8PU9NTXbMBUi3dGX9xjVtU.md) — `z8PU9NTXbMBUi3dGX9xjVtU`
+- [EP now allows people to do five lessons without worrying about review gating](notes/zAtkQFEodpLiDLdWxBJczVt.md) — `zAtkQFEodpLiDLdWxBJczVt`
+- [Equilibrium brine](notes/zJr489N2VvVWJ4sMZyYNJL2.md) — `zJr489N2VvVWJ4sMZyYNJL2`
+- [Eric Drexler](notes/zC6fS9fDyLJwPkeVDGpKZsh.md) — `zC6fS9fDyLJwPkeVDGpKZsh`
+- [Ericsson & Kintsch - 1995 - Long-term working memory](notes/z3cyjdSxNTAH6nTuJ738YK5.md) — `z3cyjdSxNTAH6nTuJ738YK5`
+- [Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance](notes/zEkCRJXM9NYCXxzFoDaNhL.md) — `zEkCRJXM9NYCXxzFoDaNhL`
+- [Ernst Rothkopf](notes/zDb2p2kqNyNowp8zKB6SL5H.md) — `zDb2p2kqNyNowp8zKB6SL5H`
+- [Essential questions](notes/zGzRKLVUTbYwq6oRynBTmYU.md) — `zGzRKLVUTbYwq6oRynBTmYU`
+- [Ethereum](notes/zCTeFQfhW4JMiPvpLAvK7wz.md) — `zCTeFQfhW4JMiPvpLAvK7wz`
+- [Evan Miyazono](notes/zLPVdmydK8QhsiLoAct1FQf.md) — `zLPVdmydK8QhsiLoAct1FQf`
+- [Evergreen note maintenance approximates spaced repetition](notes/zWbMsEFW9LD4vsoVhaDcF4u.md) — `zWbMsEFW9LD4vsoVhaDcF4u`
+- [Evergreen note titles are like APIs](notes/zDh1yhNFQNxDEre12B4zd8k.md) — `zDh1yhNFQNxDEre12B4zd8k`
+- [Evergreen note-writing as fundamental unit of knowledge work](notes/zR6RRbCfY5rFkiimFnaJZKB.md) — `zR6RRbCfY5rFkiimFnaJZKB`
+- [Evergreen note-writing helps insight accumulate](notes/z4EXkuLjdBrBZe7PVAGXc5a.md) — `z4EXkuLjdBrBZe7PVAGXc5a`
+- [Evergreen note-writing helps reading efforts accumulate](notes/zKiPFE1KYieeAJs3cEaCtdf.md) — `zKiPFE1KYieeAJs3cEaCtdf`
+- [Evergreen notes](notes/z5E5QawiXCMbtNtupvxeoEX.md) — `z5E5QawiXCMbtNtupvxeoEX`
+- [Evergreen notes are a safe place to develop wild ideas](notes/zE92ANLEszr5pwoYatKzka8.md) — `zE92ANLEszr5pwoYatKzka8`
+- [Evergreen notes can increase conversational bandwidth](notes/z4RDymitJVXdYzjNgDYWqQK.md) — `z4RDymitJVXdYzjNgDYWqQK`
+- [Evergreen notes lower the emotional stakes in editing manuscripts](notes/zSKD44o2VTbQuQYqmjupo4B.md) — `zSKD44o2VTbQuQYqmjupo4B`
+- [Evergreen notes permit smooth incremental progress in writing (“incremental writing”)](notes/zNqLdKMiTo9EHA9EWYGXs7b.md) — `zNqLdKMiTo9EHA9EWYGXs7b`
+- [Evergreen notes should be atomic](notes/zNUaiGAXp21eorsER1Jm9yU.md) — `zNUaiGAXp21eorsER1Jm9yU`
+- [Evergreen notes should be concept-oriented](notes/z2hQEhqWkdRLL9JUwfawZZx.md) — `z2hQEhqWkdRLL9JUwfawZZx`
+- [Evergreen notes should be densely linked](notes/zF8xCU4BwXwbmSyp7tmff9i.md) — `zF8xCU4BwXwbmSyp7tmff9i`
+- [Everything takes longer than you think it will](notes/zWzai58V4EEmGDVHTEv7g61.md) — `zWzai58V4EEmGDVHTEv7g61`
+- [Exceptional ability may correlate with personality traits](notes/zDFvsuQWQXXyThDj8ToCkWQ.md) — `zDFvsuQWQXXyThDj8ToCkWQ`
+- [Exceptional ability usually can’t be predicted by general ability tests](notes/z5cUVyz3Ffn1y9p5eaZTzBA.md) — `z5cUVyz3Ffn1y9p5eaZTzBA`
+- [Excludability](notes/zEui2XWZHT9MeeLinujV2ft.md) — `zEui2XWZHT9MeeLinujV2ft`
+- [Executable books](notes/zLNcy2JiH3AGNaZjYkHzK9P.md) — `zLNcy2JiH3AGNaZjYkHzK9P`
+- [Executable books emphasize understanding pre-existing code, not writing new code](notes/z97uezJ67HAt9YG1NUCuP4g.md) — `z97uezJ67HAt9YG1NUCuP4g`
+- [Executable strategy](notes/zVyJffuisLSjaDVtBtxsmSS.md) — `zVyJffuisLSjaDVtBtxsmSS`
+- [Executable strategy for writing](notes/zCknixwETdFm1MWdWPwMcXs.md) — `zCknixwETdFm1MWdWPwMcXs`
+- [Execute Program](notes/zSsjk5UvNPGrYp8B6DEFCMS.md) — `zSsjk5UvNPGrYp8B6DEFCMS`
+- [Execute Program doesn’t have non-executable prompts](notes/zYCRKm7HujiD6CNtcC9gnmk.md) — `zYCRKm7HujiD6CNtcC9gnmk`
+- [Execute Program’s lessons are quite short](notes/zLnMMGiCT6xDjMfMurTzKjs.md) — `zLnMMGiCT6xDjMfMurTzKjs`
+- [Execute Program’s lessons assume solid recall of prior material](notes/zH26uarYCm9y6tqzuxaGUzt.md) — `zH26uarYCm9y6tqzuxaGUzt`
+- [Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites](notes/zHLWyC5LVXZLWE9RmoC1gua.md) — `zHLWyC5LVXZLWE9RmoC1gua`
+- [Execute Program’s lessons unfurl their prose in response to reader interaction](notes/zWeMGj1huQaESSBTmRWSvD5.md) — `zWeMGj1huQaESSBTmRWSvD5`
+- [Execute Program’s progress mechanics emphasize completing new lessons over increasing recall duration](notes/zHJBriKPXFC2VtF8MVCdj7K.md) — `zHJBriKPXFC2VtF8MVCdj7K`
+- [Execute Program’s prompts act both as application prompts and recall prompts](notes/zUoZHzEPeQFKaUTYctg9fqq.md) — `zUoZHzEPeQFKaUTYctg9fqq`
+- [Execute Program’s Python course has a dynamic reference](notes/z6VuhFzndxKdFM7r4mV81FB.md) — `z6VuhFzndxKdFM7r4mV81FB`
+- [Exercism](notes/zShUcuSiaZ7LyMQFPsFTYXf.md) — `zShUcuSiaZ7LyMQFPsFTYXf`
+- [Existing spaced repetition systems discourage evergreen notes](notes/zMXZQANJPzCDUFPrUAYAFrn.md) — `zMXZQANJPzCDUFPrUAYAFrn`
+- [Experimental History](notes/zCfd3U3YeMQm4jxuBDeS9Th.md) — `zCfd3U3YeMQm4jxuBDeS9Th`
+- [Expert coaches facilitate effective deliberate practice](notes/z852Vpw9YE5hD3mGs6ScCWJ.md) — `z852Vpw9YE5hD3mGs6ScCWJ`
+- [Expert performance requires extensive experience](notes/z76ZwkZSUJ51iZdwCyd4Vkp.md) — `z76ZwkZSUJ51iZdwCyd4Vkp`
+- [Expert response heuristic, after Issa Rice](notes/z2pzGHXwct867CYxcBwUABg.md) — `z2pzGHXwct867CYxcBwUABg`
+- [Expertise requires building sophisticated chunk recoding schemes](notes/zK3Qi3FKpVtNp5Ss47d8136.md) — `zK3Qi3FKpVtNp5Ss47d8136`
+- [Explorable explanations](notes/zRXEyTA5YxgqiBP3UE3C6si.md) — `zRXEyTA5YxgqiBP3UE3C6si`
+- [Exploratory data analysis: 1 - Exploring categorical data](notes/zJH9Vxfoqu32NmY66aQkp3K.md) — `zJH9Vxfoqu32NmY66aQkp3K`
+- [Exploratory data analysis: 2 - Exploring Numerical Data](notes/zY6JLv6pvhpjEK3Nb2bZtoo.md) — `zY6JLv6pvhpjEK3Nb2bZtoo`
+- [Exploratory data analysis: 3 - Numerical Summaries](notes/zTZsBugisRPLNJEavQhLLX2.md) — `zTZsBugisRPLNJEavQhLLX2`
+- [Exploratory data analysis: 4 - Case study](notes/zUDg7rMLp461uqxjbdCfq2g.md) — `zUDg7rMLp461uqxjbdCfq2g`
+- [Explore-exploit problem](notes/zALxqyT6oURsgidYMYbyCNF.md) — `zALxqyT6oURsgidYMYbyCNF`
+- [Exquisitive](notes/zEMQzdstbvWfvkXwGbRJ93P.md) — `zEMQzdstbvWfvkXwGbRJ93P`
+- [Extremely data-dense texts need a different mnemonic medium design](notes/zFX1Dwhh5cUn8RXi3qbUYS6.md) — `zFX1Dwhh5cUn8RXi3qbUYS6`
+- [Facilitative design practices rarely produce systems which require profound subject matter insight](notes/zC33Q6QZemMGzbrEsstKUXH.md) — `zC33Q6QZemMGzbrEsstKUXH`
+- [FAIR](notes/zLgcAJuipRnXzF3bwHLsZAU.md) — `zLgcAJuipRnXzF3bwHLsZAU`
+- [Farro](notes/z3fEXLzbgCUNdPTpAoT2Mc2.md) — `z3fEXLzbgCUNdPTpAoT2Mc2`
+- [Fava beans](notes/zL5UHmD9aFwnSHHneY2U2Vh.md) — `zL5UHmD9aFwnSHHneY2U2Vh`
+- [Feature binding](notes/z17v2nVp7H6MjMx15ffCCPw.md) — `z17v2nVp7H6MjMx15ffCCPw`
+- [Feature net](notes/zK79s9yPHGNKvdGMT97iJFe.md) — `zK79s9yPHGNKvdGMT97iJFe`
+- [Federated wiki](notes/z6sssnA9A7qUseuWxeoxeoL.md) — `z6sssnA9A7qUseuWxeoxeoL`
+- [Felten et al. Occupational Heterogeneity in Exposure to Generative AI (2023)](notes/z7fs7wB9yk5JE9vucPvQd1U.md) — `z7fs7wB9yk5JE9vucPvQd1U`
+- [Fennel](notes/zX3JYcUVwxCRvAzNPZsCAGt.md) — `zX3JYcUVwxCRvAzNPZsCAGt`
+- [Few digital reading environments support marginal notes](notes/zGsRWkonFv1KGAsWwiYA3he.md) — `zGsRWkonFv1KGAsWwiYA3he`
+- [Feynman study method](notes/zPLWVgwo4ovCkXEtt4mrQzu.md) — `zPLWVgwo4ovCkXEtt4mrQzu`
+- [Figma](notes/zF6yhcVZ2yT7xpRQTWBzstB.md) — `zF6yhcVZ2yT7xpRQTWBzstB`
+- [Figma is a surprisingly general-purpose infinite canvas](notes/zCkrFxaFTaxma4qvnLtyZLr.md) — `zCkrFxaFTaxma4qvnLtyZLr`
+- [Figma’s copy and paste playground situates instructional media inside the context of use](notes/zQp36KQ3k8phqVba6ZMpNEm.md) — `zQp36KQ3k8phqVba6ZMpNEm`
+- [Figma’s widget API creates an extensible, composable, sharable infinite canvas environment](notes/zRZtZFoSDMdP2DbAgjrY6Di.md) — `zRZtZFoSDMdP2DbAgjrY6Di`
+- [Fine-grained task progressions as cognitive scaffolding](notes/zLtDuZSmdcEoAMgWNcxho6Z.md) — `zLtDuZSmdcEoAMgWNcxho6Z`
+- [Five stages of grief](notes/zCE2v7wKhQCJWg4GcjysUJe.md) — `zCE2v7wKhQCJWg4GcjysUJe`
+- [Five-factor model](notes/zRgWr67tKQYxtPoxWgRvKV6.md) — `zRgWr67tKQYxtPoxWgRvKV6`
+- [Flow](notes/zBJee5cbWYmSdVVwY1uKnFc.md) — `zBJee5cbWYmSdVVwY1uKnFc`
+- [Focus on power over scale for transformative system design](notes/zRHGYaDyQDBypztBaFYZgtR.md) — `zRHGYaDyQDBypztBaFYZgtR`
+- [Focused software development work is self-abnegating](notes/zPgc12cKuwjrRzEnbr2a8uK.md) — `zPgc12cKuwjrRzEnbr2a8uK`
+- [Fok et al. - 2023 - Scim](notes/z7PvB1dwdm48sLP3Q3YKhAD.md) — `z7PvB1dwdm48sLP3Q3YKhAD`
+- [Fok et al. - 2024 - Qlarify](notes/zYDaEHgMh5jBEwnvSF8bE2q.md) — `zYDaEHgMh5jBEwnvSF8bE2q`
+- [Followup with Kumar: what are the best prospects for translational design in augmented cognition?](notes/z6p21nKpxViPZqH7PvASgBo.md) — `z6p21nKpxViPZqH7PvASgBo`
+- [FOMO on vacation disrupts restfulness](notes/z4bzZXRGs7qSJExmdhkizeA.md) — `z4bzZXRGs7qSJExmdhkizeA`
+- [For finding cookbook ebooks:](notes/zJdyJU5bEtsFUJpmM6SF3F.md) — `zJdyJU5bEtsFUJpmM6SF3F`
+- [Forcing questions](notes/zJGFwgcC4YLRt6K2vVDFEvR.md) — `zJGFwgcC4YLRt6K2vVDFEvR`
+- [Foresight Institute](notes/zDz8RDZ8gkx6Nyov1RuH9pS.md) — `zDz8RDZ8gkx6Nyov1RuH9pS`
+- [Forgetting curve](notes/z26AXzY1oNUMSENevADMhGV.md) — `z26AXzY1oNUMSENevADMhGV`
+- [Forgotten spaced repetition prompts should probably be reviewed the next day](notes/zVdX3T4ZCsgeHa3nsd5sKZD.md) — `zVdX3T4ZCsgeHa3nsd5sKZD`
+- [Forgotten spaced repetition prompts should probably have smaller future spacing intervals](notes/zWCjuY1mFfjVkj5D58Mpte8.md) — `zWCjuY1mFfjVkj5D58Mpte8`
+- [Forward testing effect](notes/zEUB3Np7RmXsEuun75iXU3r.md) — `zEUB3Np7RmXsEuun75iXU3r`
+- [Four golden lessons](notes/zGt2NPBtjaKP2nWuD9xxjqm.md) — `zGt2NPBtjaKP2nWuD9xxjqm`
+- [Four Thousand Weeks - Oliver Burkeman](notes/zSkiQC8doMdCAMwTeiXgjXx.md) — `zSkiQC8doMdCAMwTeiXgjXx`
+- [Four Useful Questions - Henrik Karlsson](notes/zSczoahykQJWMyS7auyyMUp.md) — `zSczoahykQJWMyS7auyyMUp`
+- [Fox et al. - 2020 - Towards a dynamic multiscale personal information space](notes/zGyu1CBhDi36FyMiuKZ2Quj.md) — `zGyu1CBhDi36FyMiuKZ2Quj`
+- [Frame truth-seeking questions in terms of “to what extent?” and “in what sense?” rather than binaries](notes/zQA9XEs7Cph3PkM8hEiJDAn.md) — `zQA9XEs7Cph3PkM8hEiJDAn`
+- [Framer](notes/zV9aXg9iHN5HmQTK93qfD4K.md) — `zV9aXg9iHN5HmQTK93qfD4K`
+- [Framing prompt generation as a filtering problem on reinforcement targets](notes/zH8aesAjdej6KjCrPA8cAMi.md) — `zH8aesAjdej6KjCrPA8cAMi`
+- [Frank Lantz](notes/zPLafkamDFQ13mYvxRcwdoV.md) — `zPLafkamDFQ13mYvxRcwdoV`
+- [Fraser et al. - 2019 - Sharing the Studio](notes/zND7kqQT38S4FjrbaTSujKe.md) — `zND7kqQT38S4FjrbaTSujKe`
+- [Fred Brooks](notes/zHtXtHk8G7FSMYLugzerbKY.md) — `zHtXtHk8G7FSMYLugzerbKY`
+- [Frederic Bartlett](notes/zP8p4SqgpSQ6tb3dbxGPKqF.md) — `zP8p4SqgpSQ6tb3dbxGPKqF`
+- [Freitas et al. - 2017 - Introduction to Silent Speech Interfaces](notes/zAs9mqUkrLpirPjSejPFz3f.md) — `zAs9mqUkrLpirPjSejPFz3f`
+- [French onion soup](notes/zPwgQFXi21ubFtuwn6Fvjd2.md) — `zPwgQFXi21ubFtuwn6Fvjd2`
+- [Frittata](notes/zBBZdnfCe3Vc5HVPPQyRw6E.md) — `zBBZdnfCe3Vc5HVPPQyRw6E`
+- [Fukumoto - 2018 - SilentVoice](notes/zP3rFsKCXqB5FKmnaEDm8Jb.md) — `zP3rFsKCXqB5FKmnaEDm8Jb`
+- [Fund people, not projects](notes/zKobwFKRQuYrbNmAnkDJQhB.md) — `zKobwFKRQuYrbNmAnkDJQhB`
+- [Funnels, tubes, and fields, after Joe Edelman](notes/zTRVzSCySa91sbEBcgsFj97.md) — `zTRVzSCySa91sbEBcgsFj97`
+- [Future OS concepts](notes/zDBKUyXprMYCSaSdeXn3kJf.md) — `zDBKUyXprMYCSaSdeXn3kJf`
+- [Gall’s law](notes/z4GDrXLY7RaUDcvZLim3mfA.md) — `z4GDrXLY7RaUDcvZLim3mfA`
+- [Games are an aesthetic medium of action](notes/z1oPWxPot5pYAfDu5Crtuh.md) — `z1oPWxPot5pYAfDu5Crtuh`
+- [Games can amplify a sense of player-situated agency by minimizing camera moves and scene cuts](notes/zQbxupYjzLjdiyoi1dadZSw.md) — `zQbxupYjzLjdiyoi1dadZSw`
+- [Games effectively develop players’ skills](notes/z9VDvQzzC4JD4DBWMVaVGjk.md) — `z9VDvQzzC4JD4DBWMVaVGjk`
+- [Games help players evaluate their developing skills](notes/zJP88EJ3qnPdZLMFK9g4Boh.md) — `zJP88EJ3qnPdZLMFK9g4Boh`
+- [Games help players make and adapt plans](notes/z8cCUawpidfMcH7bYE67CEf.md) — `z8cCUawpidfMcH7bYE67CEf`
+- [Games to play](notes/zFfv9F6txMSgvPbzxTovxyn.md) — `zFfv9F6txMSgvPbzxTovxyn`
+- [Gary Klein](notes/zPYJQYKJ38X8VTLFmWFSpjf.md) — `zPYJQYKJ38X8VTLFmWFSpjf`
+- [Gary Wolf](notes/zHdZxnBmCLdrvFrP2E5VZFM.md) — `zHdZxnBmCLdrvFrP2E5VZFM`
+- [Gene Wolfe on learning to write by re-creating](notes/z9m6CR44kkHFqmCCtiLnjBc.md) — `z9m6CR44kkHFqmCCtiLnjBc`
+- [Generation effect](notes/z26C6ing3sqiZMHRVFuT6xn.md) — `z26C6ing3sqiZMHRVFuT6xn`
+- [Generations in the United States](notes/zCSwqwFrmxi2iYjSyd8n3sX.md) — `zCSwqwFrmxi2iYjSyd8n3sX`
+- [Gestalt psychology](notes/zFQbUBF2APhuiRAnZiPksCS.md) — `zFQbUBF2APhuiRAnZiPksCS`
+- [Get bored](notes/zL7p6gaECTXdiirrFVSUTAW.md) — `zL7p6gaECTXdiirrFVSUTAW`
+- [Get curious](notes/z5zoV8TdSds59vQEkqp3JEz.md) — `z5zoV8TdSds59vQEkqp3JEz`
+- [Get playful](notes/zQ48c3CqTAtpJJ2itF7Uu85.md) — `zQ48c3CqTAtpJJ2itF7Uu85`
+- [Ghost](notes/zTHByoPVkdDQTEFCFDyLiHX.md) — `zTHByoPVkdDQTEFCFDyLiHX`
+- [Giacomo Randazzo](notes/zHkAG5PgYyNBxLRQq4Lv2mb.md) — `zHkAG5PgYyNBxLRQq4Lv2mb`
+- [Giardiniera](notes/zKATheEVbRFLkD2SUEMTc7G.md) — `zKATheEVbRFLkD2SUEMTc7G`
+- [Gingko](notes/zCG5nh9ZibpSGagZGGGqu9Y.md) — `zCG5nh9ZibpSGagZGGGqu9Y`
+- [Git](notes/z6PgAUAWTVKjv2JdkcNvnty.md) — `z6PgAUAWTVKjv2JdkcNvnty`
+- [GitCoin](notes/zJChm6ckdY4WG1znneHs2mP.md) — `zJChm6ckdY4WG1znneHs2mP`
+- [GitLab](notes/z7DGPsvD623pt383cn1ZsZx.md) — `z7DGPsvD623pt383cn1ZsZx`
+- [Glamorous Toolkit](notes/zNvwnSGWqHUragfeB88GyaB.md) — `zNvwnSGWqHUragfeB88GyaB`
+- [Glen Weyl](notes/zDBZFsgnPcSSJpiuMxWp4Nh.md) — `zDBZFsgnPcSSJpiuMxWp4Nh`
+- [Glenberg & Epstein - 1985 - Calibration of comprehension](notes/z9SPby6qXe5YKQd9EhQciZw.md) — `z9SPby6qXe5YKQd9EhQciZw`
+- [Good practice encodes more effective chunk recoding schemes](notes/z3QWwvfYS5exfZE53dKwt7r.md) — `z3QWwvfYS5exfZE53dKwt7r`
+- [Goodreads](notes/zN9hXyMapR3uArDtxCirRw.md) — `zN9hXyMapR3uArDtxCirRw`
+- [Google Brain](notes/zPdfNJBFE3YRgAk2cmrpQ5D.md) — `zPdfNJBFE3YRgAk2cmrpQ5D`
+- [Google Maps has no wrong turns](notes/zSXRUwqRFJpvqciCBV338kG.md) — `zSXRUwqRFJpvqciCBV338kG`
+- [GPT-3 can generate shallow variations of spaced repetition prompt questions](notes/zBcEii9Hf2Rv7vsUSB7pBoP.md) — `zBcEii9Hf2Rv7vsUSB7pBoP`
+- [GPT-3 can transform cloze deletion prompts into question-answer prompts](notes/zD2WjXZBgbYhQambBLt1N1t.md) — `zD2WjXZBgbYhQambBLt1N1t`
+- [GPT-4](notes/zd4676MfH9HmGKhuneoHTZ.md) — `zd4676MfH9HmGKhuneoHTZ`
+- [GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance](notes/zJRDpsHzhrx87XxabV5jqXg.md) — `zJRDpsHzhrx87XxabV5jqXg`
+- [GPT-4 can probably estimate whether one prompt will spoil retrieval of another](notes/zK9Y15pCnRMLoxUahLCzdyc.md) — `zK9Y15pCnRMLoxUahLCzdyc`
+- [GPT-4 can probably estimate whether two flashcards are functionally equivalent](notes/zJ7PMGzjcgBUoPjLUHBF9jn.md) — `zJ7PMGzjcgBUoPjLUHBF9jn`
+- [Gracious professionalism](notes/zThQNru6gnfYGSa92HzSyur.md) — `zThQNru6gnfYGSa92HzSyur`
+- [Graham - 1999 - The reader's helper](notes/zCLKyGcDyU3MR2qt6GrSb1C.md) — `zCLKyGcDyU3MR2qt6GrSb1C`
+- [Grain salad](notes/z5Y6LMaojK2ZZBpENqXfKqA.md) — `z5Y6LMaojK2ZZBpENqXfKqA`
+- [Grant Sanderson](notes/zWy4kCZkWZFxRYjW7fi6Egw.md) — `zWy4kCZkWZFxRYjW7fi6Egw`
+- [Great creative work is usually the product of a single person](notes/zGm1rhtS9vQytd8WNb9TV1.md) — `zGm1rhtS9vQytd8WNb9TV1`
+- [Great man theory](notes/zADonYUPBEks9VbTpmjtLnU.md) — `zADonYUPBEks9VbTpmjtLnU`
+- [Great tool-makers are often not great tool-users, and vice-versa](notes/zHSk5HpDyrSWCMN669Sg4HU.md) — `zHSk5HpDyrSWCMN669Sg4HU`
+- [Green garlic](notes/z7fAieabfbji38Y7ee94mBL.md) — `z7fAieabfbji38Y7ee94mBL`
+- [Greeno - 1997 - On Claims That Answer the Wrong Questions](notes/zV82AgvZPxBiDMXDW8bFGab.md) — `zV82AgvZPxBiDMXDW8bFGab`
+- [Grit](notes/zF99FY5PtnuKnn8JyQ4qSD8.md) — `zF99FY5PtnuKnn8JyQ4qSD8`
+- [Groceries to buy](notes/zLeX2x6af1B9niHbLaja2BS.md) — `zLeX2x6af1B9niHbLaja2BS`
+- [Grounded claims, after Qian et al](notes/zA1qR46oWJiAvef3zxVWki.md) — `zA1qR46oWJiAvef3zxVWki`
+- [Groups researching tools for thought need enough capacity to build prototypes suitable for serious work](notes/zYUNgBzgTATxnnNbzLFnuLF.md) — `zYUNgBzgTATxnnNbzLFnuLF`
+- [Growth mindset](notes/z3QKv5mY5mprx5hMJdkHefG.md) — `z3QKv5mY5mprx5hMJdkHefG`
+- [Guided meditation app](notes/z4exmF6rnZTE9GjCnpFBKUT.md) — `z4exmF6rnZTE9GjCnpFBKUT`
+- [Guided meditation apps are naturally spread over time](notes/zSNDTj75ULnYMo7pGm2Frg7.md) — `zSNDTj75ULnYMo7pGm2Frg7`
+- [Guided meditation apps bundle instruction with daily sessions](notes/zC4sWYDcheVSeCxpQPA9w88.md) — `zC4sWYDcheVSeCxpQPA9w88`
+- [Guided meditation apps deliver enabling environments in a mass medium](notes/z2V9HnsFTZAKMHmoMsWboHx.md) — `z2V9HnsFTZAKMHmoMsWboHx`
+- [Guided meditation apps deliver enacted experiences in a mass medium](notes/zN7KLBKWMTmFqthmFPVSNbP.md) — `zN7KLBKWMTmFqthmFPVSNbP`
+- [Gumption](notes/zLF5cEEjtKs7t8Rx3xTJVXP.md) — `zLF5cEEjtKs7t8Rx3xTJVXP`
+- [Gumption transcends willpower and confidence](notes/zEhPH8mqAePWHMSz88xhfAJ.md) — `zEhPH8mqAePWHMSz88xhfAJ`
+- [Guo - 2021 - Ten Million Users and Ten Years Later](notes/zVxPT5mYfnUZBWxMYSaTf7H.md) — `zVxPT5mYfnUZBWxMYSaTf7H`
+- [Hack Computer](notes/zP4q7yzVZZ3PG2fHpbrHKJu.md) — `zP4q7yzVZZ3PG2fHpbrHKJu`
+- [Hackworth makes secret modifications to the Han girls’ Primers](notes/zLWi4FBzj3tyLGeqDtUK9y5.md) — `zLWi4FBzj3tyLGeqDtUK9y5`
+- [Ham](notes/zYWg6BTb5wLZPGtrv6iWp2o.md) — `zYWg6BTb5wLZPGtrv6iWp2o`
+- [Han et al. - 2022 - Passages](notes/zDcnpuhxLis3CnMLrJWf25V.md) — `zDcnpuhxLis3CnMLrJWf25V`
+- [Handwriting produces less stuckness](notes/z7jp9VUHsqykHbwyPBnQ5Se.md) — `z7jp9VUHsqykHbwyPBnQ5Se`
+- [Harberger taxation](notes/zW3GsmddgTQoGsjwbabRWxC.md) — `zW3GsmddgTQoGsjwbabRWxC`
+- [Hartman et al. - 2022 - Improving student success in chemistry through cognitive science](notes/zQaw87ErFw4uiJSWdRUbTYg.md) — `zQaw87ErFw4uiJSWdRUbTYg`
+- [Have to do little other than primary creative project to do good work](notes/zSVUDL1vgXoAYW8tcpBpj9E.md) — `zSVUDL1vgXoAYW8tcpBpj9E`
+- [Having money as existential crisis](notes/zM9YzJXdENZ7s5wJvVDDuqW.md) — `zM9YzJXdENZ7s5wJvVDDuqW`
+- [Hawthorne effect](notes/zRmNHxa6PR6f2oUUHpLSqW8.md) — `zRmNHxa6PR6f2oUUHpLSqW8`
+- [Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols](notes/zDjypZqjWxMfUTXpNhT8HkR.md) — `zDjypZqjWxMfUTXpNhT8HkR`
+- [Head et al. - 2022 - Math Augmentation](notes/zL8HjfUvGXNqaiNXopKDEC6.md) — `zL8HjfUvGXNqaiNXopKDEC6`
+- [Headless CMS](notes/z2cxZs6zaxTaBjNvCbmiipV.md) — `z2cxZs6zaxTaBjNvCbmiipV`
+- [Hebbian learning](notes/zCv2KprebDvpELLxLNf2NqV.md) — `zCv2KprebDvpELLxLNf2NqV`
+- [Hedonic treadmill](notes/zEN8rUCUPigoeYiPXC7Ais3.md) — `zEN8rUCUPigoeYiPXC7Ais3`
+- [Heer - 2019 - Agency plus automation](notes/zYNAcyhCgCn1tR6wMy4jrtE.md) — `zYNAcyhCgCn1tR6wMy4jrtE`
+- [Henry L. Roediger](notes/zTDVHBLRk1LKQ6G6bFHFoVZ.md) — `zTDVHBLRk1LKQ6G6bFHFoVZ`
+- [Henry Molaison](notes/zVqkn6tSLh46NUBrqMvHQyf.md) — `zVqkn6tSLh46NUBrqMvHQyf`
+- [Herb Simon](notes/z2khQEBddUwRBv2hXGqNzBq.md) — `z2khQEBddUwRBv2hXGqNzBq`
+- [Hermann Ebbinghaus](notes/zXUmVzxexnpvtmR6zpKBxUp.md) — `zXUmVzxexnpvtmR6zpKBxUp`
+- [Hickey - 2026 - 'AI' is Not a Tool](notes/z7KwpMPQEP36AxsvMYcY9Ch.md) — `z7KwpMPQEP36AxsvMYcY9Ch`
+- [Hickory Training](notes/zTN1FzV6WJG4xZX4DGGPhCd.md) — `zTN1FzV6WJG4xZX4DGGPhCd`
+- [Hiroshi Ishii](notes/z7Q7BrrK6K4HAbX7hrNBgdF.md) — `z7Q7BrrK6K4HAbX7hrNBgdF`
+- [History of humanity](notes/zJqQfhAB13PK3GBvcHnjnzP.md) — `zJqQfhAB13PK3GBvcHnjnzP`
+- [History of written language](notes/zR9F7JcAaGFMgMArRCQ53vw.md) — `zR9F7JcAaGFMgMArRCQ53vw`
+- [How Buildings Learn - Stewart Brand](notes/zFYaw8GzSu9r264EpFHrDh1.md) — `zFYaw8GzSu9r264EpFHrDh1`
+- [How can I reconcile my views on inquiry learning and memory systems?](notes/zGUvgDWfRvt1VDJyZavtty2.md) — `zGUvgDWfRvt1VDJyZavtty2`
+- [How complex should tasks be for test-enhanced learning?](notes/z4jkVxd8nCgsfsz5mYGPU4z.md) — `z4jkVxd8nCgsfsz5mYGPU4z`
+- [How does the mnemonic medium’s efficacy vary across platform-knowledge-style topics?](notes/zWhT8vaBTMNbStwKE9z8JpC.md) — `zWhT8vaBTMNbStwKE9z8JpC`
+- [How does the mnemonic medium’s performance vary across different platform knowledge topics?](notes/z2jgbaqpYG45xhBwxgJMyYW.md) — `z2jgbaqpYG45xhBwxgJMyYW`
+- [How does understanding happen?](notes/zLHGHDeu8NbfRM9vo9HUZPm.md) — `zLHGHDeu8NbfRM9vo9HUZPm`
+- [How I use memory systems - Michael Nielsen](notes/zLy5BYcnymU96Ko4HDgdUXF.md) — `zLy5BYcnymU96Ko4HDgdUXF`
+- [How important is it to write your own spaced repetition memory prompts?](notes/zV7ho8fLnyvPCGV3zpLFTHb.md) — `zV7ho8fLnyvPCGV3zpLFTHb`
+- [How might spaced repetition memory systems intervene when the student struggles with material?](notes/z2hjUxMumvaotoFbPNdrg5W.md) — `z2hjUxMumvaotoFbPNdrg5W`
+- [How might the mnemonic medium adapt to readers’ differing backgrounds and goals?](notes/z3BAzmUnG7hvAmfhKytuCWF.md) — `z3BAzmUnG7hvAmfhKytuCWF`
+- [How might the mnemonic medium enable readers in genres outside platform knowledge?](notes/z6eSdsLVZLGWuR7m3WQGgAY.md) — `z6eSdsLVZLGWuR7m3WQGgAY`
+- [How might the mnemonic medium support readers in building more complex understanding?](notes/z85VbMd4D4Z3SrYgaXENKAm.md) — `z85VbMd4D4Z3SrYgaXENKAm`
+- [How might we adapt existing texts to the mnemonic medium, without participation of the author?](notes/zLcjaBnM5J2VdvfYVHKSEfF.md) — `zLcjaBnM5J2VdvfYVHKSEfF`
+- [How might we apply insights from the mnemonic medium to forms which focus on deep emotional connection?](notes/zDG6oSEj3Z6x5eLuAZcDWUH.md) — `zDG6oSEj3Z6x5eLuAZcDWUH`
+- [How might we situate tools for thought within intrinsically meaningful contexts?](notes/zGD1FxbDZd7WnH7NrhRaVyC.md) — `zGD1FxbDZd7WnH7NrhRaVyC`
+- [How might you make it easy and unobtrusive to have large whiteboard-like surfaces on demand in homes?](notes/zHdVN5ib4xZec1hM6Uz5r1t.md) — `zHdVN5ib4xZec1hM6Uz5r1t`
+- [How much human potential would you unlock if you treated all the cases of sleep apnea?](notes/zGc5bcQZLdn94KuHGhVmiAC.md) — `zGc5bcQZLdn94KuHGhVmiAC`
+- [How often and where should mnemonic medium review areas be inserted?](notes/zMRiwR4HFJHfFpyzLySREB9.md) — `zMRiwR4HFJHfFpyzLySREB9`
+- [How rapidly do people forget practical knowledge?](notes/zWLc4EeSqTwXijonS7SWAxn.md) — `zWLc4EeSqTwXijonS7SWAxn`
+- [How should note tagging practices change with ranked link visualization?](notes/zQvbnYfHdG1gARTbtC4pje6.md) — `zQvbnYfHdG1gARTbtC4pje6`
+- [How to collect observations while reading](notes/zME6gV6mc1mQ2KDE5acyho8.md) — `zME6gV6mc1mQ2KDE5acyho8`
+- [How to consider cost benefit tradeoffs of practice vs retention in spaced repetition memory systems?](notes/zVjc6ZRapaCjmmvkB2nvBiT.md) — `zVjc6ZRapaCjmmvkB2nvBiT`
+- [How to experimentally characterize salience prompts?](notes/zxcWAKafDjKB3GTNi39Dkz.md) — `zxcWAKafDjKB3GTNi39Dkz`
+- [How to Fail at Almost Everything and Still Win Big - Scott Adams](notes/zUL6UMoUQzuJQsWL5LLLj1K.md) — `zUL6UMoUQzuJQsWL5LLLj1K`
+- [How to learn how to write text prompts for AI image generators?](notes/z3pKm29j9DQnoKDuPZ7uykL.md) — `z3pKm29j9DQnoKDuPZ7uykL`
+- [How to make memory systems widespread? - Michael Nielsen](notes/z6yDMhNY6M7tp6UtnRBhe6G.md) — `z6yDMhNY6M7tp6UtnRBhe6G`
+- [How to process reading annotations into evergreen notes](notes/zEr7kCcH6zUUroDJBwDj2n5.md) — `zEr7kCcH6zUUroDJBwDj2n5`
+- [How to Read a Book - Adler and van Doren](notes/zFSbY4oPcbeKpotrJVf1A8P.md) — `zFSbY4oPcbeKpotrJVf1A8P`
+- [How to reinforce insights from problem solving?](notes/z4PwWLrxyDFyUgvigpn3nQi.md) — `z4PwWLrxyDFyUgvigpn3nQi`
+- [How to Take Smart Notes - Ahrens](notes/zH7AVUkqYYK7xmoAn8PTpAV.md) — `zH7AVUkqYYK7xmoAn8PTpAV`
+- [How to Use YouTube to Learn Tacit Knowledge](notes/z79T576EGY3bt9LTXZWw1cF.md) — `z79T576EGY3bt9LTXZWw1cF`
+- [Huang et al. - 2020 - General Multi-method Approach to Design-Loop Adaptivity in Intelligent Tutoring Systems](notes/zY5QQ2SnYAGdggktuMZEGw3.md) — `zY5QQ2SnYAGdggktuMZEGw3`
+- [Huang et al. - 2021 - AdapTutAR](notes/zF38TT4wN2NSpY5utwYiEun.md) — `zF38TT4wN2NSpY5utwYiEun`
+- [Huh et al. - 2025 - Vid2Coach](notes/zLtG4tioLBuXtMCFbNW2vhG.md) — `zLtG4tioLBuXtMCFbNW2vhG`
+- [Human brain](notes/zC2WzC7vEo8QFo7Xrazn9w4.md) — `zC2WzC7vEo8QFo7Xrazn9w4`
+- [Human channel capacity increases with bits-per-chunk](notes/zRTbHLYsFnL2hThAZL6tVqD.md) — `zRTbHLYsFnL2hThAZL6tVqD`
+- [Human channel capacity increases with stimulus dimensionality](notes/z86ZRZ5s5ykUzGD8v8d33ro.md) — `z86ZRZ5s5ykUzGD8v8d33ro`
+- [Human perception](notes/zDpsPyKLRFGZowYaHoDpWnJ.md) — `zDpsPyKLRFGZowYaHoDpWnJ`
+- [Human physical and cognitive capacity can be expanded surprisingly far with practice](notes/zpV3kntVjEmJ3PLC2ufDJU.md) — `zpV3kntVjEmJ3PLC2ufDJU`
+- [Human Systems](notes/zXBmXEnJQu525anRDko2SrF.md) — `zXBmXEnJQu525anRDko2SrF`
+- [Human visual system](notes/z12F7SzxKUirqj3y3EgumX8.md) — `z12F7SzxKUirqj3y3EgumX8`
+- [Humane](notes/zA168aoKhaJgTHukw9SbF7n.md) — `zA168aoKhaJgTHukw9SbF7n`
+- [Hybrid logical clock](notes/zNyYBEFKUqVLXYnH9i75cM1.md) — `zNyYBEFKUqVLXYnH9i75cM1`
+- [Hypercard](notes/zWoaSFAiKxAxBPXTv34qL8P.md) — `zWoaSFAiKxAxBPXTv34qL8P`
+- [Hypermedia](notes/z8YSXfqKSx8KmFsJ1wCc7oo.md) — `z8YSXfqKSx8KmFsJ1wCc7oo`
+- [Hypertext](notes/zSzTnYqKsHgyS8ExW92gUpU.md) — `zSzTnYqKsHgyS8ExW92gUpU`
+- [Hypertext books](notes/zDqGVfpruc2PHU1ffPG3epp.md) — `zDqGVfpruc2PHU1ffPG3epp`
+- [Hypothes.is](notes/z53bJfaxPoRbHsVeKQMx8kn.md) — `z53bJfaxPoRbHsVeKQMx8kn`
+- [I Can Tolerate Anything Except the Outgroup - \[\[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander\]\]](notes/z2xduLzMY1C8wMbKvRPKjvm.md) — `z2xduLzMY1C8wMbKvRPKjvm`
+- [I can’t easily iterate on the design of the mnemonic medium by testing it on myself](notes/z9BqARVT4NtZfph7FUZhcmJ.md) — `z9BqARVT4NtZfph7FUZhcmJ`
+- [I do not need to “play academic” or run “rigorous experiments”](notes/zT4YJwMweHc4M7axkp6HnK6.md) — `zT4YJwMweHc4M7axkp6HnK6`
+- [I don’t know how to effectively deploy large amounts of capital against tools for thought](notes/zEnsGdNuLsFmamHqj4oeKiN.md) — `zEnsGdNuLsFmamHqj4oeKiN`
+- [I have significant differences with people who say they aspire to create the Primer](notes/zLYMoWN2FASfsieww958wmV.md) — `zLYMoWN2FASfsieww958wmV`
+- [I should aim to hire experienced people between roles](notes/zAYzStqH4uRB2EmsWQu3Cn2.md) — `zAYzStqH4uRB2EmsWQu3Cn2`
+- [I should consider asymmetric part-time collaborators](notes/z8Acd5zbstpRqjoHPgRKJW6.md) — `z8Acd5zbstpRqjoHPgRKJW6`
+- [IA vs AI](notes/zD5BLDcGws4iKTuNYdGASjT.md) — `zD5BLDcGws4iKTuNYdGASjT`
+- [Idea-centric memory system](notes/z7wCFe7MP9VeCVApcBLC7SN.md) — `z7wCFe7MP9VeCVApcBLC7SN`
+- [Ideological Turing test](notes/z6FhMFzUNhgN2ppb5saPphN.md) — `z6FhMFzUNhgN2ppb5saPphN`
+- [Ikigai](notes/z4AEKngFy96zQBoW1vw5ro3.md) — `z4AEKngFy96zQBoW1vw5ro3`
+- [Immanuel Kant](notes/zH4fFSTKqCbLhu1Hvz1eBvo.md) — `zH4fFSTKqCbLhu1Hvz1eBvo`
+- [Impact of background music on cognition](notes/zTAu7LhA42PZvSAgzfBW5gR.md) — `zTAu7LhA42PZvSAgzfBW5gR`
+- [Impact of mnemonic medium on downstream learning](notes/z4phduwKGaFtURDJwFBdBxF.md) — `z4phduwKGaFtURDJwFBdBxF`
+- [Impermanence](notes/zW4ibrYmQAq5tTY4JEsGcDX.md) — `zW4ibrYmQAq5tTY4JEsGcDX`
+- [Implementation intention](notes/zBEh2fzp7NKGucxFpStbcet.md) — `zBEh2fzp7NKGucxFpStbcet`
+- [Implicit retrieval practice](notes/zQGck6tJtxXKa79HWtsV9LT.md) — `zQGck6tJtxXKa79HWtsV9LT`
+- [Implicit SRS knowledge: use your judgment as to whether a task is correct enough](notes/z74R3KLbzn6chNiuYaAh6uk.md) — `z74R3KLbzn6chNiuYaAh6uk`
+- [Implicit SRS knowledge: wrong answers are fine](notes/zTKBh3xqDvDJdMaCzXaXKQQ.md) — `zTKBh3xqDvDJdMaCzXaXKQQ`
+- [Important attributes of good spaced repetition memory prompts](notes/z9xavmmNq7xvNqzpnJ3HFXx.md) — `z9xavmmNq7xvNqzpnJ3HFXx`
+- [In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems](notes/zPZqDQquq8TAxRVqCQTkxkq.md) — `zPZqDQquq8TAxRVqCQTkxkq`
+- [In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material](notes/zGkLPdiEs7Qohkesq7TNiBe.md) — `zGkLPdiEs7Qohkesq7TNiBe`
+- [In prompt generation, LLMs may perform better when given prompt-writing principles](notes/zPXE9jtKyU7AQRBmAUQrbWQ.md) — `zPXE9jtKyU7AQRBmAUQrbWQ`
+- [In prompt generation, LLMs may perform better with ample context](notes/zHRwF3FnuQnSUt67g9LYkww.md) — `zHRwF3FnuQnSUt67g9LYkww`
+- [In prompt generation, LLMs often need extra hints about what angle to reinforce](notes/zRQJZytpQme5JHS83MSboQ4.md) — `zRQJZytpQme5JHS83MSboQ4`
+- [In the Cells of the Eggplant - Chapman](notes/zAQj4GEE7PWDDcSreCGHTP9.md) — `zAQj4GEE7PWDDcSreCGHTP9`
+- [In what fields has the bar for virtuosity not risen considerably? Has it fallen in some fields?](notes/zGx7dUoMj4AaKHi1dwUGNi9.md) — `zGx7dUoMj4AaKHi1dwUGNi9`
+- [In what senses are lectures effective?](notes/zTeXZAtDtyiUaYy9z98VFwt.md) — `zTeXZAtDtyiUaYy9z98VFwt`
+- [In what senses is the mnemonic medium more than an annotation layer on ordinary prose?](notes/zM9UeA4hLHZBYD4kdAmbCNk.md) — `zM9UeA4hLHZBYD4kdAmbCNk`
+- [Inappropriate time pressures often harm creative work](notes/z9TuEpnqEtLdy2TWWVicLsU.md) — `z9TuEpnqEtLdy2TWWVicLsU`
+- [Inboxes only work if you trust how they’re drained](notes/zGKqPvetpYbvbXmPmuuvfx8.md) — `zGKqPvetpYbvbXmPmuuvfx8`
+- [Inboxes shouldn’t be split into multiple places](notes/zTnTob5JrFYF9NpU73Zg5a1.md) — `zTnTob5JrFYF9NpU73Zg5a1`
+- [Incremental reading](notes/zHwr5v9VJGX3MzHyzz4V8wt.md) — `zHwr5v9VJGX3MzHyzz4V8wt`
+- [Independent research](notes/zNXC2j9xNoHVUdD7eoyQpX6.md) — `zNXC2j9xNoHVUdD7eoyQpX6`
+- [Indexed references vs. tags](notes/z2qjVZKqSqrqkhFhvUpPDtd.md) — `z2qjVZKqSqrqkhFhvUpPDtd`
+- [Indistractable - Nir Eyal](notes/zUwEN3yEkMQvwRVDdXLYX5t.md) — `zUwEN3yEkMQvwRVDdXLYX5t`
+- [Information ecologies, after Bonnie Nardi](notes/zRronE6jPt92da9RrfQmUSi.md) — `zRronE6jPt92da9RrfQmUSi`
+- [Informational videos are difficult to scan and navigate](notes/zBk4ZHoUUvuVJWagHguT7Dc.md) — `zBk4ZHoUUvuVJWagHguT7Dc`
+- [Inquiry-based learning](notes/zLCdZ9xcHzjks8vgoGkycSr.md) — `zLCdZ9xcHzjks8vgoGkycSr`
+- [Insight through making](notes/z6JLcoBBGh7uKrgTiKLcPv2.md) — `z6JLcoBBGh7uKrgTiKLcPv2`
+- [Insight through making prefers bricolage to big design up front](notes/zT2CnA38ERsCY2NKGw2thSL.md) — `zT2CnA38ERsCY2NKGw2thSL`
+- [Inspectional reading](notes/zTqMd4acQkC6dmrigEhWoE.md) — `zTqMd4acQkC6dmrigEhWoE`
+- [Instructional design](notes/zRNAH1922g1yZ9Dj5ax9psq.md) — `zRNAH1922g1yZ9Dj5ax9psq`
+- [Intelligent tutoring system](notes/zBy91z6f7RW6wn8iagJyCqG.md) — `zBy91z6f7RW6wn8iagJyCqG`
+- [Interact Fellowship](notes/zYCm4nMLKCNKsSBmhUhFYWJ.md) — `zYCm4nMLKCNKsSBmhUhFYWJ`
+- [Interaction is a cost center in interface design](notes/z179DabP631i5Mjf2DBMwoS.md) — `z179DabP631i5Mjf2DBMwoS`
+- [Interactive music engraving software](notes/z5Fq3qFGL67HsQoNeF83Fdw.md) — `z5Fq3qFGL67HsQoNeF83Fdw`
+- [Interactive PDF features are not widely supported](notes/z7HeegxNjfpbJJEp5w7vrTp.md) — `z7HeegxNjfpbJJEp5w7vrTp`
+- [Interface for writing spaced repetition prompts inline while reading web content](notes/zRBUabiBg7c2o9i2vqamMFW.md) — `zRBUabiBg7c2o9i2vqamMFW`
+- [Interfaces reify deep ideas about the world](notes/zKbBwXnNBryPMJjjuxm9sza.md) — `zKbBwXnNBryPMJjjuxm9sza`
+- [Interleaved mnemonic medium prompts promote a feeling of safety](notes/zWDbxJ2Ffc2EtFqvXMZEkte.md) — `zWDbxJ2Ffc2EtFqvXMZEkte`
+- [Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly](notes/z58xEZ2ojjRjm1sMcih4bfQ.md) — `z58xEZ2ojjRjm1sMcih4bfQ`
+- [Interleaved practice](notes/zCtk2teEZ9Rcu25hx6TEJuh.md) — `zCtk2teEZ9Rcu25hx6TEJuh`
+- [Interlinked notes as a publishing platform](notes/z2zfLGo9RZJtFXj2uGx7tFr.md) — `z2zfLGo9RZJtFXj2uGx7tFr`
+- [Internal family systems](notes/z76BRCd456Aam8MDXf58H8x.md) — `z76BRCd456Aam8MDXf58H8x`
+- [Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating](notes/zXMrq3eeGJSZV9BqX1E35ex.md) — `zXMrq3eeGJSZV9BqX1E35ex`
+- [International typographic style](notes/zsvQj8hwv6MkKGJXLYkL9g.md) — `zsvQj8hwv6MkKGJXLYkL9g`
+- [Introduction to data](notes/z9c75cvgfEWqALgvWQRHywC.md) — `z9c75cvgfEWqALgvWQRHywC`
+- [Introduction to data: 1 - Language of data](notes/zXf45UkhWHnJxoyRpHKuCmr.md) — `zXf45UkhWHnJxoyRpHKuCmr`
+- [Introduction to data: 2 - Types of Studies](notes/zPwHoiiSVqpst82jtwL1vok.md) — `zPwHoiiSVqpst82jtwL1vok`
+- [Introduction to data: 3 - Sampling strategies and Experimental design](notes/zUo47KWUPdmzpojQQvmZHho.md) — `zUo47KWUPdmzpojQQvmZHho`
+- [Introduction to data: 4 - Case study](notes/zM12fP4i6sE9JPZjvXczzFe.md) — `zM12fP4i6sE9JPZjvXczzFe`
+- [Introduction to Modern Statistics](notes/zMUsaW2CQpDd8QcsWs4iimz.md) — `zMUsaW2CQpDd8QcsWs4iimz`
+- [Inventing on Principle - \[\[Bret Victor\]\]](notes/z7KnWQumLHDQBz6hgrLfnLi.md) — `z7KnWQumLHDQBz6hgrLfnLi`
+- [Inventing the Hindu-Arabic numerals requires both design genius and mathematical genius](notes/zHWJbw8ZE19ri3AWbnaEphd.md) — `zHWJbw8ZE19ri3AWbnaEphd`
+- [iOS widgets may be an interesting avenue for peripheral vision](notes/zJu2T33jrXdNfCTFLnXTZMv.md) — `zJu2T33jrXdNfCTFLnXTZMv`
+- [IPFS](notes/z6M8yZZQxfSchkh2Lh3jfsX.md) — `z6M8yZZQxfSchkh2Lh3jfsX`
+- [Is overt retrieval practice more effective than covert?](notes/zNZma1KB7n87sB2tWGz8kDU.md) — `zNZma1KB7n87sB2tWGz8kDU`
+- [Is there a way to detect spaced repetition memory prompts which are likely to be answered through pattern matching?](notes/zPueW4ayXXVeoekvqjwQ9Sp.md) — `zPueW4ayXXVeoekvqjwQ9Sp`
+- [Issa Rice](notes/zUMr5mF3jwF3EG592NswPVM.md) — `zUMr5mF3jwF3EG592NswPVM`
+- [iSTART](notes/zVXYW2pJPC8iY8JhCCRKbMp.md) — `zVXYW2pJPC8iY8JhCCRKbMp`
+- [It Isn't Enough to Love Kids or Math - \[\[zBpEx9YRNeGS6hSuE1ajWMd:::Dan Meyer\]\]](notes/zSthKGpbqjpyo73RwwMT2T2.md) — `zSthKGpbqjpyo73RwwMT2T2`
+- [Italian chopped salad](notes/z7mkWjYjQTtJvxru7gm9rjE.md) — `z7mkWjYjQTtJvxru7gm9rjE`
+- [Italian-American food](notes/zD6dM28mz34ji4QjPeST5tJ.md) — `zD6dM28mz34ji4QjPeST5tJ`
+- [Italian-American meatballs](notes/zWq9nVDUgz7E5r5DdTEhP5U.md) — `zWq9nVDUgz7E5r5DdTEhP5U`
+- [Item response theory](notes/zFkZXm2t1D4FAGGrBUUHNz4.md) — `zFkZXm2t1D4FAGGrBUUHNz4`
+- [It’s difficult to maintain emotional connection to a creative project across delays and breaks](notes/zFjTBdLjTRYsyoDyqyBEPNN.md) — `zFjTBdLjTRYsyoDyqyBEPNN`
+- [It’s easier to remain focused when collaborating live](notes/zVU7qsuk5eq1bWMvk8Sm82h.md) — `zVU7qsuk5eq1bWMvk8Sm82h`
+- [It’s hard for autodidacts to execute purposeful practice](notes/zPjAeWQh25zmd1sA8XioK11.md) — `zPjAeWQh25zmd1sA8XioK11`
+- [It’s hard for independent researchers to find full-time collaborators](notes/zWfTX3cjB1mFZhCJkFGu8aH.md) — `zWfTX3cjB1mFZhCJkFGu8aH`
+- [It’s hard to do difficult creative work for more than a few hours a day](notes/zEjyrAtUG7LbgKYWCBC1fpT.md) — `zEjyrAtUG7LbgKYWCBC1fpT`
+- [It’s hard to hear yourself think](notes/zWzVw2VM4TPjpKXnHUfLaso.md) — `zWzVw2VM4TPjpKXnHUfLaso`
+- [It’s hard to maintain aligned plans spanning many time horizons](notes/zPxJfgn1ayZfcYPMPgfNZxH.md) — `zPxJfgn1ayZfcYPMPgfNZxH`
+- [It’s hard to maintain design artifacts across different levels of fidelity](notes/zQnC2TAkng7HtDYgqmpqKqQ.md) — `zQnC2TAkng7HtDYgqmpqKqQ`
+- [It’s hard to make durable links](notes/zXq2y4phahUwqePXRFF3swy.md) — `zXq2y4phahUwqePXRFF3swy`
+- [It’s hard to navigate to unlinked “neighbors” in associative note systems](notes/zPpqLzE6VWKxXF6BpsAfr4C.md) — `zPpqLzE6VWKxXF6BpsAfr4C`
+- [It’s hard to spend dozens of hours with friends as an adult](notes/z3QFffPTUNT89V1mtgDbTkt.md) — `z3QFffPTUNT89V1mtgDbTkt`
+- [It’s particularly difficult to write consistently-remembered prompts for non-technical mnemonic texts](notes/z6o8Aojmr6o9RyBqocdVEWf.md) — `z6o8Aojmr6o9RyBqocdVEWf`
+- [It’s possible to create a field or industry without directing any resources](notes/z5q1sQEZ9G9YchzEXp2dS8f.md) — `z5q1sQEZ9G9YchzEXp2dS8f`
+- [It’s worse than you think - Oliver Burkeman](notes/z9cTkMhCTXeSZQKiR4XgnwK.md) — `z9cTkMhCTXeSZQKiR4XgnwK`
+- [Ivan Illich](notes/z6xoCXR75oaLLAdN1p57sux.md) — `z6xoCXR75oaLLAdN1p57sux`
+- [Ivan Pavlov](notes/z9KJ4qdLM6dqHvXt17g349F.md) — `z9KJ4qdLM6dqHvXt17g349F`
+- [Ivan Sutherland](notes/zFVASUgDxHRoXjSVfUQJyjW.md) — `zFVASUgDxHRoXjSVfUQJyjW`
+- [Iverson - 1980 - Notation as a tool of thought](notes/zPFGhgNNtk6xv6qVdRJ1FVs.md) — `zPFGhgNNtk6xv6qVdRJ1FVs`
+- [Jacob Collier](notes/zNUdDFVqZpf9kBecY6g8mLh.md) — `zNUdDFVqZpf9kBecY6g8mLh`
+- [James - 1907 - Energies of Men](notes/zL6eH1VenTww58xPY1HdksM.md) — `zL6eH1VenTww58xPY1HdksM`
+- [Jarrett Ye](notes/z9sdjPVeU1Xit38PK7o1Cj3.md) — `z9sdjPVeU1Xit38PK7o1Cj3`
+- [Jason Yuan](notes/zCda2HasLdjEuRSNTpmjxCt.md) — `zCda2HasLdjEuRSNTpmjxCt`
+- [Jeff Raskin](notes/zPQpYMsE6997PWTEYFTCmP8.md) — `zPQpYMsE6997PWTEYFTCmP8`
+- [Jeffersonian dinner](notes/zGzZhB4mQAxKRPAfWNPGvuH.md) — `zGzZhB4mQAxKRPAfWNPGvuH`
+- [Jeffrey Karpicke](notes/z6d4D1bSzhdaGpnAKGBX3FT.md) — `z6d4D1bSzhdaGpnAKGBX3FT`
+- [Jenova Chen](notes/zLVyGiNYWW5xrCs76VYNzZ9.md) — `zLVyGiNYWW5xrCs76VYNzZ9`
+- [Jerome Bruner and enaction](notes/zYUVkzgSXnAEttPbtPrp2pn.md) — `zYUVkzgSXnAEttPbtPrp2pn`
+- [Jess Martin](notes/zCP6L3hFRwdFSAH5Fn7hpbR.md) — `zCP6L3hFRwdFSAH5Fn7hpbR`
+- [Jim Hollan](notes/zEu9uvgykktJve6sEpGNedg.md) — `zEu9uvgykktJve6sEpGNedg`
+- [Joe Edelman](notes/zTXJ65qqaMUbMi95Ak4a3mu.md) — `zTXJ65qqaMUbMi95Ak4a3mu`
+- [Joel Chan](notes/z9kzYUuqT3dmhyD5JTqxpyt.md) — `z9kzYUuqT3dmhyD5JTqxpyt`
+- [Joel Hellermark](notes/zUN3oxVYt99R2NLrLmT5LRY.md) — `zUN3oxVYt99R2NLrLmT5LRY`
+- [Johann Herbart](notes/zNjaZkGqB8CqSY8rHnCcY9n.md) — `zNjaZkGqB8CqSY8rHnCcY9n`
+- [John Anderson](notes/zFNsXgqNKRmNCM1J9FBeGFP.md) — `zFNsXgqNKRmNCM1J9FBeGFP`
+- [John Backus](notes/z3BLXgFn6bH2gwpPbAi8eLN.md) — `z3BLXgFn6bH2gwpPbAi8eLN`
+- [John Dewey](notes/z3ZDHWeYyEn16XczxcBCBC1.md) — `z3ZDHWeYyEn16XczxcBCBC1`
+- [John Seely Brown](notes/zFQ8beSWt5erQJnz8265Va2.md) — `zFQ8beSWt5erQJnz8265Va2`
+- [John Sweller](notes/zPgXrAJFwMCMLBTZiKaPtvD.md) — `zPgXrAJFwMCMLBTZiKaPtvD`
+- [John Watson](notes/zUeeyt9uUoq1DrcfTRZ3d8B.md) — `zUeeyt9uUoq1DrcfTRZ3d8B`
+- [Jonathan Blow](notes/zJXLfxsJJ7VnXYvaJWQZzyL.md) — `zJXLfxsJJ7VnXYvaJWQZzyL`
+- [Jonathan Blow - Video Games and the Future of Education](notes/zE8jYD4jMMkyoLnTzChhuTH.md) — `zE8jYD4jMMkyoLnTzChhuTH`
+- [Josh Horowitz](notes/z4iBV91CTiU4KWsGakDgExy.md) — `z4iBV91CTiU4KWsGakDgExy`
+- [Journey](notes/z3aGFr9R7PZiWNAf4fCLenN.md) — `z3aGFr9R7PZiWNAf4fCLenN`
+- [Joy Tiyasirichokchai](notes/zKQRvcorVW9ZciN6z4wCFdW.md) — `zKQRvcorVW9ZciN6z4wCFdW`
+- [Judgment of learning](notes/z4uqS1yRWtoe1hE5xuyFSfA.md) — `z4uqS1yRWtoe1hE5xuyFSfA`
+- [Julia Evans](notes/zRvHriNAzfGL4Fkm1pWW3Va.md) — `zRvHriNAzfGL4Fkm1pWW3Va`
+- [Julia Galef](notes/zJSzBdrShLMXLvQ8cfHoL3k.md) — `zJSzBdrShLMXLvQ8cfHoL3k`
+- [Jupyter](notes/zC1rCKRuwyZixzuoDdnrNxQ.md) — `zC1rCKRuwyZixzuoDdnrNxQ`
+- [Jupyter, not Mathematica, is the executable notebook for collaboration](notes/z161qhTG25pnV7ew8hTRQgW.md) — `z161qhTG25pnV7ew8hTRQgW`
+- [Just get started](notes/zSMJvu97ZX8VYRcKB4ctGbN.md) — `zSMJvu97ZX8VYRcKB4ctGbN`
+- [Just-in-time information retrieval agents](notes/zPMX7HYXAg2cyetFH1JTcpd.md) — `zPMX7HYXAg2cyetFH1JTcpd`
+- [Justin Skycak](notes/zBHGC7yDbeUbR7CY13sNef.md) — `zBHGC7yDbeUbR7CY13sNef`
+- [Kale](notes/z58j9x3rPJGobRPXaGEiPdU.md) — `z58j9x3rPJGobRPXaGEiPdU`
+- [Kang et al. - 2007 - Test format and corrective feedback modify the effect of testing on long-term retention](notes/zTxLkeaWCdBHQYW73o5n6Ka.md) — `zTxLkeaWCdBHQYW73o5n6Ka`
+- [Karma](notes/zEiUhT9Hw6pEDT8MiigBTx7.md) — `zEiUhT9Hw6pEDT8MiigBTx7`
+- [Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping](notes/zFUBZG5yY1aKJ4hpak2jWPA.md) — `zFUBZG5yY1aKJ4hpak2jWPA`
+- [Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding](notes/z799fHyRM3qXFTLeEXUZQV7.md) — `z799fHyRM3qXFTLeEXUZQV7`
+- [Karpicke & Zaromb - 2010 - Retrieval mode distinguishes the testing effect from the generation effect](notes/zbtc1h8QyVdG8jeWLcPKuu.md) — `zbtc1h8QyVdG8jeWLcPKuu`
+- [Katja Grace](notes/zCe9f19E6sVKXzUpxqKzJS3.md) — `zCe9f19E6sVKXzUpxqKzJS3`
+- [Kawara](notes/zMbLoCcRACLn2Enfuo5KjyK.md) — `zMbLoCcRACLn2Enfuo5KjyK`
+- [Kay - 1990 - User interface](notes/zEGqBPb51ecnLemaxDZbdXm.md) — `zEGqBPb51ecnLemaxDZbdXm`
+- [Keeping the big picture in mind while reading helps one learn](notes/zNCTwAT5bkVehRPYy7ePFNm.md) — `zNCTwAT5bkVehRPYy7ePFNm`
+- [Keiichi Matsuda](notes/zHktEjsitZVkkqGbXeA3cFR.md) — `zHktEjsitZVkkqGbXeA3cFR`
+- [Keiichi Matsuda - GODS](notes/zWM8579H2Lg89ND7PMkvyXD.md) — `zWM8579H2Lg89ND7PMkvyXD`
+- [Ken Kocienda](notes/z45NrQmpg3cqqTws1ufzXaL.md) — `z45NrQmpg3cqqTws1ufzXaL`
+- [Ken Perlin](notes/z9nYwuenw8Ny3pqB6qpVY4u.md) — `z9nYwuenw8Ny3pqB6qpVY4u`
+- [Kevin Kelly](notes/zRW4hZmuiYpg2vbedUScDVU.md) — `zRW4hZmuiYpg2vbedUScDVU`
+- [Khan Academy Long-term Research](notes/zVhgjqotszSB9ye4xuJMokQ.md) — `zVhgjqotszSB9ye4xuJMokQ`
+- [Kialo](notes/zG9M5sBxRsydq5tyQCYP5D1.md) — `zG9M5sBxRsydq5tyQCYP5D1`
+- [Kidd - 1994 - marks are on the knowledge worker](notes/zUfPA6pkJfgka8HXvQmJZrG.md) — `zUfPA6pkJfgka8HXvQmJZrG`
+- [Kim et al. - 2023 - Papeos](notes/zDEG215yevAzznYMZCvBEA.md) — `zDEG215yevAzznYMZCvBEA`
+- [Kind comments about my work](notes/z7z6aB8AWEbnxDZXkBtzdKG.md) — `z7z6aB8AWEbnxDZXkBtzdKG`
+- [Kintsch - 1994 - Text comprehension, memory, and learning](notes/zBHPw9pNzXjh84EutqH25o1.md) — `zBHPw9pNzXjh84EutqH25o1`
+- [Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work](notes/zUiDqjKiS3udc3wcvcFbcpc.md) — `zUiDqjKiS3udc3wcvcFbcpc`
+- [Klein et al. - 2006 - Making Sense of Sensemaking 1](notes/z69cLJC3ZbCk39DM4B9zgmo.md) — `z69cLJC3ZbCk39DM4B9zgmo`
+- [Klein et al. - 2007 - data-frame theory of sensemaking](notes/zYUYmp1aA5TQxpBuS5JsTri.md) — `zYUYmp1aA5TQxpBuS5JsTri`
+- [Klokmose et al. - 2015 - Webstrates](notes/zR6q9f6Cf5rb5pTkKmx9WWE.md) — `zR6q9f6Cf5rb5pTkKmx9WWE`
+- [Klokmose et al. - 2019 - Videostrates](notes/z7zD9s1CJ3D4s8QPMwLR5My.md) — `z7zD9s1CJ3D4s8QPMwLR5My`
+- [Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21](notes/zQP4Q532QGEqRJcTkwEYjxk.md) — `zQP4Q532QGEqRJcTkwEYjxk`
+- [Knowledge work](notes/zGFtGAjdHWAT5sHiGxCLCqK.md) — `zGFtGAjdHWAT5sHiGxCLCqK`
+- [Knowledge work often requires solving search problems](notes/z2t9jQbyU3uDb5crGY29C5z.md) — `z2t9jQbyU3uDb5crGY29C5z`
+- [Knowledge work rarely involves deliberate practice](notes/zMbCwoVdjsqPNyTRRr3phPN.md) — `zMbCwoVdjsqPNyTRRr3phPN`
+- [Knowledge work should accrete](notes/zTn3g4wTm1hbkNFUvLLjpev.md) — `zTn3g4wTm1hbkNFUvLLjpev`
+- [Knowledge workers usually have no specific methods for developing ideas over time](notes/zQUKGy9JpHnWRDJh7X6yP9t.md) — `zQUKGy9JpHnWRDJh7X6yP9t`
+- [Kohlrabi](notes/z3qdeXkfFMomKqNBFYVUm9C.md) — `z3qdeXkfFMomKqNBFYVUm9C`
+- [Kosmik](notes/zHNg8fU1x8f9rfHXQFs5zDD.md) — `zHNg8fU1x8f9rfHXQFs5zDD`
+- [Kämpfe et al. - 2011 - The impact of background music on adult listeners](notes/zLxw56HtAE43KjEpmzs2mXJ.md) — `zLxw56HtAE43KjEpmzs2mXJ`
+- [Lambda School](notes/zGP4Chrs5KCe365KygBgLiE.md) — `zGP4Chrs5KCe365KygBgLiE`
+- [Language learning](notes/z76RuXxAWDFiYabk3HqqesV.md) — `z76RuXxAWDFiYabk3HqqesV`
+- [Large language models](notes/zBe9vHWwqLoyaeA7eJfLnBA.md) — `zBe9vHWwqLoyaeA7eJfLnBA`
+- [Larry Sanger](notes/z9sb3qmSYYX4NRQjxYMmB7p.md) — `z9sb3qmSYYX4NRQjxYMmB7p`
+- [Larry Tesler](notes/zFxLnPYGBKFA2vjFYKViN3f.md) — `zFxLnPYGBKFA2vjFYKViN3f`
+- [Lazy Bear](notes/zJGqzZ1AYUY5PXRXrxsX2Fw.md) — `zJGqzZ1AYUY5PXRXrxsX2Fw`
+- [Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect](notes/zR7pUgEqqBEPq2eZvMpRrHX.md) — `zR7pUgEqqBEPq2eZvMpRrHX`
+- [Leaky integrator](notes/zJLVqbW2XfgZXfmKKsbyhfj.md) — `zJLVqbW2XfgZXfmKKsbyhfj`
+- [Leap Motion](notes/zWvqcPLFgxgU4uvwQBFe6gp.md) — `zWvqcPLFgxgU4uvwQBFe6gp`
+- [Leaps of insight emerge from prior thought](notes/zVeajFC9i9mrpLhZ5ScXumn.md) — `zVeajFC9i9mrpLhZ5ScXumn`
+- [Learn before you memorize](notes/z7nmQ12agpmDmFoonENsQQN.md) — `z7nmQ12agpmDmFoonENsQQN`
+- [Learning increasingly complex ideas may amount to forming larger effective chunk sizes](notes/zV7JyZE547zrC5Wkm1iymGg.md) — `zV7JyZE547zrC5Wkm1iymGg`
+- [Learning requires metacognition](notes/zBwPoJqo3vzLwzGSa4Tcgma.md) — `zBwPoJqo3vzLwzGSa4Tcgma`
+- [LearnItFast](notes/z7ZZGEjL2qUcZPZAq6qBiT6.md) — `z7ZZGEjL2qUcZPZAq6qBiT6`
+- [Lecture-based courses don’t have enough bandwidth to transmit the information found in their corresponding textbooks](notes/zWSPmm8CJVcEy9NcsappUbQ.md) — `zWSPmm8CJVcEy9NcsappUbQ`
+- [Lectures can offer a glimpse of what it’s like to think like an expert](notes/zT7N3gqhgy9fqwKi79AtLe7.md) — `zT7N3gqhgy9fqwKi79AtLe7`
+- [Lee & Anderson - 2013 - Student Learning](notes/zBtMjFiQKuh6VEuLw1V5UK2.md) — `zBtMjFiQKuh6VEuLw1V5UK2`
+- [Leek](notes/zW3Vu2bGfisD6drRpi4f8zq.md) — `zW3Vu2bGfisD6drRpi4f8zq`
+- [Lentil](notes/zXuwKW5XvBiQDcwhgZ5YQmh.md) — `zXuwKW5XvBiQDcwhgZ5YQmh`
+- [Leo Editor](notes/zSxcegsMc88nkPAEzTZbSkG.md) — `zSxcegsMc88nkPAEzTZbSkG`
+- [Lesiuk - 2005 - effect of music listening on work performance](notes/zXU2b8eGnXohPHL6abF6uNH.md) — `zXU2b8eGnXohPHL6abF6uNH`
+- [Less accessible memories are more reinforced by retrieval](notes/zCyRxeMEg53C6mMfXYH2gxn.md) — `zCyRxeMEg53C6mMfXYH2gxn`
+- [Lessons learned from applying the mnemonic medium to non-technical texts](notes/zG29usta2L9LLjkVbnvCzcV.md) — `zG29usta2L9LLjkVbnvCzcV`
+- [LessWrong](notes/zLRiYzByxCoaND1X1X9gqvM.md) — `zLRiYzByxCoaND1X1X9gqvM`
+- [Let ideas and beliefs emerge organically](notes/zR5J4ZucL8A9xTWBmDZpNJQ.md) — `zR5J4ZucL8A9xTWBmDZpNJQ`
+- [Lettuce](notes/zGzBUegrQZUGxkptLCGpBVS.md) — `zGzBUegrQZUGxkptLCGpBVS`
+- [Let’s think about slowing down AI - Katja Grace](notes/zWzTxS5zXu9f2cdsepLC6ws.md) — `zWzTxS5zXu9f2cdsepLC6ws`
+- [LevelDB](notes/zHWV5q7sGXWgXGQasmR8P8M.md) — `zHWV5q7sGXWgXGQasmR8P8M`
+- [Librarium](notes/zDU6jm9EER37caKTQvM3xra.md) — `zDU6jm9EER37caKTQvM3xra`
+- [Lifestreams](notes/zRhcv6i1gDA76bUSWzFCzFR.md) — `zRhcv6i1gDA76bUSWzFCzFR`
+- [Lila - Robert Pirsig](notes/z7bj6Y9joR2U7KhkazksegZ.md) — `z7bj6Y9joR2U7KhkazksegZ`
+- [Linked representations](notes/zTTKcEY5M9mb8Gc1yovh6wM.md) — `zTTKcEY5M9mb8Gc1yovh6wM`
+- [Linus Lee](notes/zDxGR7qkdx1TKeHH56EeYfR.md) — `zDxGR7qkdx1TKeHH56EeYfR`
+- [LiquidText](notes/zN9pG99Y6GY8f6YjUTiKi5Z.md) — `zN9pG99Y6GY8f6YjUTiKi5Z`
+- [List of activities to do when feeling low-energy](notes/z6Xri2CdHCX1Kyds7mXPHZP.md) — `z6Xri2CdHCX1Kyds7mXPHZP`
+- [List of design systems](notes/zNuAX3wmhBXBc4YssPvhkMM.md) — `zNuAX3wmhBXBc4YssPvhkMM`
+- [List of personal stories of AI impact](notes/zXYYzE7125B4MmcDosrcNgD.md) — `zXYYzE7125B4MmcDosrcNgD`
+- [Litany of Tarski](notes/zFVaEaji11yVcSbL4XVoamB.md) — `zFVaEaji11yVcSbL4XVoamB`
+- [Literate programming](notes/z6gLawKeR1ntZJtvqnkXhcU.md) — `z6gLawKeR1ntZJtvqnkXhcU`
+- [Literature notes are secondary and separate](notes/zKzUzQENhyEDnuwPUhh2EQM.md) — `zKzUzQENhyEDnuwPUhh2EQM`
+- [Liu et al. - 2026 - Creative Reading](notes/zQMHf7gkj84AyWkMDnnyWZP.md) — `zQMHf7gkj84AyWkMDnnyWZP`
+- [Live concept testing demands less polish than async concept testing](notes/zA6DKsp1Qf4wtAPwxF7itz7.md) — `zA6DKsp1Qf4wtAPwxF7itz7`
+- [Live concept testing is very energizing](notes/zBqEGy91nsLsf4ysGz2dXCa.md) — `zBqEGy91nsLsf4ysGz2dXCa`
+- [Live, in-person lectures make it easier to pay attention](notes/zD2ehF94L3zqpcAnyezAikS.md) — `zD2ehF94L3zqpcAnyezAikS`
+- [Living in coding agents all day is like living in Slack all day](notes/zFRvzwKjfH3reGEPWA9EFue.md) — `zFRvzwKjfH3reGEPWA9EFue`
+- [LLaMa](notes/zJVL2EaAnPYiaMdJ17rjvtu.md) — `zJVL2EaAnPYiaMdJ17rjvtu`
+- [Log: improve background domain knowledge](notes/z4aHDptpw3omTUsaMq1wRpj.md) — `z4aHDptpw3omTUsaMq1wRpj`
+- [Logistic function](notes/zT1SJ1yaPDiMXpSa7hxTvEe.md) — `zT1SJ1yaPDiMXpSa7hxTvEe`
+- [Logo](notes/zLnxL9ir9d5SE4hqSHkkAqR.md) — `zLnxL9ir9d5SE4hqSHkkAqR`
+- [Logos](notes/z2STKU9Q1AqbV18QD82Uz9Y.md) — `z2STKU9Q1AqbV18QD82Uz9Y`
+- [Logseq](notes/zL1spAm8YguH3xjcotd8CC9.md) — `zL1spAm8YguH3xjcotd8CC9`
+- [Loss of retrieval strength may be a function of competition rather than time](notes/zVdCJRQWJhScwKaeb9DmNPt.md) — `zVdCJRQWJhScwKaeb9DmNPt`
+- [Low-overhead grants](notes/zJCow2CbwssCcvZ8vkuRomw.md) — `zJCow2CbwssCcvZ8vkuRomw`
+- [Lu et al. - 2018 - StreamWiki](notes/zRNazYE8jwPBdfsfMvZ6U7L.md) — `zRNazYE8jwPBdfsfMvZ6U7L`
+- [Luke Iannini](notes/zLosKDDp7A9cdJRYfqBQUWM.md) — `zLosKDDp7A9cdJRYfqBQUWM`
+- [Lunchbox Sessions](notes/zXQvMvT2YQSTcuT6tDgXofc.md) — `zXQvMvT2YQSTcuT6tDgXofc`
+- [Machine-graded spaced repetition memory systems can perform more advanced knowledge modeling](notes/zYMiPWyMjDDRh2uoBhueHLU.md) — `zYMiPWyMjDDRh2uoBhueHLU`
+- [Macintosh](notes/z3oUefKUsG8bzW9pWZ8pUqF.md) — `z3oUefKUsG8bzW9pWZ8pUqF`
+- [Madefor](notes/zEFbv9BtVRaneAAUjctyWum.md) — `zEFbv9BtVRaneAAUjctyWum`
+- [Magic Ink - Bret Victor](notes/zUqAvUFxK4kFUddB3NhLmiC.md) — `zUqAvUFxK4kFUddB3NhLmiC`
+- [Mailing list - 2022-11-18](notes/zGkM7F2H8XWjc9C5qBvqKVf.md) — `zGkM7F2H8XWjc9C5qBvqKVf`
+- [Mailing list - 2023-01-14](notes/zY1yTLcHvp86u2VbjBmK9Y4.md) — `zY1yTLcHvp86u2VbjBmK9Y4`
+- [Mailing list - 2024-01-30](notes/zXj3BBNkJE3KzTLeQMJUfAY.md) — `zXj3BBNkJE3KzTLeQMJUfAY`
+- [Mailing list - 2024-07-09 - Exorcising us of the Primer](notes/z66fr2hFg2pXG2t7Udj6Msx.md) — `z66fr2hFg2pXG2t7Udj6Msx`
+- [Maintaining multiple reading positions is difficult when reading digitally](notes/zJ4k4feCLspoCid7C4mzmvL.md) — `zJ4k4feCLspoCid7C4mzmvL`
+- [Maintaining ShipHub](notes/zEeRDkXR5zUCxUPpuf9ivsU.md) — `zEeRDkXR5zUCxUPpuf9ivsU`
+- [Make it Stick - Brown, Roediger, McDaniel](notes/zYNgdfkzMAT6LuiN154ZoYC.md) — `zYNgdfkzMAT6LuiN154ZoYC`
+- [Malleable software](notes/zGL5Kx3PXVwb6b8h2xUKqNd.md) — `zGL5Kx3PXVwb6b8h2xUKqNd`
+- [Manabi Reader](notes/zNU2hgi68pih4hyRdeYk1dn.md) — `zNU2hgi68pih4hyRdeYk1dn`
+- [Management science focuses on knowledge work at the level of the firm and the manager, not at the level of the individual](notes/z42RbvjQwHecBesDThrPobe.md) — `z42RbvjQwHecBesDThrPobe`
+- [Maneesh Agrawala](notes/zRrPXiC558WVSe6wrSwPa8t.md) — `zRrPXiC558WVSe6wrSwPa8t`
+- [Many academic fields are descriptive, not normative](notes/zVWKKi2hXCjpEftEckqLFhg.md) — `zVWKKi2hXCjpEftEckqLFhg`
+- [Many eminent AI scientists fear (various kinds of) AI risk](notes/zReAjWw7AxwzTJE3frkdtvs.md) — `zReAjWw7AxwzTJE3frkdtvs`
+- [Many eminent thinkers need a writing surface to think](notes/zGEw4kJNMh8aK19aD2NyV6r.md) — `zGEw4kJNMh8aK19aD2NyV6r`
+- [Many people view memory as unimportant to deep creative work](notes/z3R2EmEqQz6CVZifHWYMB7B.md) — `z3R2EmEqQz6CVZifHWYMB7B`
+- [mappletons: Nerding hard on digital gardens, personal wikis, and experimental knowledge systems](notes/zAyXsTPFBsqv9xYdJQ7oqbr.md) — `zAyXsTPFBsqv9xYdJQ7oqbr`
+- [Marcel Proust’s paperoles](notes/zFiXxmAt6MKGhK44GcHYby.md) — `zFiXxmAt6MKGhK44GcHYby`
+- [Mark Weiser](notes/zVcte8ZVoK9FeLQweJvRW4U.md) — `zVcte8ZVoK9FeLQweJvRW4U`
+- [Marr’s levels of analysis](notes/zQnTUMfm4YPLyi8GFA1Ym1e.md) — `zQnTUMfm4YPLyi8GFA1Ym1e`
+- [Martyr vs Trickster](notes/z8xWRnAxTpxCL1rwe56y83U.md) — `z8xWRnAxTpxCL1rwe56y83U`
+- [Mass adoption of the mnemonic medium seems to require mass adoption of web publishing](notes/z7qAUiBvoBGrsXVdxH7tj1M.md) — `z7qAUiBvoBGrsXVdxH7tj1M`
+- [Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers](notes/zVBFE2LDCotxGFucwap8rRt.md) — `zVBFE2LDCotxGFucwap8rRt`
+- [Mass mediums are typically bad at helping people translate ideas to practice](notes/zHjz9JSan5WNzDR7MXxjLix.md) — `zHjz9JSan5WNzDR7MXxjLix`
+- [Mass mediums mostly lack an authored time dimension beyond a day](notes/zBcm1RNbzedjDMTt8rRxoWt.md) — `zBcm1RNbzedjDMTt8rRxoWt`
+- [Mastering Engineering](notes/zVSo18it2vPmGxuoE41dGYZ.md) — `zVSo18it2vPmGxuoE41dGYZ`
+- [Math Academy](notes/z4WGXpWwYbbBjrnDQRao6pE.md) — `z4WGXpWwYbbBjrnDQRao6pE`
+- [Mathematica](notes/z2cqApsmXfT4gQ678JLXXNr.md) — `z2cqApsmXfT4gQ678JLXXNr`
+- [Mathematica - David Bessis](notes/zDsrssAWjMHURudvSZdVoyH.md) — `zDsrssAWjMHURudvSZdVoyH`
+- [Matt Bateman on agency](notes/zWYtAUkGpTQKCJ6GgyQkAth.md) — `zWYtAUkGpTQKCJ6GgyQkAth`
+- [Matt Clancy](notes/zR6iWHJheupeWUcix3oq4Ha.md) — `zR6iWHJheupeWUcix3oq4Ha`
+- [McCarthy et al. - 2020 - Personalized learning in iSTART](notes/zE5PAWDXzgud7b8G5xQ6gRP.md) — `zE5PAWDXzgud7b8G5xQ6gRP`
+- [McNamara - 2004 - SERT](notes/z7FLRWQNjaUQSvRQJYiqNQm.md) — `z7FLRWQNjaUQSvRQJYiqNQm`
+- [McNamara et al. - 2004 - iSTART](notes/zLDhUERmVEJP8pydsNSaMaC.md) — `zLDhUERmVEJP8pydsNSaMaC`
+- [McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART](notes/zNMAn8KebWV3xqABt5etG2i.md) — `zNMAn8KebWV3xqABt5etG2i`
+- [Meatballs](notes/zDDriokGFesgW2mXUbmqPvH.md) — `zDDriokGFesgW2mXUbmqPvH`
+- [Mechanistic interpretability](notes/zSCSFuVtGdkDNdurgoUHJqc.md) — `zSCSFuVtGdkDNdurgoUHJqc`
+- [Meditation](notes/z3hBXnDxbvTaSPstyxoD5pj.md) — `z3hBXnDxbvTaSPstyxoD5pj`
+- [Meditations on Moloch - \[\[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander\]\]](notes/zHwdCYuChi7iemiDvzKDdJa.md) — `zHwdCYuChi7iemiDvzKDdJa`
+- [Mek](notes/zMAwM26c3KGZe9fopZ3AAWE.md) — `zMAwM26c3KGZe9fopZ3AAWE`
+- [Memory augmentation can accelerate the unpleasant early stages of learning a subject](notes/zQKe7JZs1CYqHBnLyDhMQYQ.md) — `zQKe7JZs1CYqHBnLyDhMQYQ`
+- [Memory augmentation may make it easier to learn complex topics by decreasing working memory load](notes/zS33ebqMsefTfnh8cwgHYFR.md) — `zS33ebqMsefTfnh8cwgHYFR`
+- [Memory palace](notes/z49PbCyCNPbZCTVzGSCkKQL.md) — `z49PbCyCNPbZCTVzGSCkKQL`
+- [Memory system practice sessions are too disconnected from activities you actually care about](notes/zEmEnm29YT9Lp4mnWzPVQZJ.md) — `zEmEnm29YT9Lp4mnWzPVQZJ`
+- [Memory systems help you focus on deeper engagement by automating away rote memorization](notes/zXZus2qnrjqQMMRGAfvWJxv.md) — `zXZus2qnrjqQMMRGAfvWJxv`
+- [Memory systems lack good progress representations](notes/zE83L6ncvR6tQdzr3v35tKK.md) — `zE83L6ncvR6tQdzr3v35tKK`
+- [Memory-oriented spaced repetition prompts should be written to precisely activate the encoded response](notes/zB6QrPaRmG86CCF1WiH33qw.md) — `zB6QrPaRmG86CCF1WiH33qw`
+- [Mental effort](notes/zScRRGHX79XN7jMkJk3Lsrd.md) — `zScRRGHX79XN7jMkJk3Lsrd`
+- [Mental representations, after Ericsson and Pool](notes/zSQhVMNeFNGfggB9Pg6MMDX.md) — `zSQhVMNeFNGfggB9Pg6MMDX`
+- [Mental states of deep software development and deep research thinking are mutually exclusive](notes/z7RGGgVdDVHXkzJ6BVFKws8.md) — `z7RGGgVdDVHXkzJ6BVFKws8`
+- [Menu](notes/z7YL32DPACvqsSZrMpt88X5.md) — `z7YL32DPACvqsSZrMpt88X5`
+- [Mermaid](notes/z3JSXAyTsK4XGWX8hbWEhsB.md) — `z3JSXAyTsK4XGWX8hbWEhsB`
+- [Metabolize your blessings](notes/z5swKQDyK5TjgPeDT1ChMB7.md) — `z5swKQDyK5TjgPeDT1ChMB7`
+- [Metacognition](notes/z2hPJeo22827GQD6RZnVqGu.md) — `z2hPJeo22827GQD6RZnVqGu`
+- [Metacognition is inherently dynamic](notes/zXaviMzj3x8DPjDDiUgJhoC.md) — `zXaviMzj3x8DPjDDiUgJhoC`
+- [Metacognition is too imprecise a category: prefer to unbundle its phenomena](notes/z3CJCzuKJw53tiQAP1zgsEs.md) — `z3CJCzuKJw53tiQAP1zgsEs`
+- [Metacognitive supports as cognitive scaffolding](notes/zL2zRTTRhWf1Lx4x9p2uCDt.md) — `zL2zRTTRhWf1Lx4x9p2uCDt`
+- [Metacognitive supports require dynamic, participatory environments](notes/zADYGiM6rnN6iTBHqVa6kiu.md) — `zADYGiM6rnN6iTBHqVa6kiu`
+- [Meteor was a viable business, but not a viable venture-backed business](notes/zPxp9yCEtCbpPx8X9SwyFX2.md) — `zPxp9yCEtCbpPx8X9SwyFX2`
+- [Methods for bringing dynamic mediums to physical reading contexts](notes/z2vMujPz4bgD3BwtwbU9U9B.md) — `z2vMujPz4bgD3BwtwbU9U9B`
+- [Metta](notes/zAykWiBAmRF9soqNGdM16mV.md) — `zAykWiBAmRF9soqNGdM16mV`
+- [Michael Bernstein](notes/zYXHHBJEno1egJr3A2vM52U.md) — `zYXHHBJEno1egJr3A2vM52U`
+- [Michael Bernstein - CS 197 - Vectoring](notes/z2V5DSG69GLa71V6yRKV74C.md) — `z2V5DSG69GLa71V6yRKV74C`
+- [Michael Bernstein - CS 197 - Velocity](notes/zLg3XDQvfFpMT24tEe44s8Z.md) — `zLg3XDQvfFpMT24tEe44s8Z`
+- [Microsoft Fishnet](notes/zS54FHLuCKgwVkR3ZY9NfrE.md) — `zS54FHLuCKgwVkR3ZY9NfrE`
+- [Midjourney](notes/zKggu3YCitW9pjR2L4zr8b9.md) — `zKggu3YCitW9pjR2L4zr8b9`
+- [Mike Caulfield - Federated Education: New Directions in Digital Collaboration](notes/zVBbkz7rJAS8P69L2PmxTPZ.md) — `zVBbkz7rJAS8P69L2PmxTPZ`
+- [Miller - The magical number seven, plus or minus two](notes/zNCrrN6aGXeuiVXgnoiT7ND.md) — `zNCrrN6aGXeuiVXgnoiT7ND`
+- [Mind](notes/zAbJK6ZZVGmgYD6CRRFGKCE.md) — `zAbJK6ZZVGmgYD6CRRFGKCE`
+- [Minecraft vs. the Primer](notes/zWuZgwauG22b2cWuB7YQ2EN.md) — `zWuZgwauG22b2cWuB7YQ2EN`
+- [Minerva](notes/z4hCWRRtKpMmznwcJnqkKX8.md) — `z4hCWRRtKpMmznwcJnqkKX8`
+- [Missed answers in Execute Program’s reviews don’t penalize the student unless they “give up”](notes/zX7RdiHGbHYnkFznUr9VZx7.md) — `zX7RdiHGbHYnkFznUr9VZx7`
+- [MIT Media Lab](notes/z46zxKqhtFPVVVPXKFo9vHn.md) — `z46zxKqhtFPVVVPXKFo9vHn`
+- [ML is good at making tedious tasks “free”](notes/zMoyv3dJA4J5svjCjCfe7cu.md) — `zMoyv3dJA4J5svjCjCfe7cu`
+- [Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead](notes/z4biJ7i6da3exh3qmXXohjh.md) — `z4biJ7i6da3exh3qmXXohjh`
+- [Mnemonic major system](notes/zB7hRJNkn132ij8umFSs4Yp.md) — `zB7hRJNkn132ij8umFSs4Yp`
+- [Mnemonic medium](notes/zKPv6qkSErdRGqyryvgS2wS.md) — `zKPv6qkSErdRGqyryvgS2wS`
+- [Mnemonic medium onboarding depends on a critical mass of content](notes/zPUXHmQEkd33qkuTCnvKVL6.md) — `zPUXHmQEkd33qkuTCnvKVL6`
+- [Mnemonic medium probably needs user feedback mechanism](notes/zMN8p65JC7dtwhwGKQtAQ1t.md) — `zMN8p65JC7dtwhwGKQtAQ1t`
+- [Mnemonic medium prompts are interleaved into the reading experience](notes/zTzb8spnoqzxs3mkvPKprmn.md) — `zTzb8spnoqzxs3mkvPKprmn`
+- [Mnemonic medium prompts are like commonplace markers](notes/zJBk1H6X2uv3NGpp9ofardB.md) — `zJBk1H6X2uv3NGpp9ofardB`
+- [Mnemonic medium prompts can extend the main text’s discussion, not just repeat it](notes/z39AmhLofvfX4z7qPZMgEU8.md) — `z39AmhLofvfX4z7qPZMgEU8`
+- [Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)](notes/zAwYPQGGGv2rPXVWRuHNgij.md) — `zAwYPQGGGv2rPXVWRuHNgij`
+- [Mnemonic medium prompts signal what the author finds important](notes/zLZ3jitQiJenfFnnb33vNKo.md) — `zLZ3jitQiJenfFnnb33vNKo`
+- [Mnemonic medium readers sometimes feel impeded by authors’ wording choices](notes/z3SGU4D3T6unE1YRJgSe1N7.md) — `z3SGU4D3T6unE1YRJgSe1N7`
+- [Mnemonic medium review sets create natural breaks in the reading experience](notes/zK3NFrSoD22JaVYdBe5CbmE.md) — `zK3NFrSoD22JaVYdBe5CbmE`
+- [Mnemonic texts could be serialized in small sections over time, timed to reader recall](notes/zJaSxZHpWr5fq7vQtHUVuMp.md) — `zJaSxZHpWr5fq7vQtHUVuMp`
+- [Mnemonic video may present a smoother on-ramp to mass adoption than mnemonic text](notes/zJuj1GF5zEQ6vWFhnK9PKcX.md) — `zJuj1GF5zEQ6vWFhnK9PKcX`
+- [Mnemosyne](notes/zJJX5DtJFGkgWTtPmkgR3ih.md) — `zJJX5DtJFGkgWTtPmkgR3ih`
+- [Mochi](notes/zMxXQHmTuLN9mKA46RPpqJs.md) — `zMxXQHmTuLN9mKA46RPpqJs`
+- [Modafinil](notes/zeMQcpEdy3nH5KxxBC6666.md) — `zeMQcpEdy3nH5KxxBC6666`
+- [Mohlhenrich & Krpan - 2022 - Amateur hour](notes/zAbWTe5xVFFa7uToxc9i4qD.md) — `zAbWTe5xVFFa7uToxc9i4qD`
+- [Molecular Biology of the Cell](notes/zWXEgwmFsoo9jxdJpUZuM9p.md) — `zWXEgwmFsoo9jxdJpUZuM9p`
+- [Moments of consciousness model, after Culadasa](notes/zF3gSqhimNzCKYaWzm3rmUn.md) — `zF3gSqhimNzCKYaWzm3rmUn`
+- [Momentum as explore-exploit heuristic in creative work](notes/zBsWyd6EMxcvhwNzqeHzADC.md) — `zBsWyd6EMxcvhwNzqeHzADC`
+- [Monthly (online classes)](notes/zA5TcX65yrzpWNXhXXNCyFY.md) — `zA5TcX65yrzpWNXhXXNCyFY`
+- [Months look bad, but quarters look good](notes/z3LBJd7puHMgdHmtLFHupRi.md) — `z3LBJd7puHMgdHmtLFHupRi`
+- [MOOC](notes/zPkHqz9QohuTWfr34Kx8uVH.md) — `zPkHqz9QohuTWfr34Kx8uVH`
+- [Moore method](notes/zVdb1Ku6fzVAFP5A6BhBbWR.md) — `zVdb1Ku6fzVAFP5A6BhBbWR`
+- [Moreau et al. - 2018 - Overstating the Role of Environmental Factors in Success](notes/zJ94Hv21ULzFGwmwLrKr4cN.md) — `zJ94Hv21ULzFGwmwLrKr4cN`
+- [Morels](notes/zLB9soysZNN9gq91TULbBmd.md) — `zLB9soysZNN9gq91TULbBmd`
+- [Most (especially early) experimental literature on the spacing effect involves inauthentic learning environments](notes/zSpH2JJ636oT9zLw1SskCTX.md) — `zSpH2JJ636oT9zLw1SskCTX`
+- [Most conferences/publishers are about marketing, not about ideas](notes/z3yJTXUbX4X8EnjnQK2dbie.md) — `z3yJTXUbX4X8EnjnQK2dbie`
+- [Most dynamic representations developed for communication aren’t very enabling](notes/zU6upTVz687icnQegpMhLY8.md) — `zU6upTVz687icnQegpMhLY8`
+- [Most experimental psychology on learning involves people learning things they don’t care about](notes/zaDSgGYrcUSuQty6WSMm2H.md) — `zaDSgGYrcUSuQty6WSMm2H`
+- [Most explanatory media make participants run their own feedback loops](notes/z2zCVix7FhroZGyufoXSXbx.md) — `z2zCVix7FhroZGyufoXSXbx`
+- [Most explanatory media place heavy metacognitive demands on participants](notes/zo6qizTMapyWk2rh8amnF1.md) — `zo6qizTMapyWk2rh8amnF1`
+- [Most games aren’t enabling environments](notes/zS7EYYnBEDPVcYdqCRTCi5Q.md) — `zS7EYYnBEDPVcYdqCRTCi5Q`
+- [Most people read ineffectively](notes/z2Nv3jADtpYcgbCXww7nSEG.md) — `z2Nv3jADtpYcgbCXww7nSEG`
+- [Most people take only transient notes](notes/zKGjQtsTKgscAoq271ZzKqw.md) — `zKGjQtsTKgscAoq271ZzKqw`
+- [Most people use notes as a bucket for storage or scratch thoughts](notes/zNQV445UEcyLXVsRVgoVSfv.md) — `zNQV445UEcyLXVsRVgoVSfv`
+- [Most texts aren’t worth writing detailed notes about](notes/zVPU3jfwihojMKindkMz7Ya.md) — `zVPU3jfwihojMKindkMz7Ya`
+- [Motz et al. - 2025 - Some Assembly Required](notes/zTcGTShzVJth6jtjHGwYBBb.md) — `zTcGTShzVJth6jtjHGwYBBb`
+- [Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention](notes/zGXgn3UjMpmMiTtFBxAa8GQ.md) — `zGXgn3UjMpmMiTtFBxAa8GQ`
+- [Mozer et al. - 2009 - Predicting the Optimal Spacing of Study](notes/zUmDmZLaCb8DsJp8dGrNVM8.md) — `zUmDmZLaCb8DsJp8dGrNVM8`
+- [MSCHF](notes/zCkLxRsDZeVKBaq6xLzxUba.md) — `zCkLxRsDZeVKBaq6xLzxUba`
+- [Multi-line plaintext SRS prompt format](notes/zQAZkCWknHX9rEn2zYBSYQF.md) — `zQAZkCWknHX9rEn2zYBSYQF`
+- [Multiple choice questions can be better in an SRS context for avoiding ambiguity](notes/z4BTj3ZcMFCwgmUrGBz8Rbd.md) — `z4BTj3ZcMFCwgmUrGBz8Rbd`
+- [Mushrooms](notes/zXUXASmWd4GwM8CdhagoUdT.md) — `zXUXASmWd4GwM8CdhagoUdT`
+- [Musical scales](notes/z4pgX5mqepvnchRrRyuJvLm.md) — `z4pgX5mqepvnchRrRyuJvLm`
+- [Mutual sovereignty describes my most effective collaborations](notes/zWT32QeQhU8jh6Et4ch5w4f.md) — `zWT32QeQhU8jh6Et4ch5w4f`
+- [My computer feels aversive](notes/z5Vg36PMQMvZs2dzqM7fVz1.md) — `z5Vg36PMQMvZs2dzqM7fVz1`
+- [My daily routine](notes/zSve33D7x1qe5WUjojDcM9y.md) — `zSve33D7x1qe5WUjojDcM9y`
+- [My implementation of a personal mnemonic medium](notes/z6sX7ZcYdPiya3SzQ5segaq.md) — `z6sX7ZcYdPiya3SzQ5segaq`
+- [My implementation of a reading inbox](notes/z4aipv9wyMg4qZGANaVjkrJ.md) — `z4aipv9wyMg4qZGANaVjkrJ`
+- [My morning writing practice](notes/zHTevHGZQPu8QHpRhUmtsuK.md) — `zHTevHGZQPu8QHpRhUmtsuK`
+- [My work has all been tool-building - I have no context of serious use of my own](notes/zKHdDhQMSMEKQprzhmHHjBa.md) — `zKHdDhQMSMEKQprzhmHHjBa`
+- [Myers - 1998 - brief history of human-computer interaction technology](notes/zHoVxjLuTL6EqdePWkqo55k.md) — `zHoVxjLuTL6EqdePWkqo55k`
+- [myMind](notes/z6mHVufNhg8XSG3TbyQa1cA.md) — `z6mHVufNhg8XSG3TbyQa1cA`
+- [Naive approaches to practice rapidly plateau](notes/zALB77pBFKPZae7f5kD3ro1.md) — `zALB77pBFKPZae7f5kD3ro1`
+- [Nand2Tetris](notes/zVikRBeZpBNse9VSgFUMga7.md) — `zVikRBeZpBNse9VSgFUMga7`
+- [NaNoWriMo is an enabling environment](notes/z8KbP6XFvKJ4Zz3BVL8NYXj.md) — `z8KbP6XFvKJ4Zz3BVL8NYXj`
+- [Narrated explorable](notes/zHoGHbBLzkpLBH7jWNkr4dq.md) — `zHoGHbBLzkpLBH7jWNkr4dq`
+- [Narrative as cognitive scaffolding](notes/zEhGSbBPbgmh7Ce1VQS2RPk.md) — `zEhGSbBPbgmh7Ce1VQS2RPk`
+- [Narrow AI seems less overwhelmingly concerning than general AI](notes/zFcL4CWFfoLPNMnpUWS63zy.md) — `zFcL4CWFfoLPNMnpUWS63zy`
+- [Nat Friedman](notes/zRJc2zzxsoxwahLuLfrjiX6.md) — `zRJc2zzxsoxwahLuLfrjiX6`
+- [Nate Kornell](notes/zKjPPnk9zCkXvvAekpbxL8b.md) — `zKjPPnk9zCkXvvAekpbxL8b`
+- [Nate Soares](notes/z4U4Gf7qpeMHxSMfjVRBXDG.md) — `z4U4Gf7qpeMHxSMfjVRBXDG`
+- [natto.dev](notes/zV7FCdkt8ZJiDiW9s7WipTj.md) — `zV7FCdkt8ZJiDiW9s7WipTj`
+- [nbdev](notes/zTR7XjPLzSBZDyBEwSXsKFG.md) — `zTR7XjPLzSBZDyBEwSXsKFG`
+- [Neal Stephenson's Most Stunning Prediction - The Atlantic](notes/z7rQqTXacy2uPKAXZY1PgLM.md) — `z7rQqTXacy2uPKAXZY1PgLM`
+- [Negative visualization exercise](notes/zTpi6fFg9qJZTYR5FqpCTA4.md) — `zTpi6fFg9qJZTYR5FqpCTA4`
+- [Neil Postman](notes/z24mob5KTJgJXUYkyWXr7Nd.md) — `z24mob5KTJgJXUYkyWXr7Nd`
+- [Nell doesn’t do any original thinking inside the Primer](notes/zYFqtXyVzE51jBqjRi2jTuE.md) — `zYFqtXyVzE51jBqjRi2jTuE`
+- [Nell doesn’t know or share the Primer’s goals](notes/zP7aGQd3QJCntSPaEh2Swxg.md) — `zP7aGQd3QJCntSPaEh2Swxg`
+- [Nettles](notes/zAHhiJkfoeqVbG6Wygcf2fr.md) — `zAHhiJkfoeqVbG6Wygcf2fr`
+- [Networked note-writing software](notes/zJRmoVPc9vyv8QxSD5voijR.md) — `zJRmoVPc9vyv8QxSD5voijR`
+- [Neuroimaging techniques](notes/zZb1UJYviEnYetRiRFNbg4.md) — `zZb1UJYviEnYetRiRFNbg4`
+- [New media forms benefit somewhat simply from being novel](notes/zGykPaypJHzFKFdKrV8JHKb.md) — `zGykPaypJHzFKFdKrV8JHKb`
+- [New tools for thought can sometimes be created by repurposing existing tools and platforms](notes/zF6c27hrSfQhK9ogommXn4a.md) — `zF6c27hrSfQhK9ogommXn4a`
+- [Ngo et al. The Alignment Problem from a Deep Learning Perspective (2023)](notes/zVr1sJb8tT32k571iJxUifZ.md) — `zVr1sJb8tT32k571iJxUifZ`
+- [Nicholas Nassim Taleb](notes/z8r44kGfXQ4jRo7By9Rb4cL.md) — `z8r44kGfXQ4jRo7By9Rb4cL`
+- [Nick Cammarata](notes/zHv3asYTPDk873spz4Ye6bN.md) — `zHv3asYTPDk873spz4Ye6bN`
+- [Nicky Case](notes/zHKy5xhvTYvKNrmQ1CyS1oQ.md) — `zHKy5xhvTYvKNrmQ1CyS1oQ`
+- [Nielsen - Why does F = ma?](notes/zRWpkndFSRW7oHaVZGvmczJ.md) — `zRWpkndFSRW7oHaVZGvmczJ`
+- [Nielsen, M. A. (2003, September 8). Extreme thinking. Tough Learning, Brisbane, Australia.](notes/zKjQmPoyCJMSC1DkBAgejs1.md) — `zKjQmPoyCJMSC1DkBAgejs1`
+- [Nielsen, M. A. (2004). Principles of effective research (Technical Note No. 0404). The University of Queensland.](notes/zKfPfesQJTAsZw5CATEpPzr.md) — `zKfPfesQJTAsZw5CATEpPzr`
+- [Nioche et al. - 2021 - Improving Artificial Teachers by Considering How People Learn and Forget](notes/z84mHH1ddxH3uThVSgVMHGj.md) — `z84mHH1ddxH3uThVSgVMHGj`
+- [Noah Tye](notes/zLPgZKe3u4N6gcdiXj5G1pB.md) — `zLPgZKe3u4N6gcdiXj5G1pB`
+- [Noam Chomsky](notes/zuqx3FXJ3kxKFHa6FEgD92.md) — `zuqx3FXJ3kxKFHa6FEgD92`
+- [Nocode Platforms](notes/zEs9GcN358o41x4JBMugRnA.md) — `zEs9GcN358o41x4JBMugRnA`
+- [Non-coercive productivity](notes/zKAXykV6vxcnSNEpT2LfyWG.md) — `zKAXykV6vxcnSNEpT2LfyWG`
+- [Non-identification](notes/z5URdYxJwnM5TVhQnbZER8b.md) — `z5URdYxJwnM5TVhQnbZER8b`
+- [Not-self](notes/z2xShjQ58nLW8XNuHqJgq14.md) — `z2xShjQ58nLW8XNuHqJgq14`
+- [Note graph visualization wants to be cartographic with multiple levels of detail](notes/zEy24JiWNfdBELZs62ybPaL.md) — `zEy24JiWNfdBELZs62ybPaL`
+- [Note-writing can be a virtuosic skill](notes/zUGqAeGGbJAMSucBQerZ9Nt.md) — `zUGqAeGGbJAMSucBQerZ9Nt`
+- [Note-writing practices are generally ineffective](notes/zDfV5GX8kKScLkE8Dq1rFUk.md) — `zDfV5GX8kKScLkE8Dq1rFUk`
+- [Note-writing practices provide weak feedback](notes/zUhd6Hb5dk35PPpnCHvd6bV.md) — `zUhd6Hb5dk35PPpnCHvd6bV`
+- [Note-writing system](notes/zGKtrhpZ3hS8bw8UGL8hMTP.md) — `zGKtrhpZ3hS8bw8UGL8hMTP`
+- [NoteCards](notes/zVYkBjLHq3AH6r2d5ydZktW.md) — `zVYkBjLHq3AH6r2d5ydZktW`
+- [Notes on creative context - \[\[Michael Nielsen\]\]](notes/z4keARxsT2iTrdp1oYPMB2H.md) — `z4keARxsT2iTrdp1oYPMB2H`
+- [Notes on Differential Technological Development](notes/zEZEAGBHjuDBjtGqVRNDsJy.md) — `zEZEAGBHjuDBjtGqVRNDsJy`
+- [Notes on the persistence of the four largest ancient religions](notes/zH5WqiKxcaY879KhaE5xkx4.md) — `zH5WqiKxcaY879KhaE5xkx4`
+- [Notes should surprise you](notes/zYaWNLqGvd3uLPDXkhRoWoq.md) — `zYaWNLqGvd3uLPDXkhRoWoq`
+- [Notion](notes/zCfKoigDZ1yLULJfzetXcWq.md) — `zCfKoigDZ1yLULJfzetXcWq`
+- [Nouns and verbs in design](notes/zUThwz4xK3Cz5A6LVZLCV8Y.md) — `zUThwz4xK3Cz5A6LVZLCV8Y`
+- [Novel user interface ideas are public goods](notes/zMikabAu6jHsU6MzpuEGXZ9.md) — `zMikabAu6jHsU6MzpuEGXZ9`
+- [Novices in enabling environments often can’t do what’s enabled](notes/zPrYC99kH227c1otipAefyQ.md) — `zPrYC99kH227c1otipAefyQ`
+- [NSF CAREER grant](notes/zM6Zynof4PzfJzt2GBbBavR.md) — `zM6Zynof4PzfJzt2GBbBavR`
+- [Nth Country Experiment](notes/zDkBLqA2884XBZXD756XnQ4.md) — `zDkBLqA2884XBZXD756XnQ4`
+- [Oblique Strategies](notes/zEN8hot27CioXgmohqQ86kE.md) — `zEN8hot27CioXgmohqQ86kE`
+- [Observable](notes/zV7AYvT1LLuPdZcoEkcmszJ.md) — `zV7AYvT1LLuPdZcoEkcmszJ`
+- [Obsidian](notes/zVJzGg7mUtvY8FH6AnZ2tqG.md) — `zVJzGg7mUtvY8FH6AnZ2tqG`
+- [Odds](notes/zWHpxo5x1N7ib38U1AxA2hg.md) — `zWHpxo5x1N7ib38U1AxA2hg`
+- [Odds ratio](notes/zSfZLunZf6rGbGfE5tuavvE.md) — `zSfZLunZf6rGbGfE5tuavvE`
+- [OEmbed](notes/zJwc8NbVXrAL3qWuD1TShHp.md) — `zJwc8NbVXrAL3qWuD1TShHp`
+- [Olah et al. - 2020 - Zoom In](notes/z4fR8B2MwwTQ4VUGoDpWw43.md) — `z4fR8B2MwwTQ4VUGoDpWw43`
+- [Omen](notes/zLsNtUDsNubwJAz8x2T5GtC.md) — `zLsNtUDsNubwJAz8x2T5GtC`
+- [On Caring - Milton Mayeroff](notes/zGxdXumyvb1953vEqRsuqwt.md) — `zGxdXumyvb1953vEqRsuqwt`
+- [Onion](notes/zRx5QbALQ5xijgHXE1jPY2t.md) — `zRx5QbALQ5xijgHXE1jPY2t`
+- [OpenAI](notes/zWBf9to9Ye3jBWqybfU1Q5w.md) — `zWBf9to9Ye3jBWqybfU1Q5w`
+- [OpenID Connect](notes/zQaxUuhrUEnb54fA6fVvTfV.md) — `zQaxUuhrUEnb54fA6fVvTfV`
+- [Openings -- ArchBook: Architectures of the Book](notes/zEgiBTmAoAyCNN4BfUMTqo8.md) — `zEgiBTmAoAyCNN4BfUMTqo8`
+- [OpenStax](notes/zC67NCLihjvFdmX773Q95DV.md) — `zC67NCLihjvFdmX773Q95DV`
+- [Operant conditioning](notes/zJsAFwrLCXymvs33Lsm95ub.md) — `zJsAFwrLCXymvs33Lsm95ub`
+- [Operational transformations](notes/zJUCbeiea6aRkW75tTZZbSK.md) — `zJUCbeiea6aRkW75tTZZbSK`
+- [Optimizing spaced repetition system schedules](notes/zYK41LaWjuWkRmv3ZGnNmoF.md) — `zYK41LaWjuWkRmv3ZGnNmoF`
+- [Orality and Literacy - Ong](notes/zRWwBszZmkAc47Rn2Tn9MX.md) — `zRWwBszZmkAc47Rn2Tn9MX`
+- [Orange](notes/zRf4htjhQQr68byoYQsdT61.md) — `zRf4htjhQQr68byoYQsdT61`
+- [Orbit](notes/zDRdgSZguFsSj49gtbf1dJg.md) — `zDRdgSZguFsSj49gtbf1dJg`
+- [Original thought requires solitude](notes/zPLYeEZ1gQRNMFeuBQt6Gmo.md) — `zPLYeEZ1gQRNMFeuBQt6Gmo`
+- [OS-level spaced repetition system](notes/zNLoqjEVe5dheMKmTTyB9E3.md) — `zNLoqjEVe5dheMKmTTyB9E3`
+- [Ought](notes/zGiQ29ertSdiFWhHXXURWSh.md) — `zGiQ29ertSdiFWhHXXURWSh`
+- [Out There - Frontier Camp](notes/zK4WY8Nqs6r1ogcYuxtQFHE.md) — `zK4WY8Nqs6r1ogcYuxtQFHE`
+- [Outlining (reading comprehension)](notes/z7Nc3B6j7Ed4o7rGe6kypZ5.md) — `z7Nc3B6j7Ed4o7rGe6kypZ5`
+- [Ozzie Kirkby](notes/zMyVLkT2M9DUrRLhvx7Lf28.md) — `zMyVLkT2M9DUrRLhvx7Lf28`
+- [O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \[Unpublished master’s thesis, Purdue University\]](notes/z9bwmhji6n2Kc3YUwpfNozv.md) — `z9bwmhji6n2Kc3YUwpfNozv`
+- [O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval \[Unpublished doctoral thesis, Purdue University\]](notes/z6Np26HSpZ3fu2sjBhBEthS.md) — `z6Np26HSpZ3fu2sjBhBEthS`
+- [O’Reilly et al. - 2004 - Reading Strategy Training](notes/zDKdRk8YAukZ6BJ1uZ6kYbb.md) — `zDKdRk8YAukZ6BJ1uZ6kYbb`
+- [Paas & Van Merriënboer - 1994 - Instructional control of cognitive load in the training of complex cognitive tasks](notes/zAfNBYHdvA9nVmVEJJy4WM1.md) — `zAfNBYHdvA9nVmVEJJy4WM1`
+- [Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills](notes/zMbuRKNDzLXba2nEcCa6MKV.md) — `zMbuRKNDzLXba2nEcCa6MKV`
+- [Padron peppers](notes/zWoJUFZdGj8opFWN1HgDGYD.md) — `zWoJUFZdGj8opFWN1HgDGYD`
+- [Palladium Magazine](notes/z159f2ooSvPMdnzdrHiTN32.md) — `z159f2ooSvPMdnzdrHiTN32`
+- [Pan & Rickard - 2018 - Transfer of test-enhanced learning](notes/zC1oBp6yE72b7YHzaJZmjXf.md) — `zC1oBp6yE72b7YHzaJZmjXf`
+- [Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards](notes/z3X7hMWZcQnyMdgNevS5BBq.md) — `z3X7hMWZcQnyMdgNevS5BBq`
+- [Panic project, after Zach Barth](notes/zY2PuhE69r7jAakMS33wdGo.md) — `zY2PuhE69r7jAakMS33wdGo`
+- [Pantry / Fridge / Freezer](notes/z4d2wtnqA8f3DD5x5hXkQmE.md) — `z4d2wtnqA8f3DD5x5hXkQmE`
+- [Pantry checklist](notes/zLkAA7PJ7MYea41qiNMgP2M.md) — `zLkAA7PJ7MYea41qiNMgP2M`
+- [Paperang a E1](notes/zPoX9qfXotwbBYCnKHEbBXN.md) — `zPoX9qfXotwbBYCnKHEbBXN`
+- [PaperCraft](notes/z91LGyZrzQLmANq92jrcxL5.md) — `z91LGyZrzQLmANq92jrcxL5`
+- [Para-academic institutions](notes/zXzUfzK1JXzDqbq9iPkz8CX.md) — `zXzUfzK1JXzDqbq9iPkz8CX`
+- [Parallel reading is mostly impossible in digital reading](notes/zBeBbzwU8LAyi2D5jqBJpS.md) — `zBeBbzwU8LAyi2D5jqBJpS`
+- [Pardos et al. - 2023 - OATutor](notes/z6baPVwxrEvANeZytRiLTXE.md) — `z6baPVwxrEvANeZytRiLTXE`
+- [Parsnip](notes/zFyZpGTPQKkmYKgYbxFrSx5.md) — `zFyZpGTPQKkmYKgYbxFrSx5`
+- [Participatory environment](notes/zRWEWHx4cQyqQWRh26gp7ad.md) — `zRWEWHx4cQyqQWRh26gp7ad`
+- [Participatory environments support learning](notes/zU3Cw3dParuur9TFVNJMiqS.md) — `zU3Cw3dParuur9TFVNJMiqS`
+- [Pasta](notes/zDarxXFvrGct4ERn9C5eceK.md) — `zDarxXFvrGct4ERn9C5eceK`
+- [Path dependence](notes/zULja7PoVaQmLPEzKzU8VP2.md) — `zULja7PoVaQmLPEzKzU8VP2`
+- [Patreon decline message](notes/zMSABZ5R76DPtsYTY6TGPa2.md) — `zMSABZ5R76DPtsYTY6TGPa2`
+- [Patron letters on memory system experiments](notes/zY3RYK9gJ6eDnq27vSwBDQh.md) — `zY3RYK9gJ6eDnq27vSwBDQh`
+- [Patronage through Harberger taxation can create a profit incentive](notes/zWZ5kb3u4G1pJGagN6AiX94.md) — `zWZ5kb3u4G1pJGagN6AiX94`
+- [Patrons buy future production](notes/z98rvt2tKARdsfz3VznuRc7.md) — `z98rvt2tKARdsfz3VznuRc7`
+- [Pattern language](notes/zPNnZCb1vC2dKQHYFBFjGJM.md) — `zPNnZCb1vC2dKQHYFBFjGJM`
+- [Pattie Maes](notes/zFGxUhgWwhyY43iWCakDHKk.md) — `zFGxUhgWwhyY43iWCakDHKk`
+- [Paul Graham - How to Think for Yourself](notes/zJSKcfuiq25LpAasw4yK7xk.md) — `zJSKcfuiq25LpAasw4yK7xk`
+- [Paul Graham - Startup = Growth](notes/zXzFABtHmxUeCzh27LSdzVY.md) — `zXzFABtHmxUeCzh27LSdzVY`
+- [Paul Rothemund](notes/zHPHj8K67tH4JJCF9HhkALU.md) — `zHPHj8K67tH4JJCF9HhkALU`
+- [Pavel et al. - 2014 - Video digests](notes/zBPigiLGDFzXnZrpkxCrT7f.md) — `zBPigiLGDFzXnZrpkxCrT7f`
+- [PDF](notes/z6o812Byd7FbDk3t6bPTa5d.md) — `z6o812Byd7FbDk3t6bPTa5d`
+- [Peace dividends of fat tech companies](notes/zTG5Wa77znWRgix7M3rzAkY.md) — `zTG5Wa77znWRgix7M3rzAkY`
+- [Peak - Ericsson and Pool](notes/zEwJDpZiu1YQoXYznxioznL.md) — `zEwJDpZiu1YQoXYznxioznL`
+- [Peas](notes/zRHpx6ntXZbqruY8T8ThxRZ.md) — `zRHpx6ntXZbqruY8T8ThxRZ`
+- [Peeking backlinks](notes/zpXGmjTGTXKfujTuQJ1L7j.md) — `zpXGmjTGTXKfujTuQJ1L7j`
+- [Pendleton-Jullian and Brown, Design Unbound](notes/zEA174Nv3BkNkLeuoXerb9u.md) — `zEA174Nv3BkNkLeuoXerb9u`
+- [People don’t know what to save into SRS](notes/zMuH62WTyCDkJPxMbatGaXc.md) — `zMuH62WTyCDkJPxMbatGaXc`
+- [People generally develop skills to a plateau and then stop](notes/zDV9WUPTpX5MbZb4UJEwXr1.md) — `zDV9WUPTpX5MbZb4UJEwXr1`
+- [People have poor intuitions for exponentials](notes/z8iUiQ4ZpX6yfZ3hb23w83g.md) — `z8iUiQ4ZpX6yfZ3hb23w83g`
+- [People often struggle to remember details of prose text because they never processed them in the first place](notes/z59PYkSdPeznr95fco4GRQx.md) — `z59PYkSdPeznr95fco4GRQx`
+- [People prefer doing to thinking](notes/zJknUfCo51gKFth8XWAzqhg.md) — `zJknUfCo51gKFth8XWAzqhg`
+- [People seem to forget most of what they read, and they mostly don’t notice](notes/zL33c5cHy4bH7HvMcv2py9H.md) — `zL33c5cHy4bH7HvMcv2py9H`
+- [People underrate the importance of memory because of bad experiences with rote memorization in school](notes/zBH2vhMvD5xqMRocpFU7xux.md) — `zBH2vhMvD5xqMRocpFU7xux`
+- [People who write extensively about note-writing rarely have a serious context of use](notes/z51q8prEJzs5Jqa5WPThYoV.md) — `z51q8prEJzs5Jqa5WPThYoV`
+- [Performance plateaus often require a change in approach to surmount](notes/zS1N4F9fUeMQ1kYHVAvwVAU.md) — `zS1N4F9fUeMQ1kYHVAvwVAU`
+- [Perhaps “practice systems”, not “memory systems”](notes/zUdBBp4QwMGcUujgfbyBZcC.md) — `zUdBBp4QwMGcUujgfbyBZcC`
+- [Peripheral vision](notes/z4geAr5cERWdJPrdhU5gy3N.md) — `z4geAr5cERWdJPrdhU5gy3N`
+- [Peritext](notes/z8UNKeFsL4hWzarNrHsTyYc.md) — `z8UNKeFsL4hWzarNrHsTyYc`
+- [Personal moat](notes/zMTmgKvCPRNit9kHpWQr5XU.md) — `zMTmgKvCPRNit9kHpWQr5XU`
+- [Personal Science - Gary Wolf](notes/zGFcFXrNhHCY4shevE9LboE.md) — `zGFcFXrNhHCY4shevE9LboE`
+- [Peter Dalsgaard](notes/zJa6rMP7uRwsVXGjrh8BR5S.md) — `zJa6rMP7uRwsVXGjrh8BR5S`
+- [Philip Tchernavskij](notes/zKqEP8Fr7pfC2zcHgxtZGxX.md) — `zKqEP8Fr7pfC2zcHgxtZGxX`
+- [Physical cut and paste is a parallel act involving informal intermediate states](notes/zCRXo3avHi3fNuw43BHM8ch.md) — `zCRXo3avHi3fNuw43BHM8ch`
+- [Pike - 2000 - Systems Software Research is Irrelevant](notes/z7Z5pe9u5FGrS7KPgmWH34T.md) — `z7Z5pe9u5FGrS7KPgmWH34T`
+- [Pinocchio verifiable computation](notes/zwSAXyUPQVk6M7yybXej63.md) — `zwSAXyUPQVk6M7yybXej63`
+- [Piotr Wozniak](notes/zT8N3LTbePn2LVD7ZhJ5TLr.md) — `zT8N3LTbePn2LVD7ZhJ5TLr`
+- [Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge](notes/z96Xr88dMaAGrn3CobJnMUD.md) — `z96Xr88dMaAGrn3CobJnMUD`
+- [Pitching out corrupts within](notes/z4ehFvVvhxoMGtBudLpDoeN.md) — `z4ehFvVvhxoMGtBudLpDoeN`
+- [Pixar’s movies and technology development act as coupled flywheels](notes/zB7bdhotesiTDgSjHwGr9i4.md) — `zB7bdhotesiTDgSjHwGr9i4`
+- [Places to visit](notes/z8TFvSn5GSBqijudvhL2bYY.md) — `z8TFvSn5GSBqijudvhL2bYY`
+- [Plans are worthless, but planning is everything](notes/zW6n1miCtJLdMh6BKgBgHFY.md) — `zW6n1miCtJLdMh6BKgBgHFY`
+- [Platform knowledge helps non-practitioners amplify good ideas](notes/zC8h6icPbRD6EEw7iTAiAz6.md) — `zC8h6icPbRD6EEw7iTAiAz6`
+- [Plum](notes/zBVVR9z7ehMTMRLDddGcgRp.md) — `zBVVR9z7ehMTMRLDddGcgRp`
+- [Pluot](notes/z9MucS4j3CBVQr2LryK6J9.md) — `z9MucS4j3CBVQr2LryK6J9`
+- [Pocket memo pad to capture into writing inbox while out](notes/z2iksmfhifvy5a16Abv5MUW.md) — `z2iksmfhifvy5a16Abv5MUW`
+- [Podcast](notes/z2j1371wLMTmSegvpEUp6gW.md) — `z2j1371wLMTmSegvpEUp6gW`
+- [Podcast discussions are rarely expert-level](notes/z2HXEg3hVrvWJg3a7mCph9P.md) — `z2HXEg3hVrvWJg3a7mCph9P`
+- [Podcast discussions are usually performative](notes/zLmvkPgyU7keiTy7v8weJ3D.md) — `zLmvkPgyU7keiTy7v8weJ3D`
+- [Podcasts offer unusually high return on effort](notes/zYQo6dhaLvhJ6aHJ9StXbnu.md) — `zYQo6dhaLvhJ6aHJ9StXbnu`
+- [Podsie](notes/zVvqvwpcuyPqtCcGDuYv4VJ.md) — `zVvqvwpcuyPqtCcGDuYv4VJ`
+- [Pomodoro technique](notes/zUc2ssyE7CrHCFX57zhgpgx.md) — `zUc2ssyE7CrHCFX57zhgpgx`
+- [Ponce et al. - 2023 - Effects of learner-generated outlining and instructor-provided outlining on learning from text](notes/z7srzdBH6exytb2wVq1dZCy.md) — `z7srzdBH6exytb2wVq1dZCy`
+- [Ponce et al. - 2025 - Learner-Generated and Instructor-Provided Graphic Organizers as Aids to Learning from Text](notes/zHsP5YcNCLCTzacfKckKbup.md) — `zHsP5YcNCLCTzacfKckKbup`
+- [Pooja Agarwal](notes/zX5XZn5xwaR74RXAa4gjDtV.md) — `zX5XZn5xwaR74RXAa4gjDtV`
+- [Poor man’s brain-computer interface](notes/zD9nfQpyBzc6CkTVSbaAdoJ.md) — `zD9nfQpyBzc6CkTVSbaAdoJ`
+- [Poor performance disrupts nonlinear reading in digital reading](notes/zVx3t4nDyk9tyuWQiBzsSDT.md) — `zVx3t4nDyk9tyuWQiBzsSDT`
+- [Pork](notes/zPfBy48Fp3pKPdtm5XnRtE9.md) — `zPfBy48Fp3pKPdtm5XnRtE9`
+- [Pork belly](notes/zUaZfxbfNTgGEofwubmdtuD.md) — `zUaZfxbfNTgGEofwubmdtuD`
+- [Pork chop](notes/zJmaVVt4ZUbqZTBhfo7jksh.md) — `zJmaVVt4ZUbqZTBhfo7jksh`
+- [Pork shoulder](notes/zGwA5XSUnFfZgMX7CTnGmqk.md) — `zGwA5XSUnFfZgMX7CTnGmqk`
+- [Pork tenderloin](notes/zNvauUBRji2n3jzDUNSr87P.md) — `zNvauUBRji2n3jzDUNSr87P`
+- [Post-it note design docs - \[\[zDuFPECgNEreJth9tFvjWdk:::Daniel Cook\]\]](notes/zMi6gkgGLwFLv1fe2SUN8ix.md) — `zMi6gkgGLwFLv1fe2SUN8ix`
+- [Potatoes](notes/zJm9U3cng4KkmoWV5DRuWEk.md) — `zJm9U3cng4KkmoWV5DRuWEk`
+- [Potluck: Dynamic documents as personal software](notes/zBgevwHcVV2L2PgcxJnqEkZ.md) — `zBgevwHcVV2L2PgcxJnqEkZ`
+- [Powerful enabling environments focus on expert use](notes/zY3aLuvtsYS54QnymGKFGwg.md) — `zY3aLuvtsYS54QnymGKFGwg`
+- [Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes](notes/z2huUCj3ko99HdzFcmEDfZD.md) — `z2huUCj3ko99HdzFcmEDfZD`
+- [Powerful innovations often focus on creating new paradigms, not solving problems of the current context](notes/zEd3Kv6pV5PF7hEJZT4khP.md) — `zEd3Kv6pV5PF7hEJZT4khP`
+- [Pozole rojo](notes/zRdtZrZzCT4KWGFqX3Xvug8.md) — `zRdtZrZzCT4KWGFqX3Xvug8`
+- [Practice efficacy is highly sensitive to method design](notes/zXDPKHgmQSdevyW1N2iiaSy.md) — `zXDPKHgmQSdevyW1N2iiaSy`
+- [Practicing cognitive skills can expand associated neurological capacity](notes/zHFAuRFmdS8FduJYBZSt7bP.md) — `zHFAuRFmdS8FduJYBZSt7bP`
+- [Pre-testing effect](notes/zCaVdAEo3YDwAbuxLeW9JZ7.md) — `zCaVdAEo3YDwAbuxLeW9JZ7`
+- [Prefer associative ontologies to hierarchical taxonomies](notes/z8SU3r8xyZyvwRhyDdJasJ2.md) — `z8SU3r8xyZyvwRhyDdJasJ2`
+- [Prefer explicit associations to inferred associations](notes/z8Ubad66AWp7ZLShUmRu3vu.md) — `z8Ubad66AWp7ZLShUmRu3vu`
+- [Prefer fine-grained associations](notes/zS27HJzP3uD366crN7PYDQU.md) — `zS27HJzP3uD366crN7PYDQU`
+- [Prefer labeled associations](notes/zRaJxQBJgbD5wgRYLoqTpa3.md) — `zRaJxQBJgbD5wgRYLoqTpa3`
+- [Prefer linear work products but non-linear working environments](notes/z6qBF9B8jKGQ37EH8WJsVju.md) — `z6qBF9B8jKGQ37EH8WJsVju`
+- [Prefer note titles with complete phrases to sharpen claims](notes/zLhoRUyjKU665EY16u4XXJy.md) — `zLhoRUyjKU665EY16u4XXJy`
+- [Prefer positive note titles to promote systematic theory](notes/z63PA5ATVi8oyhyLgeGvL3p.md) — `z63PA5ATVi8oyhyLgeGvL3p`
+- [Prefer undo to confirmation steps](notes/zXH4ASvHNz488hCNgrBjQJK.md) — `zXH4ASvHNz488hCNgrBjQJK`
+- [Prefer “memory system” to “spaced repetition system”](notes/zKa9YkyLmK8ynFKCWZBDBpk.md) — `zKa9YkyLmK8ynFKCWZBDBpk`
+- [Premature scaling can stunt system iteration](notes/zKKB5ENRahwftH96H7mijiu.md) — `zKKB5ENRahwftH96H7mijiu`
+- [Pressley et al. - 1990 - Sometimes Adults Miss the Main Ideas and Do Not Realize It](notes/zAjmbn5vyb2HskGDLBBR3aP.md) — `zAjmbn5vyb2HskGDLBBR3aP`
+- [Pressure-caramelized vegetable soup](notes/zL2tJC8gWP6X4yD2mGkftoG.md) — `zL2tJC8gWP6X4yD2mGkftoG`
+- [Pressure-cooked beans](notes/zNGS7FzVWGrPdrd4VevgvUS.md) — `zNGS7FzVWGrPdrd4VevgvUS`
+- [Pressure-cooked grains](notes/zL59aRCrzvCfQ8zvVaypQrg.md) — `zL59aRCrzvCfQ8zvVaypQrg`
+- [Preventing AI proliferation seems hard](notes/z9jGtMYQjAiLqf6v9JiViBA.md) — `z9jGtMYQjAiLqf6v9JiViBA`
+- [Princeton University](notes/z5PCwawCPVodrMqtU4tUYo5.md) — `z5PCwawCPVodrMqtU4tUYo5`
+- [Proactivity and personal responsibility](notes/zGktUoGtwKrnjpuewCq7Z3v.md) — `zGktUoGtwKrnjpuewCq7Z3v`
+- [Problem choice and decision trees in science and engineering](notes/zLSyV56zJHQxAW2uDFLv9nv.md) — `zLSyV56zJHQxAW2uDFLv9nv`
+- [Process over product](notes/zY4QE4Q6NJpGZZh4Binv2xB.md) — `zY4QE4Q6NJpGZZh4Binv2xB`
+- [Program - finish my workday in the morning](notes/z6yUMNozmk9oamZmKFn5Ldh.md) — `z6yUMNozmk9oamZmKFn5Ldh`
+- [Program: don’t do reading notes in the morning writing time](notes/zANqevxcz5M11bXQyqdg3CK.md) — `zANqevxcz5M11bXQyqdg3CK`
+- [Programmable attention](notes/zPpaHZYKuBPyoDtgcsiZ9RV.md) — `zPpaHZYKuBPyoDtgcsiZ9RV`
+- [Programmable highlighter](notes/z951gPEVVJzMzzMnJyMp7UW.md) — `z951gPEVVJzMzzMnJyMp7UW`
+- [Programmed instruction](notes/zJnwHfze71uA7T6pUwfe36f.md) — `zJnwHfze71uA7T6pUwfe36f`
+- [Programming by demonstration](notes/zGFzEc1FNp3AtmS6sXq1XAT.md) — `zGFzEc1FNp3AtmS6sXq1XAT`
+- [Progress studies](notes/z5rbNjJKa97dahDJUUN8RZs.md) — `z5rbNjJKa97dahDJUUN8RZs`
+- [Project - Interact circle on spaces](notes/zErXu5mpzPWoj9wxMhXVDZW.md) — `zErXu5mpzPWoj9wxMhXVDZW`
+- [Project - record reading Griffiths with Dwarkesh](notes/zEERrEjVQ7L76FaZ3hkEun6.md) — `zEERrEjVQ7L76FaZ3hkEun6`
+- [Project - replace floor and rug](notes/z9QbQFgg9xmYhRefPW9kQby.md) — `z9QbQFgg9xmYhRefPW9kQby`
+- [Project: open-sourcing Orbit](notes/zFcWcU1cNcBFCbsNFMTNMwa.md) — `zFcWcU1cNcBFCbsNFMTNMwa`
+- [Projects have different diminishing return curves for one’s personal involvement](notes/zR7vb6na1werPRrMFJwuc41.md) — `zR7vb6na1werPRrMFJwuc41`
+- [Prompt-writing supports reading comprehension](notes/zSv7fL6SRMchq1bvuoQjrxz.md) — `zSv7fL6SRMchq1bvuoQjrxz`
+- [Prompt: making a medium which automates How to Read a Book](notes/z7dCVjQmDjbudwDLAGpY1Yi.md) — `z7dCVjQmDjbudwDLAGpY1Yi`
+- [Prompt: the impact of LessWrong, medium-wise](notes/z8JreKDW7x8mCDcMGWPfSTu.md) — `z8JreKDW7x8mCDcMGWPfSTu`
+- [Prompt: What advice would you give to a teenager?](notes/zQQAGbvmx75CJuayHNx1VCs.md) — `zQQAGbvmx75CJuayHNx1VCs`
+- [Prompts must make clear what “shape” of answer they expect](notes/zPKBfnnCWUEb2F8SNCWzNn8.md) — `zPKBfnnCWUEb2F8SNCWzNn8`
+- [Prompts written in prose notes about source material lack context](notes/zLQt5BVGYwTpTgyzMBCmJ7j.md) — `zLQt5BVGYwTpTgyzMBCmJ7j`
+- [ProseMirror](notes/zHpYBTm9aCcHheLLMvB8edb.md) — `zHpYBTm9aCcHheLLMvB8edb`
+- [Protocol Labs](notes/zGbq9iw8ToX8punbVwVopKd.md) — `zGbq9iw8ToX8punbVwVopKd`
+- [Public good](notes/zHwa2Zz9K8Bmq57xnCdZ2Gn.md) — `zHwa2Zz9K8Bmq57xnCdZ2Gn`
+- [Purposeful practice, after Ericsson and Pool](notes/z9uHnUB5sQeGcEmmmqEGqBV.md) — `z9uHnUB5sQeGcEmmmqEGqBV`
+- [Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis](notes/z5zckzyAM1DwEQqt94qMpsd.md) — `z5zckzyAM1DwEQqt94qMpsd`
+- [QCVC](notes/zWAH46Pd3DWGrfdiU8bV25A.md) — `zWAH46Pd3DWGrfdiU8bV25A`
+- [Qian et al - Beyond iTunes for Papers - Redefining the Unit of Interaction in Literature Review Tools](notes/zMbjDnwkjqY1UKeUA73wMfZ.md) — `zMbjDnwkjqY1UKeUA73wMfZ`
+- [Quadratic funding lacks incentives to compensate researchers for pre-proposal speculative work](notes/zWNRA7LLehNAmCjMTFiV2np.md) — `zWNRA7LLehNAmCjMTFiV2np`
+- [Quadratic funding of public goods](notes/z4K9PDXjy4z5Sa9KkJdKY4f.md) — `z4K9PDXjy4z5Sa9KkJdKY4f`
+- [Quadratic voting](notes/z3jCUDrVBqehbaiy9nEd6Gv.md) — `z3jCUDrVBqehbaiy9nEd6Gv`
+- [Quantified self](notes/zYTQAxxkL5G3i5QmUGFDK9y.md) — `zYTQAxxkL5G3i5QmUGFDK9y`
+- [Quantum Country](notes/zNVVrcxnkjk7pCabiBvaic1.md) — `zNVVrcxnkjk7pCabiBvaic1`
+- [Quantum Country lacks a coherent spatial representation of the mnemonic medium’s cards as objects](notes/zPYQGQSsYZQbhhSe2R13xUM.md) — `zPYQGQSsYZQbhhSe2R13xUM`
+- [Quantum Country readers reliably develop detailed retention for embedded questions](notes/zRxhtQqHvLpatPLB4BvzMRB.md) — `zRxhtQqHvLpatPLB4BvzMRB`
+- [Question-writing in the mnemonic medium may help the writer think about their topic](notes/zASrUgV82dsvB2ZzJ39WmTP.md) — `zASrUgV82dsvB2ZzJ39WmTP`
+- [Questions by Julia Evans](notes/z3iB7xdmj5jzrd8nsL9TsYN.md) — `z3iB7xdmj5jzrd8nsL9TsYN`
+- [Quiche](notes/zXuqBHZGXPVyHboS6muRVMH.md) — `zXuqBHZGXPVyHboS6muRVMH`
+- [Quit Your Job - Wolf Tivy](notes/z5beUfpCZpi6fibB4vFfhzF.md) — `z5beUfpCZpi6fibB4vFfhzF`
+- [Quizlet](notes/zNeYdw8ag4qijewtZ3BEc9J.md) — `zNeYdw8ag4qijewtZ3BEc9J`
+- [Quizlet adaptively chooses prompt response modalities](notes/zPY3itD88kpA9AepbKQaKfG.md) — `zPY3itD88kpA9AepbKQaKfG`
+- [Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719](notes/z4kayGbfikK87vCDdevq5a5.md) — `z4kayGbfikK87vCDdevq5a5`
+- [Radish](notes/zRvmJNMNinjCBLVBMPUkeGa.md) — `zRvmJNMNinjCBLVBMPUkeGa`
+- [Raincloud plot](notes/z93AKprbBQ779vvTyqZU65g.md) — `z93AKprbBQ779vvTyqZU65g`
+- [Ramps](notes/zMaRdEraK2t22jhtqwMGcTD.md) — `zMaRdEraK2t22jhtqwMGcTD`
+- [Ransdell, S. E., & Gilroy, L. (2001). The effects of background music on word processed writing. Computers in Human Behavior, 8.](notes/zB1rD2wcaniNrBBFCkQbAAE.md) — `zB1rD2wcaniNrBBFCkQbAAE`
+- [Rasmus Andersson](notes/zWBGuJHyyzw2ThBPQ5KeHe5.md) — `zWBGuJHyyzw2ThBPQ5KeHe5`
+- [Rationalist](notes/z5mmLbwPhvLXnuoLDrsW91T.md) — `z5mmLbwPhvLXnuoLDrsW91T`
+- [React Native](notes/zQe3v1uLLXspLE4SXW2niZg.md) — `zQe3v1uLLXspLE4SXW2niZg`
+- [Reactionism](notes/zL25gAHhFHMNyvehSj4jySK.md) — `zL25gAHhFHMNyvehSj4jySK`
+- [Read classic papers to build taste](notes/zEqaaZctqeh7uxTdaaF6zx7.md) — `zEqaaZctqeh7uxTdaaF6zx7`
+- [Readers answer Execute Program’s prompts by executing a program](notes/z9DRugkwcBv7iLRACEnWVDL.md) — `z9DRugkwcBv7iLRACEnWVDL`
+- [Reading comprehension](notes/zMybAxZcdkJHKSATuSZbEhz.md) — `zMybAxZcdkJHKSATuSZbEhz`
+- [Reading comprehension questions are unpleasant](notes/zVKwVczp4nEAKPWqfS1BqMi.md) — `zVKwVczp4nEAKPWqfS1BqMi`
+- [Reading comprehension questions can uncover textbase holes](notes/zLZUS7KTrG4ABm3tRLGxMMj.md) — `zLZUS7KTrG4ABm3tRLGxMMj`
+- [Reading for transformation](notes/zQ8mp8jSSW8C1B9C55E2K3n.md) — `zQ8mp8jSSW8C1B9C55E2K3n`
+- [Reading retreats can be both relaxing and productive](notes/z9NQYRKFCx2w1xjMsrrLBe4.md) — `z9NQYRKFCx2w1xjMsrrLBe4`
+- [Reading texts on computers is unpleasant](notes/z2bSwDuxY2Jbv1ntLKB3SL1.md) — `z2bSwDuxY2Jbv1ntLKB3SL1`
+- [Reading Well - \[\[zH2aUsKuCFkk3bG6iNMjUwo:::Simon Sarris\]\]](notes/z4FEHHNYFNEqS9c3NTnfznP.md) — `z4FEHHNYFNEqS9c3NTnfznP`
+- [Readlang](notes/zFgkQKrgDx7pfX2V7UjNBgJ.md) — `zFgkQKrgDx7pfX2V7UjNBgJ`
+- [Readwise](notes/zAt1K9ARQYguinoHH8cfaqQ.md) — `zAt1K9ARQYguinoHH8cfaqQ`
+- [Readwise functions as a workflow for reading to a “soft” inbox for sharing](notes/zBoFo9TxzSvtHEXiSQabjsV.md) — `zBoFo9TxzSvtHEXiSQabjsV`
+- [Reason+Act pattern](notes/zBzzyxdsc9WbM8NrdPtgDuK.md) — `zBzzyxdsc9WbM8NrdPtgDuK`
+- [Recall rates are a misleading proxy for more meaningful goals of the mnemonic medium](notes/zQT9UFGCjoZ9RLPtuHzMGhd.md) — `zQT9UFGCjoZ9RLPtuHzMGhd`
+- [Recast celebrations as reflective spaces, rather than rewards](notes/z4dnHytTo3WGoqbHfVb4YRn.md) — `z4dnHytTo3WGoqbHfVb4YRn`
+- [Receiver operating characteristic curve](notes/zXtWVgGot7uQnTn2Ky8FnRm.md) — `zXtWVgGot7uQnTn2Ky8FnRm`
+- [Recoding can increase chunk size](notes/z3p78NbwsU2Pi1t3Q24psfB.md) — `z3p78NbwsU2Pi1t3Q24psfB`
+- [Rectifier](notes/zQaXXhgLVXWe9p8Wth3XPF6.md) — `zQaXXhgLVXWe9p8Wth3XPF6`
+- [Red sauce](notes/zFkB6gDP2j8VYAzWSgGLhmu.md) — `zFkB6gDP2j8VYAzWSgGLhmu`
+- [Redis Labs](notes/zV3f15LvoL8G74yfoPX3fo7.md) — `zV3f15LvoL8G74yfoPX3fo7`
+- [Reduct](notes/zHnacf1xNTqFzv36T9AqHdH.md) — `zHnacf1xNTqFzv36T9AqHdH`
+- [Reflection prompts can record and accumulate responses over time](notes/z7LZJhZfyquCEdjA3Rscp2G.md) — `z7LZJhZfyquCEdjA3Rscp2G`
+- [Reflections on 2020 as an independent researcher](notes/zPQ2ZZdMCQqRFF1E7nBKAM9.md) — `zPQ2ZZdMCQqRFF1E7nBKAM9`
+- [Regular spaced repetition memory practice is an onerous habit to adopt](notes/z3DiwZKDuLxMV17mt2nWH7y.md) — `z3DiwZKDuLxMV17mt2nWH7y`
+- [Reif et al. - 2021 - Recipe For Arbitrary Text Style Transfer with Large Language Models](notes/zTLdDEMqLYjr38pVsfaXwnf.md) — `zTLdDEMqLYjr38pVsfaXwnf`
+- [Release valves for non-linear thought may support improved linear output](notes/zDGk8tvVDD1mbTgpMMB5UGh.md) — `zDGk8tvVDD1mbTgpMMB5UGh`
+- [reMarkable](notes/zY3ztn1J5d9EJ1zDD9UZC36.md) — `zY3ztn1J5d9EJ1zDD9UZC36`
+- [Remembrance Agent](notes/zPDNGzz9zuEhFgrvEUZ4XfE.md) — `zPDNGzz9zuEhFgrvEUZ4XfE`
+- [RemNote](notes/zvZiz35n9aN8RJSEoa4yE5.md) — `zvZiz35n9aN8RJSEoa4yE5`
+- [RenderMan sales are probably not important to Pixar’s business](notes/zTXimXrTsccVtL8aKZW2MgZ.md) — `zTXimXrTsccVtL8aKZW2MgZ`
+- [Replacing Guilt - Soares](notes/z2EeBFS91iTHhSkdmXqhTns.md) — `z2EeBFS91iTHhSkdmXqhTns`
+- [REPOST: Excuse me but why are you eating so many frogs](notes/zL9CyURssmAuY4SjJvM7HnR.md) — `zL9CyURssmAuY4SjJvM7HnR`
+- [Research as Understanding - Kanjun Qiu](notes/zDKZVL9Fr1NnDRsQD2B4EW1.md) — `zDKZVL9Fr1NnDRsQD2B4EW1`
+- [Research fellowship](notes/z5fX1G8Uk291gfNjCijN7ip.md) — `z5fX1G8Uk291gfNjCijN7ip`
+- [Restful vacation time doesn’t add linearly](notes/zQwqotqyUbNoLFXYJrMjRAz.md) — `zQwqotqyUbNoLFXYJrMjRAz`
+- [Retrieval practice](notes/zXA8c6XtMLgRCGwJFGnZUvw.md) — `zXA8c6XtMLgRCGwJFGnZUvw`
+- [Retrieval practice and transfer learning](notes/zRTw8KaPErhSCyC2NYGHyP7.md) — `zRTw8KaPErhSCyC2NYGHyP7`
+- [Retrieval practice appears to be a more effective learning activity than elaborative encoding](notes/zEK6pjc61VLLZDNYssz7W7M.md) — `zEK6pjc61VLLZDNYssz7W7M`
+- [Retrieval practice may be less effective without feedback](notes/zyvKN4BdHujBNpez2uZjYx.md) — `zyvKN4BdHujBNpez2uZjYx`
+- [Retrieval-augmented generation](notes/z3ch6F4sqmJbBnqHRScEGNr.md) — `z3ch6F4sqmJbBnqHRScEGNr`
+- [Retroactive public goods funding](notes/zGxVf7sRgT7B4wRUcXhmJfJ.md) — `zGxVf7sRgT7B4wRUcXhmJfJ`
+- [Retry outcomes may give extra retrievability signal](notes/zErv2pkPFBG8aVQMgBoJvMd.md) — `zErv2pkPFBG8aVQMgBoJvMd`
+- [Revisions and Queries - Charles Gute](notes/zH8JxRa4Ybu8qRgPeRMTDFq.md) — `zH8JxRa4Ybu8qRgPeRMTDFq`
+- [Revuu](notes/zHFCJHPFLdVLSP2uHjEZAKY.md) — `zHFCJHPFLdVLSP2uHjEZAKY`
+- [Rewind](notes/zQsnvaENsU2B53Ag8gDCLyb.md) — `zQsnvaENsU2B53Ag8gDCLyb`
+- [Rhubarb](notes/ziTS6zQhsDzu4D1zbniB4Y.md) — `ziTS6zQhsDzu4D1zbniB4Y`
+- [Riccardo Tommasini](notes/zRqqh6XjupLv6RqJpCZNQCL.md) — `zRqqh6XjupLv6RqJpCZNQCL`
+- [Rich Sutton](notes/zDWuea5sFMHCa9Gi6gbuahv.md) — `zDWuea5sFMHCa9Gi6gbuahv`
+- [Rich Sutton - The Bitter Lesson](notes/zR4D53casjFSCbMjQ2UQ4Yw.md) — `zR4D53casjFSCbMjQ2UQ4Yw`
+- [Rich Sutton - The Definition of Intelligence](notes/z5NwEW33vdnf8fi5314eHgr.md) — `z5NwEW33vdnf8fi5314eHgr`
+- [Rich understanding is about connection](notes/zWuE8Qfbqzthu52QGwUb2NJ.md) — `zWuE8Qfbqzthu52QGwUb2NJ`
+- [Richard Feynman](notes/zXVJtkDr95NiFjs37JwcMPB.md) — `zXVJtkDr95NiFjs37JwcMPB`
+- [Ringing chords](notes/z2W3XrvmtCH5AdsnJrWGXY7.md) — `z2W3XrvmtCH5AdsnJrWGXY7`
+- [Risotto](notes/zNmBEj2GUGEfqDK9ixGZkTb.md) — `zNmBEj2GUGEfqDK9ixGZkTb`
+- [Rivalry](notes/zFWyTyHzXGmdUnCAbr81Shs.md) — `zFWyTyHzXGmdUnCAbr81Shs`
+- [Roam Research](notes/zXYQBEqc4T4YypNmPWwkn1y.md) — `zXYQBEqc4T4YypNmPWwkn1y`
+- [Roast chicken](notes/zKHK7iqpjVdMKi4cHfokWNo.md) — `zKHK7iqpjVdMKi4cHfokWNo`
+- [Rob Cobb](notes/zAQd8LXuB1uRHyGMy5bs4Hu.md) — `zAQd8LXuB1uRHyGMy5bs4Hu`
+- [Rob Long](notes/z8jhpG9nMSBUAquEb3yTLT4.md) — `z8jhpG9nMSBUAquEb3yTLT4`
+- [Rob Rix](notes/zUNipqXC7Jrgrq6ywWEwWXm.md) — `zUNipqXC7Jrgrq6ywWEwWXm`
+- [Robert A. Bjork](notes/zYPeHVeq311Jh4whSstyeFX.md) — `zYPeHVeq311Jh4whSstyeFX`
+- [Robin Hanson](notes/zNEiKePnaRxDnxBAKYP2vzt.md) — `zNEiKePnaRxDnxBAKYP2vzt`
+- [Robin Sloan](notes/z8Hv4WLs5yH8SHuHvmvxiaw.md) — `z8Hv4WLs5yH8SHuHvmvxiaw`
+- [Roediger & Karpicke - 2006 - The Power of Testing Memory](notes/zGfjkW1ociSmSUCLcpbhKjf.md) — `zGfjkW1ociSmSUCLcpbhKjf`
+- [Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks](notes/z2kS2Sj5WMfc3QqwoohbEGB.md) — `z2kS2Sj5WMfc3QqwoohbEGB`
+- [Rohrer et al. - 2020 - randomized controlled trial of interleaved mathematics practice.](notes/zHvJf88XUgLPMhdTigkoiUR.md) — `zHvJf88XUgLPMhdTigkoiUR`
+- [Romanesco](notes/z7DpYcB6jeZZUAXhe7y2Sbk.md) — `z7DpYcB6jeZZUAXhe7y2Sbk`
+- [Romat, H., Pietriga, E., Riche, N. H., Hinckley, K., & Appert, C. (2019, October 1). SpaceInk: Making Space for In-Context Annotations. UIST 2019 32nd ACM User Interface Software and Technology Symposium](notes/z6b8dLPVoC57KBQWKCY2Dgq.md) — `z6b8dLPVoC57KBQWKCY2Dgq`
+- [Romesco sauce](notes/zTqiip4DycwmX2e6EWomUQh.md) — `zTqiip4DycwmX2e6EWomUQh`
+- [Ross spiral](notes/z9Agqym4BnoRJKYYoggjxB9.md) — `z9Agqym4BnoRJKYYoggjxB9`
+- [Rothkopf - 1966 - Learning from Written Instructive Materials](notes/zFNGutyLW3Eh22nAF7GhA8C.md) — `zFNGutyLW3Eh22nAF7GhA8C`
+- [Routines promote restfulness on vacation](notes/zHkDbFkrRmkBdPLzYzFFMsd.md) — `zHkDbFkrRmkBdPLzYzFFMsd`
+- [RSA cryptography](notes/zHDyAiLDYeeVJSkWFE3CDL8.md) — `zHDyAiLDYeeVJSkWFE3CDL8`
+- [Rubin - Very Long-term Memory for Prose and Verse](notes/z5y1zW3X8VM1iMCc3J7KhCX.md) — `z5y1zW3X8VM1iMCc3J7KhCX`
+- [Rule of thumb: write more spaced repetition prompts than seems natural](notes/zXteepWVP13Ch2snpGHHSSG.md) — `zXteepWVP13Ch2snpGHHSSG`
+- [Ryan Singer](notes/zFQLMpveorBVNADH3bNroqX.md) — `zFQLMpveorBVNADH3bNroqX`
+- [Ryan Singer screened workshop participants for Shape Up to find hungry, motivated people](notes/zC4dA1sBimraEiNARLziMuA.md) — `zC4dA1sBimraEiNARLziMuA`
+- [Rädle et al. - 2017 - Codestrates](notes/z89QUBU4SDWiGFp3CnXTmJa.md) — `z89QUBU4SDWiGFp3CnXTmJa`
+- [Salience like the annoying experience of reading a book and then trying to relate every conversation to it](notes/z5gngFbN3nohKrqP7Khnt2w.md) — `z5gngFbN3nohKrqP7Khnt2w`
+- [Salience of improvement drives skill development](notes/zQeW31KRF1tk2zCPPGWc7UD.md) — `zQeW31KRF1tk2zCPPGWc7UD`
+- [Salience prompts](notes/zF8pCkzLVarNsaFyBxF9Aib.md) — `zF8pCkzLVarNsaFyBxF9Aib`
+- [Salmon](notes/zKnzRQiuMJG2jb4Jhj8SEay.md) — `zKnzRQiuMJG2jb4Jhj8SEay`
+- [Sam Harris](notes/zGFHZLaEqRLoqnmMYSsF1Kc.md) — `zGFHZLaEqRLoqnmMYSsF1Kc`
+- [Sam Ritchie](notes/zJBDwo4NQ5A9diVq9Zbwtk3.md) — `zJBDwo4NQ5A9diVq9Zbwtk3`
+- [Samadhi](notes/z4hwx4AGNYVhfMfxsRE6WeZ.md) — `z4hwx4AGNYVhfMfxsRE6WeZ`
+- [Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics](notes/zTBR5JQDn9BFfUaPn4G58wn.md) — `zTBR5JQDn9BFfUaPn4G58wn`
+- [San Francisco](notes/zA3K7aognUtarr1rFoy7vjj.md) — `zA3K7aognUtarr1rFoy7vjj`
+- [San Francisco tech culture makes research hard](notes/z3DJpNZe7vVd9fsjNGU4S86.md) — `z3DJpNZe7vVd9fsjNGU4S86`
+- [Sauce](notes/zByDdorMbSD6uF4EYkN7HSy.md) — `zByDdorMbSD6uF4EYkN7HSy`
+- [Scallion](notes/z4RNYe31ZmK1sj5GjieyNCY.md) — `z4RNYe31ZmK1sj5GjieyNCY`
+- [Scarcity mindset](notes/z99vBTQN4Rp1DSxZDYpAufr.md) — `z99vBTQN4Rp1DSxZDYpAufr`
+- [Scenius](notes/z5bHTmseMkf5aYcu8edFnTe.md) — `z5bHTmseMkf5aYcu8edFnTe`
+- [Scheduling work in advance can help build estimation skill](notes/zJFrjocZCFCBCZjsm1o2bUM.md) — `zJFrjocZCFCBCZjsm1o2bUM`
+- [Schilit et al. - 1998 - Beyond paper](notes/zEUmzThvX3KnnzFaRUDvE4r.md) — `zEUmzThvX3KnnzFaRUDvE4r`
+- [Schmidt Futures](notes/z7BbpagNMkRp6GsqPJ2b4LN.md) — `z7BbpagNMkRp6GsqPJ2b4LN`
+- [Schwartz et al. - 2009 - Constructivism in an age of non-constructivist assessments](notes/zRBpS3sPPxfUf93C1gsnhTs.md) — `zRBpS3sPPxfUf93C1gsnhTs`
+- [Scientific progress appears to be slowing down](notes/z2swsQT8G2nQN5rn1RmiMVG.md) — `z2swsQT8G2nQN5rn1RmiMVG`
+- [Scott Alexander](notes/z9hfoSKuG9186kjhyQVZYdf.md) — `z9hfoSKuG9186kjhyQVZYdf`
+- [Scott Perry](notes/zTuo7avZX99YnY3rzwQBYUj.md) — `zTuo7avZX99YnY3rzwQBYUj`
+- [scratch](notes/zTi52xX2i1MPZ3BKm3hpEa9.md) — `zTi52xX2i1MPZ3BKm3hpEa9`
+- [Sea Ranch](notes/zLCPz2eddpPK48Co1VVFeea.md) — `zLCPz2eddpPK48Co1VVFeea`
+- [Sebastian Garren](notes/zMprAEk6aqNAGZ4Ni4HmaW1.md) — `zMprAEk6aqNAGZ4Ni4HmaW1`
+- [Sebastián Bensusan](notes/zU5TJdefZiXFz8XYiZ8XpjH.md) — `zU5TJdefZiXFz8XYiZ8XpjH`
+- [Sefaria](notes/zMtbxPtWQyy6QqnxowXnEbU.md) — `zMtbxPtWQyy6QqnxowXnEbU`
+- [Self-exemplifying media](notes/zQZsTfHa3MZZnYfYAPLghjE.md) — `zQZsTfHa3MZZnYfYAPLghjE`
+- [Self-explanation](notes/zCQYRYZTQRmrR4bFGCzCMkR.md) — `zCQYRYZTQRmrR4bFGCzCMkR`
+- [Self-explanation effect](notes/zF9BD4B7W9MaknXXn3Uhvox.md) — `zF9BD4B7W9MaknXXn3Uhvox`
+- [Self-graded spaced repetition memory systems accommodate a wider variety of prompts](notes/z7poxg3iw5ofdYCgK36Vcic.md) — `z7poxg3iw5ofdYCgK36Vcic`
+- [Self-graded spaced repetition memory systems are more efficient than machine-graded systems](notes/zTdvNo5ScxFo88ECREkzNjA.md) — `zTdvNo5ScxFo88ECREkzNjA`
+- [Self-graded spaced repetition memory systems avoid false negatives](notes/zQp7to6CDgQzSFqM7k3yPn7.md) — `zQp7to6CDgQzSFqM7k3yPn7`
+- [Self-grading vs. machine-grading in spaced repetition memory systems](notes/zScaVuH9r2pwo24iD3f39bU.md) — `zScaVuH9r2pwo24iD3f39bU`
+- [Self-regulated learning](notes/zKReYuFC554QwMXQdb1Ro2j.md) — `zKReYuFC554QwMXQdb1Ro2j`
+- [Self-Therapy - Earley](notes/zCAUiGe5aHakEY2F6YMdamU.md) — `zCAUiGe5aHakEY2F6YMdamU`
+- [Semantic Reader](notes/z67ymwJHKF1vpnH5QYELvhc.md) — `z67ymwJHKF1vpnH5QYELvhc`
+- [Semantic Web](notes/zBLcbJaYRJ2WfvGY1LCNhLg.md) — `zBLcbJaYRJ2WfvGY1LCNhLg`
+- [Sense of abundance](notes/z6UeyEqpiLy4E6CSkTbN8Tc.md) — `z6UeyEqpiLy4E6CSkTbN8Tc`
+- [Sensemaking](notes/zWZG6qsLUwZBYfhon9TMztL.md) — `zWZG6qsLUwZBYfhon9TMztL`
+- [Service workers](notes/zQxvAj6oz45YwBG8bzoZvAJ.md) — `zQxvAj6oz45YwBG8bzoZvAJ`
+- [Seven Years of Spaced Repetition in the Classroom - tanagrabeast](notes/zNym3vjK3K9XTaKxfQimRpF.md) — `zNym3vjK3K9XTaKxfQimRpF`
+- [Seymour Papert](notes/zHZZjAusPHXwY3T3Gidiwda.md) — `zHZZjAusPHXwY3T3Gidiwda`
+- [Seymour Papert - 2005 - You Can’t Think About Thinking Without Thinking About Thinking About Something](notes/zLbEbS51U3uruKzgVusR5kf.md) — `zLbEbS51U3uruKzgVusR5kf`
+- [Shades upgrade project](notes/zShfmELHAb1TvLRmJjBV8xR.md) — `zShfmELHAb1TvLRmJjBV8xR`
+- [Shadows of the future, after Michael Nielsen](notes/z6yQo2XrLw1uNq8weAsVKEE.md) — `z6yQo2XrLw1uNq8weAsVKEE`
+- [Shape Up - Singer](notes/zVZxa96S6X2anvmZBHC7W5u.md) — `zVZxa96S6X2anvmZBHC7W5u`
+- [Shawn Douglas](notes/zExJhXA1doKnxyQQ4ZjX4dV.md) — `zExJhXA1doKnxyQQ4ZjX4dV`
+- [Shelling beans](notes/zG8LA91hjiDBZ4svj6VJ3PW.md) — `zG8LA91hjiDBZ4svj6VJ3PW`
+- [Shirky, C. (2008, April 23). Gin, Television, and Social Surplus. Web 2.0 Conference.](notes/zUe2diWMEmBtJCR9XptoUtq.md) — `zUe2diWMEmBtJCR9XptoUtq`
+- [Short assignments, after Anne Lamott](notes/zWxo7SzXzdGq1cHd3TUXquw.md) — `zWxo7SzXzdGq1cHd3TUXquw`
+- [Short ribs](notes/zTW8uHWb6JBQrZsuLYUKrkZ.md) — `zTW8uHWb6JBQrZsuLYUKrkZ`
+- [Short vacations can somewhat postpone the need for a longer vacation](notes/zLT3P53ZWZMGC3ZCwt9na5J.md) — `zLT3P53ZWZMGC3ZCwt9na5J`
+- [Should application prompts be visually distinguished from recall prompts?](notes/z9scXHYcuNgY9sT2hpPLGgg.md) — `z9scXHYcuNgY9sT2hpPLGgg`
+- [SICM](notes/zJTBSJF2GwVvca1SdFb3JTE.md) — `zJTBSJF2GwVvca1SdFb3JTE`
+- [SICP](notes/z4VAc2fvRiBBdfBFbvZ833i.md) — `z4VAc2fvRiBBdfBFbvZ833i`
+- [Signes-de-renvoi -- ArchBook: Architectures of the Book](notes/zXAUyW4uMdbXDYwTwyYLzsU.md) — `zXAUyW4uMdbXDYwTwyYLzsU`
+- [Silent speech interface](notes/zFNrLkCqVyTK22wRfDKDsqy.md) — `zFNrLkCqVyTK22wRfDKDsqy`
+- [Similarities and differences between evergreen note-writing and Zettelkasten](notes/zQvwwb95vzcHcpow3GWy5Wi.md) — `zQvwwb95vzcHcpow3GWy5Wi`
+- [Simon Sarris](notes/zH2aUsKuCFkk3bG6iNMjUwo.md) — `zH2aUsKuCFkk3bG6iNMjUwo`
+- [Simple application prompts can be presented the same way as recall prompts in the mnemonic medium](notes/zRWhksKQuUrhBQLBANgEL8y.md) — `zRWhksKQuUrhBQLBANgEL8y`
+- [Simple spaced repetition algorithms mistreat expected failures](notes/zKmMYFJ7xhbddLaxTfLYgdB.md) — `zKmMYFJ7xhbddLaxTfLYgdB`
+- [Simpson et al. - 1994 - Elaborative verbal rehearsals and college students' cognitive performance.](notes/z5kWxT1XenaU1mpsxhdZDJL.md) — `z5kWxT1XenaU1mpsxhdZDJL`
+- [Simulating other displays](notes/z4XpAjTo9PiVfNC2AXfEXp7.md) — `z4XpAjTo9PiVfNC2AXfEXp7`
+- [Situated learning](notes/zL7XdosCZ9qeCSSCrhcYfwY.md) — `zL7XdosCZ9qeCSSCrhcYfwY`
+- [Situated Learning - Lave and Wenger](notes/zMhuu3pPa6FeNGYn3VfGCar.md) — `zMhuu3pPa6FeNGYn3VfGCar`
+- [Skepticism of statistical models](notes/zRzk5dhAhK5FfXsdCDMA13X.md) — `zRzk5dhAhK5FfXsdCDMA13X`
+- [Skill development in games is subservient to other intrinsically meaningful purposes](notes/zKt9wffdgJVT97ca4roAUWD.md) — `zKt9wffdgJVT97ca4roAUWD`
+- [Skill development requires challenging homeostasis](notes/zV6BU6otjQF7BPeJkskyoaT.md) — `zV6BU6otjQF7BPeJkskyoaT`
+- [Skillful reading is often non-linear](notes/zGyuqjqaSGWzT9ndJJVxiaw.md) — `zGyuqjqaSGWzT9ndJJVxiaw`
+- [Skin in the game](notes/z4wnzvqjvrhyLRUKFQhFK1p.md) — `z4wnzvqjvrhyLRUKFQhFK1p`
+- [Slack](notes/z9wFHvdLFQuFpb73maseHP.md) — `z9wFHvdLFQuFpb73maseHP`
+- [Slamecka & Graf - 1978 - The generation effect](notes/zWvCEwYz4Uv1dMHXynq3H5w.md) — `zWvCEwYz4Uv1dMHXynq3H5w`
+- [Slate Star Codex](notes/zGrsoj2hnvmB8oa8Lmv8bM1.md) — `zGrsoj2hnvmB8oa8Lmv8bM1`
+- [Sleep issues are a common source of vacation trouble](notes/zXzotuz9caTVAZCz4A4oBYX.md) — `zXzotuz9caTVAZCz4A4oBYX`
+- [Sleep maintenance insomnia](notes/zMb9oaTUF8PHnyvZVN5bE5L.md) — `zMb9oaTUF8PHnyvZVN5bE5L`
+- [Sleep regulation](notes/zBxWU6X1Rs6u6yKDNZpGnaV.md) — `zBxWU6X1Rs6u6yKDNZpGnaV`
+- [Slow down AI](notes/z5c4WnUSNKwyqkKFmXHYw6H.md) — `z5c4WnUSNKwyqkKFmXHYw6H`
+- [Smalltalk](notes/zD61GYmrENSR97x72P1tfEh.md) — `zD61GYmrENSR97x72P1tfEh`
+- [SMART goals](notes/zSQU8NPQCjZbAiuduAeqE2G.md) — `zSQU8NPQCjZbAiuduAeqE2G`
+- [Smith, M. S., & Stein, M. K. (2018). 5 Practices for Orchestrating Productive Mathematics Discussion (2nd ed). National Council of Teachers of Mathematics.](notes/zPgdMsirRvAKk3PKzBZN5c1.md) — `zPgdMsirRvAKk3PKzBZN5c1`
+- [Snap peas](notes/zPzdQY9dinurKo232CeipMG.md) — `zPzdQY9dinurKo232CeipMG`
+- [Social convening](notes/z7NnTsKQQfNMcmMu7cJPbvq.md) — `z7NnTsKQQfNMcmMu7cJPbvq`
+- [Social networks struggle to run significant experiments](notes/zDMh1MzvuAnAvNkyf1ha691.md) — `zDMh1MzvuAnAvNkyf1ha691`
+- [Soffritto](notes/zXu5c54bZLKVVRchAV3fV4U.md) — `zXu5c54bZLKVVRchAV3fV4U`
+- [Softspace](notes/z2XVT4nJPrVPDPfeiZkx1WN.md) — `z2XVT4nJPrVPDPfeiZkx1WN`
+- [Software design as "dual" of siloed app approach](notes/zAxyjaindXARkLp9643CaUQ.md) — `zAxyjaindXARkLp9643CaUQ`
+- [Software interfaces often harmfully frame destructive operations as final decisions, not contingent preferences](notes/z4xE8FBHhDo5pTvJuCBPRYC.md) — `z4xE8FBHhDo5pTvJuCBPRYC`
+- [Solarpunk](notes/zLno8qS7nPJhzMnodYKJoYc.md) — `zLno8qS7nPJhzMnodYKJoYc`
+- [Solid (self-hosted web storage architecture)](notes/zWESrVASnr33aH3V86WHora.md) — `zWESrVASnr33aH3V86WHora`
+- [Solving Problems - Sam Harris](notes/zDfZrodrrCicKNhQH3vTFAT.md) — `zDfZrodrrCicKNhQH3vTFAT`
+- [Solving the Procrastination Puzzle - Timothy Pychyl](notes/zGtbUHQDrBoiSdtnXYxdF8n.md) — `zGtbUHQDrBoiSdtnXYxdF8n`
+- [Some activities (piano, cooking) offer a situated venue for targeted practice activities](notes/zM1anD1xFyk5aMFM6VXUjUE.md) — `zM1anD1xFyk5aMFM6VXUjUE`
+- [Some kinds of creative insight depend on long-term memory](notes/zNW5jyTpU1v4XBQfTYwoM8Q.md) — `zNW5jyTpU1v4XBQfTYwoM8Q`
+- [Some outcomes are only achievable when working with very high intensity](notes/zC7zLF4Q7fzxffNXiEkyt53.md) — `zC7zLF4Q7fzxffNXiEkyt53`
+- [Some people have extraordinary energy for creative work](notes/zLxj4xVQa4ZQNH2kgX4NTaT.md) — `zLxj4xVQa4ZQNH2kgX4NTaT`
+- [Some surprises from my time on jury duty](notes/zWogqQYXxwGjAmu14cfSXwJ.md) — `zWogqQYXxwGjAmu14cfSXwJ`
+- [Some “educational” activities have intrinsically meaningful purposes](notes/zLEjDywcZxWX1dibAHXi357.md) — `zLEjDywcZxWX1dibAHXi357`
+- [Sorcerer (tutor)](notes/zUTU3FRj6pA1new7x9R3tne.md) — `zUTU3FRj6pA1new7x9R3tne`
+- [Soren Bjornstad](notes/zB2cf1tzHqvLRg5Px4rBNbq.md) — `zB2cf1tzHqvLRg5Px4rBNbq`
+- [Sosa, R. (2019). Accretion theory of ideation: Evaluation regimes for ideation stages. Design Science, 5, e23](notes/z7rU9uGjjFJnLe57XqxpQ3V.md) — `z7rU9uGjjFJnLe57XqxpQ3V`
+- [Soup](notes/zGd6kwtJ29Wvefso3ourpQw.md) — `zGd6kwtJ29Wvefso3ourpQw`
+- [Spaced everything](notes/z9hscgkG2TeqgUtu3vAEW3U.md) — `z9hscgkG2TeqgUtu3vAEW3U`
+- [Spaced repetition and creativity](notes/z6YFBnYYve8d3ZyaBf3srk5.md) — `z6YFBnYYve8d3ZyaBf3srk5`
+- [Spaced repetition and knowledge modeling](notes/zU1bKxJc9hY14jVWFXgPTJL.md) — `zU1bKxJc9hY14jVWFXgPTJL`
+- [Spaced repetition as a queue for fluid workflows](notes/zA3nZqGgz4KpGGvtCzHjnGo.md) — `zA3nZqGgz4KpGGvtCzHjnGo`
+- [Spaced repetition can lower the stakes around destructive inbox-maintenance operations](notes/zJ5Yzvba2729XKXivBBZ91J.md) — `zJ5Yzvba2729XKXivBBZ91J`
+- [Spaced repetition may be a helpful tool to develop or change habits](notes/z9AH3dD42uGiJzR1WH1eo7n.md) — `z9AH3dD42uGiJzR1WH1eo7n`
+- [Spaced repetition may be a helpful tool to incrementally develop inklings](notes/zSK4LyrCbG9zDrdCWmcovUW.md) — `zSK4LyrCbG9zDrdCWmcovUW`
+- [Spaced repetition mechanics create a sense of effortlessness](notes/zM2KVgUySDFDqAZ7MoD3oZd.md) — `zM2KVgUySDFDqAZ7MoD3oZd`
+- [Spaced repetition memory prompts alone are a poor communications medium](notes/zHV9RymMTYzjYv8ioA3xaAs.md) — `zHV9RymMTYzjYv8ioA3xaAs`
+- [Spaced repetition memory prompts should be concise](notes/z9vSQjkBVL6dCVC6QhCu4Br.md) — `z9vSQjkBVL6dCVC6QhCu4Br`
+- [Spaced repetition memory prompts should be written to discourage shallow “pattern matching”](notes/zSiuztCZ594AZuCweRghcXT.md) — `zSiuztCZ594AZuCweRghcXT`
+- [Spaced repetition memory prompts should connect and relate ideas](notes/z3whk8UxFRFLgUQX9f7Fr2o.md) — `z3whk8UxFRFLgUQX9f7Fr2o`
+- [Spaced repetition memory prompts should encode ideas from multiple angles](notes/zEm3fU6X2i4YViURG8cd3Zx.md) — `zEm3fU6X2i4YViURG8cd3Zx`
+- [Spaced repetition memory prompts should ensure reviewers must retrieve answers from memory](notes/zENFxxXLVZqyJz2qaXxuy2p.md) — `zENFxxXLVZqyJz2qaXxuy2p`
+- [Spaced repetition memory prompts should unambiguously produce a specific answer](notes/zTYDjcneyTby8DhVGMU3zvc.md) — `zTYDjcneyTby8DhVGMU3zvc`
+- [Spaced repetition memory prompts should usually focus on one atomic unit](notes/zFgK9ArxAXq57iMukRsVVE9.md) — `zFgK9ArxAXq57iMukRsVVE9`
+- [Spaced repetition memory system](notes/z2D1qPwddPktBjpNuwYFVva.md) — `z2D1qPwddPktBjpNuwYFVva`
+- [Spaced repetition memory systems are extremely efficient](notes/z64yjxVfMvJTSAjWFpyEtnA.md) — `z64yjxVfMvJTSAjWFpyEtnA`
+- [Spaced repetition memory systems can be used to develop conceptual understanding](notes/z9Vi7YVx7NzxU2wawNgsJbk.md) — `z9Vi7YVx7NzxU2wawNgsJbk`
+- [Spaced repetition memory systems can be used to prompt application, synthesis, and creation](notes/z4KxfCZPkVEf2R8nayLJZBG.md) — `z4KxfCZPkVEf2R8nayLJZBG`
+- [Spaced repetition memory systems don’t rapidly demonstrate their benefits](notes/z8a6SPMmmTjzDGkbCmJP75Y.md) — `z8a6SPMmmTjzDGkbCmJP75Y`
+- [Spaced repetition memory systems make memory a choice](notes/zSTqsQ4ATXB61k3Z43TforN.md) — `zSTqsQ4ATXB61k3Z43TforN`
+- [Spaced repetition memory systems make you feel like your memory is worse than it really is](notes/z7eDbmw9aUV7FCYYVstUQz4.md) — `z7eDbmw9aUV7FCYYVstUQz4`
+- [Spaced repetition memory systems offer a generalized medium and context for practice](notes/zWVP73b92oJ4RzB2EK2WRqh.md) — `zWVP73b92oJ4RzB2EK2WRqh`
+- [Spaced repetition prompt design is about designing tasks for your future self](notes/z53zJy6y76MGuJuWW4Qvab9.md) — `z53zJy6y76MGuJuWW4Qvab9`
+- [Spaced repetition provides a way to automate the “votes” you’re casting.](notes/zDuMnuwTKKzNcznpriRSdYB.md) — `zDuMnuwTKKzNcznpriRSdYB`
+- [Spaced repetition review sessions often become boring and detached without a steady stream of new prompts](notes/zgpG2pyVtsVgvoXTj1dfDU.md) — `zgpG2pyVtsVgvoXTj1dfDU`
+- [Spaced repetition separates easy things from hard things](notes/zWcAbWm5v3RADfkhs3fRgBe.md) — `zWcAbWm5v3RADfkhs3fRgBe`
+- [Spaced repetition systems as catechism](notes/zPtcwHaKGoLEZRzSoScYXha.md) — `zPtcwHaKGoLEZRzSoScYXha`
+- [Spaced repetition systems can be used to program attention](notes/zB92WZZ5baBHKZPPbWMbYEv.md) — `zB92WZZ5baBHKZPPbWMbYEv`
+- [Spaced repetition yields (what feel like) exponential returns for small increases in effort](notes/zFTNCRPoNgwrxyF5H5VdNM8.md) — `zFTNCRPoNgwrxyF5H5VdNM8`
+- [Spaced-repetition memory systems must take the challenge of prompt-writing seriously](notes/z5FkxhGX5ogqU2uemxHJt9i.md) — `z5FkxhGX5ogqU2uemxHJt9i`
+- [Spacing effect](notes/z4KScVkQCD2XmVwvSDUbZtn.md) — `z4KScVkQCD2XmVwvSDUbZtn`
+- [Span of absolute judgment](notes/zMQK1sFXWbVMbSQAsjSTUvm.md) — `zMQK1sFXWbVMbSQAsjSTUvm`
+- [Span of working memory](notes/z3zo16mx2Dp3PB4J1ty1DGy.md) — `z3zo16mx2Dp3PB4J1ty1DGy`
+- [Spatial (AR collaboration environment)](notes/z5Xbb5e9ZpBNBMxCpaMrsM1.md) — `z5Xbb5e9ZpBNBMxCpaMrsM1`
+- [Spatial canvas](notes/z5GLcU4G8hAygwn6RWf3sH8.md) — `z5GLcU4G8hAygwn6RWf3sH8`
+- [Specifying book passages with a few spoken words](notes/zJxuTHe8PCELxMWhvzVxT8t.md) — `zJxuTHe8PCELxMWhvzVxT8t`
+- [Speech Level Singing](notes/zNWs7SZPAo7ADQ5syYE1YEN.md) — `zNWs7SZPAo7ADQ5syYE1YEN`
+- [Spelt](notes/z45qcjifyRygHEQ4ftySnmR.md) — `z45qcjifyRygHEQ4ftySnmR`
+- [Spencer Greenberg](notes/z8TRHwMaCi3hxaJWcgfshny.md) — `z8TRHwMaCi3hxaJWcgfshny`
+- [Spitzer - 1939 - Studies in retention](notes/zY8vCSPtPwJW48VnATQKbxD.md) — `zY8vCSPtPwJW48VnATQKbxD`
+- [Sporadica](notes/zHXzDcSj8aQaGAmrcNtEn3X.md) — `zHXzDcSj8aQaGAmrcNtEn3X`
+- [Squab](notes/zTefuArXJm2R8rKcApHWXwK.md) — `zTefuArXJm2R8rKcApHWXwK`
+- [SRS retry mechanism](notes/zHkEUb5tTkCJSYgmbDFqcMq.md) — `zHkEUb5tTkCJSYgmbDFqcMq`
+- [Staged onboarding outreach emails can massively boost engagement](notes/zVuchdcVgoHiE6W9FCAzhGJ.md) — `zVuchdcVgoHiE6W9FCAzhGJ`
+- [Stanford](notes/z52Qf39TJLnmPfp7PwPFWaQ.md) — `z52Qf39TJLnmPfp7PwPFWaQ`
+- [STAR Paper Audit](notes/zVriTr48WgWkYoJB9ucBpWn.md) — `zVriTr48WgWkYoJB9ucBpWn`
+- [Startups motivate and unify teams by creating shared win/fail conditions](notes/z9W9Y2acjnY8cFfXYiyKvia.md) — `z9W9Y2acjnY8cFfXYiyKvia`
+- [Statecharts](notes/zTcj9bSsCkzcxiYphCG5Z83.md) — `zTcj9bSsCkzcxiYphCG5Z83`
+- [Steelman argument](notes/z7Aq3rVR1T77F386yjf5MtZ.md) — `z7Aq3rVR1T77F386yjf5MtZ`
+- [Stephen Kosslyn](notes/zLLmjAWmYuXzXvpfjPYDdda.md) — `zLLmjAWmYuXzXvpfjPYDdda`
+- [Stochastic Labs](notes/z81sDPDfvfbN3x9jQsFzJet.md) — `z81sDPDfvfbN3x9jQsFzJet`
+- [Stoicism](notes/z5xtNdubLWzRxQatHCk7EZF.md) — `z5xtNdubLWzRxQatHCk7EZF`
+- [Stone fruit](notes/zTVeLsnq7H7Cmo4SeR1qNUr.md) — `zTVeLsnq7H7Cmo4SeR1qNUr`
+- [Stop trying to try and try, after Soares](notes/zQTBAGqGvVQVvRntB69GNPi.md) — `zQTBAGqGvVQVvRntB69GNPi`
+- [Stress in Research. Part II - Research Worth and Self-Worth](notes/z74DiJYfqvUdZSLkEDtfKr2.md) — `z74DiJYfqvUdZSLkEDtfKr2`
+- [Stretchtext](notes/zPLUdgxrXo5z24ccuyz8YQ4.md) — `zPLUdgxrXo5z24ccuyz8YQ4`
+- [Strike while the iron is hot](notes/zSaJcKdMDioA2cvT7D8Pywb.md) — `zSaJcKdMDioA2cvT7D8Pywb`
+- [String beans](notes/zUiGWAjpmhnXC5R7J5ChcL4.md) — `zUiGWAjpmhnXC5R7J5ChcL4`
+- [Students think restudying is more effective than retrieval practice](notes/zJYiXNUcZgRqNtCCxydJPiW.md) — `zJYiXNUcZgRqNtCCxydJPiW`
+- [Studio environment](notes/zJoiMVErMjbYAdjjFsgMqsF.md) — `zJoiMVErMjbYAdjjFsgMqsF`
+- [Study with me](notes/zCUQW1S3H6runxLeMftUgvz.md) — `zCUQW1S3H6runxLeMftUgvz`
+- [Studying another person’s spaced repetition memory prompts is usually ineffective](notes/zAPNwLWboaoymgEAPyUwjnT.md) — `zAPNwLWboaoymgEAPyUwjnT`
+- [Substantive examples of the mnemonic medium](notes/z7tvoovbepeoM99XZCSntef.md) — `z7tvoovbepeoM99XZCSntef`
+- [Summer squash](notes/zLxX1fZjvPAQeGuYGZ8MXfy.md) — `zLxX1fZjvPAQeGuYGZ8MXfy`
+- [Sunchoke](notes/zURSRYGdkhCNL4nMHoxNAPb.md) — `zURSRYGdkhCNL4nMHoxNAPb`
+- [Sunday light](notes/z4guRydjeymxDmjC33vv7rG.md) — `z4guRydjeymxDmjC33vv7rG`
+- [Supermemo](notes/z2oUypiCEtPaDqNjbUsawCj.md) — `z2oUypiCEtPaDqNjbUsawCj`
+- [Susan Sontag](notes/zVA2gCLV4BfdmMmeLqf7RKt.md) — `zVA2gCLV4BfdmMmeLqf7RKt`
+- [Sutherland - 1963 - Sketchpad](notes/zCeqtikYXVsi4x2VtpLB2TF.md) — `zCeqtikYXVsi4x2VtpLB2TF`
+- [Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra](notes/zYHdLJ7TFdpcwGtqDChMNbm.md) — `zYHdLJ7TFdpcwGtqDChMNbm`
+- [Sweller - 1988 - Cognitive load during problem solving](notes/z9oJyCh2UgEHU1LrkqNGDxm.md) — `z9oJyCh2UgEHU1LrkqNGDxm`
+- [Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design](notes/zBjmQuuhR8d1WsimXGX7srF.md) — `zBjmQuuhR8d1WsimXGX7srF`
+- [Swiss chard](notes/zViwMShWx1mLfhUjsqTafY7.md) — `zViwMShWx1mLfhUjsqTafY7`
+- [Switching costs are high between software development and research thinking](notes/zD2oDSCgLEyM4xDhjRLXtuH.md) — `zD2oDSCgLEyM4xDhjRLXtuH`
+- [Synthesis (startup)](notes/zU3ro2pnmemk6XcR5JF1xXg.md) — `zU3ro2pnmemk6XcR5JF1xXg`
+- [Synthesis Tutor](notes/zN24T3P8FH7F73F6gBy4XCM.md) — `zN24T3P8FH7F73F6gBy4XCM`
+- [Syntopic reading](notes/z7KmgKeGAQVJ9SGujpZ9f3i.md) — `z7KmgKeGAQVJ9SGujpZ9f3i`
+- [Syntopicon](notes/zYByzuo67JDjo2v8B9EVo7H.md) — `zYByzuo67JDjo2v8B9EVo7H`
+- [Systems of action, after ApJ and JSB](notes/zT7XeejAFKWybVDpCbvB1HD.md) — `zT7XeejAFKWybVDpCbvB1HD`
+- [Systems work is disincentivized in academic HCI](notes/zDfL9zcU5DbTunP1zeyZ8hq.md) — `zDfL9zcU5DbTunP1zeyZ8hq`
+- [Sörqvist et al. - 2012 - Disruption of writing processes by the semanticity of background speech](notes/zFfFLhCsQjasB5EwtjhQboT.md) — `zFfFLhCsQjasB5EwtjhQboT`
+- [Tabbouleh](notes/z6EDoWWrjkVAHJyqVYJXsoL.md) — `z6EDoWWrjkVAHJyqVYJXsoL`
+- [Tachistoscope](notes/zVMUXKoCtjqGZZ2FLLjpW95.md) — `zVMUXKoCtjqGZZ2FLLjpW95`
+- [Tacit Expertise Extraction, Software Engineering Edition](notes/zLAm2tQDivn74U5124Vuw66.md) — `zLAm2tQDivn74U5124Vuw66`
+- [Tacit knowledge](notes/zMdKRBZStQ4tCJJhomSYxvG.md) — `zMdKRBZStQ4tCJJhomSYxvG`
+- [Tags are an ineffective association structure](notes/zojJRcfGstU2Ss6JRMzd15.md) — `zojJRcfGstU2Ss6JRMzd15`
+- [TakeAway](notes/zDqSzDqyvMJpUZ2aGfBogQh.md) — `zDqSzDqyvMJpUZ2aGfBogQh`
+- [Taking emotion seriously](notes/zLYGz27y8Ba6wbQLJbqyXkr.md) — `zLYGz27y8Ba6wbQLJbqyXkr`
+- [Talented people are the high-order bit](notes/z6a7YYpN3hcEfdhgdzQFgfE.md) — `z6a7YYpN3hcEfdhgdzQFgfE`
+- [Talented researchers should be funded, not managed](notes/z5HDKXK36oJSEmNDgu1dSZm.md) — `z5HDKXK36oJSEmNDgu1dSZm`
+- [Talks and classes provide pressure and emotional fuel for understanding](notes/z9Ks9E6UseNapjj9scwpFjo.md) — `z9Ks9E6UseNapjj9scwpFjo`
+- [Tang, J., LeBel, A., Jain, S., & Huth, A. G. (2022). Semantic reconstruction of continuous language from non-invasive brain recordings (p. 2022.09.29.509744). bioRxiv](notes/z9ETGcrrX7G9zzjuhDtuFur.md) — `z9ETGcrrX7G9zzjuhDtuFur`
+- [Tanha](notes/zQZ9S3T5oZyqvxmtADsQze1.md) — `zQZ9S3T5oZyqvxmtADsQze1`
+- [Targeted memory reactivation](notes/zVTBkJJvHM3t9CXFEjXx91D.md) — `zVTBkJJvHM3t9CXFEjXx91D`
+- [TaskTXT](notes/zRNmVWoVhFnPp3yxhFKpVXU.md) — `zRNmVWoVhFnPp3yxhFKpVXU`
+- [Taxonomy of note types](notes/zTDjZQbKAT9pALtsk2HfePx.md) — `zTDjZQbKAT9pALtsk2HfePx`
+- [Taylor - 1953 - “Cloze Procedure”](notes/z3XxxRTPi588HtWJq1hFioP.md) — `z3XxxRTPi588HtWJq1hFioP`
+- [Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?](notes/zH1bZwLyBbHHT7yDpahUgN5.md) — `zH1bZwLyBbHHT7yDpahUgN5`
+- [Tchernavskij, P. (2019). Designing and Programming Malleable Software (Doctoral dissertation). Université Paris-Saclay](notes/z7AJjX3SLiFNRHy7Kxu6rWu.md) — `z7AJjX3SLiFNRHy7Kxu6rWu`
+- [Team environments make it easy to fool yourself with displacement activities](notes/zJvNs8RLiC9kLMSeNCNfte9.md) — `zJvNs8RLiC9kLMSeNCNfte9`
+- [Tech industry culture rarely produces transformative tools for thought](notes/z9u6vyghiV3M1QaGhbYoWtR.md) — `z9u6vyghiV3M1QaGhbYoWtR`
+- [Ted Nelson](notes/zSYx6qqLStC6TVg4uDDNXAf.md) — `zSYx6qqLStC6TVg4uDDNXAf`
+- [Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention](notes/zTdKd8YdaLP9XWmRUWcCfBN.md) — `zTdKd8YdaLP9XWmRUWcCfBN`
+- [Tellico](notes/z5nGCqy9cdLN19nKK16BDv2.md) — `z5nGCqy9cdLN19nKK16BDv2`
+- [Terra Ignota - Ada Palmer](notes/zKgS3R9p7XKQsM8cPNm3j3P.md) — `zKgS3R9p7XKQsM8cPNm3j3P`
+- [Terrapunk](notes/z8b5AjTbWYhDVMt5jmPy45Y.md) — `z8b5AjTbWYhDVMt5jmPy45Y`
+- [Test 10](notes/zEqVCHpY14Sx2US72i2zHg3.md) — `zEqVCHpY14Sx2US72i2zHg3`
+- [Test 11](notes/zWuHseMBjcfaYWnuxJWc2wc.md) — `zWuHseMBjcfaYWnuxJWc2wc`
+- [Test 2](notes/zVEqoA8nABbPUDSMnHE8Eqq.md) — `zVEqoA8nABbPUDSMnHE8Eqq`
+- [Test-enhanced learning](notes/zEc2UJc674CYs8d4wPqNQEo.md) — `zEc2UJc674CYs8d4wPqNQEo`
+- [Testing effect](notes/zTpJdbe6ub7uhBFLuHkFsrT.md) — `zTpJdbe6ub7uhBFLuHkFsrT`
+- [Textbook problem sets aren’t great reading comprehension checks](notes/zAkgXnwHwuvrTjaFM49S5P1.md) — `zAkgXnwHwuvrTjaFM49S5P1`
+- [Thanksgiving](notes/zEeZDWDUuJjDPsC2nfHkUC1.md) — `zEeZDWDUuJjDPsC2nfHkUC1`
+- [The bar for virtuosity has risen precipitously in many fields](notes/zYNUt6G8oBJBzzUQkM6n35N.md) — `zYNUt6G8oBJBzzUQkM6n35N`
+- [The best time to write about your lecture’s topic is around the time you deliver it](notes/zHMNN7GPf7gqABzgre5jeJi.md) — `zHMNN7GPf7gqABzgre5jeJi`
+- [The best way to read is highly contextual](notes/zNhg2x8e6yHJXxf7GeBLu1R.md) — `zNhg2x8e6yHJXxf7GeBLu1R`
+- [The capacity to be alone](notes/z4QXCRm7gfK3Rw7Zma5ETBd.md) — `z4QXCRm7gfK3Rw7Zma5ETBd`
+- [The cognitive revolution](notes/zQ7SznVVFocQtB24Db6feG8.md) — `zQ7SznVVFocQtB24Db6feG8`
+- [The Commons](notes/zAcu1B1CRazfAgi6BKHb9sA.md) — `zAcu1B1CRazfAgi6BKHb9sA`
+- [The Computer is a Feeling](notes/zUf7jzeM63ge7GMZ5wbPMKb.md) — `zUf7jzeM63ge7GMZ5wbPMKb`
+- [The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents](notes/zPiRwRHQxGfF9Zej765PB8M.md) — `zPiRwRHQxGfF9Zej765PB8M`
+- [The crowd probably can’t reliably assess early-stage research](notes/zJaEbvaTLaC3ukapG8wYj1U.md) — `zJaEbvaTLaC3ukapG8wYj1U`
+- [The cultural disconnect between Apple and Samsung is about collectivism vs. individualism](notes/zSpWLpCrubjZgHoHCTxhRkT.md) — `zSpWLpCrubjZgHoHCTxhRkT`
+- [The detail-in-context problem](notes/zVSgguwnF89ubssKDcfeuXQ.md) — `zVSgguwnF89ubssKDcfeuXQ`
+- [The dominant culture around spaced repetition memory systems is fixated on meaningless goals](notes/z4ULp2KUgq3hBCJMWTUnLDX.md) — `z4ULp2KUgq3hBCJMWTUnLDX`
+- [The early mnemonic medium’s structures are too rigid for others to help define the medium](notes/zMYvLZwa3oW9oUYrz5B5et4.md) — `zMYvLZwa3oW9oUYrz5B5et4`
+- [The Eightfold Path](notes/zA8SLrC3CKMMwfLxShwbVgG.md) — `zA8SLrC3CKMMwfLxShwbVgG`
+- [The Feynman technique](notes/zVPLU9FywqwBrcZY5pRj44v.md) — `zVPLU9FywqwBrcZY5pRj44v`
+- [The five hindrances](notes/zGGxVND5KA7ca9QbQzf4YxX.md) — `zGGxVND5KA7ca9QbQzf4YxX`
+- [The four noble truths](notes/zY6xSZiYdcq8KA3r2NzQoB1.md) — `zY6xSZiYdcq8KA3r2NzQoB1`
+- [The high-order bit for my productivity is whether I complete a deeply-focused morning creative block](notes/z2q7U5ZvXeDxXD6vXAbZb9a.md) — `z2q7U5ZvXeDxXD6vXAbZb9a`
+- [The Incredible Machine](notes/zEYFLQ99qFwbSswAV6NaX9T.md) — `zEYFLQ99qFwbSswAV6NaX9T`
+- [The Independent Scholars Handbook - Richard Gross](notes/z6Y1zo4evjFNUim1nHtL6Sv.md) — `z6Y1zo4evjFNUim1nHtL6Sv`
+- [The initial mnemonic medium is implicitly authoritarian in premise](notes/zR5H2t4iYJECveXmu1DnYvS.md) — `zR5H2t4iYJECveXmu1DnYvS`
+- [The invention of film](notes/zSvu6AcePsFjpYqqH6zm2he.md) — `zSvu6AcePsFjpYqqH6zm2he`
+- [The joy of being the cause](notes/zMjcNef7C6YF1rMwdiT3Vyd.md) — `zMjcNef7C6YF1rMwdiT3Vyd`
+- [The Knowledge Society](notes/zFGrSHb5JrAjXge3Rj776dF.md) — `zFGrSHb5JrAjXge3Rj776dF`
+- [The Library - Bret Victor](notes/zBbWvLkDE6dLbHGQAqmDPWA.md) — `zBbWvLkDE6dLbHGQAqmDPWA`
+- [The limiting factor in spaced repetition system capacity is writing enough good prompts](notes/z2ySBuuMjHwuewNBi65YmXD.md) — `z2ySBuuMjHwuewNBi65YmXD`
+- [The Mind Illuminated - Culadasa](notes/z8dXowKop2xGp9UEVwXpG2Q.md) — `z8dXowKop2xGp9UEVwXpG2Q`
+- [The mnemonic medium can be adapted to author an experience which unfolds over time](notes/zKRrv2DmKp3VyDEp3oXrKXQ.md) — `zKRrv2DmKp3VyDEp3oXrKXQ`
+- [The mnemonic medium can be extended to one’s personal notes](notes/zWWh96dE6YZYmDCoo37977X.md) — `zWWh96dE6YZYmDCoo37977X`
+- [The mnemonic medium can generate interesting author analytics](notes/zNMBiA9U8NpBHgJR384JC46.md) — `zNMBiA9U8NpBHgJR384JC46`
+- [The mnemonic medium can help readers apply what they’ve learned through simple application prompts](notes/zJoWJEpRvrjnm2zL3gdxBjg.md) — `zJoWJEpRvrjnm2zL3gdxBjg`
+- [The mnemonic medium can surface “proof of memory” social signals](notes/zQLzzf8VcSgTHn75yiEU7mJ.md) — `zQLzzf8VcSgTHn75yiEU7mJ`
+- [The mnemonic medium could include prompts which support near transfer](notes/zS5Zs5eThXhh4onMEYamBAY.md) — `zS5Zs5eThXhh4onMEYamBAY`
+- [The mnemonic medium gets the best of both worlds by letting prose emphasize big ideas and broad understandings while letting questions emphasize fine details](notes/zAQo6xMJK9UZFTAR7X6gGZU.md) — `zAQo6xMJK9UZFTAR7X6gGZU`
+- [The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts](notes/z8e98xn7t5QNHr5cf8oqjbJ.md) — `z8e98xn7t5QNHr5cf8oqjbJ`
+- [The mnemonic medium is particularly valuable for platform knowledge](notes/zLgARWxc2xbGQP7LC3s1CSe.md) — `zLgARWxc2xbGQP7LC3s1CSe`
+- [The mnemonic medium keeps readers in contact with material over time](notes/zCQuiDgcNqncwB6pTvhdRWk.md) — `zCQuiDgcNqncwB6pTvhdRWk`
+- [The mnemonic medium may help scaffold prompt-writing through author-provided prompts](notes/zJSUEFHrJLVspreiCpnAnKJ.md) — `zJSUEFHrJLVspreiCpnAnKJ`
+- [The mnemonic medium may push readers to read more slowly and attentively](notes/z5aepnaCuu6XiPqB4LgBDkH.md) — `z5aepnaCuu6XiPqB4LgBDkH`
+- [The mnemonic medium should give readers control over the prompts they collect](notes/z8kPkXQZ3wVR5DfJ79uhnuz.md) — `z8kPkXQZ3wVR5DfJ79uhnuz`
+- [The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing](notes/zPkuLaEFFPqkcWpLcPzbW6i.md) — `zPkuLaEFFPqkcWpLcPzbW6i`
+- [The mnemonic medium supports incremental reading](notes/zQBdk8XreDv2Zu3ePz7S674.md) — `zQBdk8XreDv2Zu3ePz7S674`
+- [The mnemonic medium works well for linear primers in established fields](notes/zP8MVDmomB7UrTddVY34E1B.md) — `zP8MVDmomB7UrTddVY34E1B`
+- [The mnemonic medium’s design relies on light-weight prompts](notes/zCfJ4TfWWa24aKoRS7dpNc5.md) — `zCfJ4TfWWa24aKoRS7dpNc5`
+- [The most effective readers and thinkers I know don’t take notes when reading](notes/z12PGwFx275xTmGHazNgQbn.md) — `z12PGwFx275xTmGHazNgQbn`
+- [The most impactful design work invents powerful new abstractions](notes/zSP4EcTv8mv4sZw7ntjJ9n2.md) — `zSP4EcTv8mv4sZw7ntjJ9n2`
+- [The Neighborhood](notes/zUxcnVMu6ejcHqWosjHJ75X.md) — `zUxcnVMu6ejcHqWosjHJ75X`
+- [The Precipice - Toby Ord](notes/zMb5BBpvESmHVNjA1d29Jvu.md) — `zMb5BBpvESmHVNjA1d29Jvu`
+- [The Primer doesn’t appear to coerce its students](notes/zQkR2gKvL12K9HCM5MFWaEV.md) — `zQkR2gKvL12K9HCM5MFWaEV`
+- [The Primer doesn’t make experts better at anything](notes/zEziFE7j2q9sn3gwJQKoGQM.md) — `zEziFE7j2q9sn3gwJQKoGQM`
+- [The Primer is an enormous enacted experience](notes/zY9FkPizEf7uncVi5NdWyMc.md) — `zY9FkPizEf7uncVi5NdWyMc`
+- [The Primer is fundamentally an educational game](notes/zR6yKT7q1nZfQwYFy5Y3kqT.md) — `zR6yKT7q1nZfQwYFy5Y3kqT`
+- [The Primer is one big “onboarding” experience for the rest of Nell’s life](notes/zQns3rccKB1grnjrDjgd6Vs.md) — `zQns3rccKB1grnjrDjgd6Vs`
+- [The Primer is scalable](notes/zUwC5h2fhfpi9hqqU7ZHAQT.md) — `zUwC5h2fhfpi9hqqU7ZHAQT`
+- [The Primer isn’t a viable enabling environment](notes/z9R3ho4NmDFScAohj3J8J3Y.md) — `z9R3ho4NmDFScAohj3J8J3Y`
+- [The Primer reminds people of their own experiences with profound enablement](notes/zKWgLsciawSbu25bqp28TGS.md) — `zKWgLsciawSbu25bqp28TGS`
+- [The Primer++](notes/zWxp9Cw9Nc7ixAGAaXwqq3H.md) — `zWxp9Cw9Nc7ixAGAaXwqq3H`
+- [The Primer++ is embedded in a field, bootstrapping participation through enacted experience](notes/zP7xzHHLs9rLZudGvGjmD9k.md) — `zP7xzHHLs9rLZudGvGjmD9k`
+- [The Primer’s activities are only intrinsically meaningful to Nell because her life is impoverished](notes/zEEc8f3AEk3NfwQJEaC9hBY.md) — `zEEc8f3AEk3NfwQJEaC9hBY`
+- [The Primer’s explicit learning quests teach Nell to delegate her curiosity and interest](notes/zTVMSoCn8JyccLxgpJ3LB9x.md) — `zTVMSoCn8JyccLxgpJ3LB9x`
+- [The Primer’s goal is to produce creative, subversive youth](notes/zAQzpA63fdnYZKr9MqkePR3.md) — `zAQzpA63fdnYZKr9MqkePR3`
+- [The Qualified Self](notes/z512m2QWfiiPFfQ1SsbGj5U.md) — `z512m2QWfiiPFfQ1SsbGj5U`
+- [The Reflective Practitioner - Donald Schön](notes/z5wZoGy72FafNGd1AHgtghs.md) — `z5wZoGy72FafNGd1AHgtghs`
+- [The Sciences of the Artificial - Herb Simon](notes/zLvwwM8rcNvB7Z8Vt25SwvV.md) — `zLvwwM8rcNvB7Z8Vt25SwvV`
+- [The Scientific Virtues](notes/zR7EL2YoScepy7JrYkpgRww.md) — `zR7EL2YoScepy7JrYkpgRww`
+- [The Scout Mindset - Galef](notes/zSPWEHSL8MgsVsBEm69QJZv.md) — `zSPWEHSL8MgsVsBEm69QJZv`
+- [The self-directives - Recurse Center](notes/zXm3hrpUfJ5hYMX3DVUpxLL.md) — `zXm3hrpUfJ5hYMX3DVUpxLL`
+- [The seven factors of awakening](notes/zRsiLGGipVM84WsoxR3Lp6u.md) — `zRsiLGGipVM84WsoxR3Lp6u`
+- [The solitary vice](notes/z2khkhoEySWsj2KHvBz9Joc.md) — `z2khkhoEySWsj2KHvBz9Joc`
+- [The testing effect may be diminished or inverted for immediate tests](notes/zWoEKdbmtbSgAp1tZjU4usY.md) — `zWoEKdbmtbSgAp1tZjU4usY`
+- [The Three Kinds of Tacit Knowledge](notes/zSbCMuwjQZ4AZBSj3yewqrS.md) — `zSbCMuwjQZ4AZBSj3yewqrS`
+- [The Three Poisons](notes/z54uPgRgyxjatkEsqnihfwM.md) — `z54uPgRgyxjatkEsqnihfwM`
+- [The Tricky Thing About Creating Training Programs](notes/zQAcYFugn3mauVfM6sU3TZZ.md) — `zQAcYFugn3mauVfM6sU3TZZ`
+- [The Tyranny of Evaluation - Henry Lieberman](notes/zMZunW8F2nWMj2AygLNd7L1.md) — `zMZunW8F2nWMj2AygLNd7L1`
+- [The Uncertainty Mindset - Tan](notes/zRkrDujbY8q1nwb3YLc5nNw.md) — `zRkrDujbY8q1nwb3YLc5nNw`
+- [The Witness](notes/zPf1LNEPcGriTJYips6UP7J.md) — `zPf1LNEPcGriTJYips6UP7J`
+- [The Young Lady’s Illustrated Primer](notes/zCjT6omFavtr7Zx2S5do6qC.md) — `zCjT6omFavtr7Zx2S5do6qC`
+- [The “reflected essay” metaphor for the goal for the mnemonic medium](notes/zVx1Fxg5nRVskwLA3q7Wwfa.md) — `zVx1Fxg5nRVskwLA3q7Wwfa`
+- [There may be only order 10,000 “shapers”](notes/z4G42hiP2qMVrosBz1rV5RU.md) — `z4G42hiP2qMVrosBz1rV5RU`
+- [There’s no “standard text” on user interface design](notes/zBUktBLEGNFkSQW9PfUm6Ct.md) — `zBUktBLEGNFkSQW9PfUm6Ct`
+- [Things to cook](notes/zGRJUNggLZsTgRzGWzNsffL.md) — `zGRJUNggLZsTgRzGWzNsffL`
+- [Things to do while busy-waiting for Claude Code](notes/zPKGo4BZ8UQuUHruxDHuGAB.md) — `zPKGo4BZ8UQuUHruxDHuGAB`
+- [Think harder about sociality and memory systems](notes/zTLbubuUTz75EDoYizxCSXg.md) — `zTLbubuUTz75EDoYizxCSXg`
+- [Thomas Jefferson’s bible](notes/z3UBLbusD74i48QkZYPmAzG.md) — `z3UBLbusD74i48QkZYPmAzG`
+- [Thomas Keller](notes/zFnUnDxVbbJ16fZmth517Wc.md) — `zFnUnDxVbbJ16fZmth517Wc`
+- [Thompson Morrison](notes/zUynVE8k4UeLe7QpagdnExN.md) — `zUynVE8k4UeLe7QpagdnExN`
+- [Thought and Choice in Chess - DeGroot](notes/zTAnXV84BytxpKMcrR4cdf8.md) — `zTAnXV84BytxpKMcrR4cdf8`
+- [Thought Saver](notes/zMEdfuUnanJcbi5TKxybiPs.md) — `zMEdfuUnanJcbi5TKxybiPs`
+- [Thoughtful critique may help bootstrap fields with lots of excitement but poor cohesion](notes/zQoj11Ts6DYtaQ1WmbER8h9.md) — `zQoj11Ts6DYtaQ1WmbER8h9`
+- [Three characteristics of existence](notes/zHBvLXrgmfDj5QB2KZzf45e.md) — `zHBvLXrgmfDj5QB2KZzf45e`
+- [Tiago’s system allows for better serendipity with external material](notes/zSPHm8VBYTiSSMjUpKJrsNE.md) — `zSPHm8VBYTiSSMjUpKJrsNE`
+- [Tiddlywiki](notes/zNL7SH4PnAbixdEDgvGW6RA.md) — `zNL7SH4PnAbixdEDgvGW6RA`
+- [Tim Berners-Lee](notes/zUQKBZwUMVLRY6T5Q1h4oGo.md) — `zUQKBZwUMVLRY6T5Q1h4oGo`
+- [Tim Urban](notes/zJRDn3hcKmqNAKrMQUF6XvY.md) — `zJRDn3hcKmqNAKrMQUF6XvY`
+- [Time spent on highly non-fungible work is a valuable metric for knowledge work](notes/zJTcnre2DAsfmVQtPpqcx8r.md) — `zJTcnre2DAsfmVQtPpqcx8r`
+- [Timeful text](notes/zAb9R6nYuTyN6PBC4rQY9aY.md) — `zAb9R6nYuTyN6PBC4rQY9aY`
+- [TinderBox](notes/zHuqXb2UEj68AJgGN156PgC.md) — `zHuqXb2UEj68AJgGN156PgC`
+- [To watch](notes/zG3ta8JdvCCYwLt3eu6fTtj.md) — `zG3ta8JdvCCYwLt3eu6fTtj`
+- [To what extent can application prompts supplant recall prompts in the mnemonic medium?](notes/zMPNEnSC5ihp5MNMdxNJNdJ.md) — `zMPNEnSC5ihp5MNMdxNJNdJ`
+- [To what extent can patronage fund the creation of tools for thought?](notes/z67aAVem1TJCMcAMNkCypbA.md) — `z67aAVem1TJCMcAMNkCypbA`
+- [To what extent can quadratic funding provision tools for thought?](notes/zEKbJBpotnfKePTyXxdYnNn.md) — `zEKbJBpotnfKePTyXxdYnNn`
+- [To what extent do people “lie” when self-grading spaced repetition prompts?](notes/z3W7SG6BkSYyZD4cCqN6znd.md) — `z3W7SG6BkSYyZD4cCqN6znd`
+- [To what extent do review sessions offer prompt-writing feedback?](notes/zWvJME6Mj3CVaZEguDcz6zX.md) — `zWvJME6Mj3CVaZEguDcz6zX`
+- [To what extent does spaced repetition memory system practice constitute deliberate practice?](notes/zAEV61QhJaiWLYQ8vZF36uT.md) — `zAEV61QhJaiWLYQ8vZF36uT`
+- [To what extent is exceptional ability heritable?](notes/z3CX38AdFzNGcujEwctVj5X.md) — `z3CX38AdFzNGcujEwctVj5X`
+- [To what extent is it helpful to use a memory system to reinforce aspects of a concept you don’t really understand?](notes/z7gF1xvdiEnurVCbDv9Zrdx.md) — `z7gF1xvdiEnurVCbDv9Zrdx`
+- [Toby Schachman](notes/zSePqgJcCjomeLY8iafnKtd.md) — `zSePqgJcCjomeLY8iafnKtd`
+- [TOG on Interface - Bruce Tognazzini](notes/z5JDQx5LEiy8hs5EpRaH1nm.md) — `z5JDQx5LEiy8hs5EpRaH1nm`
+- [Tomato](notes/zEDs5fLsJYZdrFxV3w6FryA.md) — `zEDs5fLsJYZdrFxV3w6FryA`
+- [Tomato water](notes/zDLKerb9BrPwVq4ViFujH94.md) — `zDLKerb9BrPwVq4ViFujH94`
+- [Tool squares - Dynamicland archive](notes/zGzMsbvpqtD1pVN3YGzudt5.md) — `zGzMsbvpqtD1pVN3YGzudt5`
+- [Tool-makers usually lack connection to a serious context of use](notes/z7vdiuQK7HuFyi4V5EemF3e.md) — `z7vdiuQK7HuFyi4V5EemF3e`
+- [Tools for evaluating and improving LLM pipelines](notes/z2rkBELKD97GKffwFbLAe8i.md) — `z2rkBELKD97GKffwFbLAe8i`
+- [Tools for thought](notes/z88M2wwQ8FggV7p8Wu1b8LG.md) — `z88M2wwQ8FggV7p8Wu1b8LG`
+- [Tools for thought are individual-centric](notes/z5xneoJYjCJ7wJhbUXNCebj.md) — `z5xneoJYjCJ7wJhbUXNCebj`
+- [Tools for thought collaboration seems to prefer either part-time contractor help, or deep full-time partners, with a big chasm between](notes/zCPXepV6zuoDDGosHBY62ai.md) — `zCPXepV6zuoDDGosHBY62ai`
+- [Tools for thought should be evaluated in the context of intrinsically meaningful purposes](notes/zKtYU4Uk7aTCGyqHr9Ca3Sb.md) — `zKtYU4Uk7aTCGyqHr9Ca3Sb`
+- [Traditional spaced repetition memory prompts are atomized](notes/zCjyEsQTBSY7MJf6KxXKXb9.md) — `zCjyEsQTBSY7MJf6KxXKXb9`
+- [Transcendental method](notes/z6SMtarpsqrMoeJF7NeSkxG.md) — `z6SMtarpsqrMoeJF7NeSkxG`
+- [Transcendental narrative](notes/z2nUCgx2yYZFT1zaFSocZop.md) — `z2nUCgx2yYZFT1zaFSocZop`
+- [Transclusion](notes/zVLVGffrkZiYmahXqFPQtP4.md) — `zVLVGffrkZiYmahXqFPQtP4`
+- [Transclusion is limited by the data model’s composability](notes/zBLUefAuJvhXq4p4HhXJqyK.md) — `zBLUefAuJvhXq4p4HhXJqyK`
+- [Transfer learning](notes/z7ffiDfqTR9pPcEEUUbCL7C.md) — `z7ffiDfqTR9pPcEEUUbCL7C`
+- [Transfer-appropriate processing](notes/z6TYDg3hS2xeHNjpQdNHxss.md) — `z6TYDg3hS2xeHNjpQdNHxss`
+- [Transformer models](notes/z8EwXSsxDUzTtZcDEiGJPKy.md) — `z8EwXSsxDUzTtZcDEiGJPKy`
+- [Translating text to propositions](notes/zFo76if2AUeWkExSCKZtm5g.md) — `zFo76if2AUeWkExSCKZtm5g`
+- [TreeSheets](notes/zUoVqhgFBPcbueZhEiZDkx6.md) — `zUoVqhgFBPcbueZhEiZDkx6`
+- [Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle](notes/z2Pg1CbUyvjV4jEoqmr8Xua.md) — `z2Pg1CbUyvjV4jEoqmr8Xua`
+- [Trout](notes/z8sqcoDuN9qCAYV2s9jTSQf.md) — `z8sqcoDuN9qCAYV2s9jTSQf`
+- [Try deliberately timeboxing tasks too tightly](notes/zPVXGEbXmGdBYUkynE2mbJJ.md) — `zPVXGEbXmGdBYUkynE2mbJJ`
+- [Turkey](notes/zMToYxXYEc6nEpPzEHDi6Hu.md) — `zMToYxXYEc6nEpPzEHDi6Hu`
+- [Turning any web page into the mnemonic medium](notes/zW94dg4Wym9QNwo471EaKpV.md) — `zW94dg4Wym9QNwo471EaKpV`
+- [Turnip](notes/z6MXcAU2oaG4B9XyFvwrz8d.md) — `z6MXcAU2oaG4B9XyFvwrz8d`
+- [Twitter](notes/zNJqkMRE6arYvEtMEJN5kUo.md) — `zNJqkMRE6arYvEtMEJN5kUo`
+- [Twitter harms me](notes/z825BcEeFPY9Nmg6TmTP4z1.md) — `z825BcEeFPY9Nmg6TmTP4z1`
+- [Twitter is a kind of programmable attention](notes/zYHvjdAHV8eKdtFh18LavmM.md) — `zYHvjdAHV8eKdtFh18LavmM`
+- [Twitter is a water cooler](notes/zAzVAQPP8BynSTBmxjzBG3n.md) — `zAzVAQPP8BynSTBmxjzBG3n`
+- [Twitter threads could be an interesting context for the mnemonic medium](notes/zJkR7LEzpMF7NzxuGZb1zwC.md) — `zJkR7LEzpMF7NzxuGZb1zwC`
+- [Two-component model of memory](notes/zCgYSHF9xQSEe71x9ML1NLB.md) — `zCgYSHF9xQSEe71x9ML1NLB`
+- [Two-Way Chanterelle and Pear Bread Stuffing Recipe](notes/zXDfgsPXkzADkk4MhtDp8sm.md) — `zXDfgsPXkzADkk4MhtDp8sm`
+- [Tyler Cowen](notes/zWcfQEgmKi495oFJbgC5hiF.md) — `zWcfQEgmKi495oFJbgC5hiF`
+- [Type foundries](notes/z4hjcvU5usAQpLUAgN38avz.md) — `z4hjcvU5usAQpLUAgN38avz`
+- [Typical Silicon Valley investment sizes could match  NSF early-career grant funding](notes/zP7Rp8F58dpqq1GAkE8EnL3.md) — `zP7Rp8F58dpqq1GAkE8EnL3`
+- [Typical work and performance environments don’t constitute deliberate practice](notes/z5Rvwe2Wo2UvxHxLujUWnsa.md) — `z5Rvwe2Wo2UvxHxLujUWnsa`
+- [Tyranny of formality in interfaces](notes/zPVYHEJdDBoMoQV5pQ4h71S.md) — `zPVYHEJdDBoMoQV5pQ4h71S`
+- [U Chicago Basic Program](notes/zT1cv1jAhsb6rZSfe5NGjB7.md) — `zT1cv1jAhsb6rZSfe5NGjB7`
+- [U Chicago Basic Program - 2022-09-29](notes/zx75NuaVfQPrricUM52CXx.md) — `zx75NuaVfQPrricUM52CXx`
+- [U Chicago Basic Program - 2022-10-05](notes/zTHjcRZewDDv34qrsq2dvyK.md) — `zTHjcRZewDDv34qrsq2dvyK`
+- [U Chicago Basic Program - 2022-10-12](notes/zAqVbknwkvr4eE8GHd4KAJ7.md) — `zAqVbknwkvr4eE8GHd4KAJ7`
+- [U Chicago Basic Program - 2022-10-19](notes/zPdSDa8Gyb9Skv7VRETUHp9.md) — `zPdSDa8Gyb9Skv7VRETUHp9`
+- [U Chicago Basic Program - 2022-10-26](notes/zAyfoHK1UrCjn4ZE2mQmQ8v.md) — `zAyfoHK1UrCjn4ZE2mQmQ8v`
+- [U Chicago Basic Program - 2022-11-02](notes/zTHFmsdQSLKj6dW1E2waY5R.md) — `zTHFmsdQSLKj6dW1E2waY5R`
+- [U Chicago Basic Program – 2022-11-09](notes/z9oonuJtw1SuFRDUBnCfDY5.md) — `z9oonuJtw1SuFRDUBnCfDY5`
+- [Ubiquitous computing](notes/zWDpQbW6cuFcdPtuGGCWHd.md) — `zWDpQbW6cuFcdPtuGGCWHd`
+- [UCSF](notes/zMgUuM2HV2TwmFJ7xyN8UsH.md) — `zMgUuM2HV2TwmFJ7xyN8UsH`
+- [UI speed running problem](notes/zDFeZYrJNvC22USpgZomBbs.md) — `zDFeZYrJNvC22USpgZomBbs`
+- [Unchanging peripheral vision desensitizes](notes/zYLNg1BLCBM9jECoNnHvysL.md) — `zYLNg1BLCBM9jECoNnHvysL`
+- [Understand before you memorize](notes/z4qWMy2PWLmpppQ5JxQXAyc.md) — `z4qWMy2PWLmpppQ5JxQXAyc`
+- [Understanding by Design - Wiggins and McTighe](notes/zEhhkJX9v4jSdcBx7X9Quxk.md) — `zEhhkJX9v4jSdcBx7X9Quxk`
+- [Understanding requires effortful engagement](notes/z8ccRLda8BqJafNxjQBpzis.md) — `z8ccRLda8BqJafNxjQBpzis`
+- [Unflattening - Sousanis](notes/z3xaQfx7wbG2x5659oWQQiw.md) — `z3xaQfx7wbG2x5659oWQQiw`
+- [Unitary Fund](notes/z4Q7LW8yQ9wu8JKfU9zJnPB.md) — `z4Q7LW8yQ9wu8JKfU9zJnPB`
+- [Unity](notes/zJNAXa6GNc9LadRYBSoyQRo.md) — `zJNAXa6GNc9LadRYBSoyQRo`
+- [Unity Microgames](notes/zJedAWTfuuZ1M99y2us61LV.md) — `zJedAWTfuuZ1M99y2us61LV`
+- [Unsatisfactoriness](notes/zVQuo8ZL8VN5HZwfhLYuRwh.md) — `zVQuo8ZL8VN5HZwfhLYuRwh`
+- [Unskillful attention outside of work hours harms attention during work hours](notes/zJwcvZbtq2iQwpd63Go9tD4.md) — `zJwcvZbtq2iQwpd63Go9tD4`
+- [Unusual applications of spaced repetition memory systems](notes/z8v56RCUFx6Zp6sBG6mTL95.md) — `z8v56RCUFx6Zp6sBG6mTL95`
+- [Unusual use cases for Twitter](notes/zKWW6bdPYN9P4PtNAU49dU8.md) — `zKWW6bdPYN9P4PtNAU49dU8`
+- [Up and Down the Ladder of Abstraction - Bret Victor](notes/zT6QcspwtJ55KAasV5jHwjJ.md) — `zT6QcspwtJ55KAasV5jHwjJ`
+- [US Federal Budget](notes/z9e1ZE3NUvYqfGEQPnqxFks.md) — `z9e1ZE3NUvYqfGEQPnqxFks`
+- [Use notes to avoid preconceived conclusions](notes/z6H1QypHEq3vak9sV7XLdKx.md) — `z6H1QypHEq3vak9sV7XLdKx`
+- [Use phones to collect and triage, not (usually) to read](notes/z5WxoE5azJstBPkERETy5kv.md) — `z5WxoE5azJstBPkERETy5kv`
+- [Using Artificial Intelligence to Augment Human Intelligence](notes/z6bg4ptcmNmS355rUvLCBBe.md) — `z6bg4ptcmNmS355rUvLCBBe`
+- [Using machine learning to generate good spaced repetition prompts from explanatory text](notes/zBjh9jUahGSm7VpFtEjvKqT.md) — `zBjh9jUahGSm7VpFtEjvKqT`
+- [Using memory systems to memorize text passages - \[\[Michael Nielsen\]\]](notes/zL6YZAtpNMFV5AmuLrx52hL.md) — `zL6YZAtpNMFV5AmuLrx52hL`
+- [Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen](notes/zT8XEeFLdnpYheco8XxSicY.md) — `zT8XEeFLdnpYheco8XxSicY`
+- [Using spaced repetition with young children](notes/z3YDGbq68pHnAkpo9bjKFZg.md) — `z3YDGbq68pHnAkpo9bjKFZg`
+- [van Gog & Sweller - 2015 - Not New, but Nearly Forgotten](notes/zMjGz9ddgwjxadBRxQCnnWY.md) — `zMjGz9ddgwjxadBRxQCnnWY`
+- [van Gog et al. - 2015 - Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy](notes/zACCVs7DZQCm7H4txDJD134.md) — `zACCVs7DZQCm7H4txDJD134`
+- [Vaughn & Kornell - 2019 - How to activate students’ natural desire to test themselves](notes/zVTjgLMBoowDsAqAj8aZegg.md) — `zVTjgLMBoowDsAqAj8aZegg`
+- [Vaughn Tan](notes/zEHsNy5BYuevCMSBdNzeuS1.md) — `zEHsNy5BYuevCMSBdNzeuS1`
+- [Venture capital](notes/zEMo25xVmzgMPBATqAwsGaz.md) — `zEMo25xVmzgMPBATqAwsGaz`
+- [Vi Hart](notes/zN4gkAXGiK8xUnSujB2xyti.md) — `zN4gkAXGiK8xUnSujB2xyti`
+- [Video calls seem terrible for creative work](notes/zUKBvzuuHd16uuwHLwbK72k.md) — `zUKBvzuuHd16uuwHLwbK72k`
+- [Video games can profit from novel user interface ideas](notes/zSb8QLUvrAwzazjTZe2ogqr.md) — `zSb8QLUvrAwzazjTZe2ogqr`
+- [Video games grew to an enormous industry through slow compounding growth, not a single breakout](notes/zMDuodbAbC3WjFsiT3wkP4t.md) — `zMDuodbAbC3WjFsiT3wkP4t`
+- [Vipassana](notes/z4CkjiFVBwMqfLRdLeXRB1V.md) — `z4CkjiFVBwMqfLRdLeXRB1V`
+- [Virtual reality](notes/z6EwaHmczcN9cwrroigZtb4.md) — `z6EwaHmczcN9cwrroigZtb4`
+- [Vision Pro](notes/z5C2p9LqYPSjhK5eoZ6Z28i.md) — `z5C2p9LqYPSjhK5eoZ6Z28i`
+- [Visual programming](notes/z6t9BxVhtvb1R5KSBxoaYTv.md) — `z6t9BxVhtvb1R5KSBxoaYTv`
+- [Visual speech recognition](notes/zVYCFwNoxCc5iQqqdRk3hap.md) — `zVYCFwNoxCc5iQqqdRk3hap`
+- [Visualizing the Creative Process - \[\[zDuFPECgNEreJth9tFvjWdk:::Daniel Cook\]\]](notes/zLbUCDDYXJMqQDeALaGj4ae.md) — `zLbUCDDYXJMqQDeALaGj4ae`
+- [Vitalik Buterin](notes/zDiSJ3LS2ESqC9L9o3a2XbD.md) — `zDiSJ3LS2ESqC9L9o3a2XbD`
+- [Voice-based interface](notes/zWG9EgWoprv9cbXXkhg8YNS.md) — `zWG9EgWoprv9cbXXkhg8YNS`
+- [Wade-Stein & Kintsch - 2004 - Summary Street](notes/zVK5wwaPssqH5ZoRV2zxYgE.md) — `zVK5wwaPssqH5ZoRV2zxYgE`
+- [Walter Kintsch](notes/z4iLYNrW4FT34UpFsPZtR9h.md) — `z4iLYNrW4FT34UpFsPZtR9h`
+- [Wang et al. - 2021 - Seeing Beyond Expert Blind Spots](notes/zQJ4FjMJkawRqe8hqeMnpQS.md) — `zQJ4FjMJkawRqe8hqeMnpQS`
+- [Wanting - Luke Burgis](notes/zTn2yX8ErYsUwHhkwxg6V56.md) — `zTn2yX8ErYsUwHhkwxg6V56`
+- [Ward Cunningham](notes/zTqQQKSAyVmQWdw4WfSiTBJ.md) — `zTqQQKSAyVmQWdw4WfSiTBJ`
+- [Washington, DC](notes/zv6P5LMQXgGuApqcCATvZV.md) — `zv6P5LMQXgGuApqcCATvZV`
+- [We can develop the mnemonic medium by writing about topics with only moderate domain expertise](notes/zDFA2i1g4uV2wJHMG4nZ7AY.md) — `zDFA2i1g4uV2wJHMG4nZ7AY`
+- [We don’t know how to measure knowledge worker productivity](notes/zUJzDyeg71G9XRAXjgHQS6y.md) — `zUJzDyeg71G9XRAXjgHQS6y`
+- [We lack UI patterns for linked representations for arrangements on a 2D canvas](notes/zXo7vt8C47Wj8Wh2ZNfozZ.md) — `zXo7vt8C47Wj8Wh2ZNfozZ`
+- [We lack UI patterns for non-destructive filtering and rearrangement on a 2D canvas](notes/zSL87LuijMXkMput8dd1f61.md) — `zSL87LuijMXkMput8dd1f61`
+- [We Must Pace the Frontier, Part 2 - Dario Amodei](notes/zBzgVdryWBtiTf5o9ME5vbq.md) — `zBzgVdryWBtiTf5o9ME5vbq`
+- [We shape our tools and thereafter they shape us](notes/zY2z6KJZuH3MeYYZJgJeMcA.md) — `zY2z6KJZuH3MeYYZJgJeMcA`
+- [Web annotation](notes/zUrzTb6eEALyFKLpSxrgLwh.md) — `zUrzTb6eEALyFKLpSxrgLwh`
+- [Web book platforms](notes/zAeG33p9D96d3kEcCCGqAFe.md) — `zAeG33p9D96d3kEcCCGqAFe`
+- [Web books](notes/zJgf3fYv555s984EZUBk9zN.md) — `zJgf3fYv555s984EZUBk9zN`
+- [Web monetization API](notes/zAxqJE5n1LubYSGgBzNMR7C.md) — `zAxqJE5n1LubYSGgBzNMR7C`
+- [Webstrates](notes/z6dYBNwwiFPkvUXRzhWGyQm.md) — `z6dYBNwwiFPkvUXRzhWGyQm`
+- [Week of 2025-09-01 - Working towards prototypes we’re excited to build](notes/zPba5GhACq98v6PGgagY6cE.md) — `zPba5GhACq98v6PGgagY6cE`
+- [Weidinger et al. - 2021 - Ethical and social risks of harm from Language Models](notes/zCiaVt5aUKXeJdVJavESWRU.md) — `zCiaVt5aUKXeJdVJavESWRU`
+- [Weiser - 1999 - computer for the 21st century](notes/zC19qWHvd5Ln8mauXu5HDoP.md) — `zC19qWHvd5Ln8mauXu5HDoP`
+- [Wellner - 1993 - Interacting with paper on the DigitalDesk](notes/z8o1ctQ1wnMfNCabereKd1N.md) — `z8o1ctQ1wnMfNCabereKd1N`
+- [West Point Inn](notes/z3fdMwecQPygpcfxr7G1XF6.md) — `z3fdMwecQPygpcfxr7G1XF6`
+- [wget](notes/zAwYxMocBceQc7ZKxKK8gEm.md) — `zAwYxMocBceQc7ZKxKK8gEm`
+- [What doesn’t work about evergreen notes?](notes/z2mzLQj1e5PycEP9QcA1Kju.md) — `z2mzLQj1e5PycEP9QcA1Kju`
+- [What if the mnemonic medium were reframed as a means to engage more deeply with a text?](notes/zSKTbk3MzrCU4Dv9nFUrqS7.md) — `zSKTbk3MzrCU4Dv9nFUrqS7`
+- [What is my field, anyway?](notes/zXE6D56YvkJ6KvNrbbaoZ1S.md) — `zXE6D56YvkJ6KvNrbbaoZ1S`
+- [What is my personal moral responsibility with respect to AI risk?](notes/z786fRYHHBV9sjFrSQ8eD5b.md) — `z786fRYHHBV9sjFrSQ8eD5b`
+- [What is the causal impact of the mnemonic medium’s review sessions on reader retention?](notes/zuCfBJSkm5BnqC1qw1bLH2.md) — `zuCfBJSkm5BnqC1qw1bLH2`
+- [What kind of memory support do proofs want?](notes/zHfnJGF5Y8e6uMJ2AK3bUR.md) — `zHfnJGF5Y8e6uMJ2AK3bUR`
+- [What kinds of learning will be valuable in a world with powerful AI?](notes/z87oraZZE1ibHPZBJ81KQdo.md) — `z87oraZZE1ibHPZBJ81KQdo`
+- [What might constitute canonical uses of the mnemonic medium?](notes/zGi5kDHJWeKAi2QdPQpNasj.md) — `zGi5kDHJWeKAi2QdPQpNasj`
+- [What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?](notes/zFS2bUsK1vzv1M7cYcMFdCV.md) — `zFS2bUsK1vzv1M7cYcMFdCV`
+- [What the humans like is responsiveness - Sasha Chapin](notes/z3EYnH52WmF3L1DJAJXK43W.md) — `z3EYnH52WmF3L1DJAJXK43W`
+- [What’s the maximum intake rate of an efficient spaced repetition memory system?](notes/zQQjjGJKWXbiA67R4jhzvz8.md) — `zQQjjGJKWXbiA67R4jhzvz8`
+- [When is AGI likely?](notes/zFcfxfF6h9hXTQxzir28p8f.md) — `zFcfxfF6h9hXTQxzir28p8f`
+- [When might desensitization be a useful design goal?](notes/zMMvusvxFasBL7eeDDjpJce.md) — `zMMvusvxFasBL7eeDDjpJce`
+- [Where do ideas come from?](notes/zLg3XjSSrDofz6cW3F6DESx.md) — `zLg3XjSSrDofz6cW3F6DESx`
+- [Why are the Witness’s puzzles more fun than high school math problems?](notes/zSdGqtP5CfTTmTRLJN3cqtg.md) — `zSdGqtP5CfTTmTRLJN3cqtg`
+- [Why don’t more Big Tech employees become gentlemen scholars?](notes/zN5mrK5BRXQ8kVDitRkn3jd.md) — `zN5mrK5BRXQ8kVDitRkn3jd`
+- [Why Greatness Cannot Be Planned - Stanley and Lehman](notes/zUVBM3NDu1efs6vkrUtqz2Z.md) — `zUVBM3NDu1efs6vkrUtqz2Z`
+- [Why Tacit Knowledge is More Important Than Deliberate Practice](notes/z8nxm2UJjjmtYydXaDmaQX9.md) — `z8nxm2UJjjmtYydXaDmaQX9`
+- [Why tech industry is a pop culture](notes/zEGasVPfr727tyB3mCiQEmP.md) — `zEGasVPfr727tyB3mCiQEmP`
+- [Wiki](notes/zRAJLUG6GdBF1hggRgU3LeD.md) — `zRAJLUG6GdBF1hggRgU3LeD`
+- [Wild rice](notes/zDHaFYE7HzVLuKJEMAPYS98.md) — `zDHaFYE7HzVLuKJEMAPYS98`
+- [Wilhelm Wundt](notes/zY6r7EueP6gzc99xg7GJA2Q.md) — `zY6r7EueP6gzc99xg7GJA2Q`
+- [Will generative AI cause catastrophic economic dislocation?](notes/z7NPndYSeqqXdiZMNm6FBNm.md) — `z7NPndYSeqqXdiZMNm6FBNm`
+- [Will Zeng](notes/zLkXgHx1ssD36kFqShmDXYW.md) — `zLkXgHx1ssD36kFqShmDXYW`
+- [Willett et al. - 2023 - high-performance speech neuroprosthesis](notes/zVyrjhxLtNrFoGZ52GnN8cw.md) — `zVyrjhxLtNrFoGZ52GnN8cw`
+- [William James](notes/zNJDGHNVwkpGNq6gMdzAmtE.md) — `zNJDGHNVwkpGNq6gMdzAmtE`
+- [Wines](notes/zQpmSAWDNWB7qEz1xwH2v66.md) — `zQpmSAWDNWB7qEz1xwH2v66`
+- [Winter squash](notes/z1YTLbfC48FAB1UN8M6hr4.md) — `z1YTLbfC48FAB1UN8M6hr4`
+- [Wolf Tivy](notes/zFdjHeXg9d92bJd9hgPHaSP.md) — `zFdjHeXg9d92bJd9hgPHaSP`
+- [Wonder time](notes/z84b5p8KWbFauwLAEkgmfe6.md) — `z84b5p8KWbFauwLAEkgmfe6`
+- [Work with the garage door up](notes/zCMhncA1iSE74MKKYQS5PBZ.md) — `zCMhncA1iSE74MKKYQS5PBZ`
+- [Worked example effect](notes/zD8D8PPRBDEFk3JeM2vaWrn.md) — `zD8D8PPRBDEFk3JeM2vaWrn`
+- [Working memory span is mostly independent of item complexity](notes/zAhASsrt9VhRDzh25hsLsyD.md) — `zAhASsrt9VhRDzh25hsLsyD`
+- [Working on niche, personally-meaningful projects brings weirder, more serendipitous inbounds](notes/zHV89H7dqnrvNvwXHBSGog9.md) — `zHV89H7dqnrvNvwXHBSGog9`
+- [Would people feel more invested in answering mnemonic medium prompts if they input an answer?](notes/zKw85xakkREDvKF17Yo5HmA.md) — `zKw85xakkREDvKF17Yo5HmA`
+- [Would spaced repetition memory systems perform better with varied question texts?](notes/z2HrihbnTYxjcu382ihWE9P.md) — `z2HrihbnTYxjcu382ihWE9P`
+- [Write about what you read to internalize texts deeply](notes/zB74H9CuWrosEuqve7jZyCo.md) — `zB74H9CuWrosEuqve7jZyCo`
+- [Write notes for yourself by default, disregarding audience](notes/zXDPrYcxUSZbF5M8vM5Y1U9.md) — `zXDPrYcxUSZbF5M8vM5Y1U9`
+- [Write-only Twitter interfaces](notes/zDPyE5qWzyomXmusoUSSop6.md) — `zDPyE5qWzyomXmusoUSSop6`
+- [Writing as knowledge transformation](notes/zVafSjUj8WGLb1Jn75DuEN4.md) — `zVafSjUj8WGLb1Jn75DuEN4`
+- [Writing forces sharper understanding](notes/zRbqwbnhmVdfLtKxMCibMoX.md) — `zRbqwbnhmVdfLtKxMCibMoX`
+- [Writing good prompts for others is likely harder than writing good prompts for oneself](notes/z38RfesDX92VLV4En1AuMSv.md) — `z38RfesDX92VLV4En1AuMSv`
+- [Writing good spaced repetition memory prompts is hard](notes/zKy4FsHTcf8LdkgXkMueeGL.md) — `zKy4FsHTcf8LdkgXkMueeGL`
+- [Writing non-technical mnemonic texts requires extra concept handles](notes/z3w52NBYgQLoAwL6AYG4197.md) — `z3w52NBYgQLoAwL6AYG4197`
+- [Writing notes to think vs writing notes to produce writing](notes/zQN3ijoEKbiAEEmPhFsUhEu.md) — `zQN3ijoEKbiAEEmPhFsUhEu`
+- [Writing one’s own spaced repetition prompts seems to promote understanding](notes/zL3dp2Zri9y1wHKC5NZNA53.md) — `zL3dp2Zri9y1wHKC5NZNA53`
+- [Writing prompts to emotionally reconnect](notes/zCDBNecvwPJh3rFxyjsuNYg.md) — `zCDBNecvwPJh3rFxyjsuNYg`
+- [Wu wei](notes/zUiXjdD4w8dAAxso2GixujV.md) — `zUiXjdD4w8dAAxso2GixujV`
+- [Wylie & Chi - 2014 - Self-Explanation Principle in Multimedia Learning](notes/zAxLfuxcLpv4Mry6AqnhWbp.md) — `zAxLfuxcLpv4Mry6AqnhWbp`
+- [Xanadu](notes/z2gtkYuFiKaWMw7g4oHHUx5.md) — `z2gtkYuFiKaWMw7g4oHHUx5`
+- [Xerox PARC](notes/zDJ7GjZDcsc6d33FBWJPxyc.md) — `zDJ7GjZDcsc6d33FBWJPxyc`
+- [Y Combinator](notes/z9MxCsvv8DcHndqRECbxrRi.md) — `z9MxCsvv8DcHndqRECbxrRi`
+- [Yann LeCun](notes/zX5joMB2udc23Dd5WXkFvs3.md) — `zX5joMB2udc23Dd5WXkFvs3`
+- [Ye et al. - 2022 - Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling](notes/zGrLCQ873eCpFvTsZoMRCbE.md) — `zGrLCQ873eCpFvTsZoMRCbE`
+- [Yeo, D. J., & Fazio, L. K. (2019). The optimal learning strategy depends on learning goals and processes: Retrieval practice versus worked examples. Journal of Educational Psychology, 111(1), 73–90](notes/zLXN7M8jgARxLcNdTnWS4yU.md) — `zLXN7M8jgARxLcNdTnWS4yU`
+- [Yosemite](notes/zGXYuqwQrURNMNLVQL38W74.md) — `zGXYuqwQrURNMNLVQL38W74`
+- [Yoshua Bengio](notes/z6HyvBW6p5iCL2AXoyovgiT.md) — `z6HyvBW6p5iCL2AXoyovgiT`
+- [YouDao Smart Lamp](notes/zGsMsHrMT4TuMCdiv2KUM8j.md) — `zGsMsHrMT4TuMCdiv2KUM8j`
+- [Young ginger](notes/z62vuQTqxE2xNQdsoacgNzD.md) — `z62vuQTqxE2xNQdsoacgNzD`
+- [Yusuf Ahmad](notes/zDCT5j1HWgRSwqAoxxBYW4H.md) — `zDCT5j1HWgRSwqAoxxBYW4H`
+- [Yuval Milo](notes/z6n534pHViCYPsUJekGuiJA.md) — `z6n534pHViCYPsUJekGuiJA`
+- [Zettelkasten](notes/zDcuS8A5uxGR8hQygsqP83A.md) — `zDcuS8A5uxGR8hQygsqP83A`
+- [zk-SNARK](notes/zQ4STzSX5ap2h76XYrURkt4.md) — `zQ4STzSX5ap2h76XYrURkt4`
+- [Zoomable user interfaces](notes/zGMix6XcAWcdb34egXxaxQQ.md) — `zGMix6XcAWcdb34egXxaxQQ`
+- [§Corporate research lab practices](notes/zKHWU8WK3KKy9peGmq1nTwi.md) — `zKHWU8WK3KKy9peGmq1nTwi`
+- [§Enabling environments, games, and the Primer](notes/zGSGS1UHDogPKtvZB5hdT2A.md) — `zGSGS1UHDogPKtvZB5hdT2A`
+- [§Inboxes and attention management](notes/zShQzFXDGrA1bTMCnbM9Qud.md) — `zShQzFXDGrA1bTMCnbM9Qud`
+- [§Knowledge work as serious discipline](notes/zAVF3mepMcuTWVUJaeHTL77.md) — `zAVF3mepMcuTWVUJaeHTL77`
+- [§Note-writing systems](notes/zEZi3ytBhZHHweRYNAosQ1g.md) — `zEZi3ytBhZHHweRYNAosQ1g`
+- [§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)](notes/zBmSSpM1WfFDehxNCBcqSZp.md) — `zBmSSpM1WfFDehxNCBcqSZp`
+- [§Theory of vacation](notes/z6smX7pT8y6cNnhRXiRPzv3.md) — `z6smX7pT8y6cNnhRXiRPzv3`
+- [§What’s top of mind](notes/zPKTSiU725W9WQCqoVPBcxm.md) — `zPKTSiU725W9WQCqoVPBcxm`
+- [“5-year whiskey,” after David Holz](notes/z31USob4HPLgMVQJBHhobd6.md) — `z31USob4HPLgMVQJBHhobd6`
+- [“Better note-taking” misses the point; what matters is “better thinking”](notes/zAf4oNSV9qB38ncSvYEZGAb.md) — `zAf4oNSV9qB38ncSvYEZGAb`
+- [“Chunks” in human cognition](notes/zXxUPAFZBthh97wAKBEj7Tq.md) — `zXxUPAFZBthh97wAKBEj7Tq`
+- [“Find the fun”](notes/zHAGZzVW1jygpT2SoFXZwSA.md) — `zHAGZzVW1jygpT2SoFXZwSA`
+- [“I don’t want books to ‘do things to me’”](notes/zVoYnT5qJHbUvuNfjU5BXxt.md) — `zVoYnT5qJHbUvuNfjU5BXxt`
+- [“Primer” is an unsituated framing](notes/zRsPEq4jnL4y1FXyPi27Epn.md) — `zRsPEq4jnL4y1FXyPi27Epn`
+- [“Putting a text into your own words” is in some sense the literal process of learning from text](notes/zTnjFc5SoGEAQxrnq934FLZ.md) — `zTnjFc5SoGEAQxrnq934FLZ`
+- [“Research intimacy” and memory](notes/zPeJZZKZQ5Rs2Xg8F2SPeRe.md) — `zPeJZZKZQ5Rs2Xg8F2SPeRe`

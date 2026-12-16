@@ -1,0 +1,50 @@
+{
+  "slug": "zWBf9to9Ye3jBWqybfU1Q5w",
+  "title": "OpenAI",
+  "contentMarkdown": "# OpenAI\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "<http://autonki.com> from Sunny Chen at [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4",
+      "linkingNoteSlug": "zd4676MfH9HmGKhuneoHTZ",
+      "contextBlocks": [
+        "[[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] from [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]], released March 2023."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "n.b. signed by Yoshua Bengio and Stuart Russell; also [[Michael Nielsen]]; alongside plenty of charlatans and nakedly self-interested [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]] competitors"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dot",
+      "linkingNoteSlug": "zBmgU9c2rjvApZvTa68YfAr",
+      "contextBlocks": [
+        "I’m worried that there isn’t enough differentiation here to be defensible vs. [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]]. I think it’s pretty likely that they’ll launch memory-like features in the coming months; and the ChatGPT app is in a strong position to provide the same system context that Dot can provide. And it seems pretty likely that they’ll do some of the rest of it, too. I wouldn’t want to be in these founders’ shoes."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anthropic AI",
+      "linkingNoteSlug": "zBkj4qct8s9Z7bH6jUkGEdi",
+      "contextBlocks": [
+        "AI research lab founded by many departing employees of [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]], including [[Chris Olah]] and [[Catherine Olsson]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

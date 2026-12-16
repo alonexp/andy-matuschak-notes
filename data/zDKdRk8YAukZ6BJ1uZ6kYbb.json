@@ -1,0 +1,30 @@
+{
+  "slug": "zDKdRk8YAukZ6BJ1uZ6kYbb",
+  "title": "O’Reilly et al. - 2004 - Reading Strategy Training",
+  "contentMarkdown": "# O’Reilly et al. - 2004 - Reading Strategy Training\n\n```yaml\nreferenceArchiveUUID: \"f5fcb70e-f1d0-47fa-b9e5-075d9616b045\"\nfullTitle: \"Reading Strategy Training: Automated Verses Live\"\nauthors: [\"Tenaha O’Reilly\",\"Grant P Sinclair\",\"Danielle S McNamara\"]\n```\n\nDemonstrates that [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]], a system which attempts to automate [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategies training, performs about as well as the training delivered by humans in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]. In this experiment, there’s moderate improvement, but only for text-based questions.\n\nStudents are given a knowledge test, as in (McNamara, 2004), but no extended analysis here about high-vs-low-knowledge students, other than a note that high-knowledge students performed better.\n![](BearImages/63C7801F-5AFE-4695-951B-B1028543173A/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Self-explanation",
+      "linkingNoteSlug": "zCQYRYZTQRmrR4bFGCzCMkR",
+      "contextBlocks": [
+        "[[zDKdRk8YAukZ6BJ1uZ6kYbb:::O’Reilly et al. - 2004 - Reading Strategy Training]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "iSTART",
+      "linkingNoteSlug": "zVXYW2pJPC8iY8JhCCRKbMp",
+      "contextBlocks": [
+        "[[zDKdRk8YAukZ6BJ1uZ6kYbb:::O’Reilly et al. - 2004 - Reading Strategy Training]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVXYW2pJPC8iY8JhCCRKbMp",
+    "zCQYRYZTQRmrR4bFGCzCMkR",
+    "z7FLRWQNjaUQSvRQJYiqNQm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

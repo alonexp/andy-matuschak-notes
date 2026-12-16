@@ -1,0 +1,29 @@
+{
+  "slug": "zTN1FzV6WJG4xZX4DGGPhCd",
+  "title": "Hickory Training",
+  "contentMarkdown": "# Hickory Training\n\nDefunct startup which attempted to sell a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] as a service to companies, for training purposes. The CEO was {[[zV7tdLF8wT7YDsN7xuMfxJB:::Brian Tobal]]}. [☉](orbit://task/y6NDntkSUEykiFFYJZF-2g)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Brian Tobal",
+      "linkingNoteSlug": "zV7tdLF8wT7YDsN7xuMfxJB",
+      "contextBlocks": [
+        "Former CEO of [[zTN1FzV6WJG4xZX4DGGPhCd:::Hickory Training]] and head of academics at Flatiron School."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enterprise learning and development",
+      "linkingNoteSlug": "z8PU9NTXbMBUi3dGX9xjVtU",
+      "contextBlocks": [
+        "[[zTN1FzV6WJG4xZX4DGGPhCd:::Hickory Training]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zV7tdLF8wT7YDsN7xuMfxJB"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "zH26uarYCm9y6tqzuxaGUzt",
+  "title": "Execute Program’s lessons assume solid recall of prior material",
+  "contentMarkdown": "# Execute Program’s lessons assume solid recall of prior material\n\nLessons in [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] contain few reminders of prior material: they’re short and focused. Each lesson is written with the assumption that the reader’s already learned *and retained* material from all its prerequisites. And the assumption is enforced by the reading environment: [[zHLWyC5LVXZLWE9RmoC1gua:::Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites]].\n\nI asked [[Gary Bernhardt]] for specifics on how this assumption shapes his writing. It’s a little unclear: Gary had already preferred to write in this style—Execute Program just systematizes it.\n\nAccording to their interface: “That [assumption] allows us to write shorter lessons with fewer reminders of ideas you already learned. It also makes you less likely to get stuck in the new lessons.”\n![](BearImages/81B99A37-9982-456B-BC89-80CAB31D5A31/17C47714-3E7E-46C0-8DF7-E8F7030E40E4.png)\n\n---\n\nQ. How do Execute Program’s lessons enforce the assumption that students recall all prior material?\nA. [[Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites]] [☉](orbit://task/asrGcvSuTU-NVumrN5aATw)\n\n---\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Execute Program",
+      "linkingNoteSlug": "zSsjk5UvNPGrYp8B6DEFCMS",
+      "contextBlocks": [
+        "[[zH26uarYCm9y6tqzuxaGUzt:::Execute Program’s lessons assume solid recall of prior material]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites",
+      "linkingNoteSlug": "zHLWyC5LVXZLWE9RmoC1gua",
+      "contextBlocks": [
+        "This allows course designers to write more focused lessons: [[zH26uarYCm9y6tqzuxaGUzt:::Execute Program’s lessons assume solid recall of prior material]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic texts could be serialized in small sections over time, timed to reader recall",
+      "linkingNoteSlug": "zJaSxZHpWr5fq7vQtHUVuMp",
+      "contextBlocks": [
+        "[[zH26uarYCm9y6tqzuxaGUzt:::Execute Program’s lessons assume solid recall of prior material]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons are quite short",
+      "linkingNoteSlug": "zLnMMGiCT6xDjMfMurTzKjs",
+      "contextBlocks": [
+        "This brevity is possible in part because [[zH26uarYCm9y6tqzuxaGUzt:::Execute Program’s lessons assume solid recall of prior material]], but I feel the presence of the interactive prompts may be doing more work. The author doesn’t need to spend as much time describing the concept because the reader’s about to experience it for themselves. This relates to a few phenomena I’ve written about:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "zHLWyC5LVXZLWE9RmoC1gua",
+    "Gary Bernhardt"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

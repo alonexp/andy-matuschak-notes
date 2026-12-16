@@ -1,0 +1,18 @@
+{
+  "slug": "zU1bKxJc9hY14jVWFXgPTJL",
+  "title": "Spaced repetition and knowledge modeling",
+  "contentMarkdown": "# Spaced repetition and knowledge modeling\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "The fix in such instances is simple: break the question down into multiple simpler questions. Then, perhaps, add another question which integrates those two simpler questions. (This seems like an opportunity for [[zU1bKxJc9hY14jVWFXgPTJL:::Spaced repetition and knowledge modeling]]). The process of writing questions which focus precisely on one idea does seem to help sharpen my focus on the key elements of a topic (one angle on [[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

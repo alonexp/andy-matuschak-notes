@@ -1,0 +1,20 @@
+{
+  "slug": "zHZZjAusPHXwY3T3Gidiwda",
+  "title": "Seymour Papert",
+  "contentMarkdown": "# Seymour Papert\n\nSee eg [[zLnxL9ir9d5SE4hqSHkkAqR:::Logo]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Seymour Papert - 2005 - You Can’t Think About Thinking Without Thinking About Thinking About Something",
+      "linkingNoteSlug": "zLbEbS51U3uruKzgVusR5kf",
+      "contextBlocks": [
+        "At the very end of his career, [[zHZZjAusPHXwY3T3Gidiwda:::Seymour Papert]] briefly discusses the challenges of LOGO’s adoption in secondary schools. The central point is reflected in the title: people are confused about exactly what LOGO is for, and what it’s supposed to do. He claims, e.g. in another article “Teaching Children Thinking,” that the purpose of these materials is to develop general critical thinking skills. People don’t understand the relationship of the programming and the robotics to these claims. The central notion is that those topics are a medium through which analytical thinking can be explored."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLnxL9ir9d5SE4hqSHkkAqR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

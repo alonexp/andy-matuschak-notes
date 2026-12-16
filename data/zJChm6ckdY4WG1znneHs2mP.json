@@ -1,0 +1,28 @@
+{
+  "slug": "zJChm6ckdY4WG1znneHs2mP",
+  "title": "GitCoin",
+  "contentMarkdown": "# GitCoin\n\nExperimental platform executing [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]]. Their online platform focuses on crypto open-source projects.\n\nThey’ve run a pilot funding local Colorado businesses: [Downtown Stimulus](https://downtownstimulus.com)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Quadratic funding of public goods",
+      "linkingNoteSlug": "z4K9PDXjy4z5Sa9KkJdKY4f",
+      "contextBlocks": [
+        "[[zJChm6ckdY4WG1znneHs2mP:::GitCoin]] has experimentally implemented this procedure using funds provided by the Ethereum Foundation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quadratic funding lacks incentives to compensate researchers for pre-proposal speculative work",
+      "linkingNoteSlug": "zWNRA7LLehNAmCjMTFiV2np",
+      "contextBlocks": [
+        "One solution might be to use a strategy common among academics: write grants about work that’s already done; use grant money to fund a future project. Kumar of [[zJChm6ckdY4WG1znneHs2mP:::GitCoin]] reports that QF rounds seem to additionally compensate project leads according to their past contributions."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4K9PDXjy4z5Sa9KkJdKY4f"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

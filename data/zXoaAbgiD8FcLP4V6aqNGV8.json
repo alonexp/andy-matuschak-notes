@@ -1,0 +1,20 @@
+{
+  "slug": "zXoaAbgiD8FcLP4V6aqNGV8",
+  "title": "AI capabilities research seems to be outpacing AI alignment research",
+  "contentMarkdown": "# AI capabilities research seems to be outpacing AI alignment research\n\nThis is mostly just my impression as someone who’s passively been watching these fields for ~15 years. There have been a few smallish wins for [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]]\n\nMatthew Barnett [suggests](https://twitter.com/MatthewJBar/status/1643775722564235265?s=20) that maybe this isn’t so: if it were true, we should be seeing models become successively more misaligned, and that’s not what we see. But that’s probably mostly explained by the fact that companies weren’t trying very hard to align their models until recently.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "[[zXoaAbgiD8FcLP4V6aqNGV8:::AI capabilities research seems to be outpacing AI alignment research]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWdH18WY84nxY2YhLVyCyX6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

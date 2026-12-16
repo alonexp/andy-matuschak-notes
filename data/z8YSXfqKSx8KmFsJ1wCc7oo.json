@@ -1,0 +1,37 @@
+{
+  "slug": "z8YSXfqKSx8KmFsJ1wCc7oo",
+  "title": "Hypermedia",
+  "contentMarkdown": "# Hypermedia\n\n[[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]], generalized to all media forms (imagery, sound, video, etc). Coined by [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]].\n\n## References\n\nNelson, T. H. (1965). Complex information processing: A file structure for the complex, the changing and the indeterminate. Proceedings of the 1965 20th National Conference, 84–100. <https://doi.org/10.1145/800197.806036>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Hypertext",
+      "linkingNoteSlug": "zSzTnYqKsHgyS8ExW92gUpU",
+      "contextBlocks": [
+        "Text interconnected with other text by links. Term coined by [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]. The documents may themselves be interactive apart from the links. See also [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?",
+      "linkingNoteSlug": "zH1bZwLyBbHHT7yDpahUgN5",
+      "contextBlocks": [
+        "This paper reframes work on [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] in terms of a critique of today’s ubiquitous software model, which separates apps from documents and renders the former opaque and immutable. Apps are monolithic and can’t be generally recombined or reprogrammed by users, except through limited, ad-hoc channels. The authors suggest we should revive the classical aspirations of [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]], which unify program and document into a negotiable medium:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Bouvin & Klokmose - 2016 - Classical Hypermedia Virtues on the Web with Webstrates",
+      "linkingNoteSlug": "zPef3p4uE2ekf3gmun9CEw1",
+      "contextBlocks": [
+        "This paper frames the aims of [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] in the context of classical [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]]: recombining the viewer and the editor, and using transclusion to add some of the more complex representations (e.g. bidirectional links)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSzTnYqKsHgyS8ExW92gUpU",
+    "zSYx6qqLStC6TVg4uDDNXAf"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

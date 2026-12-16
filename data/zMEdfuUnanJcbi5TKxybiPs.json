@@ -1,0 +1,37 @@
+{
+  "slug": "zMEdfuUnanJcbi5TKxybiPs",
+  "title": "Thought Saver",
+  "contentMarkdown": "# Thought Saver\n\n[[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] created by Spencer Greenburg and associates. Includes support for widgets so that it functions as a host for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]].\n\nCEO: Flo Hinder\n\n## Mnemonic medium implementation\n\nLike the mnemonic medium, it offers support to authors via embedded iframes on web pages. The model seems a bit different. After I answered the first set of questions, it appears that all the prompts were added to my collection.\n\nIt looks like it makes no attempt to share progress between the iframes. In fact, I don’t think in-essay interactions are saved at all.\n\n## Examples\n\n*   [How You Can Gain Self Control Without “Self-Control” - LessWrong](https://www.lesswrong.com/posts/JgBBuDf5uZHmpEMDs/how-you-can-gain-self-control-without-self-control?fbclid=IwAR0l3rYpwzFgTOMQ5CPRy6zzz8Pte0A1jlPyPQSGiJ5vIG5UioNZK2_nNxI)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zMEdfuUnanJcbi5TKxybiPs:::Thought Saver]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Substantive examples of the mnemonic medium",
+      "linkingNoteSlug": "z7tvoovbepeoM99XZCSntef",
+      "contextBlocks": [
+        "[[zMEdfuUnanJcbi5TKxybiPs:::Thought Saver]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spencer Greenberg",
+      "linkingNoteSlug": "z8TRHwMaCi3hxaJWcgfshny",
+      "contextBlocks": [
+        "Ex-trader, now para-academic in psychology. Has a startup foundry focused along the lines of translational psychology, and which has produced, among other ventures, [[zMEdfuUnanJcbi5TKxybiPs:::Thought Saver]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zKPv6qkSErdRGqyryvgS2wS"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

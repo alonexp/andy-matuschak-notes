@@ -1,0 +1,60 @@
+{
+  "slug": "z6n534pHViCYPsUJekGuiJA",
+  "title": "Yuval Milo",
+  "contentMarkdown": "# Yuval Milo\n\nIsraeli masters student at Tel Aviv University (as of 2021). Interested in machine learning and natural language processing; has been digging into [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs may perform better when given prompt-writing principles",
+      "linkingNoteSlug": "zPXE9jtKyU7AQRBmAUQrbWQ",
+      "contextBlocks": [
+        "This suggestion was first made to me by someone on Twitter (I’m sorry, I can’t find the message!), and then again with a concrete prompt by [[z6n534pHViCYPsUJekGuiJA:::Yuval Milo]] in May 2023."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Framing prompt generation as a filtering problem on reinforcement targets",
+      "linkingNoteSlug": "zH8aesAjdej6KjCrPA8cAMi",
+      "contextBlocks": [
+        "Realized this during my [[2021-09-06]] call with [[z6n534pHViCYPsUJekGuiJA:::Yuval Milo]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "20230614114329",
+      "linkingNoteSlug": "zNrbNY8yd2LYBRkqdcs5roJ",
+      "contextBlocks": [
+        "Using some bits here from a prompt sent to me by [[z6n534pHViCYPsUJekGuiJA:::Yuval Milo]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "20230614100259",
+      "linkingNoteSlug": "zXXivCExZQX6jNYeN3r1D1V",
+      "contextBlocks": [
+        "This prompt is loosely inspired by a different prompt sent to me by [[z6n534pHViCYPsUJekGuiJA:::Yuval Milo]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "20230614123022",
+      "linkingNoteSlug": "zBSKRS5A7XtzLeJazV3jPc5",
+      "contextBlocks": [
+        "Some elements here are derived from a prompt sent to me by [[z6n534pHViCYPsUJekGuiJA:::Yuval Milo]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "20230614095308",
+      "linkingNoteSlug": "zQeMonXoPn55MAr1v8Qu776",
+      "contextBlocks": [
+        "I used some elements here of a different prompt sent to me by [[z6n534pHViCYPsUJekGuiJA:::Yuval Milo]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

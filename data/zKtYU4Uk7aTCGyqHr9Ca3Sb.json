@@ -1,0 +1,59 @@
+{
+  "slug": "zKtYU4Uk7aTCGyqHr9Ca3Sb",
+  "title": "Tools for thought should be evaluated in the context of intrinsically meaningful purposes",
+  "contentMarkdown": "# Tools for thought should be evaluated in the context of intrinsically meaningful purposes\n\nWe don’t evaluate [[z2cqApsmXfT4gQ678JLXXNr:::Mathematica]] by asking how many students use it, by asking about its impact on test scores, or by measuring how much faster it helps people solve problems. Those are all relevant proxies, to varying degrees, but they’re not the tool’s actual purpose. Mathematica was created as part of Wolfram’s research into symbolic manipulation and automata, then eventually expanded to empower mathematicians and scientists in general. Its utility function is, roughly: how many powerful insights does it enable on the margin?\n\nRelatedly, it’s tempting to evaluate the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] by asking how much people remember after reading a text. But its real purpose is to enable people to do more of whatever they find most meaningful, to help them become more themselves. We’ll need to find some way to evaluate that metric.\n\nIf we want to offer some kind of secular [[z2nUCgx2yYZFT1zaFSocZop:::Transcendental narrative]], we must ultimately evaluate all our work relative to that—relative to giving meaning, relating people to the world, organizing how people live, etc. Sure, we’ll need proxy metrics, but that’s all they’ll be. A focus on this purpose erases distinctions between “content” and “tools” and pushes us to pursue ideas that will better deliver meaning.\n\nBetter framings include:\n\n*   how many Sistine Chapel ceilings are created per generation? (per Alan)\n*   creating [[zWxp9Cw9Nc7ixAGAaXwqq3H:::The Primer++]] or the Dynabook++\n*   creating extremely high-growth environments, and corresponding bridges into action based on that growth ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]])\n*   [[zyjePyZ77P2BfdkRBuQB2x:::Designing new enabling environments can be framed as designing a University++]]\n\nIn this sense, “[[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]” is a somewhat distorting term. It pushes us to think about “thought” as the end-goal. We’re really trying to construct “contexts for meaning.” Note too that a “context” could be a plain old-fashioned essay!\n\nRelated: [[zaDSgGYrcUSuQty6WSMm2H:::Most experimental psychology on learning involves people learning things they don’t care about]]\n\n---\n\n## References\n\n<https://github.com/mnielsen/tpft/blob/master/big_picture.md>\n\n> *   What is the hi\u0016ghest-growth environment for individuals and groups? What does this project look like, conceived of as an (extremely unusual) online class?\n> *   Is it possible to help create super-empowered subversive individuals who believe in their own ability to have a meaningful impact on important problems?\n> *   What do MOOCs really want to be? + How to reinvent Universities? What does University++ look like? + What does the Primer++ or Dynabook++ look like? + How many Sistine Chapel Ceilings per lifetime?\n\nKay, A. C. (1972). A Personal Computer for Children of All Ages. Proceedings of the ACM Annual Conference - Volume 1. <https://doi.org/10.1145/800193.1971922>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The dominant culture around spaced repetition memory systems is fixated on meaningless goals",
+      "linkingNoteSlug": "z4ULp2KUgq3hBCJMWTUnLDX",
+      "contextBlocks": [
+        "[[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but retention is not valuable for its own sake. Memory is valuable insofar as it helps people do whatever gives their lives meaning: [[zKtYU4Uk7aTCGyqHr9Ca3Sb:::Tools for thought should be evaluated in the context of intrinsically meaningful purposes]]. Unfortunately, the dominant culture around memory systems veers heavily toward memory for its own sake."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[zKtYU4Uk7aTCGyqHr9Ca3Sb:::Tools for thought should be evaluated in the context of intrinsically meaningful purposes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most experimental psychology on learning involves people learning things they don’t care about",
+      "linkingNoteSlug": "zaDSgGYrcUSuQty6WSMm2H",
+      "contextBlocks": [
+        "[[zKtYU4Uk7aTCGyqHr9Ca3Sb:::Tools for thought should be evaluated in the context of intrinsically meaningful purposes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Recall rates are a misleading proxy for more meaningful goals of the mnemonic medium",
+      "linkingNoteSlug": "zQT9UFGCjoZ9RLPtuHzMGhd",
+      "contextBlocks": [
+        "Since the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] generates tons of data about what and when people remember, it’s tempting to focus on that data to understand how to improve the medium. But the real goal here isn’t to help people memorize things. It’s to augment people’s capacity to do things they find deeply meaningful, whatever those are: [[zKtYU4Uk7aTCGyqHr9Ca3Sb:::Tools for thought should be evaluated in the context of intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We can develop the mnemonic medium by writing about topics with only moderate domain expertise",
+      "linkingNoteSlug": "zDFA2i1g4uV2wJHMG4nZ7AY",
+      "contextBlocks": [
+        "If you’re developing an interface that gets its power by reifying deep ideas about a medium (like Logo), you need deep expertise in that medium to reify the right ideas. Papert didn’t have that. By contrast, the mnemonic medium primarily reifies ideas about memory, theory of knowledge, habits, etc—not ideas about quantum computing. QCVC does explore a serious question in quantum computing (“what kinds of computers would aliens have?”). That was essential to our (hence readers’) investment in the piece. We also need moderate expertise to write good questions and to evaluate the impact of our work ([[zKtYU4Uk7aTCGyqHr9Ca3Sb:::Tools for thought should be evaluated in the context of intrinsically meaningful purposes]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2cqApsmXfT4gQ678JLXXNr",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z2nUCgx2yYZFT1zaFSocZop",
+    "zWxp9Cw9Nc7ixAGAaXwqq3H",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "zyjePyZ77P2BfdkRBuQB2x",
+    "z88M2wwQ8FggV7p8Wu1b8LG",
+    "zaDSgGYrcUSuQty6WSMm2H"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

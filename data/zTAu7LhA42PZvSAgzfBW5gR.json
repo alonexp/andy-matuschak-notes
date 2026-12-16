@@ -1,0 +1,23 @@
+{
+  "slug": "zTAu7LhA42PZvSAgzfBW5gR",
+  "title": "Impact of background music on cognition",
+  "contentMarkdown": "# Impact of background music on cognition\n\nBackground music sometimes seems to produce distraction; other times it seems to help produce flow. In my personal experience, it’s easier for me to stay focused while programming with music, but it’s easier to read and write in silence.\n\nThe evidence here is mostly modest and contradictory.\n\nGwern has assembled a great bibliography: [Music and distraction · Gwern.net](https://www.gwern.net/Music-distraction)\n\nReview: [[zLxw56HtAE43KjEpmzs2mXJ:::Kämpfe et al. - 2011 - The impact of background music on adult listeners]]\n\n## Writing\n\n[[Ransdell, S. E., & Gilroy, L. (2001). The effects of background music on word processed writing. *Computers in Human Behavior*, 8.]]\n(speech): [[zFfFLhCsQjasB5EwtjhQboT:::Sörqvist et al. - 2012 - Disruption of writing processes by the semanticity of background speech]]\n\n## Programming\n\n[[zXU2b8eGnXohPHL6abF6uNH:::Lesiuk - 2005 - effect of music listening on work performance]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Kämpfe et al. - 2011 - The impact of background music on adult listeners",
+      "linkingNoteSlug": "zLxw56HtAE43KjEpmzs2mXJ",
+      "contextBlocks": [
+        "Review of research around [[zTAu7LhA42PZvSAgzfBW5gR:::Impact of background music on cognition]]. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLxw56HtAE43KjEpmzs2mXJ",
+    "Ransdell, S. E., & Gilroy, L. (2001). The effects of background music on word processed writing. *Computers in Human Behavior*, 8.",
+    "zFfFLhCsQjasB5EwtjhQboT",
+    "zXU2b8eGnXohPHL6abF6uNH"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

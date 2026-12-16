@@ -1,0 +1,29 @@
+{
+  "slug": "zASrUgV82dsvB2ZzJ39WmTP",
+  "title": "Question-writing in the mnemonic medium may help the writer think about their topic",
+  "contentMarkdown": "# Question-writing in the mnemonic medium may help the writer think about their topic\n\nBecause [[zRbqwbnhmVdfLtKxMCibMoX:::Writing forces sharper understanding]], many thinkers will write an essay or a book in order to more deeply understand a topic. For similar reasons, writing questions in the mnemonic medium likely also helps writers understand their topic more deeply.\n\nWriting effective questions requires you to develop clear theories about what’s important. It requires you to more formally structure knowledge that might have been more loosely represented in the prose. Because it readers will memorize the cards you write, it pushes authors to carefully frame their claims: is that really the canonically “correct” answer to this question?\n\nI might summarize all that by saying that authors in the mnemonic medium must develop more formal theories of knowledge around their topic.\n\nSee also [[Log: writing in the mnemonic medium]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zASrUgV82dsvB2ZzJ39WmTP:::Question-writing in the mnemonic medium may help the writer think about their topic]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We can develop the mnemonic medium by writing about topics with only moderate domain expertise",
+      "linkingNoteSlug": "zDFA2i1g4uV2wJHMG4nZ7AY",
+      "contextBlocks": [
+        "That said, domain-level expertise is likely a force multiplier: [[zASrUgV82dsvB2ZzJ39WmTP:::Question-writing in the mnemonic medium may help the writer think about their topic]], which will in turn help them push on the medium in more interesting ways. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRbqwbnhmVdfLtKxMCibMoX",
+    "Log: writing in the mnemonic medium"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

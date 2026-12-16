@@ -1,0 +1,18 @@
+{
+  "slug": "zFkZXm2t1D4FAGGrBUUHNz4",
+  "title": "Item response theory",
+  "contentMarkdown": "# Item response theory\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ye et al. - 2022 - Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling",
+      "linkingNoteSlug": "zGrLCQ873eCpFvTsZoMRCbE",
+      "contextBlocks": [
+        "Their approach is to stratify the items into “difficulty groups” based on their initial recall rate taken across the population of users. Then they can fit half-life parameters for subsequent events using pooled groups of users. One can imagine, [[zFkZXm2t1D4FAGGrBUUHNz4:::Item response theory]]-style, adding an extra per-user “ability”/“familiarity” parameter as well."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

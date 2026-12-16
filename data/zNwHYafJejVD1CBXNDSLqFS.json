@@ -1,0 +1,60 @@
+{
+  "slug": "zNwHYafJejVD1CBXNDSLqFS",
+  "title": "Anderson et al. - 1996 - Situated Learning and Education",
+  "contentMarkdown": "# Anderson et al. - 1996 - Situated Learning and Education\n\n```yaml\nreferenceArchiveUUID: \"e90f1ff1-1d47-4dff-92d9-b3a0722b5353\"\nfullTitle: \"Situated Learning and Education\"\nauthors: [\"John R. Anderson\",\"Lynne M. Reder\",\"Herbert A. Simon\"]\n```\n\nCriticism of [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and in particular [[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]], from [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]].\n\nThey rightly point out that [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] adherents have thrown out the empirical base of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]. Yes, knowledge is contextual, but not entirely so—[[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] does exist, modulated by many factors. Abstract learning can in fact be more effective than concrete/specific learning, particularly when learners need to routinely generalize to unfamiliar situations. And instruction can benefit from isolation and decontextualization (an orchestral violinist needs to practice both on their own and also with the orchestra).\n\nThey relegate most of the [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] to the motivational realm, acknowledging that learners do in fact need to be motivated. I think their acknowledgment doesn’t go far enough in considering a teleology of learning. Their implicit assumption seems to be that learning/knowledge is essential for vocational and economic reasons. That’s a pretty bleak perspective. Lave/Wenger’s perspective of identity (trans)formation and social meaning is about more than motivation—it’s about the basis of a life well lived.\n\nI find this passage perplexing:\n\n> While there may be motivational merit to embedding mathematical practice in complex situations, Geary (1995) notes that there is much reason to doubt how intrinsically motivating complex mathematics is to most students in any context. The kind of sustained practice required to develop excellence in an advanced domain is not inherently motivating to most individuals and requires substantial family and cultural support.\n> One way to interpret this last sentence is as acknowledging Lave/Wenger’s claims about the meaning of learning—the appeal of excellence is not just in acquisition of domain knowledge but in becoming an masterful member of a community of practice. But also: why isn’t it inherently motivating? Isn’t that a red flag worth much more understanding?\n\nSee reply: [[zV82AgvZPxBiDMXDW8bFGab:::Greeno - 1997 - On Claims That Answer the Wrong Questions]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "[[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Situated Learning - Lave and Wenger",
+      "linkingNoteSlug": "zMhuu3pPa6FeNGYn3VfGCar",
+      "contextBlocks": [
+        "Many of the claims here about the limitations of abstract knowledge go too far, more or less throwing out the empirical base of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] completely (I sympathize with much of the criticism in [[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]]). But the *lens* is an extremely powerful one, I think, particularly when thinking about motivation, meaning, and identity; the cognitivists don’t pay nearly enough attention to these issues, I believe. (see [[zXMrq3eeGJSZV9BqX1E35ex:::Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology",
+      "linkingNoteSlug": "zGUDT5KyGRkfacvBktdXj26",
+      "contextBlocks": [
+        "As in [[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]], I think JRA et al underrate the importance of motivation. They think of it as a necessary constraint on the thing they care about—knowledge formation. And their sense of what might be good enough is pretty cynical. But while I’m happy to accept cognitivist interpretations of learning mechanically, I’m much more interested in motivation and meaning as central in the learning process. One way to interpret this is: I don’t endorse chocolate-covered broccoli, but I believe these authors do. JRA et al cite a study where it’s not clear if a constructivist-style intervention reflects fundamental cognitive factors or motivation/attention, but they say “these debates are in a certain sense irrelevant.” I don’t think the debate is irrelevant at all, at least for my project."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Greeno - 1997 - On Claims That Answer the Wrong Questions",
+      "linkingNoteSlug": "zV82AgvZPxBiDMXDW8bFGab",
+      "contextBlocks": [
+        "Reply to [[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]] in defense of [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "The situated learning section was adapted into [[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zMhuu3pPa6FeNGYn3VfGCar",
+    "zFNsXgqNKRmNCM1J9FBeGFP",
+    "z2khQEBddUwRBv2hXGqNzBq",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zCyoCsqj8ZNUR7vfYKVCUu7",
+    "z7ffiDfqTR9pPcEEUUbCL7C",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zV82AgvZPxBiDMXDW8bFGab"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

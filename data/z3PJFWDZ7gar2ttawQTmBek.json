@@ -1,0 +1,169 @@
+{
+  "slug": "z3PJFWDZ7gar2ttawQTmBek",
+  "title": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+  "contentMarkdown": "# Enabling environments’ activities directly serve an intrinsically meaningful purpose\n\nWhen designing an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]], it’s tempting to fixate on the skills or understandings being developed or amplified. This approach generally subverts its own aims. The most successful enabling environments comprise activities which are primarily about those skills or understandings are *for.* (See [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]], [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]], [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]])\n\n[[zXMrq3eeGJSZV9BqX1E35ex:::Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating]]. Without an intrinsically meaningful purpose, the activities will be primarily motivated and modulated by forces external to the individuals involved.\n\n[[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]. Without an intrinsically meaningful purpose, that connection is unlikely.\n\nIt’s not enough for the *authors* to have some intrinsically meaningful motive for creating the activities, and it’s not enough for the participants alone to find the activities intrinsically meaningful. Authored activities must have intrinsically meaningful purpose for both author and participant. Ideally, those purposes align: [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]. \n\nFor example, Mathematica might contain [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], but its activities are primarily about doing math and science. [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]].\n\nEducational environments may ultimately aspire to intrinsically meaningful purposes like supporting your family or joining a professional community. Those high-level purposes often don’t translate to practical experiences in the environments. [[zLEjDywcZxWX1dibAHXi357:::Some “educational” activities have intrinsically meaningful purposes]], but in most cases, their activities are primarily about skill development, which is rarely intrinsically meaningful ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]). For more: [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]].\n\n---\n\n## References\n\nEmail with Michael Nielsen, 2019/08/23. [Re: Transcending the Primer](message:%3CFE203BA7-18E7-4561-B96D-43409E588C53@michaelnielsen.org%3E)\n\n> Of course, in some sense I’m quite enamoured of goals like “enabling people” … But I’m also very suspicious of such goals. I think > 99.9% of the time they end up patronizing.  The only thing I know of which consistently gets away from that failure pattern is to make the primary goal something else, something that’s intrinsically important.\n>\n> E.g., if you run the Apollo program you’ll certainly be enabling people. But it’ll be secondary to getting to the moon. If you create Mathematica you’ll certainly be enabling people. But it’ll be secondary to doing kick-ass mathematics / theoretical physics. …\n\n[[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "Schools ostensibly aspire to this purpose, but [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]] in large part because [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]. In general, [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments focus on doing what’s enabled",
+      "linkingNoteSlug": "z2etsLyP1LJUwNDPCwvRdUG",
+      "contextBlocks": [
+        "A focus on action keeps environment authors honest. It forces them to focus on the elements which meaningfully enable action. That keeps the activities centered around intrinsically meaningful purposes ([[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]), rather than more abstract goals."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational objectives often subvert themselves",
+      "linkingNoteSlug": "z2pjEUvJy7Ge6yDaBo66zEu",
+      "contextBlocks": [
+        "[[zLEjDywcZxWX1dibAHXi357:::Some “educational” activities have intrinsically meaningful purposes]], but in most educational environments, the primary concern is *cause others/oneself to know something*, which is generally not an intrinsically meaningful purpose (contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments focus on creating opportunities for growth and action, not on skill-building",
+      "linkingNoteSlug": "z7d63BYfJrd81VFE25jkcDd",
+      "contextBlocks": [
+        "Critically, such environments aren’t about pushing growth for growth’s sake.[[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]]. [[z9MxCsvv8DcHndqRECbxrRi:::Y Combinator]] founders are primarily trying to start a successful company, not to achieve personal growth ([[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]). And insofar as the environment creates personal growth, it will generally emphasize the ultimate goal in all things (e.g. making that startup successful), rather than focusing on “practice.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "I’m quite sympathetic to constructivist framings ([[zGUvgDWfRvt1VDJyZavtty2:::How can I reconcile my views on inquiry learning and memory systems?]]), but I think the authors are correct in their central criticism that advocates systematically underrate the role of memory ([[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]) and the mechanisms of cognition. On the other hand, I accuse the authors of systematically ignoring the role of motivation and meaning ([[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Y Combinator",
+      "linkingNoteSlug": "z9MxCsvv8DcHndqRECbxrRi",
+      "contextBlocks": [
+        "Y Combinator is an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]]: founders regularly report finding themselves suddenly able to do much more—and not just because of the funds. It’s like a school in some shallow sense, but the key difference is that all of a founder’s activities revolve around building the startup they’re ridiculously passionate about—not around learning some abstract set of skills which are meant to enable something intrinsically meaningful later ([[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Educational game developers usually fail to see that empirically, game design is all about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]. [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]] and [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]]. That’s not an accident: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]; learning objectives are usually not themselves intrinsically meaningful *or* fun. Particularly when they’re being foisted upon players. More generally speaking, for this reason and several others, [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating",
+      "linkingNoteSlug": "zXMrq3eeGJSZV9BqX1E35ex",
+      "contextBlocks": [
+        "This is one reason why [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Gumption transcends willpower and confidence",
+      "linkingNoteSlug": "zEhPH8mqAePWHMSz88xhfAJ",
+      "contextBlocks": [
+        "Gumption comes easily when activities have intrinsically meaningful purposes. It’s readily sapped by nonsense. Related: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human Systems",
+      "linkingNoteSlug": "zXBmXEnJQu525anRDko2SrF",
+      "contextBlocks": [
+        "The central idea is to ground as much as possible of the course materials in the real activities of the participants’ lives—their real design projects ([[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]], [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]). But you can’t design an effective one-size-fits-all course which would work with everyone’s design projects."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory augmentation can accelerate the unpleasant early stages of learning a subject",
+      "linkingNoteSlug": "zQKe7JZs1CYqHBnLyDhMQYQ",
+      "contextBlocks": [
+        "One common negative reaction to working with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is: “I’d much rather get my hands dirty: then I’ll naturally end up remembering whatever’s important.” ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]) But when you’re first interacting with a new subject, it’s hard to take any meaningful steps at all: at least for a while, you often can’t hold enough of the new terms and ideas in your head simultaneously long enough to do anything meaningful (related: [[zPrYC99kH227c1otipAefyQ:::Novices in enabling environments often can’t do what’s enabled]]). In this context, a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] can help by accelerating you through this awkward, unpleasant stage to the point where you can actually have a meaningful experience with the material (related: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer isn’t a viable enabling environment",
+      "linkingNoteSlug": "z9R3ho4NmDFScAohj3J8J3Y",
+      "contextBlocks": [
+        "[[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]], but [[zEEc8f3AEk3NfwQJEaC9hBY:::The Primer’s activities are only intrinsically meaningful to Nell because her life is impoverished]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer’s activities are only intrinsically meaningful to Nell because her life is impoverished",
+      "linkingNoteSlug": "zEEc8f3AEk3NfwQJEaC9hBY",
+      "contextBlocks": [
+        "This is one reason why [[z9R3ho4NmDFScAohj3J8J3Y:::The Primer isn’t a viable enabling environment]]: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer is fundamentally an educational game",
+      "linkingNoteSlug": "zR6yKT7q1nZfQwYFy5Y3kqT",
+      "contextBlocks": [
+        "The Primer removes much of that veneer as Nell grows, but then the activities’ goal becomes skill-building itself, not some intrinsically meaningful purpose (contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some “educational” activities have intrinsically meaningful purposes",
+      "linkingNoteSlug": "zLEjDywcZxWX1dibAHXi357",
+      "contextBlocks": [
+        "Most educational activities are primarily focused on learning outcomes, which subverts their own purpose ([[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]], contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Designing new enabling environments can be framed as designing a University++",
+      "linkingNoteSlug": "zyjePyZ77P2BfdkRBuQB2x",
+      "contextBlocks": [
+        "to do a better job than the university at connecting to meaning ([[z2nUCgx2yYZFT1zaFSocZop:::Transcendental narrative]]; [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps deliver enabling environments in a mass medium",
+      "linkingNoteSlug": "z2V9HnsFTZAKMHmoMsWboHx",
+      "contextBlocks": [
+        "The activities aren’t some bitter pill you need to swallow: even early sessions fulfill an intrinsically meaningful purpose. [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "z2huUCj3ko99HdzFcmEDfZD",
+    "z2etsLyP1LJUwNDPCwvRdUG",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zXMrq3eeGJSZV9BqX1E35ex",
+    "zPMRGaKwPXyo4qaPdcXQA5Z",
+    "z4wZFERkVVVVy6bN6BE8kQz",
+    "zWSH2QNUsrTGP4V15JBaaEv",
+    "z9VDvQzzC4JD4DBWMVaVGjk",
+    "zKt9wffdgJVT97ca4roAUWD",
+    "zLEjDywcZxWX1dibAHXi357",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "z2pjEUvJy7Ge6yDaBo66zEu",
+    "zMhuu3pPa6FeNGYn3VfGCar"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

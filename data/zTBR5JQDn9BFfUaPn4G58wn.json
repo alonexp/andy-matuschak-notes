@@ -1,0 +1,29 @@
+{
+  "slug": "zTBR5JQDn9BFfUaPn4G58wn",
+  "title": "Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics",
+  "contentMarkdown": "# Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics\n\n```yaml\nreferenceArchiveUUID: \"f9df6b02-eb43-49a0-9ce5-3929910bad80\"\nfullTitle: \"Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics\"\nauthors: [\"Joshua Samani\",\"Steven Pan\"]\n```\n\nExperimental study compares [[zCtk2teEZ9Rcu25hx6TEJuh:::Interleaved practice]] to blocked practice in an authentic physics classroom environment using tests which require transfer ([[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]). Students perform markedly better on these tests with interleaved practice (125% median improvement on a delayed test).\n\n![](BearImages/D401E10B-0577-411F-9B52-45CEDEB97D15/5513B826-8ED1-41A3-8BFE-445DDCC93609.png)\n\n> As an example, one criterial test problem required recognizing the relevance of both Faraday’s Law and torque on a current loop in a magnetic field, recalling corresponding relevant formulas, and combining them in a novel way to compute the torque on a current loop in the magnetic field of an MRI machine. Importantly, this combination of problem-solving processes was not included on any of the homework assignments and had not been specifically taught in the course. \n\nQ. What were the experimental conditions?\nA. In the control group, students’ homework includes several problems on a given topic, then several on another, and so on. In the experimental group, students’ homework includes no more than one exercise on a given topic in a row. [☉](orbit://task/uvA8242kR8yD8wwUfLxY_Q)\n\nQ. What was on the test?\nA. Problems which required a moderate degree of transfer, combining multiple topics. [☉](orbit://task/apSjUvibTverm3FDA79wGw)\n\nQ. Key finding?\nA. Interleaved practice produced ~125%+ median improvement on a delayed test). [☉](orbit://task/Mb32NAHYQB6ExtQnoJ2VQA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zTBR5JQDn9BFfUaPn4G58wn:::Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved practice",
+      "linkingNoteSlug": "zCtk2teEZ9Rcu25hx6TEJuh",
+      "contextBlocks": [
+        "[[zTBR5JQDn9BFfUaPn4G58wn:::Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCtk2teEZ9Rcu25hx6TEJuh",
+    "z7ffiDfqTR9pPcEEUUbCL7C"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

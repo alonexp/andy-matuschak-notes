@@ -1,0 +1,18 @@
+{
+  "slug": "zSfZLunZf6rGbGfE5tuavvE",
+  "title": "Odds ratio",
+  "contentMarkdown": "# Odds ratio\n\nSomething like a correlation for binary events, the odds ratio establishes the strength of association between two events.\n\nThe odds ratio for events A and B is defined as the ratio of {the odds of A in the presence of B} and {the odds of A in the absence of B}. [☉](orbit://task/jiiKnIe8U0KTCptJmu2rFw)\n\nTwo events are correlated when the odds ratio is positive and negatively correlated when the odds ratio is negative.\n\nIn terms of conditional probabilities, then:\n$OR = (P(A|B) / P(¬A|B)) / (P(A|¬B) / P(¬A|¬B))$\n\nThis multiplies out in terms of joint probabilities to:\n$OR = P(A,B) \\* P(¬A,¬B) / ( P(¬A, B) \\* P(A, ¬B) )$\n\nTwo events are {independent} if and only if their {odds ratio} equals {1}. [☉](orbit://task/sq07bRCaVPu0ZD5wWIQZAw)\n\n---\n\nQ. Define the odds ratio for events A and B in terms of conditional probabilities.\nA. $OR = \\\\frac{\\\\frac{P(A|B)}{P(¬A|B)}}{\\\\frac{P(A|¬B)}{P(¬A|¬B)}}$ [☉](orbit://task/68fBj0IbSbe5EQcV4g0_cA)\n\nQ. Define the odds ratio for events A and B in terms of joint probabilities.\nA. $OR = \\\\frac{P(A,B)P(¬A,¬B)}{P(¬A, B)P(A, ¬B)}$ [☉](orbit://task/ZmMLVso4Q861nbbYRwcV5Q)\n\nQ. What’s the mnemonic for remembering the equation for the odds ratio in terms of joint probabilities, $OR = \\\\frac{P(A,B)P(¬A,¬B)}{P(¬A, B)P(A, ¬B)}$?\nA. Concordant events divided by discordant events. [☉](orbit://task/2nGLCpNSR_WkArFy8vbIgA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Odds",
+      "linkingNoteSlug": "zWHpxo5x1N7ib38U1AxA2hg",
+      "contextBlocks": [
+        "See also [[zSfZLunZf6rGbGfE5tuavvE:::Odds ratio]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

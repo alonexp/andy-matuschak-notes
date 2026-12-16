@@ -1,0 +1,26 @@
+{
+  "slug": "z7LZJhZfyquCEdjA3Rscp2G",
+  "title": "Reflection prompts can record and accumulate responses over time",
+  "contentMarkdown": "# Reflection prompts can record and accumulate responses over time\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers",
+      "linkingNoteSlug": "zGZAVcDnNSnWF3oPLn2JmQp",
+      "contextBlocks": [
+        "A related possibility: [[z7LZJhZfyquCEdjA3Rscp2G:::Reflection prompts can record and accumulate responses over time]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Shape Up - Singer",
+      "linkingNoteSlug": "zVZxa96S6X2anvmZBHC7W5u",
+      "contextBlocks": [
+        "\\+/-: I think much of the benefit of adding prompts to a book like this would lie in extending the medium’s types—e.g. to experiment with [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]] ideas, [[z7LZJhZfyquCEdjA3Rscp2G:::Reflection prompts can record and accumulate responses over time]], etc. The upside of working with this text is that it could be a testing ground for that kind of thing. The downside is that it might feel kind of hollow to adapt with a heavy focus on memory."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

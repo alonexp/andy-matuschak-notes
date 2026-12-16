@@ -1,0 +1,50 @@
+{
+  "slug": "z67ymwJHKF1vpnH5QYELvhc",
+  "title": "Semantic Reader",
+  "contentMarkdown": "# Semantic Reader\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "PaperCraft",
+      "linkingNoteSlug": "z91LGyZrzQLmANq92jrcxL5",
+      "contextBlocks": [
+        "A React library for adding content-directed decorations, overlays, popovers, and other interactions to PDFs. Part of the [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] platform."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fok et al. - 2023 - Scim",
+      "linkingNoteSlug": "z7PvB1dwdm48sLP3Q3YKhAD",
+      "contextBlocks": [
+        "Implemented into [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] (maybe using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]?)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Basti et al. - 2025 - CitePeek",
+      "linkingNoteSlug": "z61Dmzfo8JGFLNfLSgNCdQ9",
+      "contextBlocks": [
+        "An elaboration on projects like [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] and [[z4kayGbfikK87vCDdevq5a5:::Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719]]—an [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface emphasizing in-situ information about cited works. The interesting extra detail in this one, for me, is an affordance to view the reference with the most relevant sentences / paragraphs highlighted:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kim et al. - 2023 - Papeos",
+      "linkingNoteSlug": "zDEG215yevAzznYMZCvBEA",
+      "contextBlocks": [
+        "The design is implemented in the [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] via [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719",
+      "linkingNoteSlug": "z4kayGbfikK87vCDdevq5a5",
+      "contextBlocks": [
+        "Implemented into [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] (using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]? not sure)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

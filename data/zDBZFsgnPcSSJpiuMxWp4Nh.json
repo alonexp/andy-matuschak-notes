@@ -1,0 +1,26 @@
+{
+  "slug": "zDBZFsgnPcSSJpiuMxWp4Nh",
+  "title": "Glen Weyl",
+  "contentMarkdown": "# Glen Weyl\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Quadratic funding of public goods",
+      "linkingNoteSlug": "z4K9PDXjy4z5Sa9KkJdKY4f",
+      "contextBlocks": [
+        "Vitalik Buterin and [[zDBZFsgnPcSSJpiuMxWp4Nh:::Glen Weyl]] propose that [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] can be used to efficiently determine the value of a public good, which can then guide the disbursement of philanthropic or public funds. [[zR6iWHJheupeWUcix3oq4Ha:::Matt Clancy]] gave this notion a great name: “Optimal Kickstarter.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Harberger taxation",
+      "linkingNoteSlug": "zW3GsmddgTQoGsjwbabRWxC",
+      "contextBlocks": [
+        "If the owner tries to lower their tax burden by publicly undervaluing the asset relative to their true value, they risk losing the asset to another buyer. Posner and [[zDBZFsgnPcSSJpiuMxWp4Nh:::Glen Weyl]] point out that the scheme dampens monopoly power over property because an owner who tries to “hold out” for a high sale price must pay taxes on the high price while they wait."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

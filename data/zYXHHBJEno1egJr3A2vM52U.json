@@ -1,0 +1,30 @@
+{
+  "slug": "zYXHHBJEno1egJr3A2vM52U",
+  "title": "Michael Bernstein",
+  "contentMarkdown": "# Michael Bernstein\n\n[[Human-computer interaction]] professor at [[z52Qf39TJLnmPfp7PwPFWaQ:::Stanford]]. Focused on [[zE1htR3r4baYXA2aj1zaq55:::CSCW]].\n\nHad a nice “computer science research methods” class for undergrads (and maybe master’s students?): <https://web.stanford.edu/class/cs197/>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Michael Bernstein - CS 197 - Vectoring",
+      "linkingNoteSlug": "z2V5DSG69GLa71V6yRKV74C",
+      "contextBlocks": [
+        "Quite a bracing talk. [[zYXHHBJEno1egJr3A2vM52U:::Michael Bernstein]] suggests that a common problem for junior researchers is that they try to solve the whole problem they’re thinking about, or act on the idea they have, as if it’s a project spec—something to be implemented—rather than an undefined space to explore. This causes two problems: first, that you end up doing the wrong thing, because you go specific and answer-oriented before you really understand the idea; second, that you get stuck, because you’re trying to do too many things at once."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Michael Bernstein - CS 197 - Velocity",
+      "linkingNoteSlug": "zLg3XDQvfFpMT24tEe44s8Z",
+      "contextBlocks": [
+        "Continuing [[z2V5DSG69GLa71V6yRKV74C:::Michael Bernstein - CS 197 - Vectoring]], [[zYXHHBJEno1egJr3A2vM52U:::Michael Bernstein]] suggests that once you’ve figured out that most important question to answer, you must next make very rapid progress. You’re aiming for one-week cycles, ideally with multiple iterations in each cycle."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction",
+    "z52Qf39TJLnmPfp7PwPFWaQ",
+    "zE1htR3r4baYXA2aj1zaq55"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "zPNnZCb1vC2dKQHYFBFjGJM",
+  "title": "Pattern language",
+  "contentMarkdown": "# Pattern language\n\nafter [[zTPaMDGyScBfMwivhhBxnfA:::Christopher Alexander]]\n\n## Examples\n\n*   [Pattern language - Wikipedia](https://en.wikipedia.org/wiki/Pattern_language#cite_note-11) lists lots of examples and references—should work through the ones which seem interesting\n*   <https://www.hcipatterns.org/patterns.html> &lt;- a list of HCI-specific patterns… hm!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "A pattern language of prompt-writing",
+      "linkingNoteSlug": "z8d1Rq2d13fdQCjQiWzJybD",
+      "contextBlocks": [
+        "I’ve written so many prompts now that I feel I could start to sketch such a [[zPNnZCb1vC2dKQHYFBFjGJM:::Pattern language]], and perhaps contribute to it incrementally over time."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTPaMDGyScBfMwivhhBxnfA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

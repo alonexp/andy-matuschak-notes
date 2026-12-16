@@ -1,0 +1,24 @@
+{
+  "slug": "zDBKUyXprMYCSaSdeXn3kJf",
+  "title": "Future OS concepts",
+  "contentMarkdown": "# Future OS concepts\n\n*   [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]], of course.\n*   Desktop\n    *   [Mercury](https://www.mercuryos.com) by [[zCda2HasLdjEuRSNTpmjxCt:::Jason Yuan]]\n    *   [[zTFkdL4jzcxs7sfSrwrQ8VR:::10 GUI]] by R. Clayton Miller\n    *   [[zWroUe3yqkHnFngBCmuZ55e:::Desktop Neo]] by Lennart Ziburski\n    *   [Artifacts.fyi](http://artifacts.fyi) by [[Niko Klein]] et al\n    *   Lifestreams: <https://www.youtube.com/watch?v=Ioki1q6yCok>\n*   Web browser\n    *   [Refresh – A fresh approach to the browser](https://refresh.study) (Julius Sohn and Julius Gehrig)\n    *   see also [The Design of Browsing and Berrypicking Techniques](https://pages.gseis.ucla.edu/faculty/bates/berrypicking.html)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Lifestreams",
+      "linkingNoteSlug": "zRhcv6i1gDA76bUSWzFCzFR",
+      "contextBlocks": [
+        "Was Eric Freeman’s PhD thesis, a [[zDBKUyXprMYCSaSdeXn3kJf:::Future OS concepts]]\n<https://www.youtube.com/watch?v=Ioki1q6yCok>"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDpmsw9zxmk2eXsoHVUqidf",
+    "zCda2HasLdjEuRSNTpmjxCt",
+    "zTFkdL4jzcxs7sfSrwrQ8VR",
+    "zWroUe3yqkHnFngBCmuZ55e",
+    "Niko Klein"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

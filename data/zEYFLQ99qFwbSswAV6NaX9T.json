@@ -1,0 +1,21 @@
+{
+  "slug": "zEYFLQ99qFwbSswAV6NaX9T",
+  "title": "The Incredible Machine",
+  "contentMarkdown": "# The Incredible Machine\n\nDesigned by Kevin Ryan and initially published in 1993, this series of games asks players to construct Rube Goldberg machines which “solve” certain scenarios. Each level has components pre-placed on the screen and offers players a set of “parts” they can place to achieve a goal (generally moving an object to a particular location).\n\nThe limited toolbox is sometimes used to make the levels more challenging, but it’s mostly about reducing unbounded complexity and making the level solvable at all ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). The levels are sequenced to introduce each part over time, gradually involving them in increasingly elaborate combinations: [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]].\n\n![](BearImages/6DA3B181-35CA-4119-A4E9-A0F839C2753A/the-incredible-machine-6.png)\n\nThe first game was programmed in nine months! Remarkable.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Executable books emphasize understanding pre-existing code, not writing new code",
+      "linkingNoteSlug": "z97uezJ67HAt9YG1NUCuP4g",
+      "contextBlocks": [
+        "Such a book would be more like [[zEYFLQ99qFwbSswAV6NaX9T:::The Incredible Machine]] than a Rube Goldberg picture book: it might present [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]] and relevant information along the way. The reader’s doing the execution, but that execution is highly structured by the author: an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. Related: [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]. A concrete example, in design: [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7TJeAJjP5FrruVXwUXheW4",
+    "zLtDuZSmdcEoAMgWNcxho6Z"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

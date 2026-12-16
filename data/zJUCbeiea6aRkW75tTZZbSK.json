@@ -1,0 +1,37 @@
+{
+  "slug": "zJUCbeiea6aRkW75tTZZbSK",
+  "title": "Operational transformations",
+  "contentMarkdown": "# Operational transformations\n\nAn approach to collaborative data structure synchronization. Increasingly superseded by the more general and flexible [[zPR7N8RydEHUymWTJZenKH3:::CRDT]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "CRDT",
+      "linkingNoteSlug": "zPR7N8RydEHUymWTJZenKH3",
+      "contextBlocks": [
+        "Increasingly replacing [[zJUCbeiea6aRkW75tTZZbSK:::Operational transformations]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Borowski et al. - 2021 - Codestrates v2",
+      "linkingNoteSlug": "zHNVRcWGFTjwNsVESMYBD2B",
+      "contextBlocks": [
+        "Wasn’t it possible to collaboraitvely edit the HTML before, too? Since it was represented as a DOM tree, which should behave well under [[zJUCbeiea6aRkW75tTZZbSK:::Operational transformations]] syncing?",
+        "I also don’t understand the implementation of the model in the todo list MVC example. It reads/writes the data as a JSON string in the contents of a DOM node. But how do the [[zJUCbeiea6aRkW75tTZZbSK:::Operational transformations]] work in this case?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose et al. - 2015 - Webstrates",
+      "linkingNoteSlug": "zR6q9f6Cf5rb5pTkKmx9WWE",
+      "contextBlocks": [
+        "Q. How are DOM subtrees synced without conflict?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPR7N8RydEHUymWTJZenKH3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "z7bM7ZHjez8MyFSR1kd315a",
+  "title": "Crowdfunded open-source software",
+  "contentMarkdown": "# Crowdfunded open-source software\n\nSome [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] attempts to bootstrap their efforts through sponsorships and philanthropic contributions. These companies aren’t a volunteer effort, though: they’re businesses with teams.\n\nIt seems to be common to mix this practice with an “open core” business model, so that the software they produce is open-source, but they derive revenue from value-add services provided on top.\n\nFor instance, [Supabase](https://supabase.io) (a realtime API for Postgres) is offering their service for free while they’re in alpha, but asking for contributions. They offer to feature high-end contributors on their web site. As of May 2020, they haven’t gotten many takers: their revenue appeared to be about $100/month.\n![](BearImages/356283E7-1D0E-46D4-A6E9-2EC2CBF1FE79/BD6AAA3C-6C8B-49FC-971B-84B918A29B73.png)\n\n---\n\n[Shapes](https://acegikmo.com/shapes/), a Unity vector drawing library, is available to Patreon funders, with a pledge to open-source it if the Patreon funding revenue increases substantially.\n\n[Talon](https://www.patreon.com/join/lunixbochs) offers beta access and support to patrons. Seems to be making a borderline sustainable income.\n\n[Steve Ruiz](https://www.steveruiz.me/) [is up to](https://twitter.com/steveruizok/status/1534951078604701696) $5k/mo\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z8eC2mAbCzijcsYbCveu7Hd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

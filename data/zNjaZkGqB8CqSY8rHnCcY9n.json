@@ -1,0 +1,18 @@
+{
+  "slug": "zNjaZkGqB8CqSY8rHnCcY9n",
+  "title": "Johann Herbart",
+  "contentMarkdown": "# Johann Herbart\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)",
+      "linkingNoteSlug": "zLzssGrAzNxttF37QcvbH2W",
+      "contextBlocks": [
+        "In this chapter Ebbinghaus conducts a sequence of experiments organized around how we store *associations* between stimuli in memory. One theory is that there’s a simple pairwise association, but [[zNjaZkGqB8CqSY8rHnCcY9n:::Johann Herbart]] suggests that the relationship between pairs of stimuli in sequences is continuous in strength, decaying with distance."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

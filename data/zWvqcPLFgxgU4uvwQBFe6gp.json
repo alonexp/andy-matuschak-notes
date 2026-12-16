@@ -1,0 +1,29 @@
+{
+  "slug": "zWvqcPLFgxgU4uvwQBFe6gp",
+  "title": "Leap Motion",
+  "contentMarkdown": "# Leap Motion\n\nHand-tracking and AR/VR company started by [[zQbwXAXz6A7zQFVaUFxNV8S:::David Holz]] et al.\n\nSee also [[zHktEjsitZVkkqGbXeA3cFR:::Keiichi Matsuda]], former creative director.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "David Holz",
+      "linkingNoteSlug": "zQbwXAXz6A7zQFVaUFxNV8S",
+      "contextBlocks": [
+        "Founder of [[zWvqcPLFgxgU4uvwQBFe6gp:::Leap Motion]] and [[zKggu3YCitW9pjR2L4zr8b9:::Midjourney]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Keiichi Matsuda",
+      "linkingNoteSlug": "zHktEjsitZVkkqGbXeA3cFR",
+      "contextBlocks": [
+        "Former creative director at [[zWvqcPLFgxgU4uvwQBFe6gp:::Leap Motion]], later worked on HoloLens design at Microsoft; started his own studio in 2021. Lots of visionary concepts around possibilities in [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQbwXAXz6A7zQFVaUFxNV8S",
+    "zHktEjsitZVkkqGbXeA3cFR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "zxcWAKafDjKB3GTNi39Dkz",
+  "title": "How to experimentally characterize salience prompts?",
+  "contentMarkdown": "# How to experimentally characterize salience prompts?\n\n*   [[2021-11-03]]: What about looking at the literature around [[zBEh2fzp7NKGucxFpStbcet:::Implementation intention]]? Some of those methods might inspire.\n*   [[2021-09-02]]\n    *   In imitation of [[zLzssGrAzNxttF37QcvbH2W:::Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)]]: could perhaps try to condition yourself to stimulus–response pairs for, say, words which arise in conversation. Whenever “planet” is spoken, you try to condition yourself to say “beach”. And then you leave a recorder on all the time to see which methods produce the most reliable salience response. Silly, and obtrusive, but maybe something in this direction would work…\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Salience prompts",
+      "linkingNoteSlug": "zF8pCkzLVarNsaFyBxF9Aib",
+      "contextBlocks": [
+        "This is in some sense an implicit retrieval task. It’s not clear if [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] makes it more likely. My instinct is that it does… but what kinds of practice work best? What schedule is most appropriate? [[zxcWAKafDjKB3GTNi39Dkz:::How to experimentally characterize salience prompts?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "2021-11-03",
+    "zBEh2fzp7NKGucxFpStbcet",
+    "2021-09-02",
+    "zLzssGrAzNxttF37QcvbH2W"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

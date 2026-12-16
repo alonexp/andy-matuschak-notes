@@ -1,0 +1,47 @@
+{
+  "slug": "zC1oBp6yE72b7YHzaJZmjXf",
+  "title": "Pan & Rickard - 2018 - Transfer of test-enhanced learning",
+  "contentMarkdown": "# Pan & Rickard - 2018 - Transfer of test-enhanced learning\n\n```yaml\nreferenceArchiveUUID: \"eb360fc4-c164-46b4-8d47-4e18a2ae9583\"\nfullTitle: \"Transfer of test-enhanced learning: Meta-analytic review and synthesis.\"\nauthors: [\"Steven C. Pan\",\"Timothy C. Rickard\"]\n```\n\nMeta-analytic review of the empirical literature around [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]. Includes studies which perform the classic three-phase retrieval practice protocol (initial study, practice test, final recall test).\n\nThe analysis examines many different types of possible transfer:\n\n*   test format (e.g. cued recall to free recall or multiple choice)\n*   stimulus-response rearrangement (e.g. cloze deletions erasing a different portion in multi-term facts or term-definitions)\n*   untested materials seen during initial study\n*   application and inference questions: on the test, subjects must apply what they learned or make inferences\n*   problem-solving skills: using a multi-step procedure in a new problems (drawing on worked examples or medical diagnoses)\n*   mediator and related word cues (e.g. studying (mother, [child]), then being asked to recall (father, ??)\n\nGrand weighted mean effect size for transfer of test-enhanced learning: d = {0.4} [☉](orbit://task/BSrDH_O9RqODim-FTu-vcw)\n\nThey find a medium-large effect (d=0.58) for transfer across initial and final test formats.\n\n### Moderators\n\nThe authors coded a number of candidate moderators for transfer effects.\n\n**Response congruency** (i.e. practice and final tests having substantially overlapping answers) was the most substantive: “When there was no response congruency between the initial and final tests, the weighted effect size was d = 0.28…; if response congruency held, the estimated effect size increased by d = 0.30… yielding an estimated effect size of d = 0.58.”\n\nThey also find that a **higher initial accuracy** was associated with greater likelihood of transfer. (increased d by 0.0058 for each 1pp in initial test).\n\nThe last significant moderator they found was the presence of **elaborated retrieval practice**, which accounts for a d=0.23 boost. Here elaborated retrieval practice refers either to broad encoding methods (subjects instructed to think of all related information, to construct a detailed explanation, multiple questions involving higher-order [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] levels, etc) or to post retrieval processing of elaborative feedback.\n\nThis figure summarizes the three effects combined:\n![](BearImages/5930FD18-2A22-4A9D-A626-3C2275F9521A/A33D851A-F7F1-4367-AA2B-50F6D40B599E.png)\n\nAnd this one describes the effect of initial test performance alone in more detail. It’s interesting that the transfer effect disappears completely for particularly poor performance:\n![](BearImages/5930FD18-2A22-4A9D-A626-3C2275F9521A/C742936C-E16E-44CC-BD12-9DD30CAC7E79.png)\n\nIt’s interesting to note that response congruency may take many forms, in terms of mechanistic retrieval pathways:\n![](BearImages/5930FD18-2A22-4A9D-A626-3C2275F9521A/927B3129-634A-4685-9A82-90A8608B8728.png)\n\n### Compared to direct testing effects\n\nIn general, transfer effects are less potent than the corresponding direct [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—which makes sense.\n![](BearImages/5930FD18-2A22-4A9D-A626-3C2275F9521A/767287DB-8B4D-499E-828A-5551CF63181D.png)\n\n---\n\nQ. Three substantive moderating factors?\nA. Initial accuracy, response congruency, and elaborated retrieval practice. [☉](orbit://task/VeNg-zPCRECp2F_iH79gzA)\n\nQ. What two categories of design properties are included in the category of “elaborated retrieval practice”?\nA. Broad encoding methods, post-processing of elaborative feedback [☉](orbit://task/BJlWDG6cTrapNNicxjJvxg)\n\nQ. What’s meant by “broad encoding methods”?\nA. Explicit instruction to think of all possibly relevant information, constructing a detailed explanation of one’s response, multiple tasks about the same detail including multiple levels of [[Bloom’s taxonomy]], etc [☉](orbit://task/BRMEw6vPSiSQ2Rh7DselSA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "n.b. that [[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]] find a medium-large effect (d=0.58) for transfer across initial and final test formats",
+        "[[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]], focused specifically on [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "[[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]] find that transfer is much more likely when “response congruency” is present—that is, the answer to the transfer question substantially overlaps with the answer which was practiced. This suggests that, to get good coverage for transfer, we also want multiple angles on the *answers*, not just on the questions."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension",
+      "linkingNoteSlug": "zV5b7Nezzjhy4pgRaGoDL7K",
+      "contextBlocks": [
+        "This seems consistent with the finding in [[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]] that performance on higher-order test questions requires higher-order practice. It also seems consistent with the finding in [[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]] that “broad encoding methods” produce more transfer."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRTw8KaPErhSCyC2NYGHyP7",
+    "zFFTdRczpgGBy1P5QgeP635",
+    "zTpJdbe6ub7uhBFLuHkFsrT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

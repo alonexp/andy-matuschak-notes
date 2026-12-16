@@ -1,0 +1,81 @@
+{
+  "slug": "zTkRoDEXnMQqwb6uDxyA8Us",
+  "title": "Deliberate practice",
+  "contentMarkdown": "# Deliberate practice\n\n“Deliberate practice” (Ericsson et al, 1993) describes:\n\n*   high-effort, high-difficulty activities…\n\n*   … with the primary goal of improving performance\n    *   [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]\n\n*   … which are carefully designed (and continuously updated) for that purpose\n    *   [[z852Vpw9YE5hD3mGs6ScCWJ:::Expert coaches facilitate effective deliberate practice]]\n\n*   … and which is generally not inherently enjoyable\n    *   But: [[zTgkGMCSgQes6NL1kCFZpEC:::Deliberate practice doesn’t have to be unenjoyable]]\n\n*   Because deliberate practice is high effort, students can only practice for a limited time each day, and they need the opportunity to recover completely on a regular basis.\n\n*   Requires legibility for the the student: they must be able to see their progress (presumably for motivational reasons).\n\n*   Deliberate practice is incremental: “Deliberate practice nearly always involves building or modifying previously acquired skills by focusing on particular aspects of those skills and working to improve them specifically; over time this step-by-step improvement will eventually lead to expert performance.” (Ericsson and Pool, 2016, p. 100)\n\nSee criticism, reviewed here ([[Cedric Chin]]): [The Problems with Deliberate Practice](https://commoncog.com/the-problems-with-deliberate-practice/)\n\n*   on syllabus design: [Teaching Tech Together](https://teachtogether.tech/en/index.html#s:process)\n\n---\n\n## References\n\nEricsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review*, *100*(3), 363. [[zEkCRJXM9NYCXxzFoDaNhL:::Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance]]\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Purposeful practice, after Ericsson and Pool",
+      "linkingNoteSlug": "z9uHnUB5sQeGcEmmmqEGqBV",
+      "contextBlocks": [
+        "This type of practice is generally more characteristic of what produces experts; compare to [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. But, according to them, it’s not as powerful as [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]], a kind of purposeful practice which benefits from highly-developed training methods specifically designed to enhance performance."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent does spaced repetition memory system practice constitute deliberate practice?",
+      "linkingNoteSlug": "zAEV61QhJaiWLYQ8vZF36uT",
+      "contextBlocks": [
+        "Do the review sessions of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] constitute [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Typical work and performance environments don’t constitute deliberate practice",
+      "linkingNoteSlug": "z5Rvwe2Wo2UvxHxLujUWnsa",
+      "contextBlocks": [
+        "Effective [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] offers students opportunities for focused repetitions. During a baseball game, a batter may only swing a dozen times, but a batter working with an expert coach may attempt hundreds of pitches a day. Even better: those pitches may all be designed to exploit a specific weakness (Ericsson et al, 1993, p. 368)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deliberate practice doesn’t have to be unenjoyable",
+      "linkingNoteSlug": "zTgkGMCSgQes6NL1kCFZpEC",
+      "contextBlocks": [
+        "One of Ericsson’s classic attributes of [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] is that it’s not inherently enjoyable, and in fact is generally less enjoyable than other relevant activities. When he writes this, he’s usually making a descriptive claim—describing properties of expert practice of this kin in the world—rather than a normative claim. But he suggests that the non-enjoyability is a natural consequence of deliberate practice being a) necessarily difficult/effortful; and b) primarily for improving performance."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "One problem for [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] is that for many types of learning, I think [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] is right: effective learning does in fact require that attention be paid to the realities of working memory, long-term memory, depth of processing, and fluency. Unfortunately, the standard ways to achieve that (e.g. [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]]) are usually decontextualized and hence non-authentic or “illegitimate”."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Math Academy",
+      "linkingNoteSlug": "z4WGXpWwYbbBjrnDQRao6pE",
+      "contextBlocks": [
+        "They mention [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]]. I don’t think this quite qualifies: the definition involves focused practice on the elements you’re having most trouble with (not just whatever’s newest). If I’m having trouble with a topic, the system doesn’t figure out what, specifically, I’m struggling with and intercede. It’s deliberate practice insofar as Khan Academy is, I guess."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Moreau et al. - 2018 - Overstating the Role of Environmental Factors in Success",
+      "linkingNoteSlug": "zJ94Hv21ULzFGwmwLrKr4cN",
+      "contextBlocks": [
+        "Survey article skeptical of [[z3QKv5mY5mprx5hMJdkHefG:::Growth mindset]], [[zF99FY5PtnuKnn8JyQ4qSD8:::Grit]], brain training, etc. Also points out that contra [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]], [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] isn’t enough to explain differences in expert-level performance: there must also be some heritable component."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson & Schunn - 2000 - Implications of the ACT-R Learning Theory",
+      "linkingNoteSlug": "zARS7ixzXqcRupCJhXHoV6X",
+      "contextBlocks": [
+        "a high order bit is that students actually practice what needs to be practiced (they claim that this is really all that’s happening in [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5Rvwe2Wo2UvxHxLujUWnsa",
+    "z852Vpw9YE5hD3mGs6ScCWJ",
+    "zTgkGMCSgQes6NL1kCFZpEC",
+    "Cedric Chin",
+    "zEkCRJXM9NYCXxzFoDaNhL",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

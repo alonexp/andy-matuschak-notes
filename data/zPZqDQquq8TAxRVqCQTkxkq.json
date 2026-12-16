@@ -1,0 +1,61 @@
+{
+  "slug": "zPZqDQquq8TAxRVqCQTkxkq",
+  "title": "In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems",
+  "contentMarkdown": "# In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems\n\nFor the problem of [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]], most people seem to be pointing the language model at a passage or a highlighted phrase and telling it “write some prompts about this!” The results rarely seem to be very good, except when the input text more or less fully determines what the prompt should be about (“Carbon’s atomic number is 6.”)\n\nMy impression, just intuitively, is that *choosing what to write prompts about* is much more difficult problem for a language model than the problem of writing a prompt to reinforce a specific detail. See [[zH8aesAjdej6KjCrPA8cAMi:::Framing prompt generation as a filtering problem on reinforcement targets]] for more on this.\n\nOne reason for this is that the model *cannot know*—at least not without a lot of other external information—what you’re interested in, what you already know, what’s important relative to your goals in reading this material. This is already a problem when an author is writing prompts for a generic reader (see [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]]), but at least in that case, the author has the structure of the whole book in mind, and strong opinions about what’s most important to learn as part of the subject.\n\nAnother reason for this relative difficulty is that we can give the model a lot of specific advice about how to write effective prompts. For instance, if we give it a model the principles from my “How to write good prompts”, and ask it to verify that each prompt it writes conforms to those principles, it does a much better job than if simply asked to write a prompt about a particular detail. By contrast, we don’t yet have a corresponding list of principles about target selection. We just tell it to e.g. “write prompts about the most important details.” Really, we need to encode some kind of theory of knowledge. Some progress is probably possible here, but I suspect we’ll always need user input here, even if only to refine the model’s selections. (Related, on a smaller scale: [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]])\n\nI see this difficulty as basically fine. It’s very natural to use a highlighter while reading to point at the parts which seem most important or interesting ([[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]). That mostly does the job here. Going back through and writing prompts, *given* those highlights, is quite effortful and time-consuming ([[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]); if models can help with that, that’s great. Even highlights aren’t quite enough: [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]].\n\n---\n\nA few inklings led me here over the past couple years. [[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]] and I noticed ([[2021-06-10]]) that models generate much better prompts from sentences in personal notes which have already distilled what you care about from a longer passage. Likewise, the observation that [[zD2WjXZBgbYhQambBLt1N1t:::GPT-3 can transform cloze deletion prompts into question-answer prompts]] is a prompt generation task where the reinforcement target has already been specified pretty precisely.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs often need extra hints about what angle to reinforce",
+      "linkingNoteSlug": "zRQJZytpQme5JHS83MSboQ4",
+      "contextBlocks": [
+        "In the problem of [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]], it’s often not enough to give a model a text passage and a highlighted range. There are often so many things one *could* reinforce about a phrase of explanatory text: a declarative detail, why it’s true, its implications, its contrast to an earlier statement, etc. Many very different good prompts *could* be written. The model doesn’t know which you want ([[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance",
+      "linkingNoteSlug": "zJRDpsHzhrx87XxabV5jqXg",
+      "contextBlocks": [
+        "[[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]]. In these examples, I choose the targets (i.e. by pointing to phrases within a larger passage). The model’s job is to generate effective prompts given those specific targets."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Framing prompt generation as a filtering problem on reinforcement targets",
+      "linkingNoteSlug": "zH8aesAjdej6KjCrPA8cAMi",
+      "contextBlocks": [
+        "This is very different problem than the one of causing the model to produce an acceptable output at all ([[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]]). It may be possible to develop filters on the model’s output post-generation to focus on the types of questions we want. Alternately, perhaps we can develop an interface attuned to this filtering problem."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1974 - computer based study management system",
+      "linkingNoteSlug": "zFSbK7EzPkgZ2DgSve1d3rr",
+      "contextBlocks": [
+        "They create the tests by first asking class TAs to write “summary statements” of the most important details from the text; edupsych RAs then write test items on that statement (asking for a paraphrase or applying an example). Interesting correspondence to [[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT",
+    "zH8aesAjdej6KjCrPA8cAMi",
+    "z8kPkXQZ3wVR5DfJ79uhnuz",
+    "zGkLPdiEs7Qohkesq7TNiBe",
+    "z4ipbCkPaf5wwDkpgqUFgTg",
+    "zKy4FsHTcf8LdkgXkMueeGL",
+    "zRQJZytpQme5JHS83MSboQ4",
+    "zMyVLkT2M9DUrRLhvx7Lf28",
+    "2021-06-10",
+    "zD2WjXZBgbYhQambBLt1N1t"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

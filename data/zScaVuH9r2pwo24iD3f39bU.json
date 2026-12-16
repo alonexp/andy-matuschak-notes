@@ -1,0 +1,35 @@
+{
+  "slug": "zScaVuH9r2pwo24iD3f39bU",
+  "title": "Self-grading vs. machine-grading in spaced repetition memory systems",
+  "contentMarkdown": "# Self-grading vs. machine-grading in spaced repetition memory systems\n\nIn a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], the key input to the control system is: did the \u0004user remember the prompt correctly? Some systems are self-graded: the user indicates whether they remembered or not. Others ask the user to input the answer; then the system computes whether the user was correct.\n\nSelf-graded systems outperform machine-graded systems in most respects.\n\n*   Advantages of self-graded systems\n    *   [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]]\n    *   [[zQp7to6CDgQzSFqM7k3yPn7:::Self-graded spaced repetition memory systems avoid false negatives]]\n    *   [[z7poxg3iw5ofdYCgK36Vcic:::Self-graded spaced repetition memory systems accommodate a wider variety of prompts]]\n*   Advantages of machine-graded systems\n    *   [[zYMiPWyMjDDRh2uoBhueHLU:::Machine-graded spaced repetition memory systems can perform more advanced knowledge modeling]]\n*   [[z3W7SG6BkSYyZD4cCqN6znd:::To what extent do people “lie” when self-grading spaced repetition prompts?]]\n*   [[zNZma1KB7n87sB2tWGz8kDU:::Is overt retrieval practice more effective than covert?]]\n\nInterestingly, [[zVfRmgwJ9Ybny2fnGf3gm3H:::Commercially-successful spaced repetition memory systems are all machine-graded]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zScaVuH9r2pwo24iD3f39bU:::Self-grading vs. machine-grading in spaced repetition memory systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Missed answers in Execute Program’s reviews don’t penalize the student unless they “give up”",
+      "linkingNoteSlug": "zX7RdiHGbHYnkFznUr9VZx7",
+      "contextBlocks": [
+        "See [[zQp7to6CDgQzSFqM7k3yPn7:::Self-graded spaced repetition memory systems avoid false negatives]] and [[zScaVuH9r2pwo24iD3f39bU:::Self-grading vs. machine-grading in spaced repetition memory systems]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zTdvNo5ScxFo88ECREkzNjA",
+    "zQp7to6CDgQzSFqM7k3yPn7",
+    "z7poxg3iw5ofdYCgK36Vcic",
+    "zYMiPWyMjDDRh2uoBhueHLU",
+    "z3W7SG6BkSYyZD4cCqN6znd",
+    "zNZma1KB7n87sB2tWGz8kDU",
+    "zVfRmgwJ9Ybny2fnGf3gm3H"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

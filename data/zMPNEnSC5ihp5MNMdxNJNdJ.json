@@ -1,0 +1,41 @@
+{
+  "slug": "zMPNEnSC5ihp5MNMdxNJNdJ",
+  "title": "To what extent can application prompts supplant recall prompts in the mnemonic medium?",
+  "contentMarkdown": "# To what extent can application prompts supplant recall prompts in the mnemonic medium?\n\n[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. With such prompts implemented, to what extent does one also need traditional atomic recall prompts?\n\nImagine that we’re in a high school calculus course, and you’ve just learned that `e` is the function whose derivative is itself. If that lesson were written in the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], we might ask these recall prompts:\n\n> Q. What function is its own derivative?\n> A. `e`\n> Q. What is the derivative of `f(x) = e^x`?\n> A. `e^x`\n\nBut we could also imagine framing this as an application prompt.\n\n> Q. What’s the derivative of `e^8x`?\n> A. `8e^8x` [Explanation: the derivative of e^x is itself]\n\nIf we gave them just this one question, I wouldn’t necessarily expect their declarative knowledge of `e` to end up solid: they’d likely end up memorizing the answer to this question. [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]], so imagine that instead we also ask a bunch of variants like:\n\n> Q. Let `f(x) = 14e^[x]`. What is `df/dx`?\n> A. `14e^[x]` [Explanation: the derivative of e^x is itself]\n\nImagine that the reader can solve this problem and also half a dozen other variants, and now a month has passed since the original lesson. Let’s return to the recall prompts we proposed. Would we expect the reader to recall: “What function is its own derivative?” I think it’s reasonably likely… but I suspect the variants’ accuracies would correlate more highly with each other than with the accuracy on that recall prompt. \n\nUnderstanding `e` in terms of its conceptual properties is different from understanding `e` in procedural terms. I suspect that including both types of questions will probably lead to richer elaborative encodings.\n\nNow, would we expect the reader to be able to answer the proposed recall prompt: “What is the derivative of `f(x) = e^x`?” I’d expect so, with high likelihood: that question can be interpreted as a trivial application prompt, after all, and the reader already solved harder variants.\n\nDoes this mean that this recall prompt is unnecessary in the presence of those application prompts? Consider: what if the reader *hadn’t* been able to answer those application prompts consistently? The first variant required also applying the chain rule (and the knowledge that `d[kx]/dx = kx`). The second variant required also understanding the syntax `df/dx`. These are more complex problems.\n\nWhen a reader forgets the answer to a recall prompt, they look at the answer and try to remember it for next time. If the questions are atomic and the schedule well-calibrated, this will usually work! But if a reader can’t answer an application prompt, they can’t just look at the answer and try to remember it for next time: [[zXAYq9zGTGq99CqwBtLwyGq:::Answers to application prompts shouldn’t be drawn from memory]]. They have to analyze the answer (possibly including its explanation), discern what they didn’t remember, and try to recall that piece next time. This is much more difficult than what’s needed for a recall prompt. A reader who was still shaky on the chain rule might pay little attention to their inability to recall the derivative of `e^x`. Without separate recall-oriented prompts, their answers on this application prompt might remain unreliable for quite some time.\n\nIt would be very interesting to run empirical experiments on this topic! How are readers’ application prompt accuracies impacted when the related recall prompts are held out?\n\nOne interesting empirical example is [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]]: [[zUoZHzEPeQFKaUTYctg9fqq:::Execute Program’s prompts act both as application prompts and recall prompts]]. \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can help readers apply what they’ve learned through simple application prompts",
+      "linkingNoteSlug": "zJoWJEpRvrjnm2zL3gdxBjg",
+      "contextBlocks": [
+        "[[zMPNEnSC5ihp5MNMdxNJNdJ:::To what extent can application prompts supplant recall prompts in the mnemonic medium?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "sometimes these are framed as questions, when evidence is too inconclusive to frame sharply; e.g. [[z3CX38AdFzNGcujEwctVj5X:::To what extent is exceptional ability heritable?]], [[zMPNEnSC5ihp5MNMdxNJNdJ:::To what extent can application prompts supplant recall prompts in the mnemonic medium?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s prompts act both as application prompts and recall prompts",
+      "linkingNoteSlug": "zUoZHzEPeQFKaUTYctg9fqq",
+      "contextBlocks": [
+        "For more on the implications of this distinction: [[zMPNEnSC5ihp5MNMdxNJNdJ:::To what extent can application prompts supplant recall prompts in the mnemonic medium?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJoWJEpRvrjnm2zL3gdxBjg",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zSisETSpZBCgZH4rFNHRcnC",
+    "zXAYq9zGTGq99CqwBtLwyGq",
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "zUoZHzEPeQFKaUTYctg9fqq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

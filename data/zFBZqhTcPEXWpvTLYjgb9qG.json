@@ -1,0 +1,45 @@
+{
+  "slug": "zFBZqhTcPEXWpvTLYjgb9qG",
+  "title": "Alan Kay",
+  "contentMarkdown": "# Alan Kay\n\nSee also [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]].\n\n“The real {romance} of {management} is {nothing less than the creation of civilization itself}.” (via [[Michael Nielsen]]) [☉](orbit://task/J-csCsoMQeGyB643RRq1MA)\n\n“Generate {enormous dissatisfaction with one's designs} using {the entire history of human art as a standard and goal}.” ([↗](https://dynamicland.org/archive/2016/Representations_for_understanding)) [☉](orbit://task/txGBsgYmQBmJJnb2N8FHqA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "Quote from [[zFBZqhTcPEXWpvTLYjgb9qG:::Alan Kay]] in that same email:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamicland",
+      "linkingNoteSlug": "zDpmsw9zxmk2eXsoHVUqidf",
+      "contextBlocks": [
+        "[[zFBZqhTcPEXWpvTLYjgb9qG:::Alan Kay]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Smalltalk",
+      "linkingNoteSlug": "zD61GYmrENSR97x72P1tfEh",
+      "contextBlocks": [
+        "Historic GUI and programming language developed by [[zFBZqhTcPEXWpvTLYjgb9qG:::Alan Kay]] and associates at [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kay - 1990 - User interface",
+      "linkingNoteSlug": "zEGqBPb51ecnLemaxDZbdXm",
+      "contextBlocks": [
+        "[[zFBZqhTcPEXWpvTLYjgb9qG:::Alan Kay]] reflects on the history of user interfaces as a field, his involvement with them, and where he sees them going. This is the paper where he most clearly unpacks his ideas about personal computers being a *medium*—a new set of structures which people will internalize to decode and generate expression. In print, that was rhetoric and abstract thought; in computing, its processes and systems."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDJ7GjZDcsc6d33FBWJPxyc",
+    "Michael Nielsen"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

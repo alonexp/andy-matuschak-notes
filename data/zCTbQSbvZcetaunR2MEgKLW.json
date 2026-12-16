@@ -1,0 +1,53 @@
+{
+  "slug": "zCTbQSbvZcetaunR2MEgKLW",
+  "title": "Augmented reality",
+  "contentMarkdown": "# Augmented reality\n\nGlasses which produce [[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]]-like hallucinations.\n\n*   [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Keiichi Matsuda",
+      "linkingNoteSlug": "zHktEjsitZVkkqGbXeA3cFR",
+      "contextBlocks": [
+        "Former creative director at [[zWvqcPLFgxgU4uvwQBFe6gp:::Leap Motion]], later worked on HoloLens design at Microsoft; started his own studio in 2021. Lots of visionary concepts around possibilities in [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Augmented reality environment for situated learning",
+      "linkingNoteSlug": "z7vwT25ymfiJN9N4Dzp4uFd",
+      "contextBlocks": [
+        "[[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]] seems promising for contextual learning a la [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]] and perhaps [[zWxp9Cw9Nc7ixAGAaXwqq3H:::The Primer++]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Augmented reality and spaced repetition",
+      "linkingNoteSlug": "zJYErb52gGGzB417JYfSd7Q",
+      "contextBlocks": [
+        "How might [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]] be combined with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], either for ingestion or for review? Or perhaps it implies some other phase / modality?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Keiichi Matsuda - GODS",
+      "linkingNoteSlug": "zWM8579H2Lg89ND7PMkvyXD",
+      "contextBlocks": [
+        "[[zHktEjsitZVkkqGbXeA3cFR:::Keiichi Matsuda]] wrote this manifesto of sorts arguing that the right metaphor for [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]] is basically *animism*. Because AR is about extending existing places and objects, it makes sense to represent those augmentations by local agents. The notion of an agent (perhaps idiosyncratic, vindictive, self-interested) located in a stone or a fountain is Shinto-esque. Keiichi casts this unruly polytheism in contrast to a monotheistic \"Siri\" etc."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Vision Pro",
+      "linkingNoteSlug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "contextBlocks": [
+        "[[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]] and [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z6EwaHmczcN9cwrroigZtb4",
+    "z7vwT25ymfiJN9N4Dzp4uFd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

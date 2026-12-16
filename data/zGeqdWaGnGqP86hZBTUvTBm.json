@@ -1,0 +1,62 @@
+{
+  "slug": "zGeqdWaGnGqP86hZBTUvTBm",
+  "title": "Deep research requires a slower pace than tech industry work",
+  "contentMarkdown": "# Deep research requires a slower pace than tech industry work\n\nAnyone working in an industry for a while will become accustomed to that culture—its processes, its norms, its values, its tacit knowledge. Much of this is incredibly valuable, of course, but these ideas can also represent constraints. There are some important impedances here between tech industry culture and research culture. In particular, tech culture is calibrated to a much faster pace. This can lead to impatience or early abandonment when confronting problems which require a researcher’s pace.\n\nA “huge project” for a Silicon Valley tech person may be a year or two long; a “huge project” for a researcher may last a decade. Persistence with a difficult problem may require tens of hours for a tech person and hundreds of hours for a researcher. It’s not that the tech people are constitutionally lazy or something like that: in that industry, it’s usually a bad idea to spend many hundreds of hours thinking about a single problem. But foundational insights often do require more patient, focused thought than tech culture would support, so people from tech culture may struggle to sit with a fundamental problem for the time required to make progress. More broadly: [[z3DJpNZe7vVd9fsjNGU4S86:::San Francisco tech culture makes research hard]].\n\nPersonally, coming from the tech industry, I’ve noticed that my expectations around the pace of progress are seriously miscalibrated for many research problems. I’ll feel like I’ve been banging my head against a question forever, but it’s only been a few tens of hours—that’s nothing in this space! If I continue expecting results at the rate I’ve been expecting them, I suspect that I’ll both miss the results I’m looking for and also drive myself nuts. An important aspiration for me is to get much more comfortable slowing down.\n\nOne related special case: [[z9TuEpnqEtLdy2TWWVicLsU:::Inappropriate time pressures often harm creative work]]\n\n---\n\n## References\n\n[[Michael Nielsen]] on [Twitter](https://twitter.com/michael_nielsen/status/1446931124140195844?s=20):\n\n> So many people give up, saying “I’m not good at proof”.  When really {it has nothing to do with not being good at proof, but at not being good at dealing with being stuck and uncertain, and learning from ideas that don’t immediately succeed}. [☉](orbit://task/LvJuqPkfQnGFgwuC2SalUA)\n\nArun Rao, *A History of Silicon Valley* ([excerpt](https://www.scaruffi.com/svhistory/arun4.html)):\n\n> As [Xerox Chief Scientist Jack] Goldman told Xerox execs: “If you hire me, you will get nothing of business value in five years. But if you don’t have something of value in ten years, you’ll know you’ve hired the wrong guy.”\n\n(via [Geoffrey Litt](https://twitter.com/geoffreylitt/status/1308433932178919424))\n\nCorrespondence with Michael Nielsen, 2020-07-08. [Re: Early efficacy results on control vs delay5Days: hiding in-text questions sinks 5-day recall](message:%3C102AE04C-6528-4CC9-8A1B-20C2FA928289@michaelnielsen.org%3E)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "It’s hard to hear yourself think",
+      "linkingNoteSlug": "zWzVw2VM4TPjpKXnHUfLaso",
+      "contextBlocks": [
+        "[[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Inappropriate time pressures often harm creative work",
+      "linkingNoteSlug": "z9TuEpnqEtLdy2TWWVicLsU",
+      "contextBlocks": [
+        "This is a special case of [[zY4QE4Q6NJpGZZh4Binv2xB:::Process over product]]. Also related: [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "San Francisco tech culture makes research hard",
+      "linkingNoteSlug": "z3DJpNZe7vVd9fsjNGU4S86",
+      "contextBlocks": [
+        "The main thing I struggle with is deliberateness. [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]. Others are moving very quickly, and conversation often implies that I should be too. It often feels hard to give longer-term ideas time and space to develop while living in this social context. When I talk to people about what I’m thinking about or where I’m stuck, the questions they ask are usually about action, motion—and, often, incrementalism. Sometimes the stereotypical bias to action can be very helpful, even for a researcher! But often these framings aren’t what’s needed. Often I just need to sit with the problem for another hundred hours. And what I need from a conversation partner is a provocative question, a creative reframing, a thoughtful reference, etc."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The high-order bit for my productivity is whether I complete a deeply-focused morning creative block",
+      "linkingNoteSlug": "z2q7U5ZvXeDxXD6vXAbZb9a",
+      "contextBlocks": [
+        "[[z3hBXnDxbvTaSPstyxoD5pj:::Meditation]] certainly helps here: [[zG8RB9kAnBBzZ8fpfGh8Drp:::Dullness and distraction in creative work may arise from the same causes as in meditation]]. The key does seem to be continuous metacognitive awareness. It also helps to [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]] and [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]]. And part of it, I observe, is just practice. I spent many years doing quite task-oriented work. The project of moving into increasingly challenging creative work is in part the project of getting comfortable being lost, and still making progress while remaining lost. [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tech industry culture rarely produces transformative tools for thought",
+      "linkingNoteSlug": "z9u6vyghiV3M1QaGhbYoWtR",
+      "contextBlocks": [
+        "[[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Crowdfunded research growth seems to depend on consistent large-scale public work",
+      "linkingNoteSlug": "zM3DscpeVoYN63DAaXwYw3Z",
+      "contextBlocks": [
+        "n.b. This observation is in some conflict with [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z3DJpNZe7vVd9fsjNGU4S86",
+    "z9TuEpnqEtLdy2TWWVicLsU",
+    "Michael Nielsen"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

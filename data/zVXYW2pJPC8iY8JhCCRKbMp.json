@@ -1,0 +1,65 @@
+{
+  "slug": "zVXYW2pJPC8iY8JhCCRKbMp",
+  "title": "iSTART",
+  "contentMarkdown": "# iSTART\n\nComputer-based training system for [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategies, based on SERT ([[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]])\n\nConsistently shows stronger benefits for students with less \n\n*   [[zLDhUERmVEJP8pydsNSaMaC:::McNamara et al. - 2004 - iSTART]]\n*   [[zDKdRk8YAukZ6BJ1uZ6kYbb:::O’Reilly et al. - 2004 - Reading Strategy Training]]\n*   [[zNMAn8KebWV3xqABt5etG2i:::McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Self-explanation",
+      "linkingNoteSlug": "zCQYRYZTQRmrR4bFGCzCMkR",
+      "contextBlocks": [
+        "[[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension",
+      "linkingNoteSlug": "zMybAxZcdkJHKSATuSZbEhz",
+      "contextBlocks": [
+        "[[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART",
+      "linkingNoteSlug": "zNMAn8KebWV3xqABt5etG2i",
+      "contextBlocks": [
+        "Attempt to automate the [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategy instruction described in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]], via a computer-based training module, [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]]. Students who received training (N=17) produced more and higher-quality self-explanations than those who didn’t (N=21). Treatment improved performance on text-based test questions for students with lower knowledge of reading strategies, and on inference questions for those with higher knowledge of reading strategies.",
+        "Q. Main finding?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "McNamara et al. - 2004 - iSTART",
+      "linkingNoteSlug": "zLDhUERmVEJP8pydsNSaMaC",
+      "contextBlocks": [
+        "This paper introduces [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]], which attempts to automate delivery of the [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategy training described in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]. This article focuses on the design of the system and on validating that its automated assessment capabilities are sufficiently accurate."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "O’Reilly et al. - 2004 - Reading Strategy Training",
+      "linkingNoteSlug": "zDKdRk8YAukZ6BJ1uZ6kYbb",
+      "contextBlocks": [
+        "Demonstrates that [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]], a system which attempts to automate [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategies training, performs about as well as the training delivered by humans in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]. In this experiment, there’s moderate improvement, but only for text-based questions."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "McCarthy et al. - 2020 - Personalized learning in iSTART",
+      "linkingNoteSlug": "zE5PAWDXzgud7b8G5xQ6gRP",
+      "contextBlocks": [
+        "Report on [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]]-3, which introduces adaptive text selection. This seems to produce improvement gains for less skilled readers; skilled readers see little benefit, unlike in [[zNMAn8KebWV3xqABt5etG2i:::McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCQYRYZTQRmrR4bFGCzCMkR",
+    "z7FLRWQNjaUQSvRQJYiqNQm",
+    "zLDhUERmVEJP8pydsNSaMaC",
+    "zDKdRk8YAukZ6BJ1uZ6kYbb",
+    "zNMAn8KebWV3xqABt5etG2i"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

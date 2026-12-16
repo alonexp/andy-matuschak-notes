@@ -1,0 +1,22 @@
+{
+  "slug": "zDaBAuDF7bsCxaRcrAMnRN6",
+  "title": "Arnav Kapur",
+  "contentMarkdown": "# Arnav Kapur\n\n*   Graduate student with [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]] at [[z46zxKqhtFPVVVPXKFo9vHn:::MIT Media Lab]]\n*   “Arnav co-developed a new age art installation that has been on display at the Tate Modern in London and at the alt-AI conference in New York.”\n*   Created AlterEgo, a [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] device using electromyography and ML\n*   Born ~1995 ([per](https://techstartups.com/2020/08/28/meet-arnav-kapur-student-mits-media-lab-can-surf-internet-mind/), 25 in 2020) \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AlterEgo",
+      "linkingNoteSlug": "z9qN9FXjeUS42C3a1DkbihC",
+      "contextBlocks": [
+        "Surface electromyography-based [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] project by [[zDaBAuDF7bsCxaRcrAMnRN6:::Arnav Kapur]], in [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]]’s group at [[z46zxKqhtFPVVVPXKFo9vHn:::MIT Media Lab]]. First publication in 2018. Its key innovation (AFAICT) is to bring contemporary deep learning practices to the EMG signal processing."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFGxUhgWwhyY43iWCakDHKk",
+    "z46zxKqhtFPVVVPXKFo9vHn",
+    "zFNrLkCqVyTK22wRfDKDsqy"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

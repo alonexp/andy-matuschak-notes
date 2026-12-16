@@ -1,0 +1,18 @@
+{
+  "slug": "zCn7vCE9jqGs63asqbtQAUV",
+  "title": "Bayes’ theorem",
+  "contentMarkdown": "# Bayes’ theorem\n\nBayes’ theorem relates the conditional and prior probabilities of two events.\n\nQ. What is Bayes’ theorem?\nA. $$P(A | B) = \\\\frac{P(B | A) \\\\cdot P(A)}{P(B)}$$ [☉](orbit://task/0JKRQM0TR8-kGS3gAew-ug)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Bayesian inference",
+      "linkingNoteSlug": "zTj4zy8bg7u88UQCLBkT4th",
+      "contextBlocks": [
+        "Bayesian inference is a framework for improving the estimate of a hypothesis based on observations, via [[zCn7vCE9jqGs63asqbtQAUV:::Bayes’ theorem]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

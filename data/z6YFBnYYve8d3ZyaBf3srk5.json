@@ -1,0 +1,28 @@
+{
+  "slug": "z6YFBnYYve8d3ZyaBf3srk5",
+  "title": "Spaced repetition and creativity",
+  "contentMarkdown": "# Spaced repetition and creativity\n\n[[zNW5jyTpU1v4XBQfTYwoM8Q:::Some kinds of creative insight depend on long-term memory]]\n\n## Baader-Meinhof effect and SRS\n\nGwern suggests that one role for SRS is to stimulate the Baader-Meinhof effect. \n\nAlso references [Diaconis & Mosteller 1989](https://www.gwern.net/docs/statistics/bias/1989-diaconis.pdf#page=6), which suggests a statistical explanation for apparent coincidences; an argument like “regression to the mean” can make newly-exposed ideas suddenly appear to be everywhere.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Many people view memory as unimportant to deep creative work",
+      "linkingNoteSlug": "z3R2EmEqQz6CVZifHWYMB7B",
+      "contextBlocks": [
+        "More generally: [[z6YFBnYYve8d3ZyaBf3srk5:::Spaced repetition and creativity]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deschooling Society - Ivan Illich",
+      "linkingNoteSlug": "z3M21hHKkoGYbU3S8bcYBH3",
+      "contextBlocks": [
+        "My research, like education itself, has mostly focused on supporting skill and content knowledge acquisition. But as Illich points out, “education in the exploratory and creative use of skills … cannot rely on drills.” What might an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] which supports that kind of “education” look like? (see also [[z6YFBnYYve8d3ZyaBf3srk5:::Spaced repetition and creativity]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNW5jyTpU1v4XBQfTYwoM8Q"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

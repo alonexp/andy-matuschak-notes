@@ -1,0 +1,51 @@
+{
+  "slug": "zMyVLkT2M9DUrRLhvx7Lf28",
+  "title": "Ozzie Kirkby",
+  "contentMarkdown": "# Ozzie Kirkby\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]] did some experiments with [iarfmoose/t5-base-question-generator · Hugging Face](https://huggingface.co/iarfmoose/t5-base-question-generator), which is a fine-tuned [T5](https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html) model."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium should give readers control over the prompts they collect",
+      "linkingNoteSlug": "z8kPkXQZ3wVR5DfJ79uhnuz",
+      "contextBlocks": [
+        "[[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]] suggests that there may be some interesting middle ground here which would encourage readers to write their own prompts representing the details they find interesting: maybe authors (or ML, or the system) can provide partial/“starter” templates for key text regions, which the user would adapt/complete as they see fit."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems",
+      "linkingNoteSlug": "zPZqDQquq8TAxRVqCQTkxkq",
+      "contextBlocks": [
+        "A few inklings led me here over the past couple years. [[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]] and I noticed ([[2021-06-10]]) that models generate much better prompts from sentences in personal notes which have already distilled what you care about from a longer passage. Likewise, the observation that [[zD2WjXZBgbYhQambBLt1N1t:::GPT-3 can transform cloze deletion prompts into question-answer prompts]] is a prompt generation task where the reinforcement target has already been specified pretty precisely."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-3 can transform cloze deletion prompts into question-answer prompts",
+      "linkingNoteSlug": "zD2WjXZBgbYhQambBLt1N1t",
+      "contextBlocks": [
+        "[[zG9hDg1vtEAZUnzreuqT738:::Cloze deletion]]-based prompts are typically much easier and faster to write than full question/answer prompts. But [[zPJt42JTcoAPTTTa2vdDonV:::Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems]]. One interesting “middle path” may be to use language models to generate question/answer prompts from cloze deletions. Initial experiments with [[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]] ([[2021-06-10]]) showed surprising promise.",
+        "Idea emerged in conversation with [[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]], [[2021-06-11]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "[[2021-12-30]]: [[zMyVLkT2M9DUrRLhvx7Lf28:::Ozzie Kirkby]] tried to make machine-generated prompts match mine! [His notes](https://gist.github.com/kirkbyo/3530442c3bcdfc3cd5a5b95cafde9d0e)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "z2khQEBddUwRBv2hXGqNzBq",
+  "title": "Herb Simon",
+  "contentMarkdown": "# Herb Simon\n\nPolymathic political scientist, psychologist and economist.\n\n*   [[zLvwwM8rcNvB7Z8Vt25SwvV:::The Sciences of the Artificial - Herb Simon]]\n\nResponsible (at least in substantial part) for:\n\n*   satisficing, “bounded rationality”\n*   “design science”\n*   “attention economy”\n*   “learning engineering”\n*   theories of human problem solving in early AI, leading to [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] / Reder / [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] anti-situationist/[[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] flame war:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "DARPA Digital Tutor",
+      "linkingNoteSlug": "zWAqJu2TEbirNZznpyn8ijJ",
+      "contextBlocks": [
+        "[This 2020 EdSurge article](https://www.edsurge.com/news/2020-06-09-how-learning-engineering-hopes-to-speed-up-education) leads me to believe that a Sunnyvale company called [Acuitus](https://www.acuitus.com/) did the work. It was founded in 1999 by John Newkirk and Maria Machado, who had long careers in the semiconductor industry before turning their attention to education, inspired by [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]]’s “learning engineering” frame."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Sciences of the Artificial - Herb Simon",
+      "linkingNoteSlug": "zLvwwM8rcNvB7Z8Vt25SwvV",
+      "contextBlocks": [
+        "By [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Academic HCI over-emphasizes evaluation",
+      "linkingNoteSlug": "zT2S1f13Tg6Rmd3AMesGXox",
+      "contextBlocks": [
+        "This field is trying too hard to be a science. Perhaps it can become a design science (per [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]]), but these evaluations rarely make sense as a natural science."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1996 - Situated Learning and Education",
+      "linkingNoteSlug": "zNwHYafJejVD1CBXNDSLqFS",
+      "contextBlocks": [
+        "Criticism of [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and in particular [[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]], from [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology",
+      "linkingNoteSlug": "zGUDT5KyGRkfacvBktdXj26",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] criticize strong forms of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], which insist that it’s not possible to reason systematically about the representations in a learner’s head, that understandings must formed by the student without explicit guidance, that learning should happen in authentic, social situations, driven by students’ free choices."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "Criticism by [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLvwwM8rcNvB7Z8Vt25SwvV",
+    "zBy91z6f7RW6wn8iagJyCqG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

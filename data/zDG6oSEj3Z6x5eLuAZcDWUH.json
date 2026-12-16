@@ -1,0 +1,29 @@
+{
+  "slug": "zDG6oSEj3Z6x5eLuAZcDWUH",
+  "title": "How might we apply insights from the mnemonic medium to forms which focus on deep emotional connection?",
+  "contentMarkdown": "# How might we apply insights from the mnemonic medium to forms which focus on deep emotional connection?\n\nThe [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is in many ways aseptic, overly cognitive. What mediums might we invent if we began with authored experiences focused on deep emotional connection (like the best movies and video games), and blended them with methods for building deeper understanding?\n\n[Mnemonic video](https://numinous.productions/ttft/#mnemonic-video) is one early idea.\n\nPart of [[zLYGz27y8Ba6wbQLJbqyXkr:::Taking emotion seriously]].\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019, October 0). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zLYGz27y8Ba6wbQLJbqyXkr:::Taking emotion seriously]]: [[zDG6oSEj3Z6x5eLuAZcDWUH:::How might we apply insights from the mnemonic medium to forms which focus on deep emotional connection?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The critical thing to optimize in spaced repetition memory systems is emotional connection to the review session and its contents",
+      "linkingNoteSlug": "zPiRwRHQxGfF9Zej765PB8M",
+      "contextBlocks": [
+        "Part of the [[zLYGz27y8Ba6wbQLJbqyXkr:::Taking emotion seriously]] umbrella; related: [[zDG6oSEj3Z6x5eLuAZcDWUH:::How might we apply insights from the mnemonic medium to forms which focus on deep emotional connection?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zLYGz27y8Ba6wbQLJbqyXkr"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

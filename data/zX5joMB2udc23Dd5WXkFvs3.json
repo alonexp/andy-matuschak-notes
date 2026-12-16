@@ -1,0 +1,34 @@
+{
+  "slug": "zX5joMB2udc23Dd5WXkFvs3",
+  "title": "Yann LeCun",
+  "contentMarkdown": "# Yann LeCun\n\nHead of FAIR.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "opposition: [Andrew Ng](https://twitter.com/AndrewYNg/status/1641121451611947009), [Eric Topol](https://twitter.com/EricTopol/status/1641223982887354369), [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]] ([source](https://twitter.com/ylecun/status/1640910484030255109)), [[zWcfQEgmKi495oFJbgC5hiF:::Tyler Cowen]], Scott Aaronson"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Preventing AI proliferation seems hard",
+      "linkingNoteSlug": "z9jGtMYQjAiLqf6v9JiViBA",
+      "contextBlocks": [
+        "[[zJVL2EaAnPYiaMdJ17rjvtu:::LLaMa]]’s weights leaked in roughly a week. And [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]] thinks that was good, [wants to open-source Llama’s weights](https://twitter.com/jeremyphoward/status/1644045374078988289) ([original](https://twitter.com/ylecun/status/1643945742850031616))."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "FAIR",
+      "linkingNoteSlug": "zLgcAJuipRnXzF3bwHLsZAU",
+      "contextBlocks": [
+        "Facebook AI research, run by [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

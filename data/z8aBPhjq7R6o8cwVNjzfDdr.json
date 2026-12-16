@@ -1,0 +1,29 @@
+{
+  "slug": "z8aBPhjq7R6o8cwVNjzfDdr",
+  "title": "Apprenticeship",
+  "contentMarkdown": "# Apprenticeship\n\nSee also [[zQgeXp15RWkzyiUv9WQsLtA:::Cognitive apprenticeship]] for apprenticeship as applied to cognitive skills, rather than to physical skills, as apprenticeship has traditionally meant.\n\n## References\n\n*   [[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated Learning - Lave and Wenger",
+      "linkingNoteSlug": "zMhuu3pPa6FeNGYn3VfGCar",
+      "contextBlocks": [
+        "Through a series of case studies, they draw a clear separation between their theory and simple [[z8aBPhjq7R6o8cwVNjzfDdr:::Apprenticeship]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive apprenticeship",
+      "linkingNoteSlug": "zQgeXp15RWkzyiUv9WQsLtA",
+      "contextBlocks": [
+        "Concept proposed by Allan Collins, [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], and Susan Newman in the late 80’s. Heavily influenced by [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], the authors propose to solve [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] and to help students acquire the [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]] involved in real practice by using techniques of [[z8aBPhjq7R6o8cwVNjzfDdr:::Apprenticeship]] in cognitive domains (math, reading, writing)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQgeXp15RWkzyiUv9WQsLtA",
+    "zMhuu3pPa6FeNGYn3VfGCar"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

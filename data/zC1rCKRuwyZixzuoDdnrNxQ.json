@@ -1,0 +1,34 @@
+{
+  "slug": "zC1rCKRuwyZixzuoDdnrNxQ",
+  "title": "Jupyter",
+  "contentMarkdown": "# Jupyter\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Computational notebook",
+      "linkingNoteSlug": "zFayZce5hFs4k8Ya699XnmP",
+      "contextBlocks": [
+        "[[zC1rCKRuwyZixzuoDdnrNxQ:::Jupyter]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jupyter, not Mathematica, is the executable notebook for collaboration",
+      "linkingNoteSlug": "z161qhTG25pnV7ew8hTRQgW",
+      "contextBlocks": [
+        "Even though [[z2cqApsmXfT4gQ678JLXXNr:::Mathematica]] has been around for decades, [[zC1rCKRuwyZixzuoDdnrNxQ:::Jupyter]] and its contemporaries have rapidly become a popular medium for collaboration among researchers. Mathematica never really had that property."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "nbdev",
+      "linkingNoteSlug": "zTR7XjPLzSBZDyBEwSXsKFG",
+      "contextBlocks": [
+        "A programming environment built on top of [[zC1rCKRuwyZixzuoDdnrNxQ:::Jupyter]] intended to smooth over the barrier between the exploratory development elements of notebook environments and the production programming elements of professional IDEs. It turns your Jupyter notebooks into “real” Python modules, allows bidirectional editing in external editors, adds support for testing, continuous integration, dependencies, version control, documentation export, and so on."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

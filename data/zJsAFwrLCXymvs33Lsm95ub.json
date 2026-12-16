@@ -1,0 +1,62 @@
+{
+  "slug": "zJsAFwrLCXymvs33Lsm95ub",
+  "title": "Operant conditioning",
+  "contentMarkdown": "# Operant conditioning\n\nKey explanatory framework of [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], pioneered by [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]. Unlike the behaviors in [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] (“respondent behaviors”), operant conditioning involves “operant behaviors” which are voluntary and affected by their consequences (the provision/withdrawal of rewards/punishments), possibly in the presence of some discriminative stimulus (like a light being on).\n\nThorndike’s puzzle box was a classic experiment in this vein: put a cat in a box, observe that it takes less time to escape (and eat its reward, sitting outside the box) by pressing a lever in successive trials. This experiment suggested that classical conditioning couldn’t explain all behavior, since it doesn’t explain how a cat’s reward would cause it to learn to operate the lever. He called this the “law of effect”: pleasant consequences increase behaviors; unpleasant consequences inhibit behaviors.\n\nSkinner wanted to extend this work to study it more precisely. He constructed “skinner boxes,” which were controlled chambers used to study operant conditioning. Animals are taught to perform actions (pressing a lever) in response to a stimulus (light, sound). When the animal performs the action a reward is delivered or a punishment avoided.\n\n## Reinforcement and consequences\n\nIn operant conditioning, there are two categories of consequences: a {*reinforcer*} consequence follows a behavior if {the future probability of the behavior increases}; a {*punisher*} if {it decreases}. [☉](orbit://task/wnRliFpaXPWUxw5G7uYJXA)\n\nEither type of consequence can be made positive or negative.\n\n*   Positive reinforcement is when a desirable outcome occurs after a behavior (increasing that behavior).\n*   Negative reinforcement is when an undesirable outcome doesn’t occur after a behavior (also increasing that behavior).\n*   Conversely, negative punishment is when a reward is withheld, and positive punishment is when a negative consequence is applied.\n\nQ. What is negative punishment?\nA. When a reward is withheld (hence decreasing a behavior). [☉](orbit://task/_7wQoAADVvWTssr8ijB3-Q)\n\nQ. What does operant conditioning call training which relies on disciplining a student when they do something wrong?\nA. Positive punishment. [☉](orbit://task/b7OVlcXSV92_IGrHdY9aLw)\n\nQ. What does operant conditioning call training which relies on ceasing negative stimuli when they behave as desired?\nA. Negative reinforcement. [☉](orbit://task/4KK-qTetVgGl8Nkwng5GLw)\n\n## Reinforcement schedules\n\nDifferent patterns of operant learning will result from different schedules of reinforcement. For instance, outcomes might occur after some number of behaviors (fixed ratio) or amount of time (fixed interval), or an unpredictable number (variable ratio) / amount (variable interval). The most impactful schedule is variable ratio—like a slot machine. Fixed ratio is next, then the interval schedules.\n\nQ. What reinforcement schedule for operant conditioning produces the highest rate of response?\nA. Variable ratio [☉](orbit://task/d8BhpLVKXhibyui0XR8ccw)\n\nQ. In a variable ratio scheme of operant conditioning, when does reinforcement occur?\nA. After a variable number of responses since the previous reinforcement. [☉](orbit://task/NjTPElBwVieP7837Kl_Qpw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Behaviorism",
+      "linkingNoteSlug": "zKiPNZsc9Eqk7Hvxx7TavqM",
+      "contextBlocks": [
+        "[[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Classical conditioning",
+      "linkingNoteSlug": "z7DEBj8tSRKL4jbwXQTi49b",
+      "contextBlocks": [
+        "This theory, which relies on the simple association of stimuli, fails to explain how people learn more complex behaviors, which led [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]] to develop [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]], which describes how behaviors develop in response to their consequences."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The cognitive revolution",
+      "linkingNoteSlug": "zQ7SznVVFocQtB24Db6feG8",
+      "contextBlocks": [
+        "[[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]’s *Verbal Behavior* (1957) claimed that language could be learned through {[[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]]}. {[[zuqx3FXJ3kxKFHa6FEgD92:::Noam Chomsky]]} published a scathing review, pointing out that {children produce speech they’ve never heard or been rewarded for}. [☉](orbit://task/pqIbfjOgSfeAj9i0qnZBAg)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "B. F. Skinner",
+      "linkingNoteSlug": "zTSp2CfdD1wQWDW8jjiXqWr",
+      "contextBlocks": [
+        "Pioneer of radical [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], which extends [[zUeeyt9uUoq1DrcfTRZ3d8B:::John Watson]]’s conception of behaviorism to include covert behaviors like emotion and cognition, without accepting mental phenomena as *causes* of physical behaviors. He extended the theory of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] to [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]], which tries to account for a broader range of human behavior."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "Rutherford also suggests that the inherent [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]] slant may have doomed PI: the programs aren’t meant to “teach” but rather to “shape complex forms of behavior” (i.e. via [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Log: improve background domain knowledge",
+      "linkingNoteSlug": "z4aHDptpw3omTUsaMq1wRpj",
+      "contextBlocks": [
+        "See [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKiPNZsc9Eqk7Hvxx7TavqM",
+    "zTSp2CfdD1wQWDW8jjiXqWr",
+    "z7DEBj8tSRKL4jbwXQTi49b"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

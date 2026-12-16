@@ -1,0 +1,34 @@
+{
+  "slug": "zK9Y15pCnRMLoxUahLCzdyc",
+  "title": "GPT-4 can probably estimate whether one prompt will spoil retrieval of another",
+  "contentMarkdown": "# GPT-4 can probably estimate whether one prompt will spoil retrieval of another\n\nOne low-priority challenge for orchestration of [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] sessions is [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]], but often that means that practicing one prompt will “give away” the answer to another. The most trivial instances of this are “reverse” prompts (“The wave function is notated as…? $\\\\Psi$; What does $\\\\Psi$ denote in QM? The wave function.”) and prompts with multiple independent [[zG9hDg1vtEAZUnzreuqT738:::Cloze deletion]] regions. SRSs can sometimes special-case those instances. But it’s a general problem. Often it seems like it would really be best if a “cluster” of prompts about a single idea were always smeared out onto consecutive days, or at least separated by several minutes within a single session.\n\nSome quick experiments with [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] suggest that it can probably classify reasonably accurately whether two prompts “conflict” in this way. We could use this to “spread out” very similar prompts.\n\n## Related\n\n*   [[z21VhT726p7bX8JcGM41QSA:::2023-05-31 Patreon letter - Fluid practice for fluid understanding]]\n    *   more discussion of the problems of “clusters” of related prompts\n*   Pattern matching\n    *   [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]\n    *   [[zPueW4ayXXVeoekvqjwQ9Sp:::Is there a way to detect spaced repetition memory prompts which are likely to be answered through pattern matching?]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zK9Y15pCnRMLoxUahLCzdyc:::GPT-4 can probably estimate whether one prompt will spoil retrieval of another]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-3 can generate shallow variations of spaced repetition prompt questions",
+      "linkingNoteSlug": "zBcEii9Hf2Rv7vsUSB7pBoP",
+      "contextBlocks": [
+        "[[zK9Y15pCnRMLoxUahLCzdyc:::GPT-4 can probably estimate whether one prompt will spoil retrieval of another]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zEm3fU6X2i4YViURG8cd3Zx",
+    "zG9hDg1vtEAZUnzreuqT738",
+    "zd4676MfH9HmGKhuneoHTZ",
+    "z21VhT726p7bX8JcGM41QSA",
+    "zSiuztCZ594AZuCweRghcXT",
+    "zPueW4ayXXVeoekvqjwQ9Sp"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

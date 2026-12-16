@@ -1,0 +1,94 @@
+{
+  "slug": "z3R2EmEqQz6CVZifHWYMB7B",
+  "title": "Many people view memory as unimportant to deep creative work",
+  "contentMarkdown": "# Many people view memory as unimportant to deep creative work\n\nWhen telling others that [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], people often react quite negatively: “What’s the point of memorizing all that stuff? Rote knowledge isn’t what matters: I want conceptual understanding, creativity, artistry, etc!”\n\nOne response to this is to point out that in fact, [[z9Vi7YVx7NzxU2wawNgsJbk:::Spaced repetition memory systems can be used to develop conceptual understanding]]. But it’s also important to take seriously the claims against the value of memorization. Some responses there:\n\n*   [[zTQiLBRW9Kd8epZczkjWN7e:::Basic cognitive tasks rely on memory]]\n*   [[zNW5jyTpU1v4XBQfTYwoM8Q:::Some kinds of creative insight depend on long-term memory]]\n*   [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]\n*   [[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]\n    *   [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]\n    *   [[zBH2vhMvD5xqMRocpFU7xux:::People underrate the importance of memory because of bad experiences with rote memorization in school]]\n*   [[zXZus2qnrjqQMMRGAfvWJxv:::Memory systems help you focus on deeper engagement by automating away rote memorization]]\n*   [[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]\n\nMore generally: [[z6YFBnYYve8d3ZyaBf3srk5:::Spaced repetition and creativity]]\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019, October 0). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft> (see section “[How important is memory anyway?](https://numinous.productions/ttft/#how-important-is-memory)”)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People seem to forget most of what they read, and they mostly don’t notice",
+      "linkingNoteSlug": "zL33c5cHy4bH7HvMcv2py9H",
+      "contextBlocks": [
+        "For common objections: [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "I’m quite sympathetic to constructivist framings ([[zGUvgDWfRvt1VDJyZavtty2:::How can I reconcile my views on inquiry learning and memory systems?]]), but I think the authors are correct in their central criticism that advocates systematically underrate the role of memory ([[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]) and the mechanisms of cognition. On the other hand, I accuse the authors of systematically ignoring the role of motivation and meaning ([[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "This is one important retort to [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory augmentation can accelerate the unpleasant early stages of learning a subject",
+      "linkingNoteSlug": "zQKe7JZs1CYqHBnLyDhMQYQ",
+      "contextBlocks": [
+        "This is one good retort to [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory systems help you focus on deeper engagement by automating away rote memorization",
+      "linkingNoteSlug": "zXZus2qnrjqQMMRGAfvWJxv",
+      "contextBlocks": [
+        "This is one good retort to [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People underrate the importance of memory because of bad experiences with rote memorization in school",
+      "linkingNoteSlug": "zBH2vhMvD5xqMRocpFU7xux",
+      "contextBlocks": [
+        "[[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]], but [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]. In many cases, this seems to be an unfortunate casualty of meaningless rote memorization in school: those experiences felt unpleasant and useless, so memory in general must be unpleasant and useless. But when pursued in support of authentic curiosity or meaningful pursuit, memorization can be both rewarding and enabling. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Perhaps “practice systems”, not “memory systems”",
+      "linkingNoteSlug": "zUdBBp4QwMGcUujgfbyBZcC",
+      "contextBlocks": [
+        "One side benefit of this notion is that it may help overcome [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]. People are used to practicing things they want to get better at. But they’re not used to thinking about memory so centrally. I wouldn’t want to over-index on that; it may well be that people just need to learn to understand the role of memory in difficult intellectual work. But I think their instinctive aversion to rote, unchanging retrieval is not totally misplaced (related: [[z7wCFe7MP9VeCVApcBLC7SN:::Idea-centric memory system]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSTqsQ4ATXB61k3Z43TforN",
+    "z9Vi7YVx7NzxU2wawNgsJbk",
+    "zTQiLBRW9Kd8epZczkjWN7e",
+    "zNW5jyTpU1v4XBQfTYwoM8Q",
+    "zS33ebqMsefTfnh8cwgHYFR",
+    "zDxwRLcf5pn3crwNN2EqSYM",
+    "zK3Qi3FKpVtNp5Ss47d8136",
+    "zBH2vhMvD5xqMRocpFU7xux",
+    "zXZus2qnrjqQMMRGAfvWJxv",
+    "zQKe7JZs1CYqHBnLyDhMQYQ",
+    "z6YFBnYYve8d3ZyaBf3srk5"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

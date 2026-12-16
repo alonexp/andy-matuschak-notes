@@ -1,0 +1,37 @@
+{
+  "slug": "z4iBV91CTiU4KWsGakDgExy",
+  "title": "Josh Horowitz",
+  "contentMarkdown": "# Josh Horowitz\n\nFormer researcher at [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]. Major contributor to [[zSKDgWnzy5yfR2hKedBDHu7:::Apparatus]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dynamicland",
+      "linkingNoteSlug": "zDpmsw9zxmk2eXsoHVUqidf",
+      "contextBlocks": [
+        "[[z4iBV91CTiU4KWsGakDgExy:::Josh Horowitz]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Apparatus",
+      "linkingNoteSlug": "zSKDgWnzy5yfR2hKedBDHu7",
+      "contextBlocks": [
+        "Created by [[zSePqgJcCjomeLY8iafnKtd:::Toby Schachman]], with significant work from [[z4iBV91CTiU4KWsGakDgExy:::Josh Horowitz]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Engraft",
+      "linkingNoteSlug": "zUZsaw2x7vYRLs25VYndWsm",
+      "contextBlocks": [
+        "[[z4iBV91CTiU4KWsGakDgExy:::Josh Horowitz]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDpmsw9zxmk2eXsoHVUqidf",
+    "zSKDgWnzy5yfR2hKedBDHu7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

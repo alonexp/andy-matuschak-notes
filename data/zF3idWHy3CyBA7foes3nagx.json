@@ -1,0 +1,23 @@
+{
+  "slug": "zF3idWHy3CyBA7foes3nagx",
+  "title": "Edwards - 2005 - How to Read a Book",
+  "contentMarkdown": "# Edwards - 2005 - How to Read a Book\n\n```yaml\nreferenceArchiveUUID: \"92b4b954-3ad5-4bfb-a9fb-d08141236eed\"\nfullTitle: \"How to Read a Book\"\nauthors: [\"Paul N. Edwards\"]\n```\n\nNot to be confused with [[zFSbY4oPcbeKpotrJVf1A8P:::How to Read a Book - Adler and van Doren]]\n\nGeneral advice on how to read non-fiction effectively. Comments related to [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]]; [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]; [[zNhg2x8e6yHJXxf7GeBLu1R:::The best way to read is highly contextual]].\n\nThe author’s focus is on efficient and effective reading. You should be able to read a 300 page book in 6-8 hours, understand the key points, and perform some initial analysis, though you won’t necessarily have internalized all the details.\n\nHe suggests three passes over the book’s content: {overview, focused on getting a general picture, marking important passages, generating questions} ({10%} time); {detailed, for a careful, critical grasp} ({60%} time); {notes, to support recall and synthesis} ({30%} time). [☉](orbit://task/n7ZSn8x6SLGzZ07mP3NKIQ)\n\nTo understand a book’s intellectual context, he suggests to determine what, and who, {it is *answering*}. [☉](orbit://task/Yy5yGr5kTHOriweN1Xaqqg)\n\nQ. About how many pages of notes per 100 pages of text does Paul Edwards suggest to shoot for?\nA. 3-5 pages. [☉](orbit://task/LVD3EuiEQbix5npsmH1xMw)\n\nQ. What key personal limit does Paul Edwards suggest readers must confront when embarking on reading a book?\nA. How much time they will spend. [☉](orbit://task/FCT59_lYQUmxrlva-tAvyA)\n\nQ. What parts of chapters / major sections does Paul Edwards suggest readers should focus on (hourglass structure)?\nA. Beginnings and ends, which tend to focus on broader information. [☉](orbit://task/e5DC1RVkRRuhVBSS4sYaXw)\n\nQ. If reading a book will take three hours, how does Paul Edwards suggest scheduling that time?\nA. As three one-hours sessions. [☉](orbit://task/hm1ktxYcRAaSfGnAuKM3Qw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Skillful reading is often non-linear",
+      "linkingNoteSlug": "zGyuqjqaSGWzT9ndJJVxiaw",
+      "contextBlocks": [
+        "[[zF3idWHy3CyBA7foes3nagx:::Edwards - 2005 - How to Read a Book]]:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFSbY4oPcbeKpotrJVf1A8P",
+    "zB74H9CuWrosEuqve7jZyCo",
+    "zGyuqjqaSGWzT9ndJJVxiaw",
+    "zNhg2x8e6yHJXxf7GeBLu1R"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

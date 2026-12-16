@@ -1,0 +1,111 @@
+{
+  "slug": "zLdprTyt7Ca2z2LUGLtFMSs",
+  "title": "Do your own thinking",
+  "contentMarkdown": "# Do your own thinking\n\nBeware: it’s too easy to let others’ schema and ideas dominate your own. [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]].\n\nWhen reading, the default is to let the author do your thinking for you. Per Schopenhauer:\n\n> When we read someone else thinks for us: we merely repeat his mental process. … Accordingly in reading we are for the most part absolved of the work of thinking. … It stems from this that whoever reads very much and almost the whole day, but in between recovers by thoughtless pastime, gradually loses the ability to think on his own – as someone who always rides forgets in the end how to walk. But such is the case of many scholars: they have read themselves stupid. For constant reading immediately taken up again in every free moment is even more mentally paralysing than constant manual labour, since in the latter we can still muse about our own thoughts. But just as a coiled spring finally loses its elasticity through the sustained pressure of a foreign body, so too the mind through the constant force of other people’s thoughts.\n\nThat’s bad from an epistemological perspective, but it’s particularly bad for achieving novel insight. How can you think thoughts which have never been thought before if you’re reliant on others’ thinking?\n\nPer Kant:\n\n> *Enlightenment is the human being’s emergence from his self-incurred minority.* *Minority* is inability to make use of one’s own understanding without direction from another. This minority is *self-incurred* when its cause lies not in lack of understanding but in lack of resolution and courage to use it without direction from another. *Sapere aude!* [Dare to be wise!]\n\nOne key antidote: [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]]\n\n---\n\n## References\n\nKant, I. (1996). An answer to the question: What is enlightenment? In A. Wood (Ed.), & M. J. Gregor (Trans.), *Practical philosophy* (pp. 11–22).  <https://doi.org/10.1017/CBO9780511813306.005>  (Original work published 1784)\n\nSchopenhauer, A. (2015). On reading and books. In C. Janaway (Ed.), & A. Del Caro (Trans.), *Parerga and Paralipomena: Short Philosophical Essays* (Vol. 2).  <https://doi.org/10.1017/CBO9781139016889>  (Original work published 1851)\n\nOn Buckminster Fuller, in [[z6Y1zo4evjFNUim1nHtL6Sv:::The Independent Scholars Handbook - Richard Gross]] (pp 191-192)\n\n> His first and most dramatic step was to stop talking. He decided that he simply would not speak to anyone nor allow anyone to speak to him until he felt that he knew what words he wanted to use and what they meant. Thus, he would be forced really to understand what he was thinking, to think thoughts that were based solely on his experience, and to avoid parroting un-truths learned from others. His silence lasted almost two years. “Out of this intense period of silent thought emerged in embryo most of the great philosophical and mathematical innovations that have made his fame and. moved the world forward a litrle,” concludes Hatch.\n\n[Stop Relying on a Source and Have Faith in Your own Thoughts • Zettelkasten Method](https://zettelkasten.de/posts/dont-rely-on-source-have-faith-in-yourself/)\n\n> I had believed that texts contain information, and that it was my job to make the information accessible.\n\nRalph Waldo Emerson, “Self-Reliance” (via [[zKjQmPoyCJMSC1DkBAgejs1:::Nielsen, M. A. (2003, September 8). Extreme thinking. Tough Learning, Brisbane, Australia.]]):\n\n> It is easy {in the world to live after the world’s opinion}; it is easy {in solitude to live after our own}; but the great man is he who {in the midst of the crowd} keeps {with perfect sweetness} {the independence of solitude}. [☉](orbit://task/6HiSNYqqVW6g6r_9cRxN2A)\n\nEdwards, P. N. (2005). How to Read a Book.\n\n> Don’t wait for the author to hammer you over the head. Instead, from the very beginning, constantly generate hypotheses (“the main point of the book is that…”) and questions (“How does the author know that…?”) about the book.\n> Making brief notes about these can help. As you read, try to confirm your hypotheses and answer your questions. Once you finish, review these.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Write about what you read to internalize texts deeply",
+      "linkingNoteSlug": "zB74H9CuWrosEuqve7jZyCo",
+      "contextBlocks": [
+        "because otherwise you won’t [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to hear yourself think",
+      "linkingNoteSlug": "zWzVw2VM4TPjpKXnHUfLaso",
+      "contextBlocks": [
+        "[[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium should give readers control over the prompts they collect",
+      "linkingNoteSlug": "z8kPkXQZ3wVR5DfJ79uhnuz",
+      "contextBlocks": [
+        "encourage a passive mental posture—the reader’s along for the ride, contra [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]], the active choice implied by [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "the centrality of one’s own ideas and their development over time, rather than merely accumulating summaries of others’ ideas ([[zE92ANLEszr5pwoYatKzka8:::Evergreen notes are a safe place to develop wild ideas]], [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]], contra [[zQ6oSpDubYrrBB1WueNbzLb:::Commonplace books]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Readwise",
+      "linkingNoteSlug": "zAt1K9ARQYguinoHH8cfaqQ",
+      "contextBlocks": [
+        "In general, I fear that the choice to organize everything around books falls afoul of [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]] and [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]. You’re reading these highlights, and you can make a note about an individual highlight, but the product makes it difficult to draw those insights together into something larger. For that, the workflow is to export your highlights to some other environment (Notion, Evernote, etc). But there’s no connection (as far as I can see) between the review workflow and that environment."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to process reading annotations into evergreen notes",
+      "linkingNoteSlug": "zEr7kCcH6zUUroDJBwDj2n5",
+      "contextBlocks": [
+        "First: what notes should even get written? We’ll write [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]], so what are the key concepts? You need to take a step back and form a picture of the overall structure of the ideas. Concretely, you might do that by clustering your scraps into piles and observing the structure that emerges. Or you might sketch a mind map or a visual outline. The structure you observe *does not have to match the book’s structure:* it’s whatever makes sense relative to your own personal ontology ([[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Let ideas and beliefs emerge organically",
+      "linkingNoteSlug": "zR5J4ZucL8A9xTWBmDZpNJQ",
+      "contextBlocks": [
+        "Beware preconceived notions. [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer explicit associations to inferred associations",
+      "linkingNoteSlug": "z8Ubad66AWp7ZLShUmRu3vu",
+      "contextBlocks": [
+        "First: the process of thinking about the relationships between items is part of how you can  [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]. It forces you to engage with new material more deeply."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Literature notes are secondary and separate",
+      "linkingNoteSlug": "zKzUzQENhyEDnuwPUhh2EQM",
+      "contextBlocks": [
+        "There’s an important philosophical reason why we should keep these literature notes separate from our durable notes. The archive of lasting notes is the place where you [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]: you’ve interpreted others’ ideas into your own structure of knowledge. Direct quotes are fairly rare; durable notes are intentionally expressed in your own words. By contrast, literature notes are often mostly the author’s thoughts. They tend to lean on direct quotes, and even when our interpretation is offered, it’s in the context of the author’s ontology and claim system. [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]], so we should clearly separate the space where we do our own thinking from these more direct representations of others’ thoughts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Advantages and disadvantages of using notes to form associations in content",
+      "linkingNoteSlug": "zqX3qgwcs1XksYoyD5GpZx",
+      "contextBlocks": [
+        "Writing a note is good because it forces you to [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]], but it’s a bit heavy because [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]. So to write the note, we have to extract the conceptual link between the two, name it, and arrange it in some way that might attract future linkages."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to Take Smart Notes - Ahrens",
+      "linkingNoteSlug": "zH7AVUkqYYK7xmoAn8PTpAV",
+      "contextBlocks": [
+        "[[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWzVw2VM4TPjpKXnHUfLaso",
+    "zB74H9CuWrosEuqve7jZyCo",
+    "z6Y1zo4evjFNUim1nHtL6Sv",
+    "zKjQmPoyCJMSC1DkBAgejs1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

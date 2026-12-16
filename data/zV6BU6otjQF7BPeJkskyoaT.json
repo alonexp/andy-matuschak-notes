@@ -1,0 +1,69 @@
+{
+  "slug": "zV6BU6otjQF7BPeJkskyoaT",
+  "title": "Skill development requires challenging homeostasis",
+  "contentMarkdown": "# Skill development requires challenging homeostasis\n\nTo build muscle tissue, you have to push your body’s homeostatic mechanisms past their normal ability to compensate, at which point your body will strengthen your muscles to re-establish homeostasis. Our neurological structures appear to respond in similar ways, adapting connection networks to make often-used routes easier to traverse (Barnes and Finnerty, 2010).\n\nSo if you aim to develop a skill, you need to challenge homeostasis. By pushing into a “new normal” beyond your current comfort zone, your body will respond by making that state easier. At that point, the “new normal” will become the new homeostasis set-point, so you’ll need to push yourself even harder to keep growing. See [[z9uHnUB5sQeGcEmmmqEGqBV:::Purposeful practice, after Ericsson and Pool]].\n\n## Does ceasing to challenge homeostasis lead to regression?\n\n{Woollett et al} ({2009}) found that retired London cab drivers’ performance at navigational tasks is {poorer than that of full-time London cab drivers, but greater than that of control subjects}. [☉](orbit://task/G86k_ihTUZm9qUQlVgKkZQ)\n\n---\n\n## References\n\nBarnes, S. J., & Finnerty, G. T. (2010). Sensory Experience and Cortical Rewiring. The Neuroscientist, 16(2), 186–198. <https://doi.org/10.1177/1073858409343961>\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "[[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Purposeful practice, after Ericsson and Pool",
+      "linkingNoteSlug": "z9uHnUB5sQeGcEmmmqEGqBV",
+      "contextBlocks": [
+        "Purposeful practice, as defined by Ericsson and Pool (2016, p. 14-22), is driven by {specific}, {proximate} goals, with difficulty set to {just outside your comfort zone ([[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]])}. To orchestrate this type of practice, you’ll need {good feedback}, which in turn usually requires {a coach}. [☉](orbit://task/h1zY-QgpUGuLY3hYfuborg)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Naive approaches to practice rapidly plateau",
+      "linkingNoteSlug": "zALB77pBFKPZae7f5kD3ro1",
+      "contextBlocks": [
+        "If you want to pick up a new skill, like sketching, you might read some books, take a few lessons, then repeat the basic procedures you’ve seen until they’re comfortable. This approach often plateaus rapidly once you reach a basic level of automaticity. Ericsson and Pool (2016) call this “{naive practice}”: a student {performs an action repeatedly}, expecting that {repetition alone} will {improve performance} (p. 14), contra [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]. [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. [☉](orbit://task/nRE5Qj5WUhK9L4YQLW-Q9A)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance",
+      "linkingNoteSlug": "zEkCRJXM9NYCXxzFoDaNhL",
+      "contextBlocks": [
+        "Improvement in physical ability (strength, endurance) is self-limiting because it requires operating close to the edge of performance: [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent does spaced repetition memory system practice constitute deliberate practice?",
+      "linkingNoteSlug": "zAEV61QhJaiWLYQ8vZF36uT",
+      "contextBlocks": [
+        "It’s typically not all that effortful, per-se—feels more automatic. You know it or you don’t. Doesn’t really feel like challenging homeostasis: [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Typical work and performance environments don’t constitute deliberate practice",
+      "linkingNoteSlug": "z5Rvwe2Wo2UvxHxLujUWnsa",
+      "contextBlocks": [
+        "Because [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]], failure must be common during deliberate practice. But typical work and performance environments rarely tolerate high rates of failure. A pianist can’t practice his fingerings by scheduling more recitals: he’ll quickly be kicked off the touring circuit."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Practice efficacy is highly sensitive to method design",
+      "linkingNoteSlug": "zXDPKHgmQSdevyW1N2iiaSy",
+      "contextBlocks": [
+        "Naive practice methods are limited in scope: [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. But it’s not as simple as replacing naive methods with better methods because [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. One’s practice methods must evolve with one’s performance because [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9uHnUB5sQeGcEmmmqEGqBV",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

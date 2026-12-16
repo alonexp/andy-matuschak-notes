@@ -1,0 +1,54 @@
+{
+  "slug": "z5wZoGy72FafNGd1AHgtghs",
+  "title": "The Reflective Practitioner - Donald Schön",
+  "contentMarkdown": "# The Reflective Practitioner - Donald Schön\n\nThe thesis, much compressed: Practitioners in ill-structured domains (arts, managers, engineers, planners, etc) work in ways which can’t be reduced to technical knowledge and rational procedures, as schools have increasingly tried (and failed) to do. But expertise is real: these practitioners do have important and often consistent kinds of knowledge and methods. Their knowing is tied up in action (“knowing-in-practice”), resisting abstraction and decontextualization. They deal with highly contingent problems by reflecting on the observed consequences of their moves (“reflection-in-action”) and on their approach to the problem (“reflection-on-action”). This iteration is related to scientific experimentation, but generally aims to produce forward momentum, rather than rigorous universal conclusions.\n\nLots of connections here to [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], though Schön’s claims aren’t nearly as extreme as [[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]].\n\nQ. Key difference between Schön and Illich’s criticisms of professional expertise?\nA. Illich thinks that expertise is irrelevant (can’t deal with messiness of reality) or fraudulent, and advocates a return to local practice with “convivial” tools that anyone can understand; Schön thinks expertise is real and learnable, but the rational epistemology taught in schools and discussed by “scientists of the practice” can explain only a small part of what experts actually do. [☉](orbit://task/XTar-vFQTQWt9Cd_Nc_lcg)\n\nQ. Schön’s key criticism of the framing of professional practice in [[The Sciences of the Artificial - Herb Simon]]?\nA. Simon frames these “sciences of the artificial” as search problems—maximizing utility subject to constraints. Schön points out that practice is often as much about figuring out what problem to solve as it is about seeking a solution. (“problem setting vs. problem solving”) [☉](orbit://task/_T8hr5s5SHujefJArR9cYw)\n\nQ. How does Schön’s understanding of professional expertise differ from the idea of [[Tacit knowledge]] introduced by Polanyi?\nA. Professionals have “knowing-in-action” (implicit, situated), but they also rely on reflection (-in-action and -on-action) to select, criticize, and restructure this knowing. (p61) [☉](orbit://task/KgylRP4KSCaWBM_Pyj8ulg)\n\nQ. How does Schön distinguish between knowing-in-action and knowledge-in-action?\nA. “Knowing-“ is the implicit feel for the elements of a situation, whereas “knowledge-“ is an attempt to capture that knowing in a descriptive theory. (p59) [☉](orbit://task/QGlanVWMRpSjKZsupRH3jA)\n\nQ. Schön points out that “practice” is ambiguous—what are its two meanings?\nA. 1) a lawyer’s “practice” (ongoing performance in a range of situations); 2) “practicing” the piano (preparation for performance) [☉](orbit://task/rUrRFyzfSBqenNekBAoGCQ)\n\nQ. What unifies the two meanings of “practice” which Schön identifies?\nA. Both an architect’s “practice” and a pianist’s “practice” sessions center on repetition. As the architect encounters variations on projects, he “practices” his practice. (p60) [☉](orbit://task/H4lRX3z6SamIdooCk_sq9w)\n\n> When someone reflects-in-action, he becomes a researcher in the practice context. He is not dependent on the categories of established theory and technique, but constructs a new theory of the unique case. His inquiry is not limited to a deliberation about means which depends on a prior agreement about ends. He does not keep means and ends separate, but defines them interactively as he frames a problematic situation. He does not separate thinking from doing, ratiocinating his way to a decision which he must later convert to action. Because his experimenting is a kind of action, implementation is built into his inquiry. Thus reflection-in-action can proceed, even in situations of uncertainty or uniqueness, because it is not bound by the dichotomies of Technical Rationality.\n\n“I shall consider designing as {a conversation with the materials of a situation}.” [☉](orbit://task/NEILQnAiSiag4Woo5EPxeA)\n\n> In the medium of sketch and spatial-action language, he represents buildings on the site through moves which are also experiments. Each move has consequences described and evaluated in terms drawn from one or more design domains. Each has implications binding on later moves. And each creates new problems to be described and solved. Quist designs by spinning out a web of moves, consequences, implications, appreciations, and further moves. (p94)\n\nQ. Three ways a designer evaluates his moves?\nA. 1) consequences w.rt. domain norms; 2) consonance with earlier moves’ implications; 3) new potentials/problems created (p101) [☉](orbit://task/HGed3IDKSqSmXG73qyXm0Q)\n\nFive questions Schön suggests practitioners use to judge reframings: 1) {can I solve it?} 2) {do I like what I get?} 3) {have I made the situation coherent?} 4) {have I made it congruent with my fundamental beliefs/theories?} 5) {have I kept inquiry moving?} (p133) [☉](orbit://task/lEoZWiJgRcWkcaRfdn1uLQ)\n\nQ. How does Schön suggest practitioners bring past experience to bear on new unique situations?\nA. Drawing on a repertoire of examples to “see unfamiliar situations as familiar ones”; to see this as that, so that we can do for this as we did for that. (p140) [☉](orbit://task/0WSPHyNhSs627VIQWSDXrA)\n\nThere’s a lot of juicy material in ch 5 on the relationship between reflection-in-action and scientific experiment.\n\nQ. How do virtual worlds fit into Schön’s theory?\nA. Virtual worlds allow practitioners to more fluidly try and reflect on moves; relatedly, creating, maintaining and using these worlds help develop that reflective capacity. [☉](orbit://task/ED1oa4SBTaSL6G9teWWiNQ)\n\nQ. Why might managers in hierarchical organizations find it difficult to teach others to do what they do?\nA. In their day-to-day work, they rarely articulate their intuitive reasoning to others, so they may have little awareness of their reflection-in-action. [☉](orbit://task/pT7rdWeOR1iv9RveJnR6dA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "Expressed more moderately in [[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tacit knowledge",
+      "linkingNoteSlug": "zMdKRBZStQ4tCJJhomSYxvG",
+      "contextBlocks": [
+        "See e.g. [[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive apprenticeship",
+      "linkingNoteSlug": "zQgeXp15RWkzyiUv9WQsLtA",
+      "contextBlocks": [
+        "In cognitive domains, like math, a lot of the “action” takes place internally. This is different from traditional apprenticeship domains, like tailoring or shoemaking, and it requires adaptation: explicit protocol analysis, discussed reflections, etc—echoes of [[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]].",
+        "[[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "But I notice that I have some pursuits where this tension doesn’t exist, or isn’t so stark. I cook every day. I’m always interested in learning about new techniques and ingredients. Last year I wanted to practice working with more unfamiliar whole grains, so I simply decided that I’d use an unusual grain for at least one dinner each week. My nightly cooking practice provides a natural vessel for practice—note the two senses of practice, mirroring [[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]]’s observation. Critically, it’s an *authentic* vessel for practice. When I cook with unusual grains one night a week, I’m legitimately engaging in cooking as a situated activity; I’m not preparing for some later “real” cooking activity in a decontextualized way."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What kinds of learning will be valuable in a world with powerful AI?",
+      "linkingNoteSlug": "z87oraZZE1ibHPZBJ81KQdo",
+      "contextBlocks": [
+        "Often, as we work with complex and unique situations, we have some vague feel for what we want to try, but we can’t necessarily externalize it. That feeling may guide action long before we can, through reflection, articulate a theory. If using AI in our work requires legible, explicit communication, this means AI can’t be used in these situations until they’re already well understood! See e.g. [[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zMhuu3pPa6FeNGYn3VfGCar"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "zYByzuo67JDjo2v8B9EVo7H",
+  "title": "Syntopicon",
+  "contentMarkdown": "# Syntopicon\n\nThe Syntopicon, by Mortimer Adler, attempted to create something like an encyclopedia or dictionary, for universal terms appropriate for [[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]]. It featured 102 ideas like “family”, “pain”, and “time”. Each is explicated in an essay by Adler, with dense references to places in the other Great Books which treat the idea.\n\n[[z2STKU9Q1AqbV18QD82Uz9Y:::Logos]] has a hyperlinked version!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Syntopic reading",
+      "linkingNoteSlug": "z7KmgKeGAQVJ9SGujpZ9f3i",
+      "contextBlocks": [
+        "See also [[zYByzuo67JDjo2v8B9EVo7H:::Syntopicon]], [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Logos",
+      "linkingNoteSlug": "z2STKU9Q1AqbV18QD82Uz9Y",
+      "contextBlocks": [
+        "Was intrigued to [learn](https://twitter.com/giffmex/status/1560093249544589314) that it has a hyperlinked version of the [[zYByzuo67JDjo2v8B9EVo7H:::Syntopicon]] [available](https://www.logos.com/product/177701/the-syntopicon-an-index-to-the-great-ideas).",
+        "The [[zYByzuo67JDjo2v8B9EVo7H:::Syntopicon]] is available in Logos, fully hyperlinked.\nIt seems like this should be a dream. In practice, it’s pretty awful to navigate. The texts feel like big unwieldy blocks. I’m very disoriented—I have no sense of where I am in any of these texts, no visceral sense of whether I’m looking at several different windows on the same text or at several different texts. The curse of the flat undifferented digital surface. I want to be able to keep little bits of several texts (many-to-many) open at once to compare them. It’s surprisingly cumbersome to arrange that. It really wants there to be one pane per text. It really doesn’t want any slicing and dicing of texts into manipulable interface elements."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7KmgKeGAQVJ9SGujpZ9f3i",
+    "z2STKU9Q1AqbV18QD82Uz9Y"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

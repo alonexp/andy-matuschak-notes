@@ -1,0 +1,30 @@
+{
+  "slug": "zHoGHbBLzkpLBH7jWNkr4dq",
+  "title": "Narrated explorable",
+  "contentMarkdown": "# Narrated explorable\n\nTerm I’ve used to describe media akin to [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] but which integrate the narrative experience into the interactive environment, instead of separating them as is usually done.\n\nExamples:\n\n*   [Visualizing Quaternions](https://eater.net/quaternions) by [[zWy4kCZkWZFxRYjW7fi6Egw:::Grant Sanderson]] and Ben Eater\n*   [Introduction to Waves](https://airladon.github.io/ivid-wave/)\n*   [Khan Academy’s computer programming lessons](https://www.khanacademy.org/computing/computer-programming/programming/drawing-basics/pt/making-drawings-with-code)\n    *   scaled up: [Scrimba](https://scrimba.com)\n*   [Cantor](https://early.khanacademy.org/cantor/), from me and my team at Khan Academy\n\nSee also [Liqvid](https://liqvidjs.org/), a framework for creating simple media of this kind.\n\nRelated: [[z611NYK3NCXzSWMbdZmuqXK:::Dynamic mediums usually lack an authored time dimension]]\n\n---\n\n## References\n\n[Narrated explorables: three mental models | by Andy Matuschak | Khan Academy Early Product Development | Medium](https://medium.com/khan-academy-early-product-development/narrated-explorables-three-mental-models-e16e0d80e4c1)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "This is roughly a [[zHoGHbBLzkpLBH7jWNkr4dq:::Narrated explorable]]: there’s a [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] representing the mathematical concept, shared by author and by reader, presented within an authored narrative. Unlike most [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]], the script behaves and responds (very minimally) to reader action, roughly on the level of most of [[zHKy5xhvTYvKNrmQ1CyS1oQ:::Nicky Case]]’s projects."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamic mediums usually lack an authored time dimension",
+      "linkingNoteSlug": "z611NYK3NCXzSWMbdZmuqXK",
+      "contextBlocks": [
+        "Even in more ambitious [[zHoGHbBLzkpLBH7jWNkr4dq:::Narrated explorable]] attempts like Sanderson and Eater’s *Visualizing quaternions*, the “text” is primary. The dynamic representation isn’t meant to be a persistent environment supporting the viewer’s later creative work (see Matuschak (2018) for more on this piece)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRXEyTA5YxgqiBP3UE3C6si",
+    "zWy4kCZkWZFxRYjW7fi6Egw",
+    "z611NYK3NCXzSWMbdZmuqXK"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

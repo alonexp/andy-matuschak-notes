@@ -1,0 +1,24 @@
+{
+  "slug": "z7YL32DPACvqsSZrMpt88X5",
+  "title": "Menu",
+  "contentMarkdown": "# Menu\n\nIn an attempt to get some of the analysis-paralysis-reducing benefits of goal-setting but without the outcome orientation, I devise a weekly “menu” with a few good options to choose as activities for my day. I’ll plan that weekly and then mostly try to avoid litigating it from there. I’ll leave open a “soup du jour” option to fall into any rabbit holes which seem appealing… but that’ll just be one option among many. I’ll use the weekly planning process to keep my eyes on the “big picture” of the projects, then mostly try to forget that day-to-day. We’ll see how that goes! ([[2022-01-12]])\n\n[[2022-02-23]] update: as part of my weekly planning, I reflect on and identify a “high order bit” for my work as part of menu planning. This is intended to help me keep my sense of what’s most important/strategic while retaining some optionality and expansiveness.\n\n## Example menu\n\n*   [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]: sketching and comping new UI; prompt writing for [[zMUsaW2CQpDd8QcsWs4iimz:::Introduction to Modern Statistics]]\n*   [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]: writing towards “what’s my next experiment?”\n*   Reading: read SRS optimization/efficacy paper queue; read CHI proceedings; read about zk-SNARK algos\n*   Writing: public 2021 review; notes on notes; notes on Maui books\n*   Email/administrivia (no more than 30m/day)\n*   Soup du jour: whatever rabbit hole appeals\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "My daily routine",
+      "linkingNoteSlug": "zSve33D7x1qe5WUjojDcM9y",
+      "contextBlocks": [
+        "Start a [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], write for a minute or so about how I’m feeling and my intentions for the day; look at my [[z7YL32DPACvqsSZrMpt88X5:::Menu]] for the week, get a sense of what I’d like to dig into."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "2022-01-12",
+    "2022-02-23",
+    "zDRdgSZguFsSj49gtbf1dJg",
+    "zMUsaW2CQpDd8QcsWs4iimz",
+    "zNVVrcxnkjk7pCabiBvaic1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

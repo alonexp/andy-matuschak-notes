@@ -1,0 +1,26 @@
+{
+  "slug": "zRjguCrsEK2Yh31J1vjXKMu",
+  "title": "Calm technology",
+  "contentMarkdown": "# Calm technology\n\nOriginally coined by [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]] and [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], this [[Human-computer interaction]] vision emphasizes unobtrusive computers embedded in everyday objects, in [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]. \n\n## Related\n\n*   It’s a component of the [[z8GnHvaCgd77ZgMs3v5EZhX:::Ambient computing]] vision.\n*   Proposes to solve some problems gestured at in [[z5Vg36PMQMvZs2dzqM7fVz1:::My computer feels aversive]]\n\n## References\n\nA bibliography from the [Calm Technology](https://calmtech.com/papers.html) web site:\n\n> 2023\n>  [How Design Is Governance.](https://uxdesign.cc/how-design-is-governance-7c8dd466d753)  Amber Case.  [Medium.](https://uxdesign.cc/how-design-is-governance-7c8dd466d753)  March 28th, 2023.\n>\n> 1996\n>  [Open House.](https://calmtech.com/papers/open-house.html)  Mark Weiser.  [ITP Review 2.0.](http://www.itp.tsoa.nyu.edu/~review/current/focus2/open00.html)  March 1996.\n>  [The Coming Age of Calm Technology](https://calmtech.com/papers/coming-age-calm-technology.html) . Mark Weiser and John Seely Brown. Xerox PARC, October 5, 1996.\n>\n> 1995\n>  [Designing Calm Technology.](https://calmtech.com/papers/designing-calm-technology.html)  Mark Weiser and John Seely Brown, 1995.\n>  [The Technologist’s Responsibilities and Social Change.](https://calmtech.com/papers/technologists-responsibilities-and-social-change.html)  Mark Weiser. Computer-Mediated Communication Magazine, V2N4. April 1, 1995.\n>\n> 1994\n>  [The World is Not a Desktop](https://calmtech.com/papers/the-world-is-not-a-desktop.html) . Mark Weiser. Interactions. January 1994.\n>\n> 1993\n>  [Some Computer Science Problems in Ubiquitous Computing.](https://calmtech.com/papers/some-computer-science-issues-ubquitious-computing.pdf)  Mark Weiser. Communications of the ACM, July 1993.\n>\n> 1991\n>  [[zC19qWHvd5Ln8mauXu5HDoP:::Weiser - 1999 - computer for the 21st century]]\n>\n> 1989\n>  [The Portable Common Runtime Approach to Interoperability.](https://calmtech.com/papers/the-portable-common-runtime-approach-to-interoperability.pdf)  Mark Weiser, Alan Demers, and Carl Hauser. ACM Symposium on Operating Systems Principles, December 1989.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ambient computing",
+      "linkingNoteSlug": "z8GnHvaCgd77ZgMs3v5EZhX",
+      "contextBlocks": [
+        "This term, as used in [[Human-computer interaction]] circles, is an extension of [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]]’s vision of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] emphasizing continuous context-aware personalization and unobtrusiveness via ideas from [[zRjguCrsEK2Yh31J1vjXKMu:::Calm technology]]. It’s not as widely used as those two other phrases, and as far as I know there isn’t a canonical paper articulating this phrase as a distinct concept."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVcte8ZVoK9FeLQweJvRW4U",
+    "zFQ8beSWt5erQJnz8265Va2",
+    "Human-computer interaction",
+    "z4geAr5cERWdJPrdhU5gy3N",
+    "z8GnHvaCgd77ZgMs3v5EZhX",
+    "z5Vg36PMQMvZs2dzqM7fVz1",
+    "zC19qWHvd5Ln8mauXu5HDoP"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "z6xoCXR75oaLLAdN1p57sux",
+  "title": "Ivan Illich",
+  "contentMarkdown": "# Ivan Illich\n\n*   [[z3M21hHKkoGYbU3S8bcYBH3:::Deschooling Society - Ivan Illich]]\n*   Tools for Conviviality\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deschooling Society - Ivan Illich",
+      "linkingNoteSlug": "z3M21hHKkoGYbU3S8bcYBH3",
+      "contextBlocks": [
+        "[[z6xoCXR75oaLLAdN1p57sux:::Ivan Illich]]’s 1971 strident critique of the institutionalization not only of learning but of society and its values as a whole."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What kinds of learning will be valuable in a world with powerful AI?",
+      "linkingNoteSlug": "z87oraZZE1ibHPZBJ81KQdo",
+      "contextBlocks": [
+        "Here I think we can benefit from classic arguments against technopoly (per [[z24mob5KTJgJXUYkyWXr7Nd:::Neil Postman]]). [[z6xoCXR75oaLLAdN1p57sux:::Ivan Illich]]’s arguments in Tools for Conviviality also come to mind: when we understand our tools, we can shape our environment and society according to our own values, rather than being (exclusively) shaped by our tools/environment. Autonomy and freedom seem particularly at risk in a world where all knowledge is external and opaque. How can a person learn to develop judgment and critical capacity if they don’t know anything? I presume this degradation of human capacity would erode social fabric in important social ways, though it’s hard for me to predict how."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z3M21hHKkoGYbU3S8bcYBH3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

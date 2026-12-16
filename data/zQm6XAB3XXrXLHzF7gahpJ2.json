@@ -1,0 +1,59 @@
+{
+  "slug": "zQm6XAB3XXrXLHzF7gahpJ2",
+  "title": "Collecting material feels more useful than it usually is",
+  "contentMarkdown": "# Collecting material feels more useful than it usually is\n\nAccumulating tabs, saving PDFs, and making bookmarks feels like progress, but we systematically overrate its value. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]; you are not likely to draw much understanding from a folder of barely-skimmed PDFs.\n\nWe collect material because it’s easy, and because it quells the anxiety that we’ll never find what we’re looking at again. But really, we’re often just making things worse, burying important materials in tons of secondary matter we just “don’t want to lose.” This notion is in contrast to [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]].\n\n[Christian Tietze suggests](https://zettelkasten.de/posts/collectors-fallacy/):\n\n> This is a first step to conquer Collector’s Fallacy: to **realize that having a text at hand does nothing to increase our knowledge**. \n\nInstead, we should [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]], because [[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]. And to help steer ourselves effectively (contra [[zUhd6Hb5dk35PPpnCHvd6bV:::Note-writing practices provide weak feedback]]), we should process collected materials in short iteration cycles, rather than letting them pile up for long periods. But! Keep in mind that [[zVPU3jfwihojMKindkMz7Ya:::Most texts aren’t worth writing detailed notes about]].\n\nOften a good compromise is to use spaced repetition to cheaply internalize a few key details; you can come back and write real notes later if the material turns out to be valuable. See e.g. [[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]\n\n---\n\n## References\n\n[The Collector’s Fallacy • Zettelkasten Method](https://zettelkasten.de/posts/collectors-fallacy/)\n\n> Because ‘to know about something’ isn’t the same as ‘knowing something’. Just *knowing about* a thing is less than superficial since knowing about is merely to be certain of its existence, nothing more. Ultimately, this fake-knowledge is hindering us on our road to true excellence. Until we merge the *contents,* the information, ideas, and thoughts of other people into our own knowledge, we haven’t really learned a thing. We don’t change ourselves if we don’t learn, so **merely filing things away doesn’t lead us anywhere**.\n\n> Just like photocopying is self-rewarding and addictive, I argue that we fall into the same trap of false comfort when we bookmark web pages and sort the bookmarks into folders or tagged categories. **Bookmarking a web page is satisfying because we get rid of the fear of losing access to the information.** I get into detail in  [another post](https://zettelkasten.de/posts/reading-web-rss-note-taking) .\n\n> This is a first step to conquer Collector’s Fallacy: to **realize that having a text at hand does nothing to increase our knowledge**. We have to work with it instead. Reading alone won’t suffice: we have to create notes, too, to create real, sustainable knowledge.\n\n> Especially when we start to research something new, Eco recommends we read and highlight texts right after we create copies. If we train ourselves to process photocopied texts soon, we get a feeling of how much we can really handle.\n>\n> **Shorter cycles of research**, reading, and knowledge assimilation are better than long ones. With every full cycle from research to knowledge assimilation, we learn more about the topic. When we know more, our decisions are more informed, thus our research gets more efficient. If, on the other hand, we take home a big pile of material to read and process, some of it will turn out be useless once we finished parts of the pile.\n\n[[zUfPA6pkJfgka8HXvQmJZrG:::Kidd - 1994 - marks are on the knowledge worker]]\n\n> The marks which can make a difference to their organisations are on the knowledge workers not on the pieces of paper. This is what it means to inform - to change the form of a person or a device such that they act differently (ideally more effectively) on their environment.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Write about what you read to internalize texts deeply",
+      "linkingNoteSlug": "zB74H9CuWrosEuqve7jZyCo",
+      "contextBlocks": [
+        "remember: [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Readwise",
+      "linkingNoteSlug": "zAt1K9ARQYguinoHH8cfaqQ",
+      "contextBlocks": [
+        "In general, I fear that the choice to organize everything around books falls afoul of [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]] and [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]. You’re reading these highlights, and you can make a note about an individual highlight, but the product makes it difficult to draw those insights together into something larger. For that, the workflow is to export your highlights to some other environment (Notion, Evernote, etc). But there’s no connection (as far as I can see) between the review workflow and that environment."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The dominant culture around spaced repetition memory systems is fixated on meaningless goals",
+      "linkingNoteSlug": "z4ULp2KUgq3hBCJMWTUnLDX",
+      "contextBlocks": [
+        "You’ll also see people who try to remember every detail of everything they read (“just in case”), but without seriously engaging with the texts in any other way. One gets the sense that they’re terrified of ever “losing” anything (contra [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]). This obsession drives much of the [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]] culture as well, stretching back to Ted Nelson."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most texts aren’t worth writing detailed notes about",
+      "linkingNoteSlug": "zVPU3jfwihojMKindkMz7Ya",
+      "contextBlocks": [
+        "This note is an exhortation to self. It’s easy to feel a sense of duty, or obligation, or an impulse adjacent to [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]. This can turn reading into a chore. I want to write about what moves me, not what I “should” write about."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8ccRLda8BqJafNxjQBpzis",
+    "zTn3g4wTm1hbkNFUvLLjpev",
+    "zB74H9CuWrosEuqve7jZyCo",
+    "zKiPFE1KYieeAJs3cEaCtdf",
+    "zUhd6Hb5dk35PPpnCHvd6bV",
+    "zVPU3jfwihojMKindkMz7Ya",
+    "z4ipbCkPaf5wwDkpgqUFgTg",
+    "zUfPA6pkJfgka8HXvQmJZrG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

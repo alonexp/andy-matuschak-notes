@@ -1,0 +1,26 @@
+{
+  "slug": "zRNazYE8jwPBdfsfMvZ6U7L",
+  "title": "Lu et al. - 2018 - StreamWiki",
+  "contentMarkdown": "# Lu et al. - 2018 - StreamWiki\n\n```yaml\nreferenceArchiveUUID: \"b7f55e4f-1141-4c45-a0dc-18f2c2bc55e8\"\nfullTitle: \"StreamWiki: Enabling Viewers of Knowledge Sharing Live Streams to Collaboratively Generate Archival Documentation for Effective In-Stream and Post Hoc Learning\"\nauthors: [\"Zhicong Lu\",\"Seongkook Heo\",\"Daniel J. Wigdor\"]\n```\n\nThe authors design a CSCW system for crowd summarization, tagging, and collaborative filtering in instructional livestreams.\n\nSome interesting affordances:\n\n*   the streamer or the moderator can ask the crowd to summarize a topic that was just discussed\n    *   social voting highlights the best summaries\n    *   other readers can suggest improvements to summaries, vote on suggested improvements\n*   social voting on comments controls whether they’re archived and how they appear in the archive\n    *   conversations can continue in the archive via replies\n*   highly-upvoted comments will be pinned to the top of the comments area or even scroll across the video (Danmaku)\n\n    Danmaku are archived on summary cards intersecting that timestamp\n*   timeline-based histogram of comments\n*   TF/IDF-significant tags extracted from comments / summaries and mapped visually on timeline; hover interactions link tags to comments and moments on timeline\n\n![](BearImages/C55EE535-9E62-496A-8B29-43755CDA9D23/F61EE949-FF67-4A3F-B09C-FFB466032483.png)\n![](BearImages/C55EE535-9E62-496A-8B29-43755CDA9D23/9E8E6126-0A2D-4435-86F9-A869EFFD85B4.png)\n\nIn practice, the researchers struggled with cold start, had trouble getting viewers to participate as they’d hoped.\n\nQ. Term for comments / annotation text scrolling across videos, particularly on Asian video platforms?\nA. Danmaku [☉](orbit://task/Od7MMEl7Ty26Ru80FvyJew)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Could streaming help convey tacit knowledge?",
+      "linkingNoteSlug": "z3kjeq9MUehXyKwhZn7EshT",
+      "contextBlocks": [
+        "[[zRNazYE8jwPBdfsfMvZ6U7L:::Lu et al. - 2018 - StreamWiki]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Informational videos are difficult to scan and navigate",
+      "linkingNoteSlug": "zBk4ZHoUUvuVJWagHguT7Dc",
+      "contextBlocks": [
+        "[[zRNazYE8jwPBdfsfMvZ6U7L:::Lu et al. - 2018 - StreamWiki]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "zMbLoCcRACLn2Enfuo5KjyK",
+  "title": "Kawara",
+  "contentMarkdown": "# Kawara\n\n[Kawara](https://www.kawara.app) is an iOS app created in early 2020 which collects and presents content periodically over time in daily viewing sessions. This is a type of [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]], without any specific engagement actions with the items—you just view a thing and continue to the next thing.\n\nTheir one-sentence explanation for press:\n\n> Kawara helps alleviate social media burnout and cultivation of healthier habits by providing a daily collection of things you want to remember; people, music, art, anything.\n\nBut that’s not at all how Kawara presents itself to consumers:\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/03661BA3-8673-4271-8B8D-6A586C3472FE.png)\n\nIt’s about memory, sort of, but in breezy way: “kawara doesn’t let me {forget}, but doesn’t {pressure} me to {remember}.” See [[zM2KVgUySDFDqAZ7MoD3oZd:::Spaced repetition mechanics create a sense of effortlessness]]. [☉](orbit://task/BidvLnpCXpWOcqKoflp9Jg)\n\nIt was created by {Jon-Kyle Mohr}, an artist-technologist based in {Los Angeles}. Its business model is a ${2}/month subscription. It appears to be a small side project of the author. [☉](orbit://task/KbYZOFZQQ36UUL2If9k92A)\n\n## Mechanics\n\nWhat happens if you skip a day? Do things accumulate, or do they simply get skipped? Not sure.\n\nNo “progress mechanics” at all, and no dynamic tuning of the cadence. You’re asked to choose a cadence when adding an item, and that’s that. I feel this is an odd choice: I often have no idea when I first see something how often I’ll want to see it. Being asked to choose feels weighty and unpleasant. I don’t think I’d usually make that choice correctly. And adjusting the interval directly feels awfully fiddly. But maybe this is over-optimization. Maybe a rough instinctual choice of interval is fine, especially for small collections?\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/E2643683-6110-421B-BD98-96D780CA8EBF.png)\n\nQ. How are item intervals set in Kawara?\nA. They’re manually specified by the user at ingestion time. [☉](orbit://task/ajhLGr6EWf-WcMKDyF-aOw)\n\n## Presentation\n\nThe marketing web site presents the app in a very “millennial” aesthetic. It is sitting in a beach chair, wearing sunglasses and shorts, and it is just slightly stoned. It’s a bit affected for my taste, but it really succeeds in removing this format from Spockian “memory efficiency.” Most of the marketing examples focus on aesthetic material, creative inspiration, etc. Tellingly, it features an are.na integration. It’s not purposeful, it’s for “seeing good stuff.” This is an interesting solution to [[zCTE5aQmFCnq5mXsDfMpe6B:::Current conception of Orbit is overly memory-focused; where’s the poetry?]].\n\nThe emphasis on coming back to stuff you found interesting, but without any specified form of engagement, is quite similar to [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]. Readwise’s simple list of highlights didn’t work for me: my eyes scan over it, then I archive the email without really engaging. But maybe visual material’s meaningfully different. \n\nTheir [product marketing video](https://tesla.s3.amazonaws.com/2019/kawara-intro.mp4) is a different aesthetic, a bit more Instagram-sunshine-aspirational, but still poetic. The pitch is focused on avoiding procrastination and distraction.\n\n> By using intervals to set a cadence, we can keep it a little healthier, and better inhabit the little time we have. Kawara lets you follow anything, anywhere on your own time—from once every few days to every few months. Instead of updating constantly, it provides you with a daily collection and doesn’t update again until tomorrow. All in time: Kawara.\n\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/kawara-collection.png)\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/kawara-editor.png)\n\nThey have a fascinating cadence visualization:\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/kawara-timeline-dark.png)\n\nI don’t really know how to parse this, but it’s certainly evocative.\n\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/IMG_2715.png)\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/IMG_2716.png)\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/IMG_2718.png)\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/IMG_2719.png)\n![](BearImages/A6C242ED-BEBB-4C48-A380-96E00476B17A/IMG_2720.png)\n\n---\n\n(via [[Taylor Rogalski]], 2020-06-02)\n\n---\n\nJon-Kyle earlier made a similar tool called [Hardly Everything](https://www.hardlyeverything.com/),  which allows you to create a feed by adding a bunch of URLs and specifying their intervals. Via Brian Sholis, [[2022-03-03]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Unusual applications of spaced repetition memory systems",
+      "linkingNoteSlug": "z8v56RCUFx6Zp6sBG6mTL95",
+      "contextBlocks": [
+        "Aesthetic kindling; e.g. front: an interesting image you found while browsing the web, perhaps with a non-prompt like “what do you find striking about this?”; back: nothing (see also [[zMbLoCcRACLn2Enfuo5KjyK:::Kawara]], which centers on this type of prompt)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "It seems pretty obvious to me that this is the conceptual model we’d have used from the start if it were possible… the trouble is that *it doesn’t work!* [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]-like systems which just resurface the idea itself as the practice session don’t produce a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]], and few people seem to stick with it. I haven’t used [[zMbLoCcRACLn2Enfuo5KjyK:::Kawara]] much, or interviewed its users, but I suspect it would have the same problem."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Current conception of Orbit is overly memory-focused; where’s the poetry?",
+      "linkingNoteSlug": "zCTE5aQmFCnq5mXsDfMpe6B",
+      "contextBlocks": [
+        "[[zMbLoCcRACLn2Enfuo5KjyK:::Kawara]] is a very interesting reference—a “spaced everything” product focused on inspiration, friends, etc."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition mechanics create a sense of effortlessness",
+      "linkingNoteSlug": "zM2KVgUySDFDqAZ7MoD3oZd",
+      "contextBlocks": [
+        "[[zMbLoCcRACLn2Enfuo5KjyK:::Kawara]], an inspiration-focused spaced repetition app, pitches this feeling well: “Kawara doesn’t let me forget, but it doesn’t pressure me to remember.”"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9hscgkG2TeqgUtu3vAEW3U",
+    "zM2KVgUySDFDqAZ7MoD3oZd",
+    "zCTE5aQmFCnq5mXsDfMpe6B",
+    "zAt1K9ARQYguinoHH8cfaqQ",
+    "Taylor Rogalski",
+    "2022-03-03"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

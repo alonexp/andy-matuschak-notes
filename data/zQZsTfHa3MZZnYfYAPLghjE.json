@@ -1,0 +1,21 @@
+{
+  "slug": "zQZsTfHa3MZZnYfYAPLghjE",
+  "title": "Self-exemplifying media",
+  "contentMarkdown": "# Self-exemplifying media\n\n*   [[z3xaQfx7wbG2x5659oWQQiw:::Unflattening - Sousanis]] and Understanding Comics both use comics to present complex points about comics\n*   Gödel, Escher Bach presents an exploration of twisting, self-referential representations in a book whose form is itself twisting and self-referential\n*   Meaningness uses a fuzzy, non-hierarchical hypertext structure to present arguments about the essential fluidity of everything.\n*   Tufte’s books instruct on how to present information clearly and efficiently, on pages which have been meticulously designed to themselves exemplify those practices.\n*   My public [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] about writing evergreen notes.\n\n---\n\n## References\n\nSousanis, N. (2015). *Unflattening*. Harvard University Press.\n\nMy thread on this topic: <https://twitter.com/andy_matuschak/status/1274553575352365056>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Unflattening - Sousanis",
+      "linkingNoteSlug": "z3xaQfx7wbG2x5659oWQQiw",
+      "contextBlocks": [
+        "This is an instance of [[zQZsTfHa3MZZnYfYAPLghjE:::Self-exemplifying media]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z3xaQfx7wbG2x5659oWQQiw",
+    "z5E5QawiXCMbtNtupvxeoEX"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

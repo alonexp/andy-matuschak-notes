@@ -1,0 +1,28 @@
+{
+  "slug": "zSePqgJcCjomeLY8iafnKtd",
+  "title": "Toby Schachman",
+  "contentMarkdown": "# Toby Schachman\n\nDesigner and researcher. Creator of [[zSKDgWnzy5yfR2hKedBDHu7:::Apparatus]]. Now working on Cuttle, a sort of productionized continuation of Apparatus focused on CAD for a 3D printing context.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dynamicland",
+      "linkingNoteSlug": "zDpmsw9zxmk2eXsoHVUqidf",
+      "contextBlocks": [
+        "[[zSePqgJcCjomeLY8iafnKtd:::Toby Schachman]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Apparatus",
+      "linkingNoteSlug": "zSKDgWnzy5yfR2hKedBDHu7",
+      "contextBlocks": [
+        "Created by [[zSePqgJcCjomeLY8iafnKtd:::Toby Schachman]], with significant work from [[z4iBV91CTiU4KWsGakDgExy:::Josh Horowitz]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSKDgWnzy5yfR2hKedBDHu7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

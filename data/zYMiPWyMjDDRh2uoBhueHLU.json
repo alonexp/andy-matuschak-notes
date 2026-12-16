@@ -1,0 +1,21 @@
+{
+  "slug": "zYMiPWyMjDDRh2uoBhueHLU",
+  "title": "Machine-graded spaced repetition memory systems can perform more advanced knowledge modeling",
+  "contentMarkdown": "# Machine-graded spaced repetition memory systems can perform more advanced knowledge modeling\n\nIf [[zPKTfTLmK2LQEYQmzgV2JRw:::Duolingo]] asks me to translate a Spanish phrase into English, and I mistranslate a single word, it can notice *which* word I mistranslated, and adjust the schedule for related tasks accordingly. A self-graded [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] can only know that the entire response was wrong. (Note that I don’t think Duolingo actually does this!)\n\nOf course, at least for simple cases like this, one may be able to design interactions to allow finer-grained self-grading. For instance, when revealing the correct translation, perhaps users can tap on words which they’d mistranslated.\n\n---\n\nQ. Give an example of a way in which a machine-graded SRS might be able to perform more advanced knowledge modeling than a self-graded SRS.\nA. (e.g. noticing what *part* of an answer was wrong and updating model accordingly) [☉](orbit://task/GgvvVHzuUSultYheU-jBJA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Self-grading vs. machine-grading in spaced repetition memory systems",
+      "linkingNoteSlug": "zScaVuH9r2pwo24iD3f39bU",
+      "contextBlocks": [
+        "[[zYMiPWyMjDDRh2uoBhueHLU:::Machine-graded spaced repetition memory systems can perform more advanced knowledge modeling]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPKTfTLmK2LQEYQmzgV2JRw",
+    "z2D1qPwddPktBjpNuwYFVva"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

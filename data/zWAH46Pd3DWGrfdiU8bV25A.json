@@ -1,0 +1,61 @@
+{
+  "slug": "zWAH46Pd3DWGrfdiU8bV25A",
+  "title": "QCVC",
+  "contentMarkdown": "# QCVC\n\nThe first essay of [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be written to discourage shallow “pattern matching”",
+      "linkingNoteSlug": "zSiuztCZ594AZuCweRghcXT",
+      "contextBlocks": [
+        "For example, in [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]], there’s only one “who”-type question, i.e. one which asks for a person’s name. After a few repetitions, readers may learn that whenever they see a “who”-type question about quantum computing, the answer is John Preskill. But that shallow knowledge won’t serve them well in real creative work."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic essays may offer detailed retention of their contents in exchange for 35-50% reading time overhead",
+      "linkingNoteSlug": "z4biJ7i6da3exh3qmXXohjh",
+      "contextBlocks": [
+        "To reach an average of 2 months of demonstrated retention, 2019H1 [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] readers spent an average of 90 minutes reviewing. Because it takes the average reader about 4 hours to read the essay, we can frame the review time as a relative overhead: by spending 35-50% more time with the essay, readers will reliably retain all its details.",
+        "Just how small can we make that overhead? Looking at 2019H1 vs. 2019H2 [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] readers (the latter having a more aggressive schedule), it appears that we may have already reduced the cost by 25%."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium’s design relies on light-weight prompts",
+      "linkingNoteSlug": "zCfJ4TfWWa24aKoRS7dpNc5",
+      "contextBlocks": [
+        "If readers are to remember all the key material from a mnemonic text, authors must include many prompts (e.g. [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] has 112 prompts and 20k words). As prompts become lighter-weight, readers will tolerate more of them at a given level of interest or time commitment. If each prompt takes 6s, we can add 112 prompts to QCVC at the cost of about 10 minutes—not so bad, since it takes most readers 3-4 hours to finish that essay."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quantum Country readers reliably develop detailed retention for embedded questions",
+      "linkingNoteSlug": "zRxhtQqHvLpatPLB4BvzMRB",
+      "contextBlocks": [
+        "All this data is among readers who answered 80%+ of [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] questions in the essay before their first review session."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Early 2021 proof of memory experiment on 1729",
+      "linkingNoteSlug": "z7HFVGjcRSb5fAEEnsJyqak",
+      "contextBlocks": [
+        "In April 2021, I launched a low-stakes “proof of memory” experiment with [[z2aivbS2NFosHESapexx7ZE:::Balaji Srinivasan]], [on his bounty-centric blog, 1729](https://1729.com/quantum-computing-and-proof-of-memory/), based on the ideas described in [[zQLzzf8VcSgTHn75yiEU7mJ:::The mnemonic medium can surface “proof of memory” social signals]]. We offered $10 each to 100 people who read [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] and collected all the prompts. Then we gave $100 to 10 people who actually kept up with the reviews for a month (defined as completing each review session within 72 hours after notification for a month)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "I should consider asymmetric part-time collaborators",
+      "linkingNoteSlug": "z8Acd5zbstpRqjoHPgRKJW6",
+      "contextBlocks": [
+        "For example, [[Michael Nielsen]] and I started working on the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] on these terms. He was working full time on writing the text of [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]], and I was just thinking about it on a couple evenings per week. We made a ton of creative progress. Though this is not an ideal example: I was in the critical path for actual execution work."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNVVrcxnkjk7pCabiBvaic1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

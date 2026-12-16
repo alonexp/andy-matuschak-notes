@@ -1,0 +1,24 @@
+{
+  "slug": "z9u6vyghiV3M1QaGhbYoWtR",
+  "title": "Tech industry culture rarely produces transformative tools for thought",
+  "contentMarkdown": "# Tech industry culture rarely produces transformative tools for thought\n\nWhy are [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] so rarely produced by industry work?\n\n*   [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]], but [[z7vdiuQK7HuFyi4V5EemF3e:::Tool-makers usually lack connection to a serious context of use]]\n*   [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]]\n*   [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019, October). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Focus on power over scale for transformative system design",
+      "linkingNoteSlug": "zRHGYaDyQDBypztBaFYZgtR",
+      "contextBlocks": [
+        "Pervasive norms in the tech industry seem to oppose this principle ([[z9u6vyghiV3M1QaGhbYoWtR:::Tech industry culture rarely produces transformative tools for thought]]). If you’ve got something that shows promise in some narrow context, the strong cultural impulse is to scale that to as many people/contexts as possible. The opposing impulse would be: no, linger in that space; keep pushing on the primitives; make the system as utterly transformative as possible for some small group of people. Once it’s life-changing, figure out how it might apply to more people or contexts."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z88M2wwQ8FggV7p8Wu1b8LG",
+    "z7EQ2nVGus5B1rS9CqT18g6",
+    "z7vdiuQK7HuFyi4V5EemF3e",
+    "zRHGYaDyQDBypztBaFYZgtR",
+    "zGeqdWaGnGqP86hZBTUvTBm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

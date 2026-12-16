@@ -1,0 +1,70 @@
+{
+  "slug": "z6TYDg3hS2xeHNjpQdNHxss",
+  "title": "Transfer-appropriate processing",
+  "contentMarkdown": "# Transfer-appropriate processing\n\n{Transfer-appropriate processing}: information is recalled better when {the type of processing involved in retrieval matches the type of processing involved in encoding} (e.g. Morris et al, 1977) [☉](orbit://task/A7HMcVsvW4SdIWaQ_sUeDg)\n\n*   [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]] find that retrieval practice effects are largest when retrieval practice format (multiple choice, short answer) matches test format—non-matching formats may as much as halve the effect size.\n    *   But then: who cares? The test isn’t what matters. Authentic performance is what matters. So, if we’re looking at [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] results, in authentic settings, do we see better results with heterogenous [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] formats? And are those better results worth the experience / authorship costs of multiple choice? e.g. see [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]]\n*   [[O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \\[Unpublished master’s thesis, Purdue University\\]\\]]\n    *   See experiment 2 vs. 3: a testing effect was only found in complex problem solving when practice involved solving problems, rather than just rehearsing the steps; this matches what TAP would predict.\n*   [[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]\n    *   Experiment 1 finds retrieval practice of higher-order questions indistinguishable from re-study condition on delayed fact test; likewise for retrieval practice of factual questions on a delayed higher-order test.\n    *   “In sum, initial retrieval practice enhanced final test performance, but only when the initial quiz type (fact or higher-order) matched the final test type (fact or higher order, respectively).”\n    *   Other 2 experiments broadly consistent with this finding.\n\n---\n\nQ. How did Morris et al (1977) demonstrate transfer-appropriate processing?\nA. Encoding tasks involved either semantic analysis or rhyming tests; recognition tasks either did or did not involve rhyming. Matched pairs performed better. [☉](orbit://task/YvLI9Wg5VmSSkwehgpP6fQ)\n\nQ. What was the counter-intuitive finding of transfer-appropriate processing (Morris et al, 1977)?\nA. Acquisition tasks about rhyming (i.e. low depth of processing) performed better than semantic acquisition tasks when the recognition task also involved rhyming. [☉](orbit://task/QFSqtvbiWuexn_W8l1gvEQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "Examines relationship between factual learning and higher-order learning; finds that matched practice/test modalities generally does best (consistent with [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]); mixed practice may be a good compromise."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning",
+      "linkingNoteSlug": "zV1xNteVY4otyHP5gCcanVN",
+      "contextBlocks": [
+        "some new evidence in favor of [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+      "linkingNoteSlug": "zCAASkbEEbYcDdG49n1HKVi",
+      "contextBlocks": [
+        "The authors hoped to find evidence which can distinguish between three possible frameworks which might apply: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]], [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]], and “foundation of factual knowledge” (i.e. sequentialist [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]]).",
+        "Findings consistent with [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]] and contrary to the other two: ",
+        "Findings still most consistent with [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]; the mixed condition had the highest average result on the final tests but matched conditions (fact–fact, higher-order–higher-order) had the highest separate scores.",
+        "Q. Which theoretical framework relating factual and higher-order knowledge was best supported by this study?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How complex should tasks be for test-enhanced learning?",
+      "linkingNoteSlug": "z4jkVxd8nCgsfsz5mYGPU4z",
+      "contextBlocks": [
+        "Best practice task complexity matches test task complexity; i.e. low-complexity practice outperforms high-complexity practice on low-complexity tasks (see also [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]):"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "COGS 101B - Lecture 19 - Long-term Memory - Encoding, retrieval, consolidation",
+      "linkingNoteSlug": "zN9bjGab1tgSbSFFGzVAfZi",
+      "contextBlocks": [
+        "[[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning [Unpublished master’s thesis, Purdue University",
+      "linkingNoteSlug": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning [Unpublished master’s thesis, Purdue University",
+      "contextBlocks": [
+        "The author’s hypothesis was that [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]] would explain some of the experiments in which a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] is observed rather than a testing effect: retrieval tasks need to be similar to the tasks they’re tested on.",
+        "Experiment 3 changed the conditions to compare studying four worked examples, versus studying one worked example and then solving three practice problems. It also changed the post-test from immediate to a one-week delay. The practice condition substantially prevailed, in support of [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]] theories.",
+        "Q. High-level findings?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zV1xNteVY4otyHP5gCcanVN",
+    "z7ffiDfqTR9pPcEEUUbCL7C",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zTdvNo5ScxFo88ECREkzNjA",
+    "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \\[Unpublished master’s thesis, Purdue University\\]\\",
+    "zCAASkbEEbYcDdG49n1HKVi"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

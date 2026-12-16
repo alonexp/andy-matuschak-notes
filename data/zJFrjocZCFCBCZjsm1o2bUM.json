@@ -1,0 +1,20 @@
+{
+  "slug": "zJFrjocZCFCBCZjsm1o2bUM",
+  "title": "Scheduling work in advance can help build estimation skill",
+  "contentMarkdown": "# Scheduling work in advance can help build estimation skill\n\nI’m terrible at estimating how long things will take, whether it’s writing an email, implementing a feature, or designing an interaction. Some of this is the inherent uncertainty which comes from creative work. But much of it is simply that I’m bad at estimating. Almost everything takes longer than I think. This leads me to take on more projects than I should, to prioritize poorly, etc. With a more accurate appreciation of how long things actually take, I’d be a lot more conservative about saying yes to things. [[zWzai58V4EEmGDVHTEv7g61:::Everything takes longer than you think it will]]\n\nNewport suggests that by scheduling one’s day in advance (in half hour blocks), one can gradually improve one’s estimation skills. I don’t know that my skills have increased (now after using this technique for about a month), but my appreciation of their inadequacy has.\n\n---\n\n## References\n\nNewport, C. (2016). *Deep Work: Rules for Focused Success in a Distracted World*. New York: Grand Central Publishing.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Try deliberately timeboxing tasks too tightly",
+      "linkingNoteSlug": "zPVXGEbXmGdBYUkynE2mbJJ",
+      "contextBlocks": [
+        "My experience here is mixed. I’m consistently over-optimistic in estimating, despite [[zJFrjocZCFCBCZjsm1o2bUM:::Scheduling work in advance can help build estimation skill]]. Timeboxing does work for me sometimes, but I don’t really understand when that’s true vs. not. It does create heightened focus and attention, but it also kind of stresses me out. I feel like I’ve failed when I don’t finish within the time limit—even when I’ve gotten way more done than I would otherwise."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWzai58V4EEmGDVHTEv7g61"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

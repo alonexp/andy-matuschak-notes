@@ -1,0 +1,21 @@
+{
+  "slug": "zMeiNdikQgUWc9qqBkuKcLB",
+  "title": "ChalkTalk",
+  "contentMarkdown": "# ChalkTalk\n\nBy [[z9nYwuenw8Ny3pqB6qpVY4u:::Ken Perlin]].\n\n[1809.07166 Chalktalk : A Visualization and Communication Language — As a Tool in the Domain of Computer Science Education](https://arxiv.org/abs/1809.07166)\n<https://github.com/kenperlin/chalktalk>\n\n[[Michael Nielsen]] on ChalkTalk:\n\n*   [Magic Paper](http://cognitivemedium.com/magic_paper/index.html)\n*   [Working Notes on Chalktalk](http://cognitivemedium.com/interfaces-1/index.html)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ken Perlin",
+      "linkingNoteSlug": "z9nYwuenw8Ny3pqB6qpVY4u",
+      "contextBlocks": [
+        "Professor at NYU. Historically focused on graphics and VR / AR. Creator of [[zMeiNdikQgUWc9qqBkuKcLB:::ChalkTalk]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9nYwuenw8Ny3pqB6qpVY4u",
+    "Michael Nielsen"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

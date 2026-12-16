@@ -1,0 +1,29 @@
+{
+  "slug": "zPLUdgxrXo5z24ccuyz8YQ4",
+  "title": "Stretchtext",
+  "contentMarkdown": "# Stretchtext\n\n[[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]’s suggestion that perhaps we could create an environment in which readers can control the depth or level-of-detail of a written work. Typically implemented as part of [[zDqGVfpruc2PHU1ffPG3epp:::Hypertext books]].\n\nContemporary examples:\n\n*   [Coeffects: Context-aware programming languages](http://tomasp.net/coeffects/)\n*   [Arbital - Bayes’ rule guide](https://arbital.com/p/bayes_rule/?l=1zq)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Fok et al. - 2024 - Qlarify",
+      "linkingNoteSlug": "zYDaEHgMh5jBEwnvSF8bE2q",
+      "contextBlocks": [
+        "An elaborated targeted [[zPLUdgxrXo5z24ccuyz8YQ4:::Stretchtext]] implementation, focused on abstracts of research papers. Users can select text in an abstract, then recursively expand it by asking for a definition, an expansion, or just an answer to a question. Expansions include links to source locations in the paper, enabling readers to dig in for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "STAR Paper Audit",
+      "linkingNoteSlug": "zVriTr48WgWkYoJB9ucBpWn",
+      "contextBlocks": [
+        "[[zPLUdgxrXo5z24ccuyz8YQ4:::Stretchtext]]-like inline slider for adjusting complexity of LLM-generated explanations"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSYx6qqLStC6TVg4uDDNXAf",
+    "zDqGVfpruc2PHU1ffPG3epp"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

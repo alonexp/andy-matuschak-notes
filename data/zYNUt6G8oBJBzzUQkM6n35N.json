@@ -1,0 +1,47 @@
+{
+  "slug": "zYNUt6G8oBJBzzUQkM6n35N",
+  "title": "The bar for virtuosity has risen precipitously in many fields",
+  "contentMarkdown": "# The bar for virtuosity has risen precipitously in many fields\n\nIn some fields, like accounting, expertise has risen in the last century because of new technology. But in many fields, like music and sports, the bar for world-class performance appears to have risen enormously without any extra outside inventions. Ericsson and Pool (2016) suggest that this growth is attributable to more time spent on increasingly sophisticated practice (p. 8).\n\nRelated: [[zpV3kntVjEmJ3PLC2ufDJU:::Human physical and cognitive capacity can be expanded surprisingly far with practice]]\n\n[[zGx7dUoMj4AaKHi1dwUGNi9:::In what fields has the bar for virtuosity not risen considerably? Has it fallen in some fields?]]\n\nPossibly related: [[zMX9Lfuz8sGfDUivWZcyWT:::Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do]]\n\n## Examples\n\n*   Performance in every analyzed Olympic event (track, field, swimming) improved from 1896-1980, in some cases by as much as 90% (Schulz and Curnow, 1988)\n*   (Ericsson & Pool, 2016, p. 6-7)\n    *   The world record for marathon runners in 1908 (2h55m, Johnny Hayes) would barely qualify for the Boston Marathon today.\n    *   Recordings of the world’s best musicians from the early 20th century are now considered to be marred by technical errors.\n    *   In diving, the double somersault was considered too dangerous to attempt; now it’s routine for ten year olds in competition.\n    *   The world record for number of digits of π memorized rose from 511 to 70,000 over four decades.\n\nQ. Give an example of a way in which the bar for virtuosity has risen precipitously, not attributable to new tools. (Give an example you haven’t given recently)\nA. [Marathon runners, musician performances, double somersaults, digits of pi] [☉](orbit://task/h4r6AIhtUGiR22EFGpHyvA)\n\n---\n\n## References\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\nSchulz, R., & Curnow, C. (1988). Peak Performance and Age Among Superathletes: Track and Field, Swimming, Baseball, Tennis, and Golf. Journal of Gerontology, 43(5), P113–P120. <https://doi.org/10.1093/geronj/43.5.P113>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "[[zYNUt6G8oBJBzzUQkM6n35N:::The bar for virtuosity has risen precipitously in many fields]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human physical and cognitive capacity can be expanded surprisingly far with practice",
+      "linkingNoteSlug": "zpV3kntVjEmJ3PLC2ufDJU",
+      "contextBlocks": [
+        "Related: [[zYNUt6G8oBJBzzUQkM6n35N:::The bar for virtuosity has risen precipitously in many fields]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance",
+      "linkingNoteSlug": "zEkCRJXM9NYCXxzFoDaNhL",
+      "contextBlocks": [
+        "[[zYNUt6G8oBJBzzUQkM6n35N:::The bar for virtuosity has risen precipitously in many fields]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In what fields has the bar for virtuosity not risen considerably? Has it fallen in some fields?",
+      "linkingNoteSlug": "zGx7dUoMj4AaKHi1dwUGNi9",
+      "contextBlocks": [
+        "Supply examples contra [[zYNUt6G8oBJBzzUQkM6n35N:::The bar for virtuosity has risen precipitously in many fields]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zpV3kntVjEmJ3PLC2ufDJU",
+    "zGx7dUoMj4AaKHi1dwUGNi9",
+    "zMX9Lfuz8sGfDUivWZcyWT",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

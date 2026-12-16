@@ -1,0 +1,34 @@
+{
+  "slug": "zMCZwtjWkzF7oFAr22nQ8r7",
+  "title": "Affero General Public License",
+  "contentMarkdown": "# Affero General Public License\n\nAlso known as {AGPL}, this license modifies GPL to close the loophole exemplified by {web applications}. It requires that {network clients be able to access the software’s source}. [☉](orbit://task/wKRzFfnNWWOJ-kq1OyLX2g)\n\n---\n\n## References\n\n[GNU Affero General Public License- GNU Project - Free Software Foundation](https://www.gnu.org/licenses/agpl-3.0.en.html)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Commercial open-source software",
+      "linkingNoteSlug": "z8eC2mAbCzijcsYbCveu7Hd",
+      "contextBlocks": [
+        "Companies pursuing this model offer their software as open-source, but under a license which inhibits commercial use (e.g. [[zMCZwtjWkzF7oFAr22nQ8r7:::Affero General Public License]]). Then they sell a proprietary license which removes these encumbrances."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Bootstrap Open Source License (BOSL)",
+      "linkingNoteSlug": "zVYtYLQkMVEV4zR9SF8i25k",
+      "contextBlocks": [
+        "Like the [[zMCZwtjWkzF7oFAr22nQ8r7:::Affero General Public License]], it includes a clause which would make the license’s terms apply over the network. But unlike that license, it gives commercial derivatives a “grace period” to exploit their work before they must make it freely available."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Project: open-sourcing Orbit",
+      "linkingNoteSlug": "zFcWcU1cNcBFCbsNFMTNMwa",
+      "contextBlocks": [
+        "I think my solution will be to license the libraries under Apache and the app/server under the [[zMCZwtjWkzF7oFAr22nQ8r7:::Affero General Public License]] as well as the [[zAfURhpTyALiTNePRPpyTxY:::Business Software License]] (devolving into an Apache license). Binary distributions will be published with a proprietary license, so that people at organizations like Google can use without fear."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

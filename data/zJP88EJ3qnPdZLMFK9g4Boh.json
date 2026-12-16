@@ -1,0 +1,37 @@
+{
+  "slug": "zJP88EJ3qnPdZLMFK9g4Boh",
+  "title": "Games help players evaluate their developing skills",
+  "contentMarkdown": "# Games help players evaluate their developing skills\n\nYou don’t have to guess about whether you solved a puzzle in [[zPf1LNEPcGriTJYips6UP7J:::The Witness]]: the game will tell you. You don’t have to guess about whether you aimed correctly in a shooter: the visual and aural feedback will tell you.\n\nSometimes, the environment will communicate this feedback more implicitly. For instance, you might think that your running and jumping skills are strong, but a carefully-placed gap between two ledges might quickly demonstrate that you don’t have the timing quite right yet.\n\nExplicit challenges like the previous example might be specifically placed by game designers, but more generally, the entire game environment is designed to reveal gaps in players’ mental models. Players take some action, expecting some outcome. Then the game presents the true outcome, giving players the opportunity to notice the delta. Good games ensure that players *can’t* accidentally believe that their model is correct.\n\nContra [[z2zCVix7FhroZGyufoXSXbx:::Most explanatory media make participants run their own feedback loops]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Metacognitive supports as cognitive scaffolding",
+      "linkingNoteSlug": "zL2zRTTRhWf1Lx4x9p2uCDt",
+      "contextBlocks": [
+        "[[zJP88EJ3qnPdZLMFK9g4Boh:::Games help players evaluate their developing skills]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "[[zL2zRTTRhWf1Lx4x9p2uCDt:::Metacognitive supports as cognitive scaffolding]]: Because they’re dynamic media, games are also able to provide dynamic supports for metacognition. In particular, [[zJP88EJ3qnPdZLMFK9g4Boh:::Games help players evaluate their developing skills]] and [[z8cCUawpidfMcH7bYE67CEf:::Games help players make and adapt plans]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "games demonstrate how dynamic media can do things that books can’t do: [[zJP88EJ3qnPdZLMFK9g4Boh:::Games help players evaluate their developing skills]] and [[z8cCUawpidfMcH7bYE67CEf:::Games help players make and adapt plans]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPf1LNEPcGriTJYips6UP7J",
+    "z2zCVix7FhroZGyufoXSXbx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

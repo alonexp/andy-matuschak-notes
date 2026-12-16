@@ -1,0 +1,30 @@
+{
+  "slug": "zQP4Q532QGEqRJcTkwEYjxk",
+  "title": "Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21",
+  "contentMarkdown": "# Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21\n\nBy [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]]. Review of [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] through [[zGPJnJ4K7T34LghdgBTPgxd:::Borowski et al. - 2022 - Varv]].\n\n[\\[LIVE '21\\] Keynote: Software as Computational Media](https://www.youtube.com/watch?v=I-aGF-47hqI)\n\n---\n\n“Software isn’t very {soft} at all.” [☉](orbit://task/5hD9c4DMTTmwAZ25_EQ7rA)\n\n---\n\n“The application model violates {personal digital sovereignty}.” [☉](orbit://task/Qs4hfrZqQuiPxiWyFuzwkw)\n\n(^ a nice term)\n\n---\n\n“It’s easy to make Javascript editable, but it’s hard to make it accessible for anyone except for the authors to edit it.”\n\n---\n\nQ. Three qualities for compultational media which [[Clemens Klokmose]] adds to his original three (malleable, shareable, distributable)?\nA. composable, interoperable, computable [☉](orbit://task/bqkRxVEvQ1OmiF1YtVUluQ)\n\nQ. What does Klokmose mean by “composable software”?\nA. Users can combine tools across application boundaries to incrementally add functionality. [☉](orbit://task/UepWgSc2Sp-EqT7Th1JqDA)\n\nQ. What does Klokmose mean by “interoperable software”?\nA. Users can collaborate on shared data with their own tools. [☉](orbit://task/tjhs6o9dRS-GSUcF9mRUYA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "Overview talk (original paper thru Varv 2022): [[zQP4Q532QGEqRJcTkwEYjxk:::Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Malleable software",
+      "linkingNoteSlug": "zGL5Kx3PXVwb6b8h2xUKqNd",
+      "contextBlocks": [
+        "The aspiration, as given in [[zQP4Q532QGEqRJcTkwEYjxk:::Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21]], is that software eshould be…"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zHjCNQ5JvPCd1Htwo38ChLf",
+    "z6dYBNwwiFPkvUXRzhWGyQm",
+    "zGPJnJ4K7T34LghdgBTPgxd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

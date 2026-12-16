@@ -1,0 +1,38 @@
+{
+  "slug": "zWZG6qsLUwZBYfhon9TMztL",
+  "title": "Sensemaking",
+  "contentMarkdown": "# Sensemaking\n\n*   [[z69cLJC3ZbCk39DM4B9zgmo:::Klein et al. - 2006 - Making Sense of Sensemaking 1]]\n*   [[zYUYmp1aA5TQxpBuS5JsTri:::Klein et al. - 2007 - data-frame theory of sensemaking]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Klein et al. - 2006 - Making Sense of Sensemaking 1",
+      "linkingNoteSlug": "z69cLJC3ZbCk39DM4B9zgmo",
+      "contextBlocks": [
+        "[[zPYJQYKJ38X8VTLFmWFSpjf:::Gary Klein]] et al review the literature on [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] from the perspective of [[Human-computer interaction]] (in particular human-centered computing). They point out that the term has become quite diffuse, and it’s not at all clear that the solutions people gesture will actually help with the actual problem as people encounter it.",
+        "[[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] is a {motivated, continuous effort} to {understand connections} in order to {anticipate their trajectories and act effectively}. [☉](orbit://task/xOxtZ3ucSfOiXxoC-J9ilg)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klein et al. - 2007 - data-frame theory of sensemaking",
+      "linkingNoteSlug": "zYUYmp1aA5TQxpBuS5JsTri",
+      "contextBlocks": [
+        "Eight functions of [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] (p117):",
+        "Q. Authors’ most concise six-word definition of [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]]?",
+        "Q. What typically triggers [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] in these authors’ paradigm?",
+        "Q. Define [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] in terms of frames and data.",
+        "Q. What kinds of things does a frame accomplish for us during [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]]?",
+        "Q. In what sense is [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] a process of “constructing data” as well as meaning?",
+        "Q. In what sense do the authors’ view of [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] contradict “passive” information-processing models?",
+        "Q. When does [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] cease?",
+        "Q. Summarize the differences the authors identify in expert and novice infoops [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z69cLJC3ZbCk39DM4B9zgmo",
+    "zYUYmp1aA5TQxpBuS5JsTri"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

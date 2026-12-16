@@ -1,0 +1,124 @@
+{
+  "slug": "z5h4qfsMg1t1vC9EnfiAdK1",
+  "title": "Cognitive psychology",
+  "contentMarkdown": "# Cognitive psychology\n\nThe study of the human [[zAbJK6ZZVGmgYD6CRRFGKCE:::Mind]] and mental processes, often with computational or information-theoretical models of the brain (see [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] for more on the theoretical framework).\n\nA hazy subset of [[z9S1FAfAadbdvdR5QWZyXug:::Cognitive science]], cogpsy is focused particularly on humans and on mental phenomena, whereas cognitive science is more wide-ranging, including discussions of anthropology, linguistics, animal behavior, neurophysiology, artificial intelligence, etc.\n\n## History\n\n![](BearImages/25FCABE0-7EA8-46EB-9E30-0914B2EAE19C/4E566C45-82B1-423C-A411-BB2682D4012B.png)\n\n*   Early 1800s: Mental events are hidden; we can’t study them scientifically.\n*   Late 1800s: Yes we can! [[zY6r7EueP6gzc99xg7GJA2Q:::Wilhelm Wundt]], [[zXUmVzxexnpvtmR6zpKBxUp:::Hermann Ebbinghaus]], William James\n*   Early 1900s: [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]: no we can’t!\n*   Late 1900s: [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] and [[zQ7SznVVFocQtB24Db6feG8:::The cognitive revolution]]: yes we can!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognition - Reisberg",
+      "linkingNoteSlug": "z978NSCu3SfmCRvFrfzxcqH",
+      "contextBlocks": [
+        "Textbook used by UCSD’s introductory [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] course, COGS 101b."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The cognitive revolution",
+      "linkingNoteSlug": "zQ7SznVVFocQtB24Db6feG8",
+      "contextBlocks": [
+        "Psychologists began to study these internal phenomena using the [[z6SMtarpsqrMoeJF7NeSkxG:::Transcendental method]] and ideas borrowed from computer science, eventually producing the field of [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] and the theoretical framework of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]].",
+        "Q. What’s the significance of the [[z6SMtarpsqrMoeJF7NeSkxG:::Transcendental method]] to [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitivism",
+      "linkingNoteSlug": "zCyoCsqj8ZNUR7vfYKVCUu7",
+      "contextBlocks": [
+        "Cognitivism is a theoretical framework for understanding the mind. It models the mind as an information processor acting on mental representations according to algorithms. This is the theoretical basis of [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Understanding requires effortful engagement",
+      "linkingNoteSlug": "z8ccRLda8BqJafNxjQBpzis",
+      "contextBlocks": [
+        "From a [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] perspective, a common explanation is that this kind of engagement is necessary to a) infer propositions which aren’t explicitly stated or demonstrated; and b) to connect new observations with prior knowledge. (see e.g. [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "[[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] researcher, known for his role in introducing [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Comprehension - Kintsch",
+      "linkingNoteSlug": "zES5WRczfGgXptmM9tSCwvy",
+      "contextBlocks": [
+        "A (1998) monograph on a theory for a [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] model for comprehension, mostly in the context of [[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hermann Ebbinghaus",
+      "linkingNoteSlug": "zXUmVzxexnpvtmR6zpKBxUp",
+      "contextBlocks": [
+        "Discovered the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]], one of the founders of experimental psychology and the methodology which preceded [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]; see [[zLzssGrAzNxttF37QcvbH2W:::Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)]] for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "I do not need to “play academic” or run “rigorous experiments”",
+      "linkingNoteSlug": "zT4YJwMweHc4M7axkp6HnK6",
+      "contextBlocks": [
+        "My work often references academic [[Human-computer interaction]] and [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]. Bread-and-butter articles in those fields typically center on some kind of empirical evaluation or experiment, with statistical analyses. So I sometimes find myself thinking along similar lines: “now how can I set up a rigorous experiment to evaluate…” No. Screw that. [[I’m trying to invent powerful new systems]]. The work I find most interesting doesn’t have that flavor at all. [[z1fqh8txMVUJHREZLfq36U:::Douglas Engelbart]] didn’t include an “evaluation” in the MoAD. [[zCeqtikYXVsi4x2VtpLB2TF:::Sutherland - 1963 - Sketchpad]] centers on case studies, and they’re pretty thin."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ernst Rothkopf",
+      "linkingNoteSlug": "zDb2p2kqNyNowp8zKB6SL5H",
+      "contextBlocks": [
+        "20th century educational psychologist / [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Make it Stick - Brown, Roediger, McDaniel",
+      "linkingNoteSlug": "zYNgdfkzMAT6LuiN154ZoYC",
+      "contextBlocks": [
+        "By [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]] and others. Not really meant for me—a fairly shallow popular introduction to various phenomena in [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]], with a heavy emphasis on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]. Illustrated with many uplifting anecdotes, per the norm for books of this type."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Active Learning Online - Stephen Kosslyn",
+      "linkingNoteSlug": "zBK1xhNpdaYYipbK4LYVPRv",
+      "contextBlocks": [
+        "This very brief guide provides a high-level introduction of some key effects in [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] and how to construct active learning environments which apply these techniques (e.g. deep processing, dual coding, deliberate practice, etc). There’s also some very broad discussion of how to organize lessons and student activities."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hartman et al. - 2022 - Improving student success in chemistry through cognitive science",
+      "linkingNoteSlug": "zQaw87ErFw4uiJSWdRUbTYg",
+      "contextBlocks": [
+        "This is a nice review of the [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] literature around learning, as specifically applied to the challenges of learning chemistry. The central thesis is based on [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]; the recommendations are largely [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] oriented; the implication is that [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What kinds of learning will be valuable in a world with powerful AI?",
+      "linkingNoteSlug": "z87oraZZE1ibHPZBJ81KQdo",
+      "contextBlocks": [
+        "[[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] has demonstrated that in many unexpected ways, our perception of “low-level” stimuli (shapes, sounds) are substantially determined by “high-level” phenomena (memory, beliefs). For example, [[zVMUXKoCtjqGZZ2FLLjpW95:::Tachistoscope]] tests find much higher recognition for a target letter when the presentation is embedded within real words (or seemingly real words) in the subject’s language, versus when it’s embedded in a “nonsense” word."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zAbJK6ZZVGmgYD6CRRFGKCE",
+    "zCyoCsqj8ZNUR7vfYKVCUu7",
+    "z9S1FAfAadbdvdR5QWZyXug",
+    "zY6r7EueP6gzc99xg7GJA2Q",
+    "zXUmVzxexnpvtmR6zpKBxUp",
+    "zKiPNZsc9Eqk7Hvxx7TavqM",
+    "zCyoCsqj8ZNUR7vfYKVCUu7",
+    "zQ7SznVVFocQtB24Db6feG8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

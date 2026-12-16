@@ -1,0 +1,30 @@
+{
+  "slug": "zGCnAzz1VXCcTM3gdnoRrt",
+  "title": "Common good",
+  "contentMarkdown": "# Common good\n\nA **common good** is a resource which is non-excludable ([[zEui2XWZHT9MeeLinujV2ft:::Excludability]]) and rivalrous ([[zFWyTyHzXGmdUnCAbr81Shs:::Rivalry]]—like irrigation systems (which can be polluted or over-extracted), fish stocks, and mined metals. These types of goods can suffer from overexploitation due to collective action problems: for instance, each fisherman might prefer to collect as many fish as he can, but if everyone does this, the fishery will collapse.\u0001\n\n[[zLbkZAJEopx7SJV6D3Czb93:::Elinor Ostrom]] called these “common-pool resources,” and in *Governing the Commons* she suggests a framework for their collective management under common property protocols which introduce some properties of excludability (particularly to individuals outside the community) and which align the resource’s ongoing provision with its appropriation.\n\n---\n\nOstrom, E. (2015). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press. <https://doi.org/10.1017/CBO9781316423936>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Public good",
+      "linkingNoteSlug": "zHwa2Zz9K8Bmq57xnCdZ2Gn",
+      "contextBlocks": [
+        "See also: [[zGCnAzz1VXCcTM3gdnoRrt:::Common good]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Common-pool resource",
+      "linkingNoteSlug": "zKSo96y5DvFzMrWAtZV21WH",
+      "contextBlocks": [
+        "A common-pool resource is rivalrous ([[zFWyTyHzXGmdUnCAbr81Shs:::Rivalry]]) and mostly (but not completely) excludable ([[zEui2XWZHT9MeeLinujV2ft:::Excludability]]). They’re like a [[zGCnAzz1VXCcTM3gdnoRrt:::Common good]], except that they’re owned "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zEui2XWZHT9MeeLinujV2ft",
+    "zFWyTyHzXGmdUnCAbr81Shs",
+    "zLbkZAJEopx7SJV6D3Czb93"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

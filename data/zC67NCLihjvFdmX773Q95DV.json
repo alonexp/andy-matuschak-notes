@@ -1,0 +1,21 @@
+{
+  "slug": "zC67NCLihjvFdmX773Q95DV",
+  "title": "OpenStax",
+  "contentMarkdown": "# OpenStax\n\nNon-profit out of Rice University creating permissively-licensed online textbooks. They started by covering the 25 most popular undergraduate courses; now they’ve expanded to many other topics.\n\n[OpenStax](https://openstax.org)\n\nRecommended to me initially by [[Kumar Garg]].\n\nHm… it seems they’re doing experiments on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]! They’ve developed something called “[OpenStax Tutor](https://openstax.org/openstax-tutor)”, with support in 10 of their books.\n\nAnd:\n\n> Automatic question generation\n> Our goal is to extract the base knowledge components from OpenStax textbooks and construct meaningful questions that can be used for practice by students. We’ve been able to generate simple recall questions across various formats including simple multiple choice, true/false, and choose-all-that-apply questions.\n\nWow: we sound quite aligned, actually, except perhaps for the educationalism.\n\n## To read\n\n*   Butler, A., Marsh, E., Slavinsky, J., & Baraniuk, R. (2014-10-12). Integrating Cognitive Science and Technology Improves Learning in a STEM Classroom.\n*   Lan, A., Studer, C., & Baraniuk, R. (2014-09-12). Time-Varying Learning and Content Analytics via Sparse Factor Analysis.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Pardos et al. - 2023 - OATutor",
+      "linkingNoteSlug": "z6baPVwxrEvANeZytRiLTXE",
+      "contextBlocks": [
+        "Documents the first open-source implementation of a general-purpose [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]. As part of the project, they created a framework for adapting several [[zC67NCLihjvFdmX773Q95DV:::OpenStax]] textbooks to the platform, and deployed it [here](https://cahlr.github.io/OATutor/#/)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Kumar Garg",
+    "zXA8c6XtMLgRCGwJFGnZUvw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

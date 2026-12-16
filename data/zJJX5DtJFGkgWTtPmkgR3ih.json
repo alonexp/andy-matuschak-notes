@@ -1,0 +1,20 @@
+{
+  "slug": "zJJX5DtJFGkgWTtPmkgR3ih",
+  "title": "Mnemosyne",
+  "contentMarkdown": "# Mnemosyne\n\nA popular open-source [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]. The primary developer is {Peter Bienstman}, a Belgian photonics scientist. [☉](orbit://task/nCTL_NWCWiCVgzua1vXS0w)\n\nMnemosyne has been collecting anonymized user data since 2006, but I can find surprisingly little work done with that data. An email to Peter confirms that there have been no serious analyses. Odd.\n\nOne significant challenge with this data, like with SuperMemo’s, is that users have few or no overlapping prompts. So for a given prompt, there’s probably just one sample for accuracy at a given repetition.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "Traditional: [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], [[zJJX5DtJFGkgWTtPmkgR3ih:::Mnemosyne]], [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

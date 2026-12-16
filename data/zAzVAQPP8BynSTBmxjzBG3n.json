@@ -1,0 +1,18 @@
+{
+  "slug": "zAzVAQPP8BynSTBmxjzBG3n",
+  "title": "Twitter is a water cooler",
+  "contentMarkdown": "# Twitter is a water cooler\n\nAlmost all web sites are visited for some transactional purpose or in response to some specific trigger. But some web sites (Twitter, Reddit, Facebook) are their own trigger: if someone’s bored and has a browser open, they may end up at one of those sites automatically, without any exogenous trigger.\n\nConversations can arise there with no apparent cause, and they can naturally continue over days or weeks as participants naturally return to their “water cooler,” or as more new people stumble into the conversation.\n\nA related notion: Twitter is a “third place.”\n\n==TODO: I don’t think this characterization is very precise. I think there are several things going on here, and by not distinguishing them I’m not being clear about the differences between e.g. Twitter and Facebook. A few key components: these are places where people spend time by default; conversations are semi-open in audience and time; algorithms can surface conversations to potential participants…==\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Connecting prose and its surrounding Twitter conversation",
+      "linkingNoteSlug": "zVYmgUqqnJD1hduFhHYTkKj",
+      "contextBlocks": [
+        "Most people don’t hang out on Slate Star Codex and refresh the page to see new comments. Consequently, the context for writing a comment on most blogs is limited to the moment in which one reads that article. By contrast, [[zAzVAQPP8BynSTBmxjzBG3n:::Twitter is a water cooler]]. It’s a continuous context, not a one-time context like Disqus. Ideas often surf the zeitgeist for quite some time through [[zNJqkMRE6arYvEtMEJN5kUo:::Twitter]] streams, continuously “re-upped” by someone new weighing in. Unfortunately, Twitter’s ephemeral nature makes it hard to keep track of a complex conversation, relative to traditional forum presentations."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

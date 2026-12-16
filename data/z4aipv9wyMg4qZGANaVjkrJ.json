@@ -1,0 +1,30 @@
+{
+  "slug": "z4aipv9wyMg4qZGANaVjkrJ",
+  "title": "My implementation of a reading inbox",
+  "contentMarkdown": "# My implementation of a reading inbox\n\nThis note describes the system which implements [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]].\n\nReading comes in many flavors, and different tools are appropriate for capturing and reading different types of media, but I “drain” all items from this inbox at the same time. [[zTnTob5JrFYF9NpU73Zg5a1:::Inboxes shouldn’t be split into multiple places]], so I create a “virtual” inbox which presents a unified layer across these items. \n\n## Web pages\n\nThe database is managed by Pocket. I can add pages via browser extensions on desktop and mobile.\n\nI chose Pocket because it is free, has a somewhat decent API, good extensions, and can double as a bookmarks manager.\n\nI file web pages by archiving them; I trash them by trashing them.\n\n## PDFs\n\nI save them to `~/Documents/Archive/Inbox`. I have an Alfred workflow which copies/moves the PDF currently open in Preview to this folder.\n\nI read PDFs in Skim because it supports linking to specific locations and exportable annotations.\n\nI file PDFs by moving them to `~/Documents/Archive` and adding them to Zotero. I trash them by deleting them.\n\n## e-books\n\nI save them to `~/Documents/Archive/Inbox`.\n\nI read e-books in Clearview, but I hate it (c.f. [[zX95uZHiGWNiNTDF3wETWtq:::All desktop EPUB readers are awful]]).\n\nI file e-books by moving them to `~/Documents/Archive` and adding them to Zotero. I trash them by deleting them.\n\n## Physical books\n\nI save a .bib representing the book to `~/Documents/Archive/Inbox`. I have a Shortcut to make this quick.\n\nI file e-books by moving them to `~/Documents/Archive` then running `file_epub.sh`, which renames them according to their metadata. Then I remove their entry from the `.bib` from the `Inbox` folder.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Inboxes shouldn’t be split into multiple places",
+      "linkingNoteSlug": "zTnTob5JrFYF9NpU73Zg5a1",
+      "contextBlocks": [
+        "One solution may be to create virtual inboxes which present a unified interface to several “places” where that conceptual inbox’s items live; see [[z4aipv9wyMg4qZGANaVjkrJ:::My implementation of a reading inbox]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Inboxes and attention management",
+      "linkingNoteSlug": "zShQzFXDGrA1bTMCnbM9Qud",
+      "contextBlocks": [
+        "[[z4aipv9wyMg4qZGANaVjkrJ:::My implementation of a reading inbox]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDXBGEWk7msyonQ2Ngnrf8h",
+    "zTnTob5JrFYF9NpU73Zg5a1",
+    "zX95uZHiGWNiNTDF3wETWtq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

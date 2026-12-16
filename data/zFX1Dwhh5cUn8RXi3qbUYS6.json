@@ -1,0 +1,30 @@
+{
+  "slug": "zFX1Dwhh5cUn8RXi3qbUYS6",
+  "title": "Extremely data-dense texts need a different mnemonic medium design",
+  "contentMarkdown": "# Extremely data-dense texts need a different mnemonic medium design\n\nLooking at [[zNpHay3Eyohdk2mnjHvqNPC:::Cell Biology by the Numbers]], it’s difficult to imagine extending any of the designs for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] I’ve yet imagined to it. The data is just too dense. There’s too much variability in the numbers one might choose to remember. For example, consider this table:\n![](BearImages/75906451-4BFE-4C2A-AE1C-E358CEA90663/18EB68F8-29AA-4851-8588-876AE2E91E1D.png)\n\n16 names associated with 2 numbers each! I’d probably approach this with a summary prompt:\n\nQ. What’s the rough range of virus sizes?\nA. A few tens to a few hundreds of nanometers. [☉](orbit://task/EMWHUXIhSqGEFmW6DUURMQ)\n\nQ. What’s the rough range of number of base pairs in a virus?\nA. $10^3$ - $10^6$ [☉](orbit://task/_EURaK9KQPSag5lniO8CcQ)\n\nAlong with a few more specific prompts to anchor my memory; for example:\n\nQ. How big is a polio virus?\nA. 30 nm [☉](orbit://task/uE_qApAhSk2ZjN24xI9smw)\n\nQ. How many base pairs in a polio virus?\nA. 7,500 [☉](orbit://task/FqvvOIo1TMiM_hPXrsULCw)\n\nBut other readers might be interested in remembering a specific subset of concrete numbers. They might want more or less granularity of accuracy. This seems really tough to handle! It might make sense for readers to point to the specific cells in that table they’d like. But it’s hard to imagine an author going through and writing all those prompts! Machine generation could work from a template, I guess. But having all those prompts in the sidebar would be a nightmare. The image is 500pt high, and my minimum prompt size is 80pt. So I can only fit ~6 prompts alongside this table in a natural layout. Yikes.\n\nMaybe the right answer here is for the author to be much more opinionated about what people should take away. This flies in the face of a lot of the ideas described in [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]], but as a reader, I feel really overwhelmed by this textbook. I want more guidance about what I should take away!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zFX1Dwhh5cUn8RXi3qbUYS6:::Extremely data-dense texts need a different mnemonic medium design]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cell Biology by the Numbers",
+      "linkingNoteSlug": "zNpHay3Eyohdk2mnjHvqNPC",
+      "contextBlocks": [
+        "[[zFX1Dwhh5cUn8RXi3qbUYS6:::Extremely data-dense texts need a different mnemonic medium design]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNpHay3Eyohdk2mnjHvqNPC",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z8kPkXQZ3wVR5DfJ79uhnuz"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

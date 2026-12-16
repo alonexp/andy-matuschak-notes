@@ -1,0 +1,102 @@
+{
+  "slug": "zCyoCsqj8ZNUR7vfYKVCUu7",
+  "title": "Cognitivism",
+  "contentMarkdown": "# Cognitivism\n\nCognitivism is a theoretical framework for understanding the mind. It models the mind as an information processor acting on mental representations according to algorithms. This is the theoretical basis of [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]].\n\nCognitivism was formed as part of [[zQ7SznVVFocQtB24Db6feG8:::The cognitive revolution]]. Cognitivists believe that reinforcement informs mental representations but doesn’t compel behavior. We make decisions and inferences through theories and expectations, not simple associations with past experiences.\n\n## Cognitivism on behaviorist data\n\n*   Learning-performance distinction: not everything learned is immediately manifest in behavior (Ebbinghaus’s data shows this!)\n    *   Implies there can be representations of knowledge in the mind even if it isn’t represented in behavior.\n*   Expectancy hypothesis: behavior depends on a person’s expectations for a situation, not just on what’s reinforced\n    *   e.g. Estes (1969) gave college students a test where they had to predict the values of different kinds of cards, and they would often choose the theoretically-highest-reward type of cards even when the experiment was manipulated so that they were never rewarded for that behavior.\n*   Hypotheses and rule learning: people learn rules by evaluating hypotheses, not just through reinforcement\n    *   e.g. Levine (1971) asked students to learn rules about geometric shapes and found that students more readily learned the complex rules, irrespective of how much the simple rules were reinforced.\n    *   Behaviorism struggles here because the student the subject should form simple paired association in the case of the simple rules.\n    *   He suggested this was because students formed and tested hypotheses about these complex rules (but not the simple ones).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive psychology",
+      "linkingNoteSlug": "z5h4qfsMg1t1vC9EnfiAdK1",
+      "contextBlocks": [
+        "The study of the human [[zAbJK6ZZVGmgYD6CRRFGKCE:::Mind]] and mental processes, often with computational or information-theoretical models of the brain (see [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] for more on the theoretical framework).",
+        "Late 1900s: [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] and [[zQ7SznVVFocQtB24Db6feG8:::The cognitive revolution]]: yes we can!"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The cognitive revolution",
+      "linkingNoteSlug": "zQ7SznVVFocQtB24Db6feG8",
+      "contextBlocks": [
+        "Psychologists began to study these internal phenomena using the [[z6SMtarpsqrMoeJF7NeSkxG:::Transcendental method]] and ideas borrowed from computer science, eventually producing the field of [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] and the theoretical framework of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Constructivism",
+      "linkingNoteSlug": "zWceTLNTjH3DQ7iVpy38ocq",
+      "contextBlocks": [
+        "As these emphases become stronger, we move into “radical constructivism”, which strongly opposes decontextualization, decomposition, and generally any kind of guided learning activity. RC advocates may claim that all knowledge is subjective, contextual, provisional, and/or interrelational; and that there can be no authorities. Radical constructivists usually insist that all learning be [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]. It’s hard to reconcile these stronger views with the empirical realities of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Situated Learning - Lave and Wenger",
+      "linkingNoteSlug": "zMhuu3pPa6FeNGYn3VfGCar",
+      "contextBlocks": [
+        "Many of the claims here about the limitations of abstract knowledge go too far, more or less throwing out the empirical base of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] completely (I sympathize with much of the criticism in [[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]]). But the *lens* is an extremely powerful one, I think, particularly when thinking about motivation, meaning, and identity; the cognitivists don’t pay nearly enough attention to these issues, I believe. (see [[zXMrq3eeGJSZV9BqX1E35ex:::Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive science",
+      "linkingNoteSlug": "z9S1FAfAadbdvdR5QWZyXug",
+      "contextBlocks": [
+        "It was born at the Symposium on Information Theory at MIT in 1956 with a theory of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] at its foundations, a reaction to [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1996 - Situated Learning and Education",
+      "linkingNoteSlug": "zNwHYafJejVD1CBXNDSLqFS",
+      "contextBlocks": [
+        "They rightly point out that [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] adherents have thrown out the empirical base of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]. Yes, knowledge is contextual, but not entirely so—[[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] does exist, modulated by many factors. Abstract learning can in fact be more effective than concrete/specific learning, particularly when learners need to routinely generalize to unfamiliar situations. And instruction can benefit from isolation and decontextualization (an orchestral violinist needs to practice both on their own and also with the orchestra)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1997 - Situative Versus Cognitive Perspectives",
+      "linkingNoteSlug": "zQmSCJ2G8pw6ct6nJJR4Hhz",
+      "contextBlocks": [
+        "The most persuasive argument here is that this is not merely a philosophical argument. [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] developed in response to [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]’s concrete failures to model complex human competence. By developing “an understanding of the mental processes of learning”, cognitivism has demonstrated concrete ways to make progress in the problems of learning. Situated learning advocates don’t seem to be engaged in the same project of developing these kind of modeling and prediction tools—in fact in many cases they actively oppose these kinds of formalisms—and so, on wonders: how exactly does it propose to make progress?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "One problem for [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] is that for many types of learning, I think [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] is right: effective learning does in fact require that attention be paid to the realities of working memory, long-term memory, depth of processing, and fluency. Unfortunately, the standard ways to achieve that (e.g. [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]]) are usually decontextualized and hence non-authentic or “illegitimate”."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most experimental psychology on learning involves people learning things they don’t care about",
+      "linkingNoteSlug": "zaDSgGYrcUSuQty6WSMm2H",
+      "contextBlocks": [
+        "We have about nearly a century of experimental psychology, both before pre- and post-[[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]. There are thousands of papers describing various attributes of how people learn. But I feel it’s important to remember that the overwhelming majority of this research studies people learning things they don’t actually care about—either synthetic material in a lab setting or students in a school classroom."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "It’s particularly interesting to read Pressey’s remarks, given that he’s credited for the original conception of the automated teaching machine later elaborated and promoted by [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]. Roughly speaking, Pressey advocates for a move away from [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]] and toward [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Log: improve background domain knowledge",
+      "linkingNoteSlug": "z4aHDptpw3omTUsaMq1wRpj",
+      "contextBlocks": [
+        "See [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]] and [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5h4qfsMg1t1vC9EnfiAdK1",
+    "zQ7SznVVFocQtB24Db6feG8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

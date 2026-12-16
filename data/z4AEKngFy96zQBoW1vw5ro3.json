@@ -1,0 +1,20 @@
+{
+  "slug": "z4AEKngFy96zQBoW1vw5ro3",
+  "title": "Ikigai",
+  "contentMarkdown": "# Ikigai\n\nA Japanese concept describing having a clear sense of what makes life worthwhile, and taking action to pursue it in everyday life.\n\nRelated: [[z2nUCgx2yYZFT1zaFSocZop:::Transcendental narrative]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Transcendental narrative",
+      "linkingNoteSlug": "z2nUCgx2yYZFT1zaFSocZop",
+      "contextBlocks": [
+        "Related: [[z4AEKngFy96zQBoW1vw5ro3:::Ikigai]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2nUCgx2yYZFT1zaFSocZop"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

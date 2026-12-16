@@ -1,0 +1,12 @@
+{
+  "slug": "zShUcuSiaZ7LyMQFPsFTYXf",
+  "title": "Exercism",
+  "contentMarkdown": "# Exercism\n\nInteractive learn-to-program site.\n\n*   sequences of computer-graded programming exercises\n    *   instruction is offered in a static sidebar document (and to some extent in-context via comments)\n    *   seems to mostly assume general programming knowledge\n    *   uses a linter to make style recommendations after submission\n    *   “dig deeper” section offers hints\n*   mentorship (todo understand details)\n\nKnowledge map viz!\n![](BearImages/D01B3CF6-84B4-4EA5-A272-6E2EA80389FE/Screenshot%202022-11-21%20at%201.10.05%20PM.png)\n\nSort of gamified:\n![](BearImages/D01B3CF6-84B4-4EA5-A272-6E2EA80389FE/E22DBB6F-A11B-498C-8ECE-5807FB7B0D4A.png)\n\n![](BearImages/D01B3CF6-84B4-4EA5-A272-6E2EA80389FE/C6F33E6C-D1CD-4292-A6C7-47B101584ADB.png)\n\nFeels quite heavy moving through / between exercises for me. [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] has really spoiled me there!\n\nVia [[Taylor Rogalski]]\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "Taylor Rogalski"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

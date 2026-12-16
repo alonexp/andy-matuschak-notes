@@ -1,0 +1,28 @@
+{
+  "slug": "z7Z5pe9u5FGrS7KPgmWH34T",
+  "title": "Pike - 2000 - Systems Software Research is Irrelevant",
+  "contentMarkdown": "# Pike - 2000 - Systems Software Research is Irrelevant\n\n```yaml\nreferenceArchiveUUID: \"522415f4-842e-4e5c-bd57-ca2adf6fa393\"\nfullTitle: \"Systems Software Research is Irrelevant\"\nauthors: [\"Rob Pike\"]\n```\n\nA “polemic” about how “hardware is evolving but software is stagnant.” Where are the new operating systems? The new paradigms? “The *art* is gone.”\n\n*   [[zT2S1f13Tg6Rmd3AMesGXox:::Academic HCI over-emphasizes evaluation]]: “invention has been replaced by observation.”\n\n“The web happened in the early 1990s and it surprised the computer science community as much as the commercial one.” &lt;- this does seem like an important indictment of sorts.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Academic HCI over-emphasizes evaluation",
+      "linkingNoteSlug": "zT2S1f13Tg6Rmd3AMesGXox",
+      "contextBlocks": [
+        "[[z7Z5pe9u5FGrS7KPgmWH34T:::Pike - 2000 - Systems Software Research is Irrelevant]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Academic HCI seems irrelevant to contemporary invention in computing",
+      "linkingNoteSlug": "z5QcPHGjhmbtLK3ykKJxToB",
+      "contextBlocks": [
+        "[[z7Z5pe9u5FGrS7KPgmWH34T:::Pike - 2000 - Systems Software Research is Irrelevant]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zT2S1f13Tg6Rmd3AMesGXox"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

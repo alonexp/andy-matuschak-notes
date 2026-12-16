@@ -1,0 +1,364 @@
+{
+  "slug": "zTpJdbe6ub7uhBFLuHkFsrT",
+  "title": "Testing effect",
+  "contentMarkdown": "# Testing effect\n\nWhen you try to recall some detail from memory, that act strengthens your memory of that detail. When exploited as a learning activity, this is called “retrieval practice.”\n\nExperiment has demonstrated this effect even when the correct answer is not provided (though [[zyvKN4BdHujBNpez2uZjYx:::Retrieval practice may be less effective without feedback]]), and even when the test-taker is given “open-book” access to find a correct answer. The effect has been demonstrated in many fields and at many age levels.\n\nThis suggests a significantly different role for tests. In typical classrooms, teachers and students imagine that learning happens during lectures, or while reading the material. The tests are there to assess that learning. But in fact, the tests themselves are an important part of the learning process.\n\n## Versus other study activities\n\nRetrieval practice leads to more durable long-term memory than simply studying material by e.g. re-reading, despite the fact that students will be less successful during practice itself (Roediger, 2006). Related: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]].\n\nIt also seems to lead to more durable memory (Karpicke and Smith, 2012) and improved learning performance in general (Karpicke and Blunt, 2011) relative to [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]-based practice alone.\n\n[[zWoEKdbmtbSgAp1tZjU4usY:::The testing effect may be diminished or inverted for immediate tests]]\n\n## Format\n\nThe testing effect is generally measured to be more pronounced for production tests (short answer, essay) than for discrimination (multiple choice / true-false) (e.g. Kang et al, 2007). This may be due to the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]].\n\nA few cites to follow up on here from [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]:\n\n*   [ ] Carpenter, S. K., Lund, T. J. S., Coffman, C. R., Armstrong, P. I., Lamm, M. H., & Reason, R. D. (2016). A classroom study on the relationship between student achievement and retrieval-enhanced learning. Educational Psychology Review, 28(2), 353–375.\n*   [ ] Niedermeyer, F. C., & Sullivan, H. J. (1972). Differential effects of individual and group testing strategies in an objectives-based instructional program. Journal of Educational Measurement, 9(3), 199–204.\n*   [ ] Weinstein, Y., Nunes, L. K., & Karpicke, J. D. (2016). On the placement of practice questions during study. Journal of Experimental Psychology: Applied, 22(1), 72–84.\n\nn.b. that [[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]] find a medium-large effect (d=0.58) for transfer across initial and final test formats\n\n---\n\n## References\n\n### Reviews\n\n[[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]\n\n[[zGfjkW1ociSmSUCLcpbhKjf:::Roediger & Karpicke - 2006 - The Power of Testing Memory]]\n\n[[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]], focused specifically on [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]\n\nBranwen, G. (2009). Spaced Repetition for Efficient Learning. Retrieved December 16, 2019, from <https://www.gwern.net/Spaced-repetition>\n\n### Commentary\n\nRoediger, H. L., & Karpicke, J. D. (2018). Reflections on the Resurgence of Interest in the Testing Effect. Perspectives on Psychological Science, 13(2), 236–241. <https://doi.org/10.1177/1745691617718873>\n\n### Primary research\n\n*   [[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]]\n*   [[zTxLkeaWCdBHQYW73o5n6Ka:::Kang et al. - 2007 - Test format and corrective feedback modify the effect of testing on long-term retention]]\n*   [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]\n*   [[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]]\n*   [[zACCVs7DZQCm7H4txDJD134:::van Gog et al. - 2015 - Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy]]\n*   [[zHvJf88XUgLPMhdTigkoiUR:::Rohrer et al. - 2020 - randomized controlled trial of interleaved mathematics practice.]]\n*   [[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]\n    *   Examines relationship between factual learning and higher-order learning; finds that matched practice/test modalities generally does best (consistent with [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]); mixed practice may be a good compromise.\n*   [[zLXN7M8jgARxLcNdTnWS4yU:::Yeo, D. J., & Fazio, L. K. (2019). The optimal learning strategy depends on learning goals and processes: Retrieval practice versus worked examples. Journal of Educational Psychology, 111(1), 73–90]]\n\n### Queue\n\nRoediger, H. L., & Butler, A. C. (2011). The critical role of retrieval practice in long-term retention. Trends in Cognitive Sciences, 15(1), 20–27. <https://doi.org/10.1016/j.tics.2010.09.003>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "A spaced-repetition memory system combines the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] to enable efficient memorization of many thousands of facts ([[z64yjxVfMvJTSAjWFpyEtnA:::Spaced repetition memory systems are extremely efficient]]). Some people also use them for a broader set of tasks (see below). [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but they’re not just for rote facts: [[z9Vi7YVx7NzxU2wawNgsJbk:::Spaced repetition memory systems can be used to develop conceptual understanding]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice",
+      "linkingNoteSlug": "zXA8c6XtMLgRCGwJFGnZUvw",
+      "contextBlocks": [
+        "Learning activity designed to produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "The simplest instantiation of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] is elicited when students test themselves on a prompt which they’ll later be tested on (i.e. identically). So: say you memorize a thousand prompts about a topic. What we really care about is not just your ability to answer those specific questions, but how that practice affects your utilizable understanding of the topic. What can you actually do with it? If I ask you an open-ended question involving the knowledge you practiced, can you marshall that knowledge—i.e. [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping",
+      "linkingNoteSlug": "zFUBZG5yY1aKJ4hpak2jWPA",
+      "contextBlocks": [
+        "Experiment comparing [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]] (invoking [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]) vs. retrieval practice (invoking [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) on memory. Like Karpicke and Smith (2012), this paper is also interested in whether the effects of retrieval practice seem to be *due to* elaborative encoding, or whether there’s some other process going on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Generation effect",
+      "linkingNoteSlug": "z26C6ing3sqiZMHRVFuT6xn",
+      "contextBlocks": [
+        "This effect is sometimes equated with the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]: when students are asked to produce answers from memory (as in free recall tests), some part of the impact on recall may be due to the processing involved in generating the answers. But experiments by Karpicke and Zaromb (2010) suggest that the two effects are distinct and can be to some extent isolated. People who studied by trying to generating targets ended up with poorer recall than people who study by attempting to recall."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "While the term “worked example effect” usually refers to comparisons of studying related worked examples to solving related problems, it’s sometimes discussed in comparison to the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—i.e. is it better to study related worked examples, or to engage in [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] by re-solving related problems? See e.g. Yeo and Fazio, 2019. [[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] argues (see commentary on [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]) that “the worked-example experiments all failed to show retrieval practice effects because of the way retrieval practice was implemented” (i.e. immediate, massed, “requiring no episodic context reinstatement”)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding",
+      "linkingNoteSlug": "z799fHyRM3qXFTLeEXUZQV7",
+      "contextBlocks": [
+        "Is the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] produced by [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]? When you review prompts in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], you give yourself an opportunity to form new connections based on your current context and the different thoughts you have during the review session."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jeffrey Karpicke",
+      "linkingNoteSlug": "z6d4D1bSzhdaGpnAKGBX3FT",
+      "contextBlocks": [
+        "Experimental cognitive psychologist, often studying [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. Worked with [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Element interactivity",
+      "linkingNoteSlug": "zBk3AaWYp4spoTbc1f5aYvC",
+      "contextBlocks": [
+        "A whole issue in Ed Psy Rev about high element interactivity and the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]: <https://link.springer.com/journal/10648/volumes-and-issues/27-2>"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "And he’s suggested that the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] has limited application for complex material: [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], contra [[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] and others."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adjunct questions",
+      "linkingNoteSlug": "zSoTbuyrXFnDHibaSeEzPRx",
+      "contextBlocks": [
+        "Questions inserted into a reading experience. These may be presented either before or after the content being tested. When placed after, these produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] on the specific information being tested, as one would expect. But they also produce a more general effect: [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]. And there appear to be a [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Concept mapping",
+      "linkingNoteSlug": "z2crTaHNqd6APCtmzXk7x6W",
+      "contextBlocks": [
+        "concept mapping for [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] doesn’t produce a larger [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] than writing recalled info"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adjunct questions improve comprehension of related but untested content",
+      "linkingNoteSlug": "z4m9Gat7zi9YUmZzQRR7pwt",
+      "contextBlocks": [
+        "Beyond the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]], answering questions while reading a text ([[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]]) promotes better *general* absorption, including of untested material from the text.",
+        "For related-but-untested material, the effect appears to apply both backwards (e.g. inducing additional processing of related-but-untested material you just read)—a somewhat generalized [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—and forwards (e.g. by priming relevant prior knowledge)—a [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog et al. - 2015 - Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy",
+      "linkingNoteSlug": "zACCVs7DZQCm7H4txDJD134",
+      "contextBlocks": [
+        "For high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material (modestly complex problem solving), the authors fail to find a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and instead find a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]: restudying isomorphic worked examples leads to better results on final test performance. This holds both when the [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] involves solving isomorphic/identical problems and also when it involves simply recalling the text of the example solution."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roediger & Karpicke - 2006 - The Power of Testing Memory",
+      "linkingNoteSlug": "zGfjkW1ociSmSUCLcpbhKjf",
+      "contextBlocks": [
+        "A thorough review paper on the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. This paper covers the history of experiment on the test in laboratory settings and more practical classroom settings and reviews some more recent research by the authors. [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rohrer et al. - 2020 - randomized controlled trial of interleaved mathematics practice.",
+      "linkingNoteSlug": "zHvJf88XUgLPMhdTigkoiUR",
+      "contextBlocks": [
+        "Interleaved practice creates a natural context for the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pan & Rickard - 2018 - Transfer of test-enhanced learning",
+      "linkingNoteSlug": "zC1oBp6yE72b7YHzaJZmjXf",
+      "contextBlocks": [
+        "In general, transfer effects are less potent than the corresponding direct [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—which makes sense."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note maintenance approximates spaced repetition",
+      "linkingNoteSlug": "zWbMsEFW9LD4vsoVhaDcF4u",
+      "contextBlocks": [
+        "This isn’t an efficient spaced repetition, memory-wise: you’re not really taking advantage of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. But it does take advantage of something like the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], and it may be a useful lens to think about managing your attention across the corpus of ideas you accumulate over time. Specifically, this practice will encourage you to repeatedly give attention to past ideas which seem relevant to your present work. And because you may find yourself revising your notes on those past ideas, the attention may be quite effortful."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "It’s worth noting, too, that the cogpsy basis of spaced repetition (the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) has been demonstrated for conceptual knowledge as well as for declarative knowledge (see Karpicke and Blunt, 2011). But should you practice integrative tasks for conceptual learning instead of atomic tasks (per [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]])? Probably, at least in part: [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]",
+        "[[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]] demonstrates the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] for conceptual questions as well as factual questions"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Karpicke & Zaromb - 2010 - Retrieval mode distinguishes the testing effect from the generation effect",
+      "linkingNoteSlug": "zbtc1h8QyVdG8jeWLcPKuu",
+      "contextBlocks": [
+        "Are the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] simply the same thing? They’re often equated, and indeed, I’d equated them in my own notes. This paper describes a series of experiments which attempt to demonstrate that a different underlying mechanism drives the two phenomena, and that retrieval practice has a greater impact on memory than generation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog & Sweller - 2015 - Not New, but Nearly Forgotten",
+      "linkingNoteSlug": "zMjGz9ddgwjxadBRxQCnnWY",
+      "contextBlocks": [
+        "Review article opening a special issue of the journal on the limitations of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] with high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material. With [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]].",
+        "The authors point out that almost all the literature about the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] has worked with quite low complexity material, even when testing with students in classrooms. But there are studies dating back to 1914 (Kühn) and 1917 (Gates) which show diminished or absent testing effects for material with higher [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]. ",
+        "Roelle and Berthed mention van Gog and Sweller’s concerns here. They explain the lack of testing effect in the cited experiments by pointing out that the conditions didn’t have the same kind of knowledge construction. The re-study “might have had an advantage because their task (rereading) made it possible for them to make connections between the target content items, whereas the learners in the retrieval groups, who were instructed to retrieve keywords missing from the content, probably did not engage in this relational processing.” In R+B’s experiments, the tasks are the same, and retrieval is controlled by making study open vs closed book. And they do indeed find a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pre-testing effect",
+      "linkingNoteSlug": "zCaVdAEo3YDwAbuxLeW9JZ7",
+      "contextBlocks": [
+        "Taking practice tests *before* information has been learned may cause improved learning performance. Presumably this occurs through a different mechanism than [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] / [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most (especially early) experimental literature on the spacing effect involves inauthentic learning environments",
+      "linkingNoteSlug": "zSpH2JJ636oT9zLw1SskCTX",
+      "contextBlocks": [
+        "Over time, a small number of studies have interceded directly in a course’s curriculum and tested the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] (and often also the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) in that context. These studies are probably more instructive w.r.t. implications of these effects on [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]]. See e.g. systematic review [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Nate Kornell",
+      "linkingNoteSlug": "zKjPPnk9zCkXvvAekpbxL8b",
+      "contextBlocks": [
+        "Professor of cognitive psychology at Williams College. A student of [[zYPeHVeq311Jh4whSstyeFX:::Robert A. Bjork]]. Lots of research around [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "Note, however, that the research literature on broader applications of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] paints a more ambivalent picture: [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "Theoretical summary integrating recent studies demonstrating a failure of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] in situations where [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] is high. They extrapolate to suggest that [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in general may be undesirable when element interactivity is high, by reasoning in terms of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and working memory availability. This logic may also explain the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect",
+      "linkingNoteSlug": "zR7pUgEqqBEPq2eZvMpRrHX",
+      "contextBlocks": [
+        "[[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] and colleagues run three experiments intended to explore the hypothesis that the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] may not hold for high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] tasks; students who study more worked examples may prevail (i.e. a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rothkopf - 1966 - Learning from Written Instructive Materials",
+      "linkingNoteSlug": "zFNGutyLW3Eh22nAF7GhA8C",
+      "contextBlocks": [
+        "**Testing effect vs. facilitation effects:** Critically, he also distinguishes between the effects of these questions on subsequent performance on those questions, and on other questions about different details in the passage. Here he’s trying to distinguish between the direct instructional effects of practice (i.e. [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) and the more general facilitative effects of being asked questions while one reads. He verifies that there’s no transfer between these two sets of questions by letting a separate group of students practice the adjunct questions and then testing them on the “unrelated” questions (both pre- and post-practice). He finds that mere practice on the adjunct questions does not improve performance on the “unrelated” questions. He concludes that any performance improvement in the reading experiment must come from “general facilitation effects”, rather than direct testing effects of the adjunct questions. (This is a really nice approach!)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How complex should tasks be for test-enhanced learning?",
+      "linkingNoteSlug": "z4jkVxd8nCgsfsz5mYGPU4z",
+      "contextBlocks": [
+        "If one plans to exploit the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] for [[zEc2UJc674CYs8d4wPqNQEo:::Test-enhanced learning]] (e.g. in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]), should you test yourself on lots of simple items or higher-level tasks, to promote [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "In a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], the central noun is the prompt—a task constructed to promote [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] or to produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. But I’m interested in exploring an alternative formulation in which *ideas* are the core noun, or at least exist alongside prompts. To put this another way: to put something into a memory system right now, you encode it into prompts and tasks. What if, instead, you could put *the thing itself* into the memory system? And then, when you show up for your daily review sessions, you’d be presented with activities which reinforce and deepen those things?",
+        "It seems pretty obvious to me that this is the conceptual model we’d have used from the start if it were possible… the trouble is that *it doesn’t work!* [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]-like systems which just resurface the idea itself as the practice session don’t produce a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]], and few people seem to stick with it. I haven’t used [[zMbLoCcRACLn2Enfuo5KjyK:::Kawara]] much, or interviewed its users, but I suspect it would have the same problem."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks",
+      "linkingNoteSlug": "z2kS2Sj5WMfc3QqwoohbEGB",
+      "contextBlocks": [
+        "The authors demonstrate that making [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] function as [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] (i.e. via closed-book testing) is a double-edged strategy: closed-book practice improves recall, but it also lowers immediate performance. When adjunct questions are complex, the impact on immediate performance is enough to produce an **inverted** [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. i.e: “a closed-book implementation style can substantially moderate the superiority of high complexity adjunct questions.” This is an interesting answer to [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should ensure reviewers must retrieve answers from memory",
+      "linkingNoteSlug": "zENFxxXLVZqyJz2qaXxuy2p",
+      "contextBlocks": [
+        "A [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] depends on the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]: you’ll remember something longer if you have to actually retrieve it from memory than if you’re simply re-exposed to it. So when writing prompts, make sure that the prompt requires the reader to actually retrieve the memory you want to reinforce."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Blunt & Karpicke - 2014 - Learning With Retrieval-Based Concept Mapping",
+      "linkingNoteSlug": "zKDWDVyZ7kBQLnq6Fq5KSj6",
+      "contextBlocks": [
+        "Finding: [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]] for [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] doesn’t produce a larger [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] than writing explanations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2008 - Examining the testing effect with open- and closed-book tests",
+      "linkingNoteSlug": "zXj6XXj1iJWsmHHKTCdNa1H",
+      "contextBlocks": [
+        "In two small-scale experiments on undergrads, open-book testing and closed-book testing (with feedback) achieve the same (substantial) [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] on a test delayed one-week, relative to re-studying. This suggests that [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] interventions can possibly be made open-book without meaningful loss in efficacy."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Eglington & Pavlik Jr - 2020 - Optimizing practice scheduling requires quantitative tracking of individual item performance",
+      "linkingNoteSlug": "zPUeU4kQVsK7sWak7ePBRCs",
+      "contextBlocks": [
+        "The authors point out in this paper that the literature on [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] has mostly focused on finding the schedule regime which produces the highest recall rates, irrespective of time costs. The [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] is powerful; more practice will produce more stability. So how should one think about these trade-offs?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "Critically, it may not have even really worked; see Pressey (1962), p.32’s litany of studies with null experimental results (i.e. in comparison to simply reading the questions and answers transformed into declarative sentences). This would be surprising, given [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]], but it may be a representation of just how damaging the format was to the reading process."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Test-enhanced learning",
+      "linkingNoteSlug": "zEc2UJc674CYs8d4wPqNQEo",
+      "contextBlocks": [
+        "i.e. instructional design which intentionally exploits the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] to produce better learning outcomes, whether through [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] or higher-level problem-solving tests."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Motz et al. - 2025 - Some Assembly Required",
+      "linkingNoteSlug": "zTcGTShzVJth6jtjHGwYBBb",
+      "contextBlocks": [
+        "Experiment compares post-test memory and inference performance of students under [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]] and [[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]] conditions (using fairy tales as materials). They find that pre-testing produces better results on memory tests, but self-explanation produces better results on inference tests. This comparison seems somewhat unnatural to me. I’d be more interested in a comparison between [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]] in this kind of experiment. And probably with conceptual material (like McNamara’s circulatory system explanation used in prior papers), rather than fairy tales."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning [Unpublished master’s thesis, Purdue University",
+      "linkingNoteSlug": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning [Unpublished master’s thesis, Purdue University",
+      "contextBlocks": [
+        "Following the claims in [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], the author ran several experiments intended to validate the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] for a complex problem-solving activity (solving Poisson probability problems). Mostly just reproducing [[zLXN7M8jgARxLcNdTnWS4yU:::Yeo, D. J., & Fazio, L. K. (2019). The optimal learning strategy depends on learning goals and processes: Retrieval practice versus worked examples. Journal of Educational Psychology, 111(1), 73–90]] with larger sample sizes."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Yeo, D. J., & Fazio, L. K. (2019). The optimal learning strategy depends on learning goals and processes: Retrieval practice versus worked examples. Journal of Educational Psychology, 111(1), 73–90",
+      "linkingNoteSlug": "zLXN7M8jgARxLcNdTnWS4yU",
+      "contextBlocks": [
+        "How do the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] interact? Should one study worked examples or engage in retrieval practice? The authors run several experiments, focused on problem-solving."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zyvKN4BdHujBNpez2uZjYx",
+    "zYB7kwEFRu8QALcbzbcoy9T",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "zWoEKdbmtbSgAp1tZjU4usY",
+    "z26C6ing3sqiZMHRVFuT6xn",
+    "zV1xNteVY4otyHP5gCcanVN",
+    "zC1oBp6yE72b7YHzaJZmjXf",
+    "zV1xNteVY4otyHP5gCcanVN",
+    "zGfjkW1ociSmSUCLcpbhKjf",
+    "zC1oBp6yE72b7YHzaJZmjXf",
+    "zRTw8KaPErhSCyC2NYGHyP7",
+    "zR5b3iqxVzWDbjmUuhrmY1X",
+    "zTxLkeaWCdBHQYW73o5n6Ka",
+    "zFUBZG5yY1aKJ4hpak2jWPA",
+    "z799fHyRM3qXFTLeEXUZQV7",
+    "zACCVs7DZQCm7H4txDJD134",
+    "zHvJf88XUgLPMhdTigkoiUR",
+    "zCAASkbEEbYcDdG49n1HKVi",
+    "z6TYDg3hS2xeHNjpQdNHxss",
+    "zLXN7M8jgARxLcNdTnWS4yU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

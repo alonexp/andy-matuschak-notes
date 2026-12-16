@@ -1,0 +1,36 @@
+{
+  "slug": "z9HA7vGGZbu1QBUKc41eYm1",
+  "title": "Anki",
+  "contentMarkdown": "# Anki\n\nA popular open-source [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]].\n\nQ. Primary developer?\nA. Damien Elmes [☉](orbit://task/goRy4X98SZaZ9vwRdXrSbw)\n\nQ. Initial release year?\nA. 2006 [☉](orbit://task/gzJoME8bRLySaliR52ZDDQ)\n\nQ. Name origin?\nA. Pronunciation of 暗記, Japanese for “memorization”. [☉](orbit://task/AymTi-LWTJCnhIgPXgA3xg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "Traditional: [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], [[zJJX5DtJFGkgWTtPmkgR3ih:::Mnemosyne]], [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Revuu",
+      "linkingNoteSlug": "zHFCJHPFLdVLSP2uHjEZAKY",
+      "contextBlocks": [
+        "An interactive command-line-based [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] focused on programming exercises, created by [[z9sb3qmSYYX4NRQjxYMmB7p:::Larry Sanger]]. Tasks are somewhat larger than in traditional contexts like [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] or [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]]; you’re asked to write a program which solves a particular problem. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Is overt retrieval practice more effective than covert?",
+      "linkingNoteSlug": "zNZma1KB7n87sB2tWGz8kDU",
+      "contextBlocks": [
+        "In the cognitive science literature, “thinking an answer to yourself” and “providing the answer explicitly” are called “covert” and “overt” retrieval practice, respectively. One might imagine that overt retrieval practice would better support long-term memory, since it might avoid self-grading mistakes/misdirections, and since it requires coupled motor action. [[z9HA7vGGZbu1QBUKc41eYm1:::Anki]], [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]], etc are covert by default (motivated at least in part by [[zTdvNo5ScxFo88ECREkzNjA:::Self-graded spaced repetition memory systems are more efficient than machine-graded systems]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

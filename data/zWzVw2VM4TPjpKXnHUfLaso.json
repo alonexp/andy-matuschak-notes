@@ -1,0 +1,103 @@
+{
+  "slug": "zWzVw2VM4TPjpKXnHUfLaso",
+  "title": "It’s hard to hear yourself think",
+  "contentMarkdown": "# It’s hard to hear yourself think\n\nSome related notes:\n\n*   [[zPLYeEZ1gQRNMFeuBQt6Gmo:::Original thought requires solitude]]\n*   [[zMmH3GBLKotdP4t1sdSvEQJ:::Culturally default behaviors fill spare time with others’ ideas]]\n    *   [[zJknUfCo51gKFth8XWAzqhg:::People prefer doing to thinking]]\n    *   [[Many people find difficult creative work mostly unpleasant in the moment]]\n*   [[zUVSwsgstnaSQ5XfxzEjSnF:::Conversation with others often emphasizes the most well-understood elements of an idea]]\n*   [[zRbqwbnhmVdfLtKxMCibMoX:::Writing forces sharper understanding]]\n    *   [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]\n    *   [[zKzUzQENhyEDnuwPUhh2EQM:::Literature notes are secondary and separate]]\n*   [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]\n\nExhortations which help: [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]; [[zL7p6gaECTXdiirrFVSUTAW:::Get bored]]; [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]]\n\n## Partial list of practices meant to produce deliberateness, receptivity\n\n*   Wi-Fi defaults to off in the morning\n*   Consistency in [[zSve33D7x1qe5WUjojDcM9y:::My daily routine]]\n*   Reminding myself that [[z2q7U5ZvXeDxXD6vXAbZb9a:::The high-order bit for my productivity is whether I complete a deeply-focused morning creative block]], recording/tracking whether that happens and the main blockers / helpers\n*   Daily meditation\n*   Simple, familiar background music\n*   Lots of long walks, usually without audiobooks or podcasts\n*   My notes (at least the important ones) contain mostly my own words ([[zKzUzQENhyEDnuwPUhh2EQM:::Literature notes are secondary and separate]])\n*   Weekly, monthly, quarterly, annual reflection and planning exercises\n*   Forest.app running on my phone while I work\n*   Twitter, Mail, etc are not installed on my phone\n*   Focus.app runs from 7AM to 5PM, blocking Mail, the Twitter timeline, distracting web sites, etc\n    *   I’m not sure this is a great practice: [[z6tpWc9UuqskrUAVvwePuWV:::A rigid fixation on “focus” can harm creative work]]. The block ends in the evenings, so I tend to do my meandering then, but I don’t know if that’s too rigid.\n*   Answer email in batches, usually in the evening or when feeling low-energy\n*   Usually accept at most one meeting per day, in a consistent afternoon slot, to protect my big working blocks\n\n---\n\n[[zY2sfBpNp2NZKiA3d1CCRPX:::Deresiewicz, W. (2010, March 1). Solitude and Leadership. The American Scholar.]]\n\n> I find for myself that my first thought is never my best thought. My first thought is always someone else’s; it’s always what I’ve already heard about the subject, always the conventional wisdom. It’s only by concentrating, sticking to the question, being patient, letting all the parts of my mind come into play, that I arrive at an original idea. By giving my brain a chance to make associations, draw connections, take me by surprise. And often even that idea doesn’t turn out to be very good. I need time to think about it, too, to make mistakes and recognize them, to make false starts and correct them, to outlast my impulses, to defeat my desire to declare the job done and move on to the next thing.\n\n[[zTn2yX8ErYsUwHhkwxg6V56:::Wanting - Luke Burgis]]\n\n> The prolific letter-writer and Trappist monk Thomas Merton noticed this was happening to him during his college years at Columbia University. Later in life, he wrote: “The true inner self must be drawn up like a jewel from the bottom of the sea, rescued from confusion, from indistinction, from immersion in the common, the nondescript, the trivial, the sordid, the evanescent.”\n\n> Thick desires are like diamonds that have been formed deep beneath the surface, nearer to the core of the Earth. Thick desires are protected from the volatility of changing circumstances in our lives. Thin desires, on the other hand, are highly mimetic, contagious, and often shallow.\n\n[[Andrew Sutherland]] on his project ([[2022-09 Fey Computer Festival]]): “My computer is full of other people’s thoughts.” (later): “I want to turn down the volume on other people’s thoughts.”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Get curious",
+      "linkingNoteSlug": "z5zoV8TdSds59vQEkqp3JEz",
+      "contextBlocks": [
+        "An exhortation. When I find myself lost in tiny details, focused on execution over wondering and big-picture questions, I try to remind myself to *get curious.* My default mode, having spent so many years as a technologist, is to focus on *tasks,* on *doing,* on *accomplishing.* That’s often necessary to meaningful intellectual creative work, but it’s certainly not sufficient. Too much doing-focus will crowd out the expansive mindset which generates new insights. [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Do your own thinking",
+      "linkingNoteSlug": "zLdprTyt7Ca2z2LUGLtFMSs",
+      "contextBlocks": [
+        "Beware: it’s too easy to let others’ schema and ideas dominate your own. [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People prefer doing to thinking",
+      "linkingNoteSlug": "zJknUfCo51gKFth8XWAzqhg",
+      "contextBlocks": [
+        "[[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Culturally default behaviors fill spare time with others’ ideas",
+      "linkingNoteSlug": "zMmH3GBLKotdP4t1sdSvEQJ",
+      "contextBlocks": [
+        "Some meeting software has meters which display how much each participant is speaking—how much “airtime” each consumes. You can imagine extending that same concept to thoughts and mental speech. Insight requires inputs, of course, so you wouldn’t want to cloister yourself away indefinitely. But how can you step far from well-trodden creative paths if others’ voices consistently consume much more mental “airtime” than your own? [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great creative work is usually the product of a single person",
+      "linkingNoteSlug": "zGm1rhtS9vQytd8WNb9TV1",
+      "contextBlocks": [
+        "[[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Literature notes are secondary and separate",
+      "linkingNoteSlug": "zKzUzQENhyEDnuwPUhh2EQM",
+      "contextBlocks": [
+        "There’s an important philosophical reason why we should keep these literature notes separate from our durable notes. The archive of lasting notes is the place where you [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]]: you’ve interpreted others’ ideas into your own structure of knowledge. Direct quotes are fairly rare; durable notes are intentionally expressed in your own words. By contrast, literature notes are often mostly the author’s thoughts. They tend to lean on direct quotes, and even when our interpretation is offered, it’s in the context of the author’s ontology and claim system. [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]], so we should clearly separate the space where we do our own thinking from these more direct representations of others’ thoughts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The high-order bit for my productivity is whether I complete a deeply-focused morning creative block",
+      "linkingNoteSlug": "z2q7U5ZvXeDxXD6vXAbZb9a",
+      "contextBlocks": [
+        "Related: [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My daily routine",
+      "linkingNoteSlug": "zSve33D7x1qe5WUjojDcM9y",
+      "contextBlocks": [
+        "Default environment: WiFi off; [Forest](https://www.forestapp.cc) on my phone; alone at my desk ([[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Assign unanswered letters their proper weight",
+      "linkingNoteSlug": "zBKXdaTBNLW6kPxUFwXhVsz",
+      "contextBlocks": [
+        "Related: [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPLYeEZ1gQRNMFeuBQt6Gmo",
+    "zMmH3GBLKotdP4t1sdSvEQJ",
+    "zJknUfCo51gKFth8XWAzqhg",
+    "Many people find difficult creative work mostly unpleasant in the moment",
+    "zUVSwsgstnaSQ5XfxzEjSnF",
+    "zRbqwbnhmVdfLtKxMCibMoX",
+    "zLdprTyt7Ca2z2LUGLtFMSs",
+    "zKzUzQENhyEDnuwPUhh2EQM",
+    "zGeqdWaGnGqP86hZBTUvTBm",
+    "z5zoV8TdSds59vQEkqp3JEz",
+    "zL7p6gaECTXdiirrFVSUTAW",
+    "zQ48c3CqTAtpJJ2itF7Uu85",
+    "zSve33D7x1qe5WUjojDcM9y",
+    "z2q7U5ZvXeDxXD6vXAbZb9a",
+    "zKzUzQENhyEDnuwPUhh2EQM",
+    "z6tpWc9UuqskrUAVvwePuWV",
+    "zY2sfBpNp2NZKiA3d1CCRPX",
+    "zTn2yX8ErYsUwHhkwxg6V56",
+    "Andrew Sutherland",
+    "2022-09 Fey Computer Festival"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

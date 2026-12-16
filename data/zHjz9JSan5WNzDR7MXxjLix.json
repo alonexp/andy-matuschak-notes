@@ -1,0 +1,25 @@
+{
+  "slug": "zHjz9JSan5WNzDR7MXxjLix",
+  "title": "Mass mediums are typically bad at helping people translate ideas to practice",
+  "contentMarkdown": "# Mass mediums are typically bad at helping people translate ideas to practice\n\nBooks, videos, and other typical mass media are not themselves examples of a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], but they also usually don’t do a good job of facilitating external participation, outside the context of those media. This is another way of saying that they usually fail to create an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]].\n\nThere’s an important disconnect between the experience of consuming the informational media and the experience of *doing* something with it. This is partially a temporal issue: the material needs to transcend the confined time period in which you read it ([[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]). But there’s also a context issue here.\n\n[[zPkHqz9QohuTWfr34Kx8uVH:::MOOC]]s attempt to solve this but largely fail. It’s worth reflecting more on why.\n\nOne potential solution is [[z984ZZLbG4wREM6HAZAovMB:::Enacted experiences have incredible potential as a mass medium]]. There are probably others.\n\nRelated: [[What’s the big-picture impact of the mnemonic medium on readers?]]\n\n---\n\n## References\n\nElizier Yudkowsky’s preface to Rationality A-Z: <https://www.lesswrong.com/rationality/preface>\n\n> …the first -largest mistake in my writing … was that I didn’t realize that the big problem in learning this valuable way of thinking was figuring out how to practice it, not knowing the theory. I didn’t realize that part was the priority; and regarding this I can only say “Oops” and “Duh.”\n\nQ. What does Elizier Yudkowsky regard as the largest mistake he made when blogging on Less Wrong?\nA. Focusing on theory instead of practice. [☉](orbit://task/M_61qUAOWn-4CG2FvIZjww)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "Books and videos rarely deliver here: [[zHjz9JSan5WNzDR7MXxjLix:::Mass mediums are typically bad at helping people translate ideas to practice]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRWEWHx4cQyqQWRh26gp7ad",
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "zBcm1RNbzedjDMTt8rRxoWt",
+    "zPkHqz9QohuTWfr34Kx8uVH",
+    "z984ZZLbG4wREM6HAZAovMB",
+    "What’s the big-picture impact of the mnemonic medium on readers?"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

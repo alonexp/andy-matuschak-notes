@@ -1,0 +1,70 @@
+{
+  "slug": "zojJRcfGstU2Ss6JRMzd15",
+  "title": "Tags are an ineffective association structure",
+  "contentMarkdown": "# Tags are an ineffective association structure\n\nTags are an easy way to relate heterogenous items, but they’re quite a low-signal way of describing relationships.\n\nAll items with a given tag are presented as being related… but it’s hard to see how. They’re just a jumbled, unordered list.\n\nSome of those items are more relevant to a particular tag’s topic than others, so we should [[z8Ubad66AWp7ZLShUmRu3vu:::Prefer explicit associations to inferred associations]].\n\nSome of those items have only a few sentences touching on a tag, but the tag is associated with the whole item. We should [[zS27HJzP3uD366crN7PYDQU:::Prefer fine-grained associations]]. Relatedly, tags are often pretty vague or broad. Better to link to associate ideas more precisely.\n\nAnd sometimes, it would be very helpful to have a few words of context about *why* an item relates to a particular tag. We should [[zRaJxQBJgbD5wgRYLoqTpa3:::Prefer labeled associations]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes should be densely linked",
+      "linkingNoteSlug": "zF8xCU4BwXwbmSyp7tmff9i",
+      "contextBlocks": [
+        "And by recording the connections, we document how we came to our conclusions, which may be useful to us (or our colleagues) later. As much as is possible, we should [[zS27HJzP3uD366crN7PYDQU:::Prefer fine-grained associations]]. By contrast, [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer associative ontologies to hierarchical taxonomies",
+      "linkingNoteSlug": "z8SU3r8xyZyvwRhyDdJasJ2",
+      "contextBlocks": [
+        "But beware: [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to navigate to unlinked “neighbors” in associative note systems",
+      "linkingNoteSlug": "zPpqLzE6VWKxXF6BpsAfr4C",
+      "contextBlocks": [
+        "Tags (especially hierarchical tags) can help, but they lack authored order and structure: [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How should note tagging practices change with ranked link visualization?",
+      "linkingNoteSlug": "zQvbnYfHdG1gARTbtC4pje6",
+      "contextBlocks": [
+        "In their indexes, Zettelkasten practitioners try to tag only the most important few notes for a given topic, then they rely on inter-note linkages to navigate from there (see [[z2qjVZKqSqrqkhFhvUpPDtd:::Indexed references vs. tags]]). This keeps the entry high-signal (see [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Indexed references vs. tags",
+      "linkingNoteSlug": "z2qjVZKqSqrqkhFhvUpPDtd",
+      "contextBlocks": [
+        "Tagging is common in contemporary information systems, but [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]]. One more effective historical antecedent is the *index* in publishing."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to Take Smart Notes - Ahrens",
+      "linkingNoteSlug": "zH7AVUkqYYK7xmoAn8PTpAV",
+      "contextBlocks": [
+        "Keywords should be sparse and tightly curated. They’re meant mostly as a “jumping-off” point: the connections between notes will be the primary navigational device. [[z2qjVZKqSqrqkhFhvUpPDtd:::Indexed references vs. tags]] [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8Ubad66AWp7ZLShUmRu3vu",
+    "zS27HJzP3uD366crN7PYDQU",
+    "zRaJxQBJgbD5wgRYLoqTpa3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

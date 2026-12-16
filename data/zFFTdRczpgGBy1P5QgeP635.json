@@ -1,0 +1,68 @@
+{
+  "slug": "zFFTdRczpgGBy1P5QgeP635",
+  "title": "Bloom’s taxonomy",
+  "contentMarkdown": "# Bloom’s taxonomy\n\n[[z98ELwLd3gtzZxifJxoKzBH:::Benjamin S. Bloom]]’s classic taxonomy of learning tasks. In its contemporary form:\n\n1.  Remember\n2.  Understand\n3.  Apply\n4.  Analyze\n5.  Evaluate\n6.  Create\n\n![](BearImages/7364C39C-EB6E-4BE2-A4CE-8409DA91E00C/36A18EE8-11F1-4F61-93A8-E3D9287EE5AC.png)\n\nThe current updated treatment, with lots of vignettes applying and analyzing \u0005this taxonomy in the context of various real-world lessons plans:\n[[zCrmaS6hMMivwczEumr22ZV:::Anderson & Krathwohl - 2001 - A taxonomy for learning, teaching, and assessing]]\n\n*   Knowledge dimension\n    *   [[zTKGyWczCfbRmom1Q9tZGiE:::Conceptual knowledge]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+      "linkingNoteSlug": "zCAASkbEEbYcDdG49n1HKVi",
+      "contextBlocks": [
+        "This paper from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] questions the sequentiality of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]], contra e.g. [[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]. Provides evidence around [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]].",
+        "Methodologically, this paper includes an interesting application of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] to authoring [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] questions: it gives a scheme for creating retrieval practice questions for apply, analyze, evaluate, create.",
+        "The authors hoped to find evidence which can distinguish between three possible frameworks which might apply: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]], [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]], and “foundation of factual knowledge” (i.e. sequentialist [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson & Krathwohl - 2001 - A taxonomy for learning, teaching, and assessing",
+      "linkingNoteSlug": "zCrmaS6hMMivwczEumr22ZV",
+      "contextBlocks": [
+        "Source for the updated [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pan & Rickard - 2018 - Transfer of test-enhanced learning",
+      "linkingNoteSlug": "zC1oBp6yE72b7YHzaJZmjXf",
+      "contextBlocks": [
+        "The last significant moderator they found was the presence of **elaborated retrieval practice**, which accounts for a d=0.23 boost. Here elaborated retrieval practice refers either to broad encoding methods (subjects instructed to think of all related information, to construct a detailed explanation, multiple questions involving higher-order [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] levels, etc) or to post retrieval processing of elaborative feedback.",
+        "Q. What’s meant by “broad encoding methods”?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual knowledge",
+      "linkingNoteSlug": "zTKGyWczCfbRmom1Q9tZGiE",
+      "contextBlocks": [
+        "Q. Three classes of conceptual knowledge discussed in the revised [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]]?",
+        "Q. How does the [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] conceptual/factual knowledge differentiation parallel a distinction in cogpsy?",
+        "Q. What do the revised [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] authors mean by “principles and generalizations”?",
+        "Q. What do the revised [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] authors mean by “theories, models, and structures”?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium support readers in building more complex understanding?",
+      "linkingNoteSlug": "z85VbMd4D4Z3SrYgaXENKAm",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] helps readers remember what they’ve read, and that’s an important first step to understanding ([[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]). We also use these prompts to help readers acquire conceptual knowledge: [[z9Vi7YVx7NzxU2wawNgsJbk:::Spaced repetition memory systems can be used to develop conceptual understanding]]. And we’ve gone beyond recall: [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. So. How might we continue up [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] to support more complex types of understanding? Related early experiments suggests that this may be possible: [[z4KxfCZPkVEf2R8nayLJZBG:::Spaced repetition memory systems can be used to prompt application, synthesis, and creation]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Math Academy",
+      "linkingNoteSlug": "z4WGXpWwYbbBjrnDQRao6pE",
+      "contextBlocks": [
+        "Tasks are over-weighted on the “apply” dimension of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]]. Conceptual elements of the exposition are often unreinforced. Names and definitions, too—I’ve put them into my own SRS to compensate."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z98ELwLd3gtzZxifJxoKzBH",
+    "zCrmaS6hMMivwczEumr22ZV",
+    "zTKGyWczCfbRmom1Q9tZGiE"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "zAFdUuHnU6tNTSTfSK6rJyn",
+  "title": "Efficient review scheduling is in tension with gated course sequences",
+  "contentMarkdown": "# Efficient review scheduling is in tension with gated course sequences\n\nOne can imagine designing a course or book which only allows access to lessons once students have practiced material from a previous lesson and incorporated it into their long-term memories (e.g. [[zHLWyC5LVXZLWE9RmoC1gua:::Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites]]). But it seems that in many cases, the optimal initial review interval is very long—many weeks or perhaps even months ([[Quantum Country users seem to forget most prompts quite slowly]]). If you schedule reviews efficiently (i.e. by delaying them for very long periods), you’d make people wait a very long time before reading the next section, which readers may find to be quite an imposition.\n\nRelated: [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]]\n\n---\n\nQ. Why might optimal scheduling of review sessions cause trouble for gated course sequences?\nA. In many cases, the optimal initial ISI may be many weeks or more; readers probably don’t want to be gated that long. [☉](orbit://task/Y3x24-9EU0yt9yXYWuOd5Q)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can be adapted to author an experience which unfolds over time",
+      "linkingNoteSlug": "zKRrv2DmKp3VyDEp3oXrKXQ",
+      "contextBlocks": [
+        "One simple example would be to add increasingly holistic, synthetic questions with time. Another example would be to unlock new passages from the author over time, presented either within the review session or via the review notification mechanism (as in [[zHLWyC5LVXZLWE9RmoC1gua:::Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites]]; but warning: [[zAFdUuHnU6tNTSTfSK6rJyn:::Efficient review scheduling is in tension with gated course sequences]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites",
+      "linkingNoteSlug": "zHLWyC5LVXZLWE9RmoC1gua",
+      "contextBlocks": [
+        "This approach suggests one instantiation of [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]]: instead of writing a textbook, write a sequence of hyper-focused lessons, and push them to learners over time as they consolidate knowledge. But: [[zAFdUuHnU6tNTSTfSK6rJyn:::Efficient review scheduling is in tension with gated course sequences]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zHLWyC5LVXZLWE9RmoC1gua",
+    "Quantum Country users seem to forget most prompts quite slowly",
+    "zKRrv2DmKp3VyDEp3oXrKXQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

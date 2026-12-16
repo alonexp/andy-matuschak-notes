@@ -1,0 +1,124 @@
+{
+  "slug": "zAb9R6nYuTyN6PBC4rQY9aY",
+  "title": "Timeful text",
+  "contentMarkdown": "# Timeful text\n\n[[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]. This seems like a powerful authorial dimension to explore, as illustrated by e.g. [[zSNDTj75ULnYMo7pGm2Frg7:::Guided meditation apps are naturally spread over time]].\n\nWe might call texts with an authored time dimension *timeful texts.*\n\n*   [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]\n*   [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]]\n    *   [[zJaSxZHpWr5fq7vQtHUVuMp:::Mnemonic texts could be serialized in small sections over time, timed to reader recall]] (like [[zHLWyC5LVXZLWE9RmoC1gua:::Execute Program’s lessons don’t unlock until you’ve successfully reviewed their prerequisites]])\n\nSome examples:\n\n*   [[The Artist’s Way - Julia Cameron]]\n*   [[z4exmF6rnZTE9GjCnpFBKUT:::Guided meditation app]]\n\n---\n\n## References\n\n[[zWCmm4xBhzeviqd5XLkVpCW:::2020-07-28 - Timeful texts]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]: [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "[[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can be adapted to author an experience which unfolds over time",
+      "linkingNoteSlug": "zKRrv2DmKp3VyDEp3oXrKXQ",
+      "contextBlocks": [
+        "[[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]. This means that texts in the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]—particularly the prompts—must be written to be consumed not only in some initial reading session, but on dozens of occasions over the following weeks and months ([[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Readwise",
+      "linkingNoteSlug": "zAt1K9ARQYguinoHH8cfaqQ",
+      "contextBlocks": [
+        "But the goal *isn’t* to produce detailed memory: it’s closer to the aspiration described in [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]], focusing on the effect I describe in [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]. “…the point is to reprogram your brain. To prime your mind to spot patterns, form connections, and resurface the right idea at the right time.” Does this approach actually do that? Hard to know! The evidence for this isn’t clearly available like it is for memory, but that’s part of the fun. Because it’s hard to quantify this kind of outcome, this actually makes a business a better place to test the idea: if people continue paying for the service, they clearly find it valuable."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium keeps readers in contact with material over time",
+      "linkingNoteSlug": "zCQuiDgcNqncwB6pTvhdRWk",
+      "contextBlocks": [
+        "Impact on memory aside, [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] readers maintain ongoing contact with what they’ve read through the review sessions. Rather than reading something once and perhaps never thinking about it again, the review sessions bring readers back to that text again and again. This is a kind of [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic texts could be serialized in small sections over time, timed to reader recall",
+      "linkingNoteSlug": "zJaSxZHpWr5fq7vQtHUVuMp",
+      "contextBlocks": [
+        "This is one possible instantiation of [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]], a kind of [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mass mediums mostly lack an authored time dimension beyond a day",
+      "linkingNoteSlug": "zBcm1RNbzedjDMTt8rRxoWt",
+      "contextBlocks": [
+        "This prospect is what I’m calling [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Shape Up - Singer",
+      "linkingNoteSlug": "zVZxa96S6X2anvmZBHC7W5u",
+      "contextBlocks": [
+        "\\+/-: I think much of the benefit of adding prompts to a book like this would lie in extending the medium’s types—e.g. to experiment with [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]] ideas, [[z7LZJhZfyquCEdjA3Rscp2G:::Reflection prompts can record and accumulate responses over time]], etc. The upside of working with this text is that it could be a testing ground for that kind of thing. The downside is that it might feel kind of hollow to adapt with a heavy focus on memory."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "Note that these observations are about the impact of cloze deletion prompts on memory. Cloze deletion prompts may work fine for [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]] applications like [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]: that’s the theory behind [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]’s emphasis on them."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps are naturally spread over time",
+      "linkingNoteSlug": "zSNDTj75ULnYMo7pGm2Frg7",
+      "contextBlocks": [
+        "But a [[z4exmF6rnZTE9GjCnpFBKUT:::Guided meditation app]]’s experience is stretched out in time. Each day’s session can introduce some new idea: [[zC4sWYDcheVSeCxpQPA9w88:::Guided meditation apps bundle instruction with daily sessions]]. Intermittent repetition of old ideas can keep them active in the back of students’ minds until they’re ready to really engage with them. Rather than delivering a bound monograph on meditation, the ideas can be slowly unfurled (a kind of [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]). This is an unusual property for a mass medium: [[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Liu et al. - 2026 - Creative Reading",
+      "linkingNoteSlug": "zQMHf7gkj84AyWkMDnnyWZP",
+      "contextBlocks": [
+        "There’s a significant [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]/[[Pico]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§What’s top of mind",
+      "linkingNoteSlug": "zPKTSiU725W9WQCqoVPBcxm",
+      "contextBlocks": [
+        "[[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cookbooks may make good timeful texts",
+      "linkingNoteSlug": "zQnjf98LNYEQs9fxe58jRck",
+      "contextBlocks": [
+        "I don’t think the right answer is to use something like the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] to memorize a cookbook’s contents. I think a likelier model is: each time you see a recipe, there’s some chance it’ll trigger an actionable “ooh, I want to make this!”, dependent on seasonality, weather, what else you’ve been cooking recently, etc. A more effective cookbook might simply resurface recipes intermittently over time, creating more opportunities for a good match: e.g. a weekly email with 5-10 cooking ideas, perhaps with some accompanying narrative. Ideally, the cookbook would surface seasonally-appropriate recipes. Seasonality would make the experience of “reading” a cookbook extend over the course of a year—a [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBcm1RNbzedjDMTt8rRxoWt",
+    "zSNDTj75ULnYMo7pGm2Frg7",
+    "zCQuiDgcNqncwB6pTvhdRWk",
+    "zKRrv2DmKp3VyDEp3oXrKXQ",
+    "zJaSxZHpWr5fq7vQtHUVuMp",
+    "zHLWyC5LVXZLWE9RmoC1gua",
+    "The Artist’s Way - Julia Cameron",
+    "z4exmF6rnZTE9GjCnpFBKUT",
+    "zWCmm4xBhzeviqd5XLkVpCW"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "z7fZTHRYf5QXKoqTUeH8uf4",
+  "title": "Context-aware computing",
+  "contentMarkdown": "# Context-aware computing\n\ni.e. interfaces which adapt to the user’s environment, history, or store information.\n\n*   [[zPDNGzz9zuEhFgrvEUZ4XfE:::Remembrance Agent]]\n*   [[zUqAvUFxK4kFUddB3NhLmiC:::Magic Ink - Bret Victor]]\n*   [[zGLp1jjnHUTkYeKy3EW6GV2:::Budzik, J., & Hammond, K. J. (2000). User interactions with everyday applications as context for just-in-time information access. Proceedings of the 5th International Conference on Intelligent User Interfaces, 44–51]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Remembrance Agent",
+      "linkingNoteSlug": "zPDNGzz9zuEhFgrvEUZ4XfE",
+      "contextBlocks": [
+        "![](BearImages/B3E31664-A0BE-4840-893F-1522A46E37F9/ra.small.gif) "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Budzik, J., & Hammond, K. J. (2000). User interactions with everyday applications as context for just-in-time information access. Proceedings of the 5th International Conference on Intelligent User Interfaces, 44–51",
+      "linkingNoteSlug": "zGLp1jjnHUTkYeKy3EW6GV2",
+      "contextBlocks": [
+        "An attempt at implementing [[z7fZTHRYf5QXKoqTUeH8uf4:::Context-aware computing]] in the context of text documents, akin to [[zPDNGzz9zuEhFgrvEUZ4XfE:::Remembrance Agent]] but where search results are external documents on the web, not just drawn from your own notes. The core frame is: *automated search queries constructed and executed on your behalf.* POFAI techniques for text analysis, clustering, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPDNGzz9zuEhFgrvEUZ4XfE",
+    "zUqAvUFxK4kFUddB3NhLmiC",
+    "zGLp1jjnHUTkYeKy3EW6GV2"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

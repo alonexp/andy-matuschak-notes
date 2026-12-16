@@ -1,0 +1,37 @@
+{
+  "slug": "z4hCWRRtKpMmznwcJnqkKX8",
+  "title": "Minerva",
+  "contentMarkdown": "# Minerva\n\nUnusual new online university from [[zLLmjAWmYuXzXvpfjPYDdda:::Stephen Kosslyn]], [[zSzBjEejDYTcfFs1KSJXbLY:::Ari Bader-Natal]], and collaborators.\n\nSee:\nKerrey, B., Fost, J., Brown, J., Gardner, K., Levitin, D. J., Levitt, J., Levitt, R., Holman, R., Bonabeau, E., Chandler, V., Gahl, M., Genone, J., Buskirk, I. V., Goldberg, R., Cannon, T., Bader-Natal, A., Katzman, J., Regan, M., Seligman, A., … Kauth, A. (2017). *Building the Intentional University: Minerva and the Future of Higher Education* (S. M. Kosslyn & B. Nelson (eds.); 1 edition). The MIT Press.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ari Bader-Natal",
+      "linkingNoteSlug": "zSzBjEejDYTcfFs1KSJXbLY",
+      "contextBlocks": [
+        "Invented the key digital learning environments at [[z4hCWRRtKpMmznwcJnqkKX8:::Minerva]]. In 2019 moved to CalBright, a new online-only vocation-focused California community college."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Stephen Kosslyn",
+      "linkingNoteSlug": "zLLmjAWmYuXzXvpfjPYDdda",
+      "contextBlocks": [
+        "Educational psychologist, founder of [[z4hCWRRtKpMmznwcJnqkKX8:::Minerva]], former dean of Harvard’s school of education."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Math Academy",
+      "linkingNoteSlug": "z4WGXpWwYbbBjrnDQRao6pE",
+      "contextBlocks": [
+        "Like [[z4hCWRRtKpMmznwcJnqkKX8:::Minerva]], they are (or [[zBHGC7yDbeUbR7CY13sNef:::Justin Skycak]] is) documenting their designs in [a book](https://www.bit.ly/ma-way)! Outstanding!"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLLmjAWmYuXzXvpfjPYDdda",
+    "zSzBjEejDYTcfFs1KSJXbLY"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "zXDPKHgmQSdevyW1N2iiaSy",
+  "title": "Practice efficacy is highly sensitive to method design",
+  "contentMarkdown": "# Practice efficacy is highly sensitive to method design\n\nNaive practice methods are limited in scope: [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. But it’s not as simple as replacing naive methods with better methods because [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. One’s practice methods must evolve with one’s performance because [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]].\n\nThis often means that practice methods must be designed and maintained by an expert: [[z852Vpw9YE5hD3mGs6ScCWJ:::Expert coaches facilitate effective deliberate practice]].\n\n---\n\n## References\n\nEricsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review*, *100*(3), 363. [[Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance]]\n\n> The critical importance of a correct method or strategy has also been demonstrated in date calculation (Addis & O. A. Parsons, as described in Ericsson & Faivre, 1988), mental multiplication (Chase & Ericsson, 1982; Staszewski, 1988), absolute judgment of colors and pitches (for a review see Ericsson & Faivre, 1988), motor skills (Norman, 1976), and methods of work (R. H. Seashore, 1939).\n\n(p. 367)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Performance plateaus often require a change in approach to surmount",
+      "linkingNoteSlug": "zS1N4F9fUeMQ1kYHVAvwVAU",
+      "contextBlocks": [
+        "Consequently: [[zXDPKHgmQSdevyW1N2iiaSy:::Practice efficacy is highly sensitive to method design]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expert coaches facilitate effective deliberate practice",
+      "linkingNoteSlug": "z852Vpw9YE5hD3mGs6ScCWJ",
+      "contextBlocks": [
+        "[[zXDPKHgmQSdevyW1N2iiaSy:::Practice efficacy is highly sensitive to method design]]; past a certain level of performance, effective [[Deliberate practice, after Ericsson]] typically requires an expert coach’s knowledge about practice methods, as well as their supervision and feedback. For instance, an expert coach (typically also or formerly an expert practitioner) will invent new tasks (based on their knowledge of practice methods) to overcome weaknesses."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zALB77pBFKPZae7f5kD3ro1",
+    "zS1N4F9fUeMQ1kYHVAvwVAU",
+    "zV6BU6otjQF7BPeJkskyoaT",
+    "z852Vpw9YE5hD3mGs6ScCWJ",
+    "Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

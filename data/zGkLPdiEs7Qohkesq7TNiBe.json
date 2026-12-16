@@ -1,0 +1,57 @@
+{
+  "slug": "zGkLPdiEs7Qohkesq7TNiBe",
+  "title": "In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material",
+  "contentMarkdown": "# In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material\n\nI’ve had some success in [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]] for simple declarative knowledge ([[zJRDpsHzhrx87XxabV5jqXg:::GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance]]), but much less for more complex conceptual material. The problem here is not exactly that the system generates “bad” prompts (at least with [[zPXE9jtKyU7AQRBmAUQrbWQ:::In prompt generation, LLMs may perform better when given prompt-writing principles]]); it’s more that the resulting prompts just reinforce the surface—what is said, rather than what it *means* or why it matters (to riff on [[zFSbY4oPcbeKpotrJVf1A8P:::How to Read a Book - Adler and van Doren]]).\n\nTo take an extremely simple example, from Hefferon’s Linear Algebra, consider definition 1.10:\n\n> A system is in *echelon form* if each leading variable is to the right of the leading variable in the row above it, except for the leading variable in the first row, and any rows with all-zero coefficients are at the bottom.\n\nThe LLM will generate questions about the *term*, like:\n\n*   “What properties must a linear system have to be in echelon form?”\n    *   (term -> definition)\n*   “What do we call a system where each leading variable is to the right of the leading variable in the row above it, except for the leading variable in the first row, and any rows with all-zero coefficients are at the bottom?”\n    *   (definition -> term)\n\nBut these questions reinforce information, not understanding. My manually written questions would also include:\n\n*   “Is this linear system in echelon form? Why or why not? <example>”\n    *   (example -> classification)\n*   “Give an example of a linear system in echelon form.”\n    *   (classification -> example)\n    *   Also: “Give an example of a linear system which is *not* in echelon form.”\n*   “How can one put a linear system into echelon form (if it is possible)?”\n    *   (connection to other concepts)\n    *   In this case, Gauss’s Method had just been introduced, so the connection is only *implied* in the book’s text)\n    *   And probably some light problem solving practice: “Put this system into echelon form (if possible): <example>”.\n*   Lots of questions about the *purpose* of the concept; e.g.:\n    *   “What does echelon form quickly show us about a linear system’s solution set?”\n    *   \"How can echelon form show whether an equation of a linear system is redundant?”\n    *   “What will the echelon form of a linear system with multiple solutions look like? Explain with an example.”\n    *   … and so on. These details appear on the next few pages, and so one might think of them as *separate* ideas, which could be separately highlighted and reinforced. But I guess the point I’m making here is that I wouldn’t want to add prompts about the definition *without* adding prompts like this; as a reader, I’d have added a mental “TODO” when seeing the definition if I didn’t know how to ask these questions yet, and I’d be on the hunt for these details. But the model doesn’t know to do this, at least without further guidance.\n\nThis shouldn’t be terribly surprising. The training set isn’t going to include lots of flashcards breaking down complex conceptual topics; that’s an unusual thing to do. In my brief exercises thus far, the language model can generate these sorts of more elaborated prompts if I provide a lot of guidance, but a simple hint doesn’t suffice (as in [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]). For example, I didn’t have success with just the hint that I want prompts about “applying the concept to examples”; I have to say “Generate an example linear system and ask whether it’s in echelon form.” The notion of asking about examples as a strategy to understand concepts, is apparently not highly salient to the model, at least in the context of writing spaced repetition prompts.\n\n[[z8d1Rq2d13fdQCjQiWzJybD:::A pattern language of prompt-writing]] could probably give the models enough guidance to do a much better job.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems",
+      "linkingNoteSlug": "zPZqDQquq8TAxRVqCQTkxkq",
+      "contextBlocks": [
+        "Another reason for this relative difficulty is that we can give the model a lot of specific advice about how to write effective prompts. For instance, if we give it a model the principles from my “How to write good prompts”, and ask it to verify that each prompt it writes conforms to those principles, it does a much better job than if simply asked to write a prompt about a particular detail. By contrast, we don’t yet have a corresponding list of principles about target selection. We just tell it to e.g. “write prompts about the most important details.” Really, we need to encode some kind of theory of knowledge. Some progress is probably possible here, but I suspect we’ll always need user input here, even if only to refine the model’s selections. (Related, on a smaller scale: [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A pattern language of prompt-writing",
+      "linkingNoteSlug": "z8d1Rq2d13fdQCjQiWzJybD",
+      "contextBlocks": [
+        "We’ll need something like this for augmented or automated prompt-writing systems: [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance",
+      "linkingNoteSlug": "zJRDpsHzhrx87XxabV5jqXg",
+      "contextBlocks": [
+        "This works fairly well for simple statements, but not for more conceptual material: [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Framing prompt generation as a filtering problem on reinforcement targets",
+      "linkingNoteSlug": "zH8aesAjdej6KjCrPA8cAMi",
+      "contextBlocks": [
+        "What’s the nature of the “rejected” samples? I find that they’re usually not nonsense. They’re almost always well-formed questions, and they’re usually not unreasonable. They just lack any sense of understanding what’s interesting about a passage. Some of that is subjective—one person might be interested in who/what/when or key definitions while another is interested in big-picture implications ([[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]; [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]). But I wonder if some of it is more objective."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT",
+    "zJRDpsHzhrx87XxabV5jqXg",
+    "zPXE9jtKyU7AQRBmAUQrbWQ",
+    "zFSbY4oPcbeKpotrJVf1A8P",
+    "zRQJZytpQme5JHS83MSboQ4",
+    "z8d1Rq2d13fdQCjQiWzJybD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

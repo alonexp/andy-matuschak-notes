@@ -1,0 +1,29 @@
+{
+  "slug": "zWvJME6Mj3CVaZEguDcz6zX",
+  "title": "To what extent do review sessions offer prompt-writing feedback?",
+  "contentMarkdown": "# To what extent do review sessions offer prompt-writing feedback?\n\n# To what extent do review sessions offer prompt-writing feedback\n\n# To what extent do review sessions offer prompt-writing feedback\n\n[[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]], but to make matters worse, it’s hard for many novices to actually *notice* that writing good prompts is hard. There aren’t any strong feedback mechanisms.\n\nWith understanding of what makes a good (or bad) prompt, review sessions could offer some feedback to an attentive and reflective reviewer—though it won’t necessarily provide the knowledge needed to correct those prompts.\n\nCedric Chin notes ([[2020-11-05]]):\n\n> I had my first Orbit review, and everything you said that was wrong about my [prompts] leapt out at me during said review. I’m basically going to need to toss out most of my prompts and redo them.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Writing good spaced repetition memory prompts is hard",
+      "linkingNoteSlug": "zKy4FsHTcf8LdkgXkMueeGL",
+      "contextBlocks": [
+        "Unfortunately, it’s not obvious when the prompts you’ve written are bad, so people often don’t realize that their prompts are bad. This can cause them to underrate the performance or overrate the tedium of spaced repetition memory practice. More: [[zWvJME6Mj3CVaZEguDcz6zX:::To what extent do review sessions offer prompt-writing feedback?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Writing good prompts for others is likely harder than writing good prompts for oneself",
+      "linkingNoteSlug": "z38RfesDX92VLV4En1AuMSv",
+      "contextBlocks": [
+        "When you write a prompt for yourself, there’s at least some chance you’ll notice problems during your review sessions: you might notice that you always get a prompt wrong, or that it produces a sigh. But authors are presumably not learning this material anew themselves, so they either won’t review the prompts themselves, or if they do they’ll be less emotionally attached. (See [[zWvJME6Mj3CVaZEguDcz6zX:::To what extent do review sessions offer prompt-writing feedback?]] for more)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKy4FsHTcf8LdkgXkMueeGL",
+    "2020-11-05"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "zVxaEU3xth2npH9eK3duFAS",
+  "title": "Curse of knowledge",
+  "contentMarkdown": "# Curse of knowledge\n\nExperts often communicate poorly because they don’t remember what it’s like to be a novice. They model their audience’s thinking as if they were speaking to themselves or to a peer, often assuming others have knowledge they don’t.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Writing good prompts for others is likely harder than writing good prompts for oneself",
+      "linkingNoteSlug": "z38RfesDX92VLV4En1AuMSv",
+      "contextBlocks": [
+        "Authors will also suffer from the [[zVxaEU3xth2npH9eK3duFAS:::Curse of knowledge]], which will tend to make them believe that their prompts are working better than they really are."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

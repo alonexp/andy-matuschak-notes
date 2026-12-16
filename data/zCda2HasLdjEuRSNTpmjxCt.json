@@ -1,0 +1,28 @@
+{
+  "slug": "zCda2HasLdjEuRSNTpmjxCt",
+  "title": "Jason Yuan",
+  "contentMarkdown": "# Jason Yuan\n\nDesigner.\n\n*   <https://www.mercuryos.com>\n*   [[zBmgU9c2rjvApZvTa68YfAr:::Dot]]\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dot",
+      "linkingNoteSlug": "zBmgU9c2rjvApZvTa68YfAr",
+      "contextBlocks": [
+        "Project by new.computer from [[zCda2HasLdjEuRSNTpmjxCt:::Jason Yuan]] and Sam Whitmore, an entrant into [[zWspAdjzQPvuYKtQ6zPnKRp:::AI-centric personal computing paradigm]]. Mostly an elaborated virtual assistant, an augmented ChatGPT."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Future OS concepts",
+      "linkingNoteSlug": "zDBKUyXprMYCSaSdeXn3kJf",
+      "contextBlocks": [
+        "[Mercury](https://www.mercuryos.com) by [[zCda2HasLdjEuRSNTpmjxCt:::Jason Yuan]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBmgU9c2rjvApZvTa68YfAr"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "zUTU3FRj6pA1new7x9R3tne",
+  "title": "Sorcerer (tutor)",
+  "contentMarkdown": "# Sorcerer (tutor)\n\n[Sorcerer by Antimatter](https://antimatter.systems/sorcerer)\n\nA tutor built with [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]].\n\nIt has an interesting strategy of using a model’s critical feedback to generate subsequent questions for conversation. For instance:\n\n> Tutor: “Let's start with a foundational question. Could you please define what is meant by 'progress' and 'moral imperative'? How do these two concepts relate to each other in the context of the phrase 'progress as a moral imperative'?\n> Me: “\"Progress\" is a pretty general word. But in the context of \"progress studies\", I think it refers to a wide-ranging swath of improvements to quality of life, such as life expectancy, individual freedoms, educational attainment, happiness ratings, and so on.”\n> (Tutor, internal: “The student's response partially addresses the question. They correctly identified that progress refers to improvements in quality of life, including aspects like life expectancy, individual freedoms, and education. However, they did not define 'moral imperative' or explain how these two concepts relate to each other in the context of the phrase 'progress as a moral imperative’.”)\n> Tutor: “Thank you for your response. You've correctly identified aspects of progress. Now, could you please explain what is meant by a 'moral imperative'? And how do these two concepts of 'progress' and 'moral imperative' relate to each other?”\n\nA bit similar to [[z3iR6PS6S8PMjJ9i2Xj9on5:::AutoTutor]]’s high-level strategy.\n\nVia Jason Crawford, [[2023-11-30]]\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA",
+    "z3iR6PS6S8PMjJ9i2Xj9on5",
+    "2023-11-30"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

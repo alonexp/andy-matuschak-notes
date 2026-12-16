@@ -1,0 +1,23 @@
+{
+  "slug": "zBPigiLGDFzXnZrpkxCrT7f",
+  "title": "Pavel et al. - 2014 - Video digests",
+  "contentMarkdown": "# Pavel et al. - 2014 - Video digests\n\n```yaml\nreferenceArchiveUUID: \"e7096dd0-6bd0-4a04-874b-bab795dc7da0\"\nfullTitle: \"Video digests: a browsable, skimmable format for informational lecture videos\"\nauthors: [\"Amy Pavel\",\"Colorado Reed\",\"Björn Hartmann\",\"Maneesh Agrawala\"]\n```\n\nGeneralized adaptation of the web presentation of [[Media for Thinking the Unthinkable - Bret Victor]], which segments the video visually and chapters and sections through thumbnails and summary text for rapid scanning and navigation.\n\nThe paper applies this design to lecture videos and evaluates how students learn under time pressure with this design vs. traditional video with a transcript. The authors describe a WYSIWYG editing tool for creating these digests, an algorithm for automated segmentation, and a crowdsourced summarization pipeline.\n\n*   First author [[Amy Pavel]]; supervisor [[zRrPXiC558WVSe6wrSwPa8t:::Maneesh Agrawala]].\n*   <http://vis.berkeley.edu/papers/videodigests/>\n*   Demo (offline as of [[2022-07-06]]): <https://videodigests.com/>\n\n![](BearImages/5427704B-5147-4A7A-B127-D2F7258C4D22/FBD08BA1-B55F-4A96-80D9-110D6E12BC2B.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Informational videos are difficult to scan and navigate",
+      "linkingNoteSlug": "zBk4ZHoUUvuVJWagHguT7Dc",
+      "contextBlocks": [
+        "[[zBPigiLGDFzXnZrpkxCrT7f:::Pavel et al. - 2014 - Video digests]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Media for Thinking the Unthinkable - Bret Victor",
+    "Amy Pavel",
+    "zRrPXiC558WVSe6wrSwPa8t",
+    "2022-07-06"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

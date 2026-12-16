@@ -1,0 +1,45 @@
+{
+  "slug": "zR5b3iqxVzWDbjmUuhrmY1X",
+  "title": "Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying",
+  "contentMarkdown": "# Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying\n\n```yaml\nreferenceArchiveUUID: \"a742dbfc-72ee-4d15-82aa-7518dc34e61f\"\nfullTitle: \"Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying\"\nauthors: [\"Andrew Butler\"]\n```\n\nPaper investigating the [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]. Includes several experiments investigating progressively larger degrees of transfer.\n\nSubjects were psychology undergrads at WUSTL. They read short passages sourced from Wikipedia on general knowledge topics. Experiments 1b and 2 asked subjects to make inferences within the same topic. Experiment 3 asked subjects to use what they’d read to make inferences in a different topic. Both experiments found that retrieval practice produced better transfer performance than re-studying, by a similar margin to verbatim questions, on both conceptual and factual questions.\n\nExperiments 1a and 1b also explored [[z2HrihbnTYxjcu382ihWE9P:::Would spaced repetition memory systems perform better with varied question texts?]] with a varied-questions condition but found a null result. \n\nOne key limitation of this study: students were “explicitly told that the questions on the final test were related to the information they had learned in the previous study.” And so students did not need to recognize the applicability of information to the far-transfer task; they just needed to recall the relevant info. (Thanks to Martin Bernstorff for [pointing this out](https://twitter.com/m_bernstorff/status/1461074246277423109)).\n\n---\n\nQ. High-level experimental setup?\nA. Psychology undergrads read short passages, studied or took tests repeatedly, then were tested one week later. [☉](orbit://task/Nh6QM-DnR2yvn9oB3d6YgA)\n\nQ. Main finding?\nA. On both near and far transfer, retrieval practice produced better transfer performance than re-studying, by a similar margin to verbatim questions. [☉](orbit://task/mRdUVEPXSCe95GeYE10L1w)\n\nQ. Finding w.r.t. [[Would spaced repetition memory systems perform better with varied question texts?]]?\nA. Null result. [☉](orbit://task/a9fcEbWCTz2mQ1nu1OVxZg)\n\nQ. Key limitation w.r.t. implications for [[Retrieval practice and transfer learning]]?\nA. Students were explicitly told that final test questions were related to information they’d learned in the previous study—so they didn’t need to recognize its applicability. [☉](orbit://task/yLdDbjbfRRa9LJNnZ-SNfw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "[[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "[[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]] demonstrates the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] for conceptual questions as well as factual questions"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Would spaced repetition memory systems perform better with varied question texts?",
+      "linkingNoteSlug": "z2HrihbnTYxjcu382ihWE9P",
+      "contextBlocks": [
+        "[[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]] found a null result for retrieval practice with varied questions vs. testing on the same question"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRTw8KaPErhSCyC2NYGHyP7",
+    "z2HrihbnTYxjcu382ihWE9P"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

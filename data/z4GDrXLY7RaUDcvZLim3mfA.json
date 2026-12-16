@@ -1,0 +1,18 @@
+{
+  "slug": "z4GDrXLY7RaUDcvZLim3mfA",
+  "title": "Gall’s law",
+  "contentMarkdown": "# Gall’s law\n\nFrom Systemantics: How Systems Really Work and How They Fail:\n\n> A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over with a working simple system.\n\n---\n\nA complex system that works always evolves from {a simple system that worked}. [☉](orbit://task/bFSdOa1YUKWqOHeXCfILkA)\n\nQ. Gall’s Law suggests what cure if you find yourself struggling with a complex system that doesn’t work?\nA. Start over from a working simple system. [☉](orbit://task/IXa_YCeTUZWQOnAc0mkQUw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Focus on power over scale for transformative system design",
+      "linkingNoteSlug": "zRHGYaDyQDBypztBaFYZgtR",
+      "contextBlocks": [
+        "There’s an analogue to [[z4GDrXLY7RaUDcvZLim3mfA:::Gall’s law]] in system design: if you want a transformatively powerful system (e.g. [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]) that applies in many contexts for many people, you probably need to evolve it from a system which had truly transformative power in some narrow context."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

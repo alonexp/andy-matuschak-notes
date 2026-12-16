@@ -1,0 +1,46 @@
+{
+  "slug": "zEiXiw8qdUzdsEMemnwXn25",
+  "title": "Academic software interfaces generally aren’t suitable for serious use",
+  "contentMarkdown": "# Academic software interfaces generally aren’t suitable for serious use\n\nParticularly in the field of [[Human-computer interaction]] and [[zDpsCF3Z9r2FJ5KLG7fKtKN:::Educational technology]], academic work often involves creating software systems which instantiate the researchers’ ideas. This can work well for computational ideas, but when the ideas are about interfaces, these systems are typically executed at too low a fidelity to deeply understand their impact in authentic environments (contra [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]).\n\nI suspect there are two reasons for this:\n\n1.  Creating well-crafted software systems requires extensive skill and tacit knowledge, which tends to be acquired over years of industry experience.\n2.  These systems are typically developed by a grad student as part of a research project. Often each student builds their own system, so they don’t accumulate; or, each student builds off some system that the lab has been evolving but barely maintaining for the past decade, which has so much technical and design debt as to make quality impossible.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Insight through making",
+      "linkingNoteSlug": "z6JLcoBBGh7uKrgTiKLcPv2",
+      "contextBlocks": [
+        "Most practitioners focus either on developing theoretical insight or on making systems, paying only lip service to the other half of this cycle. Academics often build toy systems which don’t create meaningful contexts for their ideas ([[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]]). Designers and engineers often focus on building systems without deep understanding of the theory which underlies that system, or they focus on scale before power (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great tool-makers are often not great tool-users, and vice-versa",
+      "linkingNoteSlug": "zHSk5HpDyrSWCMN669Sg4HU",
+      "contextBlocks": [
+        "Yet [[zGm1rhtS9vQytd8WNb9TV1:::Great creative work is usually the product of a single person]]. This observation creates tension with [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]: [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]. System designers often aren’t deep enough in an outside discipline to ground their work in their own serious use cases. Domain experts have the opposite problem: [[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Groups researching tools for thought need enough capacity to build prototypes suitable for serious work",
+      "linkingNoteSlug": "zYUNgBzgTATxnnNbzLFnuLF",
+      "contextBlocks": [
+        "Academic labs usually lack this capacity: [[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Academic HCI seems irrelevant to contemporary invention in computing",
+      "linkingNoteSlug": "z5QcPHGjhmbtLK3ykKJxToB",
+      "contextBlocks": [
+        "[[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction",
+    "zDpsCF3Z9r2FJ5KLG7fKtKN",
+    "z7EQ2nVGus5B1rS9CqT18g6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

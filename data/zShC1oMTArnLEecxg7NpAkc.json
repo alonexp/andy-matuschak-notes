@@ -1,0 +1,18 @@
+{
+  "slug": "zShC1oMTArnLEecxg7NpAkc",
+  "title": "Donald Knuth",
+  "contentMarkdown": "# Donald Knuth\n\nAuthor of TeX and The Art of Computer Programming.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Literate programming",
+      "linkingNoteSlug": "z6gLawKeR1ntZJtvqnkXhcU",
+      "contextBlocks": [
+        "Pioneered by [[zShC1oMTArnLEecxg7NpAkc:::Donald Knuth]], literate programming is a paradigm in which a program and prose which explains its construction are interleaved."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

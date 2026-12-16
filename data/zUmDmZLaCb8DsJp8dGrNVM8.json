@@ -1,0 +1,23 @@
+{
+  "slug": "zUmDmZLaCb8DsJp8dGrNVM8",
+  "title": "Mozer et al. - 2009 - Predicting the Optimal Spacing of Study",
+  "contentMarkdown": "# Mozer et al. - 2009 - Predicting the Optimal Spacing of Study\n\n```yaml\nreferenceArchiveUUID: \"c6690adc-a21e-4f21-b9a9-1579d6d75dab\"\nfullTitle: \"Predicting the Optimal Spacing of Study: A Multiscale Context Model of Memory\"\nauthors: [\"Michael C Mozer\",\"Harold Pashler\",\"Nicholas Cepeda\",\"Robert Lindsey\",\"Ed Vul\"]\n```\n\nThis paper proposes a model which can fit the spacing function (i.e. of the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]) and the [[z26AXzY1oNUMSENevADMhGV:::Forgetting curve]] of empirical learning data (e.g. from a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]).\n\nIt’s inspired by two prior models which attempt to capture and explain the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]: the search of associative memory (SAM) model, which is predicated on an encoding-variability theory; and the multiple-time scale (MTS) model, which is predicated on a predictive-utility theory.\n\nIt integrates the two in a model which represents pools of contextual stimuli on different timescales:\n![](BearImages/E0D356A1-970C-4F75-B35F-735A674DC9B7/CC8C04D6-61D1-4F00-B2EE-F44E855304F4.png)\n\nThe authors fit their model to prior empirical data, which it explains moderately well with just four parameters (well, five, but they fit that one to the first experiment and then didn’t touch it):\n\n![](BearImages/E0D356A1-970C-4F75-B35F-735A674DC9B7/138C0CA9-F107-42B9-BC34-153BEBC3CD54.png)\n(figure (e) is a different model, potentially related)\n\n---\n\nQ. What two theories of the spacing effect is Mozer et al’s 2009 multi scale context model based on?\nA. encoding-variability theory and predictive-utility theory [☉](orbit://task/ymkBmIStX1SurzN9RDLmlQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention",
+      "linkingNoteSlug": "zGXgn3UjMpmMiTtFBxAa8GQ",
+      "contextBlocks": [
+        "[[zUmDmZLaCb8DsJp8dGrNVM8:::Mozer et al. - 2009 - Predicting the Optimal Spacing of Study]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4KScVkQCD2XmVwvSDUbZtn",
+    "z26AXzY1oNUMSENevADMhGV",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z4KScVkQCD2XmVwvSDUbZtn"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

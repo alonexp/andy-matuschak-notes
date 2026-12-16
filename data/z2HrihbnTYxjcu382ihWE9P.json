@@ -1,0 +1,32 @@
+{
+  "slug": "z2HrihbnTYxjcu382ihWE9P",
+  "title": "Would spaced repetition memory systems perform better with varied question texts?",
+  "contentMarkdown": "# Would spaced repetition memory systems perform better with varied question texts?\n\nOne problem often encountered with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is that one learns a question’s text too literally and responds to its surface features, rather than really thinking about its content: [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]. Maybe it’d be better to arrange for varied forms of the question text to be displayed during review sessions, either created by the author or machine generated ([[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]]).\n\n*   [[zR5b3iqxVzWDbjmUuhrmY1X:::Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying]] found a null result for retrieval practice with varied questions vs. testing on the same question\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Butler - 2010 - Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying",
+      "linkingNoteSlug": "zR5b3iqxVzWDbjmUuhrmY1X",
+      "contextBlocks": [
+        "Experiments 1a and 1b also explored [[z2HrihbnTYxjcu382ihWE9P:::Would spaced repetition memory systems perform better with varied question texts?]] with a varied-questions condition but found a null result. ",
+        "Q. Finding w.r.t. [[z2HrihbnTYxjcu382ihWE9P:::Would spaced repetition memory systems perform better with varied question texts?]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-3 can generate shallow variations of spaced repetition prompt questions",
+      "linkingNoteSlug": "zBcEii9Hf2Rv7vsUSB7pBoP",
+      "contextBlocks": [
+        "Rather than trying to generate full question/answer pairs, a much easier task for [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]] is to use [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] to generate *variations* on question text, so that it’s phrased differently every time you see it, but reinforcing the same basic retrieval pattern. i.e. this is one way to automate [[z2HrihbnTYxjcu382ihWE9P:::Would spaced repetition memory systems perform better with varied question texts?]] and to accomplish [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zSiuztCZ594AZuCweRghcXT",
+    "zBcEii9Hf2Rv7vsUSB7pBoP",
+    "zR5b3iqxVzWDbjmUuhrmY1X"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "zV7ho8fLnyvPCGV3zpLFTHb",
+  "title": "How important is it to write your own spaced repetition memory prompts?",
+  "contentMarkdown": "# How important is it to write your own spaced repetition memory prompts?\n\n*   [[zSv7fL6SRMchq1bvuoQjrxz:::Prompt-writing supports reading comprehension]]\n*   Apart from the general process effects on comprehension, prompt-writing probably produces more reliable long-term memory of the specific details in the prompts, via [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]] effects.\n\n---\n\n## References\n\nNielsen, M. (2018). *Augmenting Long-term Memory*. <http://augmentingcognition.com/ltm.html>\n\n> The act of constructing an Anki card is itself nearly always a form of elaborative encoding. It forces you to think through alternate forms of the question, to consider the best possible answers, and so on. I believe this is true for even the most elementary cards. And it certainly becomes true if you construct more complex cards, cards relating the basic fact to be remembered to other ideas (like the Telstar-ASCII link), gradually building up a web of richly interrelated ideas.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "Maybe! [[zV7ho8fLnyvPCGV3zpLFTHb:::How important is it to write your own spaced repetition memory prompts?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "The most obvious way to use a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is to memorize simple facts: names, definitions, numerical constants, etc. The vast majority of memory system users appear to only ever use them for this purpose. But spaced repetition isn’t just useful for memorizing simple facts. The same mechanism can be used to deeply understand complex material, particularly if you write our own prompts ([[zV7ho8fLnyvPCGV3zpLFTHb:::How important is it to write your own spaced repetition memory prompts?]]). Such conceptually-oriented prompts might test you on connections, implications, causes, consequences. These broader ideas don’t naively feel like facts which can be memorized—but they often are. Besides the benefit of memorizing these conceptual ideas, engaging with higher-level relationships in this way over time can keep you in contact with the topic and help you internalize it more deeply. (related: [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may help scaffold prompt-writing through author-provided prompts",
+      "linkingNoteSlug": "zJSUEFHrJLVspreiCpnAnKJ",
+      "contextBlocks": [
+        "Important consideration: [[zV7ho8fLnyvPCGV3zpLFTHb:::How important is it to write your own spaced repetition memory prompts?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSv7fL6SRMchq1bvuoQjrxz",
+    "z9Uq4yzBT1QaBU8twwyvm7P"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "zEeRDkXR5zUCxUPpuf9ivsU",
+  "title": "Maintaining ShipHub",
+  "contentMarkdown": "# Maintaining ShipHub\n\n## Restarting ShipHub\n\n1.  Start the storage emulator\n2.  Start the compute emulator\n3.  Make a request to /orleans/test (this will start the webapp)\n\nIf it fails to start, it might be because the Azure Storage emulator’s local storage has filled up with silly diagnostic logs, which it did for me after about 8 months. Delete the AzureStorageEmulator db files in the user’s home directory.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

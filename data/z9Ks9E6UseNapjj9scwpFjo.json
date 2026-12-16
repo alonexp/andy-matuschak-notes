@@ -1,0 +1,38 @@
+{
+  "slug": "z9Ks9E6UseNapjj9scwpFjo",
+  "title": "Talks and classes provide pressure and emotional fuel for understanding",
+  "contentMarkdown": "# Talks and classes provide pressure and emotional fuel for understanding\n\nAgreeing to give a lecture on a subject is often a great way to push yourself to learn and distill as much as you can about it.\n\nIt’s a commitment device, putting an actual timeline on an otherwise-nebulous process. It’s also a way of creating a stronger emotional connection to the material, which in turn can help you understand it more deeply: [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]].\n\nThis strategy seems most helpful when you understand something only moderately well. If you don’t yet understand it well at all, the pressure may just push you to crystallize shallow thinking; if you understand it extremely well, you’re less likely to be emotionally connected to a class on the subject.\n\nRelated: [[zHMNN7GPf7gqABzgre5jeJi:::The best time to write about your lecture’s topic is around the time you deliver it]]\n\nHofstadter began developing the ideas for *Gödel, Escher, Bach* by teaching a course at the University of Oregon. He credits several interested students with helping him considerably develop the ideas (p. P-10):\n\n> These three [students] simply devoured the ideas, and we talked and talked endlessly about them. My course thus turned out very well, both for the snag gees and for the snagger.\n\n[[zKfPfesQJTAsZw5CATEpPzr:::Nielsen, M. A. (2004). Principles of effective research (Technical Note No. 0404). The University of Queensland.]]\n\n> The great mathematician Andrei Kolmogorov described an interesting trick that he used to get around [being intimidated by big problems]. Rather than investing all his time and effort on attacking the problem, he’d put the problem into a larger context. He’d announce a seminar series in which he’d lecture on material that he thought would be related to the problem. He’d write a set of lecture notes (often turning into a book) on material related to the problem.\n\n---\n\nQ. What trick did Kolmogorov have for attacking hard problems?\nA. He’d give a seminar series on related material and write lecture notes on the topic. [☉](orbit://task/EUXSzUB9VfG3zcfvS4eHGw)\n\nQ. How did Kolmogorov’s lecturing strategy hedge his bets when working on hard problems?\nA. At worst, he’d end up producing some valuable lecture notes. [☉](orbit://task/tgRhq--QTY6pyfSySpuUHw)\n\n---\n\n## References\n\nHofstadter, D. R. (1999). *Gödel, Escher, Bach: An Eternal Golden Braid* (20th Anniversary ed. Edition). Basic Books.\n\n## References\n\nMN tells me that Kolmogorov famously used this strategy to solve problems, but I’m having trouble finding references to this!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The best time to write about your lecture’s topic is around the time you deliver it",
+      "linkingNoteSlug": "zHMNN7GPf7gqABzgre5jeJi",
+      "contextBlocks": [
+        "[[z9Ks9E6UseNapjj9scwpFjo:::Talks and classes provide pressure and emotional fuel for understanding]], but a lecture itself often has fairly limited impact. Ideally, you would compile your newfound understanding into some publishable notes or a book to increase your reach."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Nielsen, M. A. (2004). Principles of effective research (Technical Note No. 0404). The University of Queensland.",
+      "linkingNoteSlug": "zKfPfesQJTAsZw5CATEpPzr",
+      "contextBlocks": [
+        "[[z9Ks9E6UseNapjj9scwpFjo:::Talks and classes provide pressure and emotional fuel for understanding]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ryan Singer screened workshop participants for Shape Up to find hungry, motivated people",
+      "linkingNoteSlug": "zC4dA1sBimraEiNARLziMuA",
+      "contextBlocks": [
+        "[[zFQLMpveorBVNADH3bNroqX:::Ryan Singer]] used a workshop to push him to write [[zVZxa96S6X2anvmZBHC7W5u:::Shape Up - Singer]] ([[z9Ks9E6UseNapjj9scwpFjo:::Talks and classes provide pressure and emotional fuel for understanding]]). To make sure he got good feedback from the workshop, he screened candidates with a lengthy application form asking them to describe stories of their product development woes, so that he can find “the best possible audience for getting feedback: hungry and motivated with skin in the game.” To that end, he also charged $1,000 for it."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPMRGaKwPXyo4qaPdcXQA5Z",
+    "zHMNN7GPf7gqABzgre5jeJi",
+    "zKfPfesQJTAsZw5CATEpPzr"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

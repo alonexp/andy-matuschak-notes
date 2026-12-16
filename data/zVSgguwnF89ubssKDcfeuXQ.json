@@ -1,0 +1,41 @@
+{
+  "slug": "zVSgguwnF89ubssKDcfeuXQ",
+  "title": "The detail-in-context problem",
+  "contentMarkdown": "# The detail-in-context problem\n\nThis appears to be a central framing of the problems confronting my work in creating [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]] for [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] graph structure.\n\n![](BearImages/E655EF77-DB28-4F51-B95A-A3433EB5B53B/FA1BBA2C-3993-49B8-B77C-289E2EDE38C2.png)\n\n*   Keahey, T. A. (1998). The generalized detail in-context problem. Proceedings IEEE Symposium on Information Visualization (Cat. No.98TB100258), 44–51. <https://doi.org/10.1109/INFVIS.1998.729558>\n    *   [[z82Uyk5jmwcgADVzcsYKFGC:::Alan Keahey]]\n*   Bederson, B. B., Hollan, J. D., Perlin, K., Meyer, J., Bacon, D., & Furnas, G. (1996). Pad++: A Zoomable Graphical Sketchpad For Exploring Alternate Interface Physics. Journal of Visual Languages & Computing, 7(1), 3–32. <https://doi.org/10.1006/jvlc.1996.0002>\n*   [The Office of the Professional](https://www.youtube.com/watch?v=mNow_mqMSRI) - Robert Spence via [[Max Krieger]]\n    *   “I’m reading my morning newspaper through this window… what other articles are there? Where is the crossword? Where am I?”\n\n[WizMap](https://arxiv.org/pdf/2306.09328v1.pdf)![](BearImages/E655EF77-DB28-4F51-B95A-A3433EB5B53B/image.png)\n![](BearImages/E655EF77-DB28-4F51-B95A-A3433EB5B53B/image%202.png)\n\nRelated: [[zGMix6XcAWcdb34egXxaxQQ:::Zoomable user interfaces]]\n\n[Santiago Ortiz](https://moebio.com) has [this incredible fish-eye browser](https://intuitionanalytics.com/other/knowledgeDatabase/) of his web references. I don’t know how functional/legible it is, really, but it is incredibly visually compelling.\n![](BearImages/E655EF77-DB28-4F51-B95A-A3433EB5B53B/CleanShot%202026-02-05%20at%2013.09.36.gif)\n\n[[zS54FHLuCKgwVkR3ZY9NfrE:::Microsoft Fishnet]]\n\n[prathyvsh/semantic-zoom: Github repository to catalogue semantic zoom interaction patterns](https://github.com/prathyvsh/semantic-zoom)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Approaches for visualizing large graphs",
+      "linkingNoteSlug": "zKzxacem6kP5Ac8HKhH4ibR",
+      "contextBlocks": [
+        "One helpful framing of the problem: [[zVSgguwnF89ubssKDcfeuXQ:::The detail-in-context problem]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "Those pointers don’t solve my problem, unfortunately: they’re too clicky, too fiddly. And their interaction suffers from [[zVSgguwnF89ubssKDcfeuXQ:::The detail-in-context problem]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Zoomable user interfaces",
+      "linkingNoteSlug": "zGMix6XcAWcdb34egXxaxQQ",
+      "contextBlocks": [
+        "One key design problem: [[zVSgguwnF89ubssKDcfeuXQ:::The detail-in-context problem]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4geAr5cERWdJPrdhU5gy3N",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "z82Uyk5jmwcgADVzcsYKFGC",
+    "Max Krieger",
+    "zGMix6XcAWcdb34egXxaxQQ",
+    "zS54FHLuCKgwVkR3ZY9NfrE"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

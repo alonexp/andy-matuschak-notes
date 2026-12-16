@@ -1,0 +1,67 @@
+{
+  "slug": "zHYYdRPrLvyWy4xxXpNn4kE",
+  "title": "Dynamic medium",
+  "contentMarkdown": "# Dynamic medium\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Silent speech interface",
+      "linkingNoteSlug": "zFNrLkCqVyTK22wRfDKDsqy",
+      "contextBlocks": [
+        "I’m excited about these systems as a possible poor man’s [[z7dxuJewoUHQZyoDMLodTGc:::Brain-computer interface]]. In the ideal case, they’d allow pervasive, unobtrusive command and textual input, and even a slow form of synthetic telepathy. More practically, they’re perhaps a way to resolve [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]] by bringing elements of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] to physical books."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "The lesson is a scripted sequence of messages delivered from the tutor to the student via the chat interface, but with some extra [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] affordances:",
+        "This is roughly a [[zHoGHbBLzkpLBH7jWNkr4dq:::Narrated explorable]]: there’s a [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] representing the mathematical concept, shared by author and by reader, presented within an authored narrative. Unlike most [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]], the script behaves and responds (very minimally) to reader action, roughly on the level of most of [[zHKy5xhvTYvKNrmQ1CyS1oQ:::Nicky Case]]’s projects."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamic mediums usually lack an authored time dimension",
+      "linkingNoteSlug": "z611NYK3NCXzSWMbdZmuqXK",
+      "contextBlocks": [
+        "One thing that distinguishes a [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] from other forms is that it *behaves and responds* (Victor 2012). Unlike other media forms, almost all dynamic mediums behave and respond the same way all the time. Users’ experiences change over time as they grow and interact with the medium differently, but that’s rarely a designed property. Dynamic mediums lack practices for communicating with an authored time dimension."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We lack UI patterns for linked representations for arrangements on a 2D canvas",
+      "linkingNoteSlug": "zXo7vt8C47Wj8Wh2ZNfozZ",
+      "contextBlocks": [
+        "[[zTTKcEY5M9mb8Gc1yovh6wM:::Linked representations]] are an essential design pattern of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]]. [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] often link representations between multiple figures; tools like Descript link audio and textual representations; [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] links text when simultaneously presented in several contexts. Tools like these let us make sense of information by moving interactively between several ways of presenting the same content, or between several levels of abstraction (see e.g. [[zT6QcspwtJ55KAasV5jHwjJ:::Up and Down the Ladder of Abstraction - Bret Victor]]). But we lack good linking patterns when one of the representations is an arrangement on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fox et al. - 2020 - Towards a dynamic multiscale personal information space",
+      "linkingNoteSlug": "zGyu1CBhDi36FyMiuKZ2Quj",
+      "contextBlocks": [
+        "carries behavior (i.e. [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Augmented reality and spaced repetition",
+      "linkingNoteSlug": "zJYErb52gGGzB417JYfSd7Q",
+      "contextBlocks": [
+        "Might also help with [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]—i.e. by bringing the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] into the physical world."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interactive PDF features are not widely supported",
+      "linkingNoteSlug": "z7HeegxNjfpbJJEp5w7vrTp",
+      "contextBlocks": [
+        "[[z6o812Byd7FbDk3t6bPTa5d:::PDF]] supports some surprising [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] features: hoverable elements, document states, interactive animations, even JavaScript actions. Unfortunately, these are not broadly supported; any document which uses these features will probably not work outside of Acrobat."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

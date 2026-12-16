@@ -1,0 +1,29 @@
+{
+  "slug": "z5Vg36PMQMvZs2dzqM7fVz1",
+  "title": "My computer feels aversive",
+  "contentMarkdown": "# My computer feels aversive\n\n(Not sure if this note will/can be evergreen… so consider this some initial thinking as of [[2022-06-06]])\n\nIt’s funny… when I was a kid, my computer was my place, the happy place, a place I’d escape to. Now I find myself not wanting to look at a computer at all outside of my morning working block. Which is sort of bad, since I want to e.g. read in the afternoon on it.\n\n*   It feels like it’s buzzing with distracting energy, like trying to do something hard on a noisy, crowded train.\n    *   Disabling WiFi helps, but it’s not enough… there’s still plenty on my computer to fiddle with!\n    *   Twitter is always just a few keystrokes away.\n    *   Worse, I notice myself needing validation on it. There’s this impulse to get social approval, particularly after I’ve just written something. I want to care less what other people—particularly random Twitter people—think.\n    *   Plan for contending with this: log out of Twitter in Safari; habituate myself to using TweetDeck and de-metricator’d Twitter in FireFox.\n    *   Mail is always just a few keystrokes away\n    *   Calm it down by only showing unread\n    *   Use Focus to make it unavailable most of the day\n*   It’s a place I associate with obligation…\n    *   …in part because I’ve centralized so much activity onto it in the name of efficiency:\n    *   Text messages and emails waiting to be answered\n    *   Tabs to be processed\n    *   Notes to be written\n    *   And so when I sit down to do thing X, I feel distracted by the possibility of handling all these other obligations.\n    *   Also because it’s where I do my work! So at any time, when I’m using it, I *could* be doing work! There’s always more work to do.\n    *   And because I’ve been really locking down my computer habits while I do work, I’ve trained myself that using the computer without some productive intention is bad.\n        *   This isn’t necessarily bad—I don’t want to sit down at it thoughtlessly—but it does create a certain burden.\n*   It’s a place I associate with struggle\n    *   The work I do is hard!\n    *   Writing good notes and prompts about books is hard! So much easier to just read on the [[zY3ztn1J5d9EJ1zDD9UZC36:::reMarkable]] without any extra work.\n*   It’s a place I associate with danger\n    *   Because distraction and senselessness are so easy, I’ve trained myself that the computer is a dangerous place to be!\n    *   Like I always have to be on my guard!\n    *   Which… is sort of true. But it’s costly. Ideally I could arrange the computer so that I didn’t always have to be on my guard.\n\nQ. [[Andrew Sutherland]]’s structural diagnosis?\nA. Zero-friction context switching [☉](orbit://task/S9TTdpfVT_a40uKiO7r8Ew)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deep focus comes more easily for me when developing ideas in a paper notebook, rather than with a computer",
+      "linkingNoteSlug": "z9BbAQGiGNhty2SPHSwUzKM",
+      "contextBlocks": [
+        "Related: [[z5Vg36PMQMvZs2dzqM7fVz1:::My computer feels aversive]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Calm technology",
+      "linkingNoteSlug": "zRjguCrsEK2Yh31J1vjXKMu",
+      "contextBlocks": [
+        "Proposes to solve some problems gestured at in [[z5Vg36PMQMvZs2dzqM7fVz1:::My computer feels aversive]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "2022-06-06",
+    "zY3ztn1J5d9EJ1zDD9UZC36"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

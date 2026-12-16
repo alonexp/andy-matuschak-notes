@@ -1,0 +1,55 @@
+{
+  "slug": "zL9q21MA7ygsKVfvn6FwBMq",
+  "title": "Backlinks can be used to implicitly define nodes in knowledge management systems",
+  "contentMarkdown": "# Backlinks can be used to implicitly define nodes in knowledge management systems\n\nSystems which display backlinks to a node permit a new behavior: you can define a new node extensionally (rather than intensionally) by simply linking to it from many other nodes—even before it has any content.\n\nI first noticed this in [[z48eS7SdFAGjDSA2jxopLac:::Conor White-Sullivan]]’s behavior with [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]. He wrote about our conversations in several notes throughout his system (ephemeral daily logs, feature lists, etc). As he was doing that, he wrote certain noun phrases (e.g. my name) as links. Those nodes had no content of their own, but as he did this across several days, they began to develop an implicit definition within his system, expressed through the backlinks.\n\nThis effect requires [[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]]: a simple list of backlinks won’t implicitly define a node very effectively. You need to be able to see the context around the backlink to understand what’s being implied.\n\nI find this particularly useful for terms of art and proper nouns of all sorts.\n\nI’m also experimenting with this technique in my cooking notes; see e.g. [[zTy6wPfJmQ4vUt7i3SpfpkR:::Cabbage]] (but the backlinks will not unfortunately be visible on my public notes, since they’re from my private weekly journals).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes should be densely linked",
+      "linkingNoteSlug": "zF8xCU4BwXwbmSyp7tmff9i",
+      "contextBlocks": [
+        "You don’t necessarily have to link to notes you’ve already written: [[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]. It feels high-friction to stop and add a new note whenever it feels necessary; it’s very freeing to be able to link to a stub. (see also [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "[[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]] significantly change the nature of “links,” allowing emergent behaviors like [[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roam Research",
+      "linkingNoteSlug": "zXYQBEqc4T4YypNmPWwkn1y",
+      "contextBlocks": [
+        "[[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "stubs implicitly defined through backlinks ([[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]); e.g. [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]], [[zG91aqpyGEiy8McMHAW7juq:::Audiobooks]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Daily working log",
+      "linkingNoteSlug": "zXRs9fj5BuX5FmrQzPxqWUs",
+      "contextBlocks": [
+        "Because the daily working log is also a live note, it also functions as a useful stub for [[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]]: [[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z48eS7SdFAGjDSA2jxopLac",
+    "zXYQBEqc4T4YypNmPWwkn1y",
+    "zQtMfVrh8x4paaZv7MTp1Em",
+    "zTy6wPfJmQ4vUt7i3SpfpkR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

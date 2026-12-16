@@ -1,0 +1,29 @@
+{
+  "slug": "z4Q7LW8yQ9wu8JKfU9zJnPB",
+  "title": "Unitary Fund",
+  "contentMarkdown": "# Unitary Fund\n\n[Unitary Fund](https://unitary.fund)\n\nNon-proft run by [[zLkXgHx1ssD36kFqShmDXYW:::Will Zeng]], offering small ($4k) [[zJCow2CbwssCcvZ8vkuRomw:::Low-overhead grants]] for open-source projects in the quantum computing space. Also runs some original research programs, focused on tools and ideas to help the ecosystem.\n\nThey’re trying to help the growth of the quantum computing industry by giving potential new community members good on-ramps (networking, financial support, mentorship, etc) and by accelerating existing developers (tools, OSS, etc).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Will Zeng",
+      "linkingNoteSlug": "zLkXgHx1ssD36kFqShmDXYW",
+      "contextBlocks": [
+        "Founded [[z4Q7LW8yQ9wu8JKfU9zJnPB:::Unitary Fund]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Low-overhead grants",
+      "linkingNoteSlug": "zJCow2CbwssCcvZ8vkuRomw",
+      "contextBlocks": [
+        "[[zLkXgHx1ssD36kFqShmDXYW:::Will Zeng]]’s [[z4Q7LW8yQ9wu8JKfU9zJnPB:::Unitary Fund]] (quantum computing-specific)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLkXgHx1ssD36kFqShmDXYW",
+    "zJCow2CbwssCcvZ8vkuRomw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

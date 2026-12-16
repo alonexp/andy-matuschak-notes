@@ -1,0 +1,29 @@
+{
+  "slug": "zLkXgHx1ssD36kFqShmDXYW",
+  "title": "Will Zeng",
+  "contentMarkdown": "# Will Zeng\n\n*   Leads a quantum computing research group at Goldman Sachs\n*   Founded [[z4Q7LW8yQ9wu8JKfU9zJnPB:::Unitary Fund]]\n*   Product lead at Rigetti for quantum cloud service and quantum programming toolkit.\n*   Taught Stanford CS269Q, a QC course which listed [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] among its recommend introductory resources\n*   PhD from Oxford on “The Abstract Structure of Quantum Algorithms”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Unitary Fund",
+      "linkingNoteSlug": "z4Q7LW8yQ9wu8JKfU9zJnPB",
+      "contextBlocks": [
+        "Non-proft run by [[zLkXgHx1ssD36kFqShmDXYW:::Will Zeng]], offering small ($4k) [[zJCow2CbwssCcvZ8vkuRomw:::Low-overhead grants]] for open-source projects in the quantum computing space. Also runs some original research programs, focused on tools and ideas to help the ecosystem."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Low-overhead grants",
+      "linkingNoteSlug": "zJCow2CbwssCcvZ8vkuRomw",
+      "contextBlocks": [
+        "[[zLkXgHx1ssD36kFqShmDXYW:::Will Zeng]]’s [[z4Q7LW8yQ9wu8JKfU9zJnPB:::Unitary Fund]] (quantum computing-specific)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4Q7LW8yQ9wu8JKfU9zJnPB",
+    "zNVVrcxnkjk7pCabiBvaic1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

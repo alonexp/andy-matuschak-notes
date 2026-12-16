@@ -1,0 +1,52 @@
+{
+  "slug": "zHdZxnBmCLdrvFrP2E5VZFM",
+  "title": "Gary Wolf",
+  "contentMarkdown": "# Gary Wolf\n\nHas been focused on the [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]] movement since late 2000’s. Ex-WIRED writer and contributing editor; wrote key articles on [Ted Nelson (and Xanadu)](http://antephase.com/archives/the_curse_of_xanadu.html), [Piotr Wozniak (and SuperMemo)](http://antephase.com/archives/supermemo-piotr-wozniak-and-spaced-repetition.html), [McLuhan](http://antephase.com/archives/marshall_mcluhan.html), and [Kurzweil](http://antephase.com/archives/ray-kurzweil-more-human.html).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Personal Science - Gary Wolf",
+      "linkingNoteSlug": "zGFcFXrNhHCY4shevE9LboE",
+      "contextBlocks": [
+        "By [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]], a guide to effective [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]]-research."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "OS-level spaced repetition system",
+      "linkingNoteSlug": "zNLoqjEVe5dheMKmTTyB9E3",
+      "contextBlocks": [
+        "Thanks to [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]] for a helpful correspondence ([[2021-08-03]]) that helped me clarify my thinking about individual vs. crowdsourced annotation layers."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The initial mnemonic medium is implicitly authoritarian in premise",
+      "linkingNoteSlug": "zR5H2t4iYJECveXmu1DnYvS",
+      "contextBlocks": [
+        "It’s a powerful stance to take when that really is the reader’s stance—perhaps they really do want to sit at the feet of this author and drink deeply of all they know on this subject (a mechanism for strong teacher–student bonds, as suggested by [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]]). But it’s not a stance I usually want to adopt, and I think the same goes for most people."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The early mnemonic medium’s structures are too rigid for others to help define the medium",
+      "linkingNoteSlug": "zMYvLZwa3oW9oUYrz5B5et4",
+      "contextBlocks": [
+        "One very powerful attribute of the World Wide Web is that it launched with enough primitives that people could make things, but without a strict perspective on exactly how the medium should be used. And so early adopters helped figure it out, through experimentation which ultimately led to modifications to the medium (either by its creators or in some cases via patches from the early users). Ditto Twitter (replies, hashtags, threads). Ditto [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]]’s account of [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual tools can only disseminate widely when their abstractions map clearly to the activities of practitioners",
+      "linkingNoteSlug": "zA3GebpsHbZsASQtBkpNGyj",
+      "contextBlocks": [
+        "[[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]] describes this as an acute problem for the [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]] movement ([[Gary Wolf’s 2021-07-10 email to me on serious contexts of use]]): they had created tools, but not in a shape or under a banner which made sense of practitioners’ interests and problems."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zYTQAxxkL5G3i5QmUGFDK9y"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

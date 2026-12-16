@@ -1,0 +1,315 @@
+{
+  "slug": "zNVVrcxnkjk7pCabiBvaic1",
+  "title": "Quantum Country",
+  "contentMarkdown": "# Quantum Country\n\nOur first project in the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], a primer on quantum computing and quantum mechanics.\n\n<https://quantum.country>\n\n*   [[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]]\n*   [[Quantum Country data analyses]]\n*   [[Quantum Country user interviews]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "It was first used in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. I’m now working to expand its scope considerably in [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]. (see more [[z7tvoovbepeoM99XZCSntef:::Substantive examples of the mnemonic medium]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can help readers apply what they’ve learned through simple application prompts",
+      "linkingNoteSlug": "zJoWJEpRvrjnm2zL3gdxBjg",
+      "contextBlocks": [
+        "We deployed application prompts in *Quantum mechanics distilled* on [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. What we’ve found so far:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can be adapted to author an experience which unfolds over time",
+      "linkingNoteSlug": "zKRrv2DmKp3VyDEp3oXrKXQ",
+      "contextBlocks": [
+        "The initial instantiation of the medium in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] doesn’t do much with this, authorially. Readers see the same material every review session. Insofar as that material changes (e.g. via [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]), the evolutions aren’t constructed with calendar time specifically in mind."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Effects of the mnemonic medium on reader memory",
+      "linkingNoteSlug": "zqetsQERteJhyPitmRoaeE",
+      "contextBlocks": [
+        "Within [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], we have strong evidence of 1, moderate evidence of 3, and emerging evidence of 2. We have no evidence of 4 yet."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mental states of deep software development and deep research thinking are mutually exclusive",
+      "linkingNoteSlug": "z7RGGgVdDVHXkzJ6BVFKws8",
+      "contextBlocks": [
+        "I struggled with a similar challenge in June and July of 2019 while designing and implementing the [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] user journey project. Then in December 2019 and early 2020 when working on theory with Michael, I little no progress on the medium."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be written to discourage shallow “pattern matching”",
+      "linkingNoteSlug": "zSiuztCZ594AZuCweRghcXT",
+      "contextBlocks": [
+        "We’ve received many comments about this phenomenon from [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers. e.g.:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may push readers to read more slowly and attentively",
+      "linkingNoteSlug": "z5aepnaCuu6XiPqB4LgBDkH",
+      "contextBlocks": [
+        "In interviews, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers have variously told us that the embedded [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]) push them to read more carefully, or that the questions help them notice when their focus isn’t sharp (see also [[z58xEZ2ojjRjm1sMcih4bfQ:::Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly]]). Leaving aside the direct effect of the prompts on memory, the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s questions may simply help readers slow down and pay attention when they read. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], so this effect may produce deeper understanding. Or more simply, it may promote basic reading comprehension ([[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may help scaffold prompt-writing through author-provided prompts",
+      "linkingNoteSlug": "zJSUEFHrJLVspreiCpnAnKJ",
+      "contextBlocks": [
+        "Several [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers have told us that they’d tried and abandoned Anki before reading Quantum Country, but that they’ve since returned to it now that they have a clearer idea of how to write prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "SRS retry mechanism",
+      "linkingNoteSlug": "zHkEUb5tTkCJSYgmbDFqcMq",
+      "contextBlocks": [
+        "As of late 2019, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] implements the following behavior; [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] has always implemented this behavior. If you forget the answer to a question while reading an essay, the question will re-appear in the next review area in the essay (unless it’s the last review area, in which case it’ll reappear once you’ve answered all the questions in the current review area). If you forget the answer to a question while in a review session, it’ll reappear at the end of the review session."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems don’t rapidly demonstrate their benefits",
+      "linkingNoteSlug": "z8a6SPMmmTjzDGkbCmJP75Y",
+      "contextBlocks": [
+        "Given all this, system designers should consider supplementing the “natural” experience to combat this issue. Up front, coaching about the exponential may help people see that the required effort will quickly fall. It may also be useful to surface overall progress in review sessions (as [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] does), so that users don’t over-index on the prompts in that one session to get a sense of their progress."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Web books",
+      "linkingNoteSlug": "zJgf3fYv555s984EZUBk9zN",
+      "contextBlocks": [
+        "[[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "QCVC",
+      "linkingNoteSlug": "zWAH46Pd3DWGrfdiU8bV25A",
+      "contextBlocks": [
+        "The first essay of [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The initial mnemonic medium is implicitly authoritarian in premise",
+      "linkingNoteSlug": "zR5H2t4iYJECveXmu1DnYvS",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], as presented in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] (and in [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s initial versions), asks readers to bind themselves tightly to the author, memorizing all their key points in the form they’re presented. This is a significant request, and it’s one which only makes sense when readers are willing to fully defer to the author’s authority, not just on the details of the content, but also on the question of what deserves (recurring) attention."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Revuu",
+      "linkingNoteSlug": "zHFCJHPFLdVLSP2uHjEZAKY",
+      "contextBlocks": [
+        "First version published in September, 2018—coincidentally around the time [[Michael Nielsen]] and I started working on [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. As of [[2022-02-15]], doesn’t appear to be under active development: most recent changes were in Feb, 2019."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forgotten spaced repetition prompts should probably be reviewed the next day",
+      "linkingNoteSlug": "zVdX3T4ZCsgeHa3nsd5sKZD",
+      "contextBlocks": [
+        "My intuition as an Anki user was that it was much too conservative about lapses, completely resetting the prompt interval. So for [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] and [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s schedulers, I just made the item “step back” in its progression instead."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Turning any web page into the mnemonic medium",
+      "linkingNoteSlug": "zW94dg4Wym9QNwo471EaKpV",
+      "contextBlocks": [
+        "[[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] is a purpose-built web site; the mechanics are deeply entangled with the essay presentation. But the core interactions of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] are separable enough that it should be possible to allow these interactions to be embedded into any web page via simple HTML."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium adapt to readers’ differing backgrounds and goals?",
+      "linkingNoteSlug": "z3BAzmUnG7hvAmfhKytuCWF",
+      "contextBlocks": [
+        "[[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] assumes that you’ll answer every question. This is a reasonable assumption for an introductory text focusing on platform knowledge: the vast majority of readers will either already know all the material or will need to know basically all of it ([[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]]). But this assumption won’t work in many other contexts. Future iterations of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] will need to become more flexible: [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Will Zeng",
+      "linkingNoteSlug": "zLkXgHx1ssD36kFqShmDXYW",
+      "contextBlocks": [
+        "Taught Stanford CS269Q, a QC course which listed [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] among its recommend introductory resources"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forgotten spaced repetition prompts should probably have smaller future spacing intervals",
+      "linkingNoteSlug": "zWCjuY1mFfjVkj5D58Mpte8",
+      "contextBlocks": [
+        "My naive implementation of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] scheduling algorithm in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] and [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] has a constant geometric expansion factor for intervals. I thought: well… maybe that’s fine for most conceptual material."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collaborations between tool-makers and tool-users depend on building effective “armories” of tool ideas",
+      "linkingNoteSlug": "zJip1ikfjnqm8veu4GE4SmK",
+      "contextBlocks": [
+        "Tool ideas in the armory don’t have to be working software. They just have to be solid enough to stand on—understood well enough that the tool-user can tinker with them in emerging creative projects. For example, when Michael started work on [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], the software was only an early sketch: the important thing was that he understood the idea’s *shape* well enough to imagine a book which powerfully implemented it. While sketching the book, it was fine (for a while) to simply write “Question: How many dimensions does a qubit’s vector space have?” in the text. The core *idea* behind the mnemonic medium was already “in the armory.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How rapidly do people forget practical knowledge?",
+      "linkingNoteSlug": "zWLc4EeSqTwXijonS7SWAxn",
+      "contextBlocks": [
+        "In [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]: [[QCVC questions are initially forgotten at very different rates]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium is particularly valuable for platform knowledge",
+      "linkingNoteSlug": "zLgARWxc2xbGQP7LC3s1CSe",
+      "contextBlocks": [
+        "We don’t yet understand how different types of content fare in the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]. But one genre which seems to particularly benefit from this medium is “platform knowledge.” That is, foundational material which you can use for lots of subsequent activity, like [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. The overhead of the memory system is more likely to be worth paying in such contexts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual information may have much slower optimal spaced repetition schedules",
+      "linkingNoteSlug": "zPJXUmNVuoMtkn4E1CZzRrZ",
+      "contextBlocks": [
+        "Early experiments with [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] exhibit much slower forgetting curves than those reported in the literature, at least for many questions: [[QCVC questions are initially forgotten at very different rates]]; [[Quantum Country users rarely forget after demonstrating five-day retention]]. This may be in part because of the information is conceptual, interconnected, and introduced within the context of a narrative ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]). But another explanation: [[Quantum Country’s high recall accuracy rates may mask forgetting because of cuing]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium works well for linear primers in established fields",
+      "linkingNoteSlug": "zP8MVDmomB7UrTddVY34E1B",
+      "contextBlocks": [
+        "I think these reasons are in part why [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] worked relatively well.",
+        "Q. Why was it important to the success of its mnemonic medium that [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] was a primer?",
+        "Q. Why was it important to the success of its mnemonic medium that [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] was about a well-established field?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In what senses is the mnemonic medium more than an annotation layer on ordinary prose?",
+      "linkingNoteSlug": "zM9UeA4hLHZBYD4kdAmbCNk",
+      "contextBlocks": [
+        "They’ll also sometimes comment on specific prompts after their corresponding areas. For instance, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] points out a prompt which seems to duplicate an earlier one, and explains why that makes sense in this instance (i.e. [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]])",
+        "[[Michael Nielsen]] reports that in later chapters of [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], he included less review than he might have otherwise (“Recall that the Hermitian…”), because as an author he can rely on the reader knowing those details."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium’s design relies on light-weight prompts",
+      "linkingNoteSlug": "zCfJ4TfWWa24aKoRS7dpNc5",
+      "contextBlocks": [
+        "**Tiny tasks:** Good recall prompts in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] test just one thing, so they can be answered quite quickly. [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]’s median prompt review time is 6 seconds (as of 2019/12).",
+        "But because the mnemonic medium’s questions are lightweight, we can interleave them every few hundred words in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. We were concerned about the disruption this might cause to the reading experience, so we interviewed readers extensively about prompt timing. No readers reported finding the review sets disruptive or annoying. Instead, we’ve found a number of positive effects; see [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]] for more discussion."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s progress mechanics emphasize completing new lessons over increasing recall duration",
+      "linkingNoteSlug": "zHJBriKPXFC2VtF8MVCdj7K",
+      "contextBlocks": [
+        "This makes for an interesting contrast with [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], in which progress is all about reaching increasing levels of recall durability."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent do people “lie” when self-grading spaced repetition prompts?",
+      "linkingNoteSlug": "z3W7SG6BkSYyZD4cCqN6znd",
+      "contextBlocks": [
+        "[[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] data suggests that lying isn’t totally ubiquitous. We can see, for instance, that [[Half of all long-term Quantum Country lapses come from just 12% of its questions]]. So if there’s a lot of lying, we might not have absolute measures of accuracy, but at least we have relative measures. And we can still compare two conditions to see relative differences in behavior, so long as we’d expect the same distribution of cheating in both conditions."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How does the mnemonic medium’s efficacy vary across platform-knowledge-style topics?",
+      "linkingNoteSlug": "zWhT8vaBTMNbStwKE9z8JpC",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] may be effective for [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers, but to what extent do [[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]] generalize to “platform knowledge” on other topics? Do we observe surprising domain-specific barriers or possibilities?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "I can’t easily iterate on the design of the mnemonic medium by testing it on myself",
+      "linkingNoteSlug": "z9BqARVT4NtZfph7FUZhcmJ",
+      "contextBlocks": [
+        "Design problems become so much easier when the designer is a serious user of the system being designed. Their whole job is to cultivate an intense sensitivity to subtle noticings while using systems. So they can improve the system a great deal through their own experiences. But with the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], I haven’t (yet) been able to do this. For all the serious adoptions after [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], I’ve been the one adapting the material for others. Writing good prompts requires getting quite intimate with the material—so I can’t use my own prompts to simulate fresh exposure to difficult material."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium onboarding depends on a critical mass of content",
+      "linkingNoteSlug": "zPUXHmQEkd33qkuTCnvKVL6",
+      "contextBlocks": [
+        "To put it another way: the prompts presented in the first few weeks of practice play an outsized role in a user’s experience. [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] has about 200 prompts, which is enough scope on its own to justify a memory practice (for someone who’s committed to learning that topic). By contrast, a single article with 10–20 prompts probably can’t deliver enough value to justify starting a practice habit… but if a reader already had an active habit, it would sweeten the deal. And if there were dozens of smaller mnemonic articles which interested the reader, that would probably be fine, too."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quantum Country lacks a coherent spatial representation of the mnemonic medium’s cards as objects",
+      "linkingNoteSlug": "zPYQGQSsYZQbhhSe2R13xUM",
+      "contextBlocks": [
+        "At least in the initial instantiation of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] on [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]], our spatial representation of the embedded questions within the text is inconsistent. The resulting lack of object permanence creates confusion and limitations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts can extend the main text’s discussion, not just repeat it",
+      "linkingNoteSlug": "z39AmhLofvfX4z7qPZMgEU8",
+      "contextBlocks": [
+        "Some of the most interesting [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] prompts say something that isn’t explicitly in the text. They make inferences or note implications from the text. Or they reframe a long passage’s ideas from another angle. These kinds of prompts are particularly valuable because they help you build connections."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "introducing [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Menu",
+      "linkingNoteSlug": "z7YL32DPACvqsSZrMpt88X5",
+      "contextBlocks": [
+        "[[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]: writing towards “what’s my next experiment?”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mutual sovereignty describes my most effective collaborations",
+      "linkingNoteSlug": "zWT32QeQhU8jh6Et4ch5w4f",
+      "contextBlocks": [
+        "I value collaboration, and I also value creative independent. How to square this? One way is to notice that many of my favorite collaborations have had something like “mutual sovereignty”. [[Michael Nielsen]] and I collaborated on [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] from a position of two independents pooling individual resources on a shared project of interest. Likewise my more recent work with [[Taylor Rogalski]]. Likewise my collaboration with [[May-Li Khoe]] on Playdate. Likewise some of my prototyping sessions with [[Rob Ochshorn]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "New media forms benefit somewhat simply from being novel",
+      "linkingNoteSlug": "zGykPaypJHzFKFdKrV8JHKb",
+      "contextBlocks": [
+        "Toy Story is a great story, but no doubt it also drew crowds simply by being the first feature-length computer-generated film. Likewise, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] probably benefited a great deal simply from looking new and shiny, irrespective of its actual benefits."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zqetsQERteJhyPitmRoaeE",
+    "Quantum Country data analyses",
+    "Quantum Country user interviews"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

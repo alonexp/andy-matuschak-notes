@@ -1,0 +1,32 @@
+{
+  "slug": "zuCfBJSkm5BnqC1qw1bLH2",
+  "title": "What is the causal impact of the mnemonic medium’s review sessions on reader retention?",
+  "contentMarkdown": "# What is the causal impact of the mnemonic medium’s review sessions on reader retention?\n\n[[zRxhtQqHvLpatPLB4BvzMRB:::Quantum Country readers reliably develop detailed retention for embedded questions]], but that data is correlative. What’s the causal impact of a marginal session, at a particular time?\n\nWe’ve run a few studies on this question; see [[Quantum Country efficacy RCTs]] for more.\n\nSome relevant results which demonstrate the counterfactual:\n\n*   [[QCVC questions are initially forgotten at very different rates]]\n*   [[Quantum Country users who forget in-essay exhibit sharp forgetting curves]]\n*   [[Retry intervention produces substantial increases in early accuracy on Quantum Country]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Effects of the mnemonic medium on reader memory",
+      "linkingNoteSlug": "zqetsQERteJhyPitmRoaeE",
+      "contextBlocks": [
+        "[[zuCfBJSkm5BnqC1qw1bLH2:::What is the causal impact of the mnemonic medium’s review sessions on reader retention?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quantum Country readers reliably develop detailed retention for embedded questions",
+      "linkingNoteSlug": "zRxhtQqHvLpatPLB4BvzMRB",
+      "contextBlocks": [
+        "But is this just a survivorship effect? Would these readers have developed this retention in any case? Or is it a selection effect—did these readers already *have* detailed retention of this material? [[zuCfBJSkm5BnqC1qw1bLH2:::What is the causal impact of the mnemonic medium’s review sessions on reader retention?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRxhtQqHvLpatPLB4BvzMRB",
+    "Quantum Country efficacy RCTs",
+    "QCVC questions are initially forgotten at very different rates",
+    "Quantum Country users who forget in-essay exhibit sharp forgetting curves",
+    "Retry intervention produces substantial increases in early accuracy on Quantum Country"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

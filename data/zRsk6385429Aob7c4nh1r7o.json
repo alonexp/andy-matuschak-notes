@@ -1,0 +1,13 @@
+{
+  "slug": "zRsk6385429Aob7c4nh1r7o",
+  "title": "2023-11-25 seminar on [[z8hrCBZfAzbJ8G6E13oPM3g:::AI-generated UIs]] and [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]]",
+  "contentMarkdown": "# 2023-11-25 seminar on [[z8hrCBZfAzbJ8G6E13oPM3g:::AI-generated UIs]] and [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]]\n\n[[Geoffrey Litt]]’s questions:\n\n*   Are ephemeral UIs an uncanny valley? Don’t we have well-designed apps for the common cases? Don’t LLMs fill in the gaps?\n*   Success stories (e.g. [his Japanese text translator](https://www.geoffreylitt.com/2023/07/25/building-personal-tools-on-the-fly-with-llms))\n*   Will this lead to apps with more built-in malleability, now that more people can use it?\n*   Vision as input modality for incremental iteration? Deixis?\n*   What does a full iteration loop look like?\n\n[Conceptual design ideas](https://essenceofsoftware.com/studies/) from Daniel Jackson, his PhD advisor.\n\n*   How might users refine and expand the behavior of AI-generated UIs?\n\n*   How might AI-generated UIs express their interpretation of user intent; or, how might users understand how the AI-generated UIs will behave?\n\n*   What unique challenges will we face in \"mixed-initiative\" UI programming, in which part of the UI is machine-generated, and part is hand-created or modified by an expert?\n\n*   Is the range of AI-generated ad-hoc UIs bounded by the intelligence of the underlying LLMs? Are there more fundamental limitations?\n\n*   If AI-generated UIs are successful, what happens to the malleable software agenda? Is it fully subsumed? Or do its goals shift?—how? Do its ideas somehow enable part of the AI-generated UI agenda?\n\n*   boundaries between chatbots and UIs\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z8hrCBZfAzbJ8G6E13oPM3g",
+    "zGL5Kx3PXVwb6b8h2xUKqNd",
+    "Geoffrey Litt"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

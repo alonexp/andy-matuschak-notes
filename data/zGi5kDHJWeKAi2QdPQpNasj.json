@@ -1,0 +1,24 @@
+{
+  "slug": "zGi5kDHJWeKAi2QdPQpNasj",
+  "title": "What might constitute canonical uses of the mnemonic medium?",
+  "contentMarkdown": "# What might constitute canonical uses of the mnemonic medium?\n\nOne important category is concentrated sources of platform knowledge which many people struggle to acquire ([[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]]). For example:\n\n*   [[zWXEgwmFsoo9jxdJpUZuM9p:::Molecular Biology of the Cell]]\n*   Kandel’s *Principles of Neural Science*\n*   [[The Feynman Lectures on Physics]]\n\nOutside of platform knowledge, our understanding of the applications of the mnemonic medium is much weaker ([[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]]).\n\nA canonical use must also be authored virtuosically, not just in the prose but also in the prompts. See [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zGi5kDHJWeKAi2QdPQpNasj:::What might constitute canonical uses of the mnemonic medium?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLgARWxc2xbGQP7LC3s1CSe",
+    "zWXEgwmFsoo9jxdJpUZuM9p",
+    "The Feynman Lectures on Physics",
+    "z6eSdsLVZLGWuR7m3WQGgAY",
+    "z9xavmmNq7xvNqzpnJ3HFXx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

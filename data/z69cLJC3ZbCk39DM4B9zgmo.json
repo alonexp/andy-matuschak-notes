@@ -1,0 +1,23 @@
+{
+  "slug": "z69cLJC3ZbCk39DM4B9zgmo",
+  "title": "Klein et al. - 2006 - Making Sense of Sensemaking 1",
+  "contentMarkdown": "# Klein et al. - 2006 - Making Sense of Sensemaking 1\n\n```yaml\nreferenceArchiveUUID: \"e0228f04-4f92-4ffe-9ea7-7547b0857fe5\"\nfullTitle: \"Making Sense of Sensemaking 1: Alternative Perspectives\"\nauthors: [\"G. Klein\",\"B. Moon\",\"R.R. Hoffman\"]\n```\n\n[[zPYJQYKJ38X8VTLFmWFSpjf:::Gary Klein]] et al review the literature on [[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] from the perspective of [[Human-computer interaction]] (in particular human-centered computing). They point out that the term has become quite diffuse, and it’s not at all clear that the solutions people gesture will actually help with the actual problem as people encounter it.\n\nThey offer a useful definition:\n\n> Sensemaking is a motivated, continuous effort to understand connections (which can be among people, places, and events) in order to anticipate their trajectories and act effectively.\n\nUnder this definition, it’s far from clear that solutions like “data fusion” and “automatic hypothesis inference” will help.\n\nThey suggest many functions of sensemaking which resonate with me:\n\n*   It satisfies a need or ==drive to comprehend==.\n*   It helps us ==test and improve the plausibility of our explanations and explain apparent anomalies==. Whether an explanation makes sense depends on the person who’s doing the sensemaking. The property of “being an explanation” isn’t a property of statements but an interaction of people, situations, and knowledge.\n*   It’s often a retrospective analysis of events. It ==clarifies the past== but doesn’t make it transparent (that is, completely understood).\n*   It ==anticipates the future==. This makes action possible, though uncertain. It helps us muster resources, anticipate difficulties, notice problems, and realize concerns.\n*   It isn’t the choice of an explanation but a ==process of deliberating over alternative plausible explanations==.\n*   It guides the exploration of information.\n*   It’s ==often a social activity== that promotes the achievement of common ground. It isn’t just an individual activity.\n\n---\n\n[[zWZG6qsLUwZBYfhon9TMztL:::Sensemaking]] is a {motivated, continuous effort} to {understand connections} in order to {anticipate their trajectories and act effectively}. [☉](orbit://task/xOxtZ3ucSfOiXxoC-J9ilg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Sensemaking",
+      "linkingNoteSlug": "zWZG6qsLUwZBYfhon9TMztL",
+      "contextBlocks": [
+        "[[z69cLJC3ZbCk39DM4B9zgmo:::Klein et al. - 2006 - Making Sense of Sensemaking 1]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPYJQYKJ38X8VTLFmWFSpjf",
+    "zWZG6qsLUwZBYfhon9TMztL",
+    "Human-computer interaction",
+    "zWZG6qsLUwZBYfhon9TMztL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

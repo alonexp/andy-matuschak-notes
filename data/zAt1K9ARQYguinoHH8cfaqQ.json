@@ -1,0 +1,93 @@
+{
+  "slug": "zAt1K9ARQYguinoHH8cfaqQ",
+  "title": "Readwise",
+  "contentMarkdown": "# Readwise\n\nReadwise is a service which tries to help you remain engaged with interesting ideas you’ve read. It extracts highlights from Kindle, “read later” services, physical books via photos + OCR, etc. Then it sends you a daily email with a random assortment of those highlights so that they’re periodically refreshed in your mind.\n\nFounded by Tristan Homsi and Daniel Doyon.\n\n## SRS-like functionality\n\nThey’ve gradually introduced some features of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]. In the course of reading through your daily highlights, you can smoothly “upgrade” the interesting ones into cloze deletions or even custom question/answer prompts. This is a clever strategy for onboarding people new to spaced repetition: the product delivers (slight) value if you’re totally passive, but as users become invested, they can apply incremental effort over time and get more out of the product.\n\n![](BearImages/50015F7A-7046-4808-B4DF-358CC7E05F1B/cloze-deletion.gif)\n\nNote that the core feedback actions in Readwise are knobs tuning when to show the highlight again (sooner, later, eventually). You don’t mark yourself as having remembered correctly or incorrectly.\n\nIf the goal were to produce good SRS recall prompts, I’d worry that this wouldn’t work well: [[Cloze deletion prompts seem to produce less understanding than question/answer pairs in spaced repetition memory systems]], and people mostly won’t write good Q/A prompts because [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]. This interface also encodes a 1:1 relationship between passages and prompts, which is not good for thoroughly learning material: [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]].\n\nBut the goal *isn’t* to produce detailed memory: it’s closer to the aspiration described in [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]], focusing on the effect I describe in [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]. “…the point is to reprogram your brain. To prime your mind to spot patterns, form connections, and resurface the right idea at the right time.” Does this approach actually do that? Hard to know! The evidence for this isn’t clearly available like it is for memory, but that’s part of the fun. Because it’s hard to quantify this kind of outcome, this actually makes a business a better place to test the idea: if people continue paying for the service, they clearly find it valuable.\n\nThis detailed UI for managing the intervals of specific books is a thoughtful touch. I wonder how many users edit these. Rather than setting a value explicitly, I wonder if it would make more sense to tune these incrementally over time through “see less” / “see more” type interactions during reviews (which they have as well?):\n![](BearImages/50015F7A-7046-4808-B4DF-358CC7E05F1B/tuning.gif)\n\n## Note management\n\nReadwise also offers note organization features: you can tag and add notes on your highlights.\n\nIn general, I fear that the choice to organize everything around books falls afoul of [[zLdprTyt7Ca2z2LUGLtFMSs:::Do your own thinking]] and [[zQm6XAB3XXrXLHzF7gahpJ2:::Collecting material feels more useful than it usually is]]. You’re reading these highlights, and you can make a note about an individual highlight, but the product makes it difficult to draw those insights together into something larger. For that, the workflow is to export your highlights to some other environment (Notion, Evernote, etc). But there’s no connection (as far as I can see) between the review workflow and that environment.\n\n## Organization\n\nReadwise was created by {Daniel Doyon} and {Tristan Homsi}. It’s a bootstrapped business. [☉](orbit://task/rNmPhcFVWJSFF-nfgIRFtw)\n\nPerhaps because it’s a business, it’s often misleadingly confident in its claims, contra [[z4ehFvVvhxoMGtBudLpDoeN:::Pitching out corrupts within]]:\n\n> We don’t remember things by just reading them once. Readwise fixes this using a scientific process called Spaced Repetition.\n\n> For example, if you apply Mastery to Deep Work and your weekly calendar starts to fill with shallow calls and meetings, your mind will likely notice the pattern and then start nudging you to create some uninterrupted space.\n> …\n> The sky is the limit.\n> …\n> But until Elon Musk finishes his  [Neuralink](https://www.neuralink.com/) , the combination of books, Readwise, and Mastery is one of the most effective techniques we've got.\n\n---\n\n## References\n\n*   [Using Spaced Repetition and Active Recall with Books to Hack Your Brain](https://blog.readwise.io/hack-your-brain-with-spaced-repetition-and-active-recall/)\n*   [Remember Significantly More of What You Read With Readwise](https://blog.readwise.io/remember-more-of-what-you-read-with-readwise/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "[[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium keeps readers in contact with material over time",
+      "linkingNoteSlug": "zCQuiDgcNqncwB6pTvhdRWk",
+      "contextBlocks": [
+        "[[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] tries to produce a similar effect through more passive engagement."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Few digital reading environments support marginal notes",
+      "linkingNoteSlug": "zGsRWkonFv1KGAsWwiYA3he",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] and MarginNote are the only exceptions which come to mind. Note that neither supports EPUB! [[zX95uZHiGWNiNTDF3wETWtq:::All desktop EPUB readers are awful]] More recently, [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] Reader has added marginal notes. And they support EPUB—a rarity. Unfortunately, the PDF support is quite clunky."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "It seems pretty obvious to me that this is the conceptual model we’d have used from the start if it were possible… the trouble is that *it doesn’t work!* [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]-like systems which just resurface the idea itself as the practice session don’t produce a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]], and few people seem to stick with it. I haven’t used [[zMbLoCcRACLn2Enfuo5KjyK:::Kawara]] much, or interviewed its users, but I suspect it would have the same problem."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "Note that these observations are about the impact of cloze deletion prompts on memory. Cloze deletion prompts may work fine for [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]] applications like [[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]: that’s the theory behind [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]’s emphasis on them."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kawara",
+      "linkingNoteSlug": "zMbLoCcRACLn2Enfuo5KjyK",
+      "contextBlocks": [
+        "The emphasis on coming back to stuff you found interesting, but without any specified form of engagement, is quite similar to [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]]. Readwise’s simple list of highlights didn’t work for me: my eyes scan over it, then I archive the email without really engaging. But maybe visual material’s meaningfully different. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "All desktop EPUB readers are awful",
+      "linkingNoteSlug": "zX95uZHiGWNiNTDF3wETWtq",
+      "contextBlocks": [
+        "[[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] Reader"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "I don’t like that [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] only imports from [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] only once per day. That makes it difficult to fluidly move between writing inline prompts and writing open-ended prose notes, since the note for the web page in question likely doesn’t exist yet.",
+        "Also, [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] doesn’t seem to import [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]]’s document location metadata, so I can’t easily jump back to a page location from a note excerpt."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "Cloze deletion prompts seem to produce less understanding than question/answer pairs in spaced repetition memory systems",
+    "zKy4FsHTcf8LdkgXkMueeGL",
+    "zEm3fU6X2i4YViURG8cd3Zx",
+    "zAb9R6nYuTyN6PBC4rQY9aY",
+    "zCQuiDgcNqncwB6pTvhdRWk",
+    "zLdprTyt7Ca2z2LUGLtFMSs",
+    "zQm6XAB3XXrXLHzF7gahpJ2",
+    "z4ehFvVvhxoMGtBudLpDoeN"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

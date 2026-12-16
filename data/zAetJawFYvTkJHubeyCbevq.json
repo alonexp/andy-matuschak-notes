@@ -1,0 +1,32 @@
+{
+  "slug": "zAetJawFYvTkJHubeyCbevq",
+  "title": "A dataset of expert-written prompts would help development of prompt generation systems",
+  "contentMarkdown": "# A dataset of expert-written prompts would help development of prompt generation systems\n\nSo far in my experiments with [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]], I’ve done a lot of casual, one-off evaluations. That’s fine in the tinkering phase, but if I get more serious here, I’ll want a dataset of “known-good” prompts which can be used to evaluate various ML-driven applications.\n\nIn the past year or so, I’ve done a bunch of adaptations of sections of textbooks (e.g. from [[University Physics - Young and Freedman]]). These would make good sources, although it’s a shame the relevant textbooks are copyright encumbered. It’d be better to do this exercise with an open textbook of some kind. (e.g. maybe one of Hefferon’s?)\n\n## Pipeline from my own prompt stream?\n\nFor that matter, now that I’m using [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] and my own prototype to do much of my prompt-writing about explanatory text, I should consider creating a pipeline which automatically attempts to generate prompts from the same highlights in the same textual context. I can evaluate them with [[zJ7PMGzjcgBUoPjLUHBF9jn:::GPT-4 can probably estimate whether two flashcards are functionally equivalent]] (assuming I get that to work). It’ll also help me determine how often it’s true that [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]], since these prompts won’t have those special annotations.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zAetJawFYvTkJHubeyCbevq:::A dataset of expert-written prompts would help development of prompt generation systems]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs may perform better when given prompt-writing principles",
+      "linkingNoteSlug": "zPXE9jtKyU7AQRBmAUQrbWQ",
+      "contextBlocks": [
+        "It’s not clear how strong or reliable these effects are. In my informal experiments, they sometimes seem to matter a lot and sometimes not. It would be nice to evaluate with [[zAetJawFYvTkJHubeyCbevq:::A dataset of expert-written prompts would help development of prompt generation systems]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT",
+    "University Physics - Young and Freedman",
+    "z53bJfaxPoRbHsVeKQMx8kn",
+    "zJ7PMGzjcgBUoPjLUHBF9jn",
+    "zRQJZytpQme5JHS83MSboQ4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

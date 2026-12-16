@@ -1,0 +1,20 @@
+{
+  "slug": "zRNmVWoVhFnPp3yxhFKpVXU",
+  "title": "TaskTXT",
+  "contentMarkdown": "# TaskTXT\n\nAkin to TaskPaper, a [[z2ibKZrbqX6TyxBri7t4rEp:::Decorated plaintext]] editor which interprets your writing as tasks and adds affordances like timers.\n\n<https://tasktxt.com>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Decorated plaintext",
+      "linkingNoteSlug": "z2ibKZrbqX6TyxBri7t4rEp",
+      "contextBlocks": [
+        "TaskPaper (and [[zRNmVWoVhFnPp3yxhFKpVXU:::TaskTXT]]) add polished UI affordances for task lists expressed in plaintext"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2ibKZrbqX6TyxBri7t4rEp"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

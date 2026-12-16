@@ -1,0 +1,21 @@
+{
+  "slug": "zJTBSJF2GwVvca1SdFb3JTE",
+  "title": "SICM",
+  "contentMarkdown": "# SICM\n\nThe Structure and Interpretation of Classical Mechanics, a younger sibling of [[z4VAc2fvRiBBdfBFbvZ833i:::SICP]]. A prime candidate for [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Sam Ritchie",
+      "linkingNoteSlug": "zJBDwo4NQ5A9diVq9Zbwtk3",
+      "contextBlocks": [
+        "Sam was, until 2020, part of Adam Brown’s Blueshift team at Google X. His background is mostly in software engineering around data analytics platforms. He’s interested in [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]], particularly as applied to [[zJTBSJF2GwVvca1SdFb3JTE:::SICM]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4VAc2fvRiBBdfBFbvZ833i",
+    "zLNcy2JiH3AGNaZjYkHzK9P"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

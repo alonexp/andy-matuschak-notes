@@ -1,0 +1,26 @@
+{
+  "slug": "zHkAG5PgYyNBxLRQq4Lv2mb",
+  "title": "Giacomo Randazzo",
+  "contentMarkdown": "# Giacomo Randazzo\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "GPT-3 can generate shallow variations of spaced repetition prompt questions",
+      "linkingNoteSlug": "zBcEii9Hf2Rv7vsUSB7pBoP",
+      "contextBlocks": [
+        "[[zHkAG5PgYyNBxLRQq4Lv2mb:::Giacomo Randazzo]] proposed this idea in conversation on [[2020-09-02]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retry outcomes may give extra retrievability signal",
+      "linkingNoteSlug": "zErv2pkPFBG8aVQMgBoJvMd",
+      "contextBlocks": [
+        "This idea came up in a conversation with [[zHkAG5PgYyNBxLRQq4Lv2mb:::Giacomo Randazzo]] on [[2022-02-22]]; he complained that he had to discard many of his “forgotten” samples because they were “retry” attempts. At first I thought: well, of course you have to discard them; they’re meaningless because the ISI is almost zero. But then I realized what I describe here."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

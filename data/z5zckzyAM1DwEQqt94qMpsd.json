@@ -1,0 +1,21 @@
+{
+  "slug": "z5zckzyAM1DwEQqt94qMpsd",
+  "title": "Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis",
+  "contentMarkdown": "# Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis\n\n```yaml\nreferenceArchiveUUID: \"21b20d4d-f13b-419c-a43d-e7dbcd6dc7b5\"\nfullTitle: \"Testing the retrieval effort hypothesis: Does greater difficulty correctly recalling information lead to higher levels of memory?\"\nauthors: [\"Mary A. Pyc\",\"Katherine A. Rawson\"]\n```\n\nExperimental study demonstrating [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in the context of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]].\n\n> Although substantial research has demonstrated the benefits of retrieval practice for pro- moting memory, very few studies have tested theoretical accounts of this effect. Across two experiments, we tested a hypothesis that follows from the desirable difficulty framework …, the retrieval effort hypothesis, which states that dif- ficult but successful retrievals are better for memory than easier successful retrievals. To test the hypothesis, we set up conditions under which retrieval during practice was suc- cessful but differentially difficult. Interstimulus interval (ISI) and criterion level (number of times items were required to be correctly retrieved) were manipulated to vary the dif- ficulty of retrieval. In support of the retrieval effort hypothesis, results indicated that ==as the difficulty of retrieval during practice increased, final test performance increased. Longer versus shorter ISIs led to more difficulty retrieving items, but higher levels of final test per- formance==. Additionally, as criterion level increased, retrieval was less difficult, and dimin- ishing returns for final test performance were observed.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Desirable difficulties, after Bjork",
+      "linkingNoteSlug": "zYB7kwEFRu8QALcbzbcoy9T",
+      "contextBlocks": [
+        "[[z5zckzyAM1DwEQqt94qMpsd:::Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zYB7kwEFRu8QALcbzbcoy9T",
+    "zXA8c6XtMLgRCGwJFGnZUvw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

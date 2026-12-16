@@ -1,0 +1,37 @@
+{
+  "slug": "zU3Cw3dParuur9TFVNJMiqS",
+  "title": "Participatory environments support learning",
+  "contentMarkdown": "# Participatory environments support learning\n\n[[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]. One way to support that effort is to create a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] whose activities naturally produce that kind of effortful engagement. For example, an art camp might involve lots of painting and drawing activities which would create effortful engagement with color theory.\n\nBy contrast, non-participatory environments like books are often engaged passively. Most readers won’t engage effortfully, so they won’t make meaning.\n\n---\n\n## References\n\nMatuschak, A. (2019). Why books don’t work. Retrieved from  <https://andymatuschak.org/books> \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Participatory environment",
+      "linkingNoteSlug": "zRWEWHx4cQyqQWRh26gp7ad",
+      "contextBlocks": [
+        "[[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "A game is a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]; that’s what distinguishes it from television and movies played on the same TV. And [[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "The difference isn’t just emotional: you’re going to learn this material much more effectively in the context of YC because it’s a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]: [[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8ccRLda8BqJafNxjQBpzis",
+    "zRWEWHx4cQyqQWRh26gp7ad"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

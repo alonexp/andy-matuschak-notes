@@ -1,0 +1,41 @@
+{
+  "slug": "zUR6RM21Sa88cFDfC47svVv",
+  "title": "Elaborative verbal rehearsal",
+  "contentMarkdown": "# Elaborative verbal rehearsal\n\nA reading comprehension strategy in which readers summarize a text and elaborate it by synthesizing, giving examples, and drawing personal connections. Effectively a highly specialized type of [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]. The literature using this term seems to mostly dead-end in preference to Chi’s term, which also encompasses a wider range of behaviors.\n\nPresumably this operationalizes some combination of:\n\n*   [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]\n*   [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]\n*   [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]\n*   [[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]]\n\n## References\n\n*   [[z5kWxT1XenaU1mpsxhdZDJL:::Simpson et al. - 1994 - Elaborative verbal rehearsals and college students' cognitive performance.]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Self-explanation",
+      "linkingNoteSlug": "zCQYRYZTQRmrR4bFGCzCMkR",
+      "contextBlocks": [
+        "Related: [[zUR6RM21Sa88cFDfC47svVv:::Elaborative verbal rehearsal]] (heavier on elaboration)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension",
+      "linkingNoteSlug": "zMybAxZcdkJHKSATuSZbEhz",
+      "contextBlocks": [
+        "[[zUR6RM21Sa88cFDfC47svVv:::Elaborative verbal rehearsal]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Simpson et al. - 1994 - Elaborative verbal rehearsals and college students' cognitive performance.",
+      "linkingNoteSlug": "z5kWxT1XenaU1mpsxhdZDJL",
+      "contextBlocks": [
+        "In a small test of “high-risk” college freshman, the authors find that [[zUR6RM21Sa88cFDfC47svVv:::Elaborative verbal rehearsal]] improves performance on both immediate tests and (more substantially) on delayed tests, relative to a control group engaging in simple verbatim rehearsal. The authors had fairly strong success in training these students to produce effective elaborative rehearsals (3 hours total training)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCQYRYZTQRmrR4bFGCzCMkR",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "z26C6ing3sqiZMHRVFuT6xn",
+    "zF9BD4B7W9MaknXXn3Uhvox",
+    "z5kWxT1XenaU1mpsxhdZDJL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

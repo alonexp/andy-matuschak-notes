@@ -1,0 +1,84 @@
+{
+  "slug": "zKiPFE1KYieeAJs3cEaCtdf",
+  "title": "Evergreen note-writing helps reading efforts accumulate",
+  "contentMarkdown": "# Evergreen note-writing helps reading efforts accumulate\n\nIt’s important to [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]], but instead of just writing about the specific book you’re reading, you can (and should) write your notes such that your reading observations accumulate over time as they interact with each other and with your own ideas (see [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]], [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]]).\n\nThis is also why we write [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]: so that if we encounter a book which discusses a concept we’ve already written about, we’re pushed to integrate new ideas with our prior conception. Certainly, we normally do this when we read, but we’re limited to our faulty memory of other works which might be related. The externalized note-taking system substantially removes this limitation.\n\nThis is why part of why [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]: so that the structure of our notes pushes us to notice the relationships between the ideas in different texts—and in our own work (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]], [[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]]).\n\nThe notes you write will also produce the foundations of new manuscripts ([[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]).\n\nThis is one reason for [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen note-writing as fundamental unit of knowledge work",
+      "linkingNoteSlug": "zR6RRbCfY5rFkiimFnaJZKB",
+      "contextBlocks": [
+        "[[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Write about what you read to internalize texts deeply",
+      "linkingNoteSlug": "zB74H9CuWrosEuqve7jZyCo",
+      "contextBlocks": [
+        "because [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]] and [[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps insight accumulate",
+      "linkingNoteSlug": "z4EXkuLjdBrBZe7PVAGXc5a",
+      "contextBlocks": [
+        "The notes you write will interact with materials you read ([[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]) and will produce the foundations of new manuscripts ([[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collecting material feels more useful than it usually is",
+      "linkingNoteSlug": "zQm6XAB3XXrXLHzF7gahpJ2",
+      "contextBlocks": [
+        "Instead, we should [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]], because [[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]. And to help steer ourselves effectively (contra [[zUhd6Hb5dk35PPpnCHvd6bV:::Note-writing practices provide weak feedback]]), we should process collected materials in short iteration cycles, rather than letting them pile up for long periods. But! Keep in mind that [[zVPU3jfwihojMKindkMz7Ya:::Most texts aren’t worth writing detailed notes about]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most people read ineffectively",
+      "linkingNoteSlug": "z2Nv3jADtpYcgbCXww7nSEG",
+      "contextBlocks": [
+        "[[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]], but most people don’t write about what they read"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to Take Smart Notes - Ahrens",
+      "linkingNoteSlug": "zH7AVUkqYYK7xmoAn8PTpAV",
+      "contextBlocks": [
+        "Writing notes feels like a huge time imposition, but that’s in comparison to an imaginary baseline: reading *without* writing notes is often *all* lost time. [[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Knowledge work as serious discipline",
+      "linkingNoteSlug": "zAVF3mepMcuTWVUJaeHTL77",
+      "contextBlocks": [
+        "[[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zB74H9CuWrosEuqve7jZyCo",
+    "z4EXkuLjdBrBZe7PVAGXc5a",
+    "zTn3g4wTm1hbkNFUvLLjpev",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "z2hQEhqWkdRLL9JUwfawZZx",
+    "zF8xCU4BwXwbmSyp7tmff9i",
+    "zYaWNLqGvd3uLPDXkhRoWoq",
+    "zCknixwETdFm1MWdWPwMcXs",
+    "zR6RRbCfY5rFkiimFnaJZKB"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "zNeYdw8ag4qijewtZ3BEc9J",
+  "title": "Quizlet",
+  "contentMarkdown": "# Quizlet\n\nQuizlet is a commercial [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]].\n\nIts revenue comes from {advertising}, {subscriptions to premium services (both for teachers and for students)}, and through {partnerships with publishers (the Verified Creator Program)}. [☉](orbit://task/9LqEWi3cXL2bGmP9TxeOSQ)\n\n*   [[zPY3itD88kpA9AepbKQaKfG:::Quizlet adaptively chooses prompt response modalities]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts are interleaved into the reading experience",
+      "linkingNoteSlug": "zTzb8spnoqzxs3mkvPKprmn",
+      "contextBlocks": [
+        "A [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]]-style implementation of the idea described in [[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]] would deliver the prompts separately from the text itself. For instance, perhaps you read a text, and then some days later you’re quizzed on its contents. Or perhaps the prompts are supplied at the end of an article, after you’ve read it at all. Our design for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] differs from these approaches by interleaving the prompts into the reading experience at a finer granularity."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The limiting factor in spaced repetition system capacity is writing enough good prompts",
+      "linkingNoteSlug": "z2ySBuuMjHwuewNBi65YmXD",
+      "contextBlocks": [
+        "[[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]. The obvious solution is to pool prompts like [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] and others do, but [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]]. The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is one solution: [[zJSUEFHrJLVspreiCpnAnKJ:::The mnemonic medium may help scaffold prompt-writing through author-provided prompts]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quizlet adaptively chooses prompt response modalities",
+      "linkingNoteSlug": "zPY3itD88kpA9AepbKQaKfG",
+      "contextBlocks": [
+        "[[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]]’s flashcard review interface can solicit responses in a few different modalities: multiple choice, text input, and self-graded."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Commercially-successful spaced repetition memory systems are all machine-graded",
+      "linkingNoteSlug": "zVfRmgwJ9Ybny2fnGf3gm3H",
+      "contextBlocks": [
+        "Anki, Mnemosyne, and SuperMemo are self-graded. [[zPKTfTLmK2LQEYQmzgV2JRw:::Duolingo]], Memrise, and [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] (for the most part) are machine-graded. The [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] products with widespread adoption and significant commercial success are all machine-graded."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Brainscape",
+      "linkingNoteSlug": "zT6KEBUbkS4yrBKciQh1xtY",
+      "contextBlocks": [
+        "A commercial, web-based [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] along the lines of [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]]. No significant new ideas as far as I can tell. Heavily focused on shared decks. Seems pretty unserious about the science, or maybe that’s just a distortion created by their marketing team."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Questions by Julia Evans",
+      "linkingNoteSlug": "z3iB7xdmj5jzrd8nsL9TsYN",
+      "contextBlocks": [
+        "This is an interestingly different approach from the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] in that the questions themselves carry the content: there’s no narrative besides the cards. But the cards are written somewhat narratively, unlike e.g. [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] flash cards. It doesn’t trip on [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]] quite so badly as a result."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zPY3itD88kpA9AepbKQaKfG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

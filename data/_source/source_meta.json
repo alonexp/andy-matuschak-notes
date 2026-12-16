@@ -1,0 +1,27 @@
+{
+  "manifest": {
+    "url": "https://notes.andymatuschak.org/notes/manifest.json",
+    "status": 200,
+    "fetched_at": "2026-12-16T11:09:25Z",
+    "bytes": 423198,
+    "sha256": "15604b4dbcef6d061f21866d64c39f4d4487dfb1c26b8ebb5f3bc3eac1a84fcb",
+    "entries": 5862,
+    "unique_slugs": 3918
+  },
+  "homepage": {
+    "url": "https://notes.andymatuschak.org/",
+    "status": 200,
+    "fetched_at": "2026-12-16T11:09:26Z",
+    "bytes": 15898,
+    "error": null,
+    "note_cache_keys": [
+      "About_these_notes"
+    ],
+    "route_state": {
+      "note": "About_these_notes",
+      "stackedNotes": []
+    },
+    "initial_data_sha256": "aafc386ce47f578977c487bdafcb309944b646904d65dfe4ec4451a10425fdd9"
+  },
+  "captured_at": "2026-12-16T11:09:26Z"
+}

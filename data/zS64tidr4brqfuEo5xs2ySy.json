@@ -1,0 +1,49 @@
+{
+  "slug": "zS64tidr4brqfuEo5xs2ySy",
+  "title": "Chase and Simon - Perception in chess",
+  "contentMarkdown": "# Chase and Simon - Perception in chess\n\nChase, W. G., & Simon, H. A. (1973). Perception in chess. *Cognitive Psychology*, *4*(1), 55–81.\n\n---\n\nIn {de Groot} ({1965})’s experiments, chess masters could {reliably reconstruct chess boards} after only 5 seconds of viewing (novices couldn’t at all)—but critically, they couldn’t {reconstruct *random* chess boards}. [☉](orbit://task/jiWtSSbHWOm09nObJAGG5A)\n\nThe authors suspect that de Groot’s results mean chess masters have an {ordinary limited} [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], but that they perceive chess boards with {larger “chunk” sizes ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]], [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]])}. The implication is that chess mastery comes from \u0004{internalizing increasingly sophisticated representations of the board ([[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]])}. [☉](orbit://task/YKmtG9zYUp6XQtzq-zqqDQ)\n\nThey ran two experiments to test this hypothesis, using a master chess player, an advanced chess player, and a beginner.\n\n## Perception task\n\nThe subject was presented with two chess boards: one with a pre-set board position, and one empty. Their task was to duplicate the pre-set board as quickly as possible. The experimenters recorded the subjects with a camera to see how many pieces they perceived with each glance at the pre-set board (as a proxy for chunk boundaries).\n\nThe time spent looking at the pre-set board in each glance varied inversely with chess experience, but the number of pieces set per glance didn’t vary appreciably with player skill.\n\n## Memory task\n\nThe perception task was repeated, except with a partition separating the pre-set board and the blank board. It was lifted for 5 seconds at a time to allow the subject to view the pre-set board. Once the subject had placed as many pieces as they could, the could request that the partition be lifted again.\n\nThe better chess players placed more pieces per trial (and hence took fewer trials to complete the board) when the boards represented an authentic game, but not when they were random, largely in accordance with de Groot’s data.\n\nThe experimenters noticed that when players were in the recall phase, they’d place several pieces rapidly, then pause around two or more seconds, then repeat. They hypothesize that these pauses represent the time needed to recall each successive chunk. These patterns suggested that the better chess players were recalling more pieces in each chunk.\n\nUsing this technique, the data suggest that better players were able to recall both more chunks and larger chunks in each trial. The authors hypothesize that better players don’t really have larger [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], but they have a catalog of common configurations stored in long-term memory, and that some of the pauses represent some kind of hierarchical processing which relates the chunks to these memorized configurations.\n\n## References\n\n[[zTAnXV84BytxpKMcrR4cdf8:::Thought and Choice in Chess - DeGroot]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "e.g. for a detailed discussion of chess expertise see [[zS64tidr4brqfuEo5xs2ySy:::Chase and Simon - Perception in chess]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Recoding can increase chunk size",
+      "linkingNoteSlug": "z3p78NbwsU2Pi1t3Q24psfB",
+      "contextBlocks": [
+        "[[zS64tidr4brqfuEo5xs2ySy:::Chase and Simon - Perception in chess]] record experimental data suggesting that chess masters use larger chunk sizes (and possibly hierarchical chunk configurations)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expertise requires building sophisticated chunk recoding schemes",
+      "linkingNoteSlug": "zK3Qi3FKpVtNp5Ss47d8136",
+      "contextBlocks": [
+        "For example, the model developed by Simon and Gilmartin (1973) suggests that chess masters have encoded order tens of thousands of chunks. (See also [[zS64tidr4brqfuEo5xs2ySy:::Chase and Simon - Perception in chess]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Efficient chunk schemas usually encode domain-specific attributes",
+      "linkingNoteSlug": "zDg4aPkDSdzDCNNetyitsr7",
+      "contextBlocks": [
+        "Chase, W. G., & Simon, H. A. (1973). Perception in chess. *Cognitive Psychology*, *4*(1), 55–81. [[zS64tidr4brqfuEo5xs2ySy:::Chase and Simon - Perception in chess]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z3zo16mx2Dp3PB4J1ty1DGy",
+    "zXxUPAFZBthh97wAKBEj7Tq",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "z3p78NbwsU2Pi1t3Q24psfB",
+    "z3zo16mx2Dp3PB4J1ty1DGy",
+    "zTAnXV84BytxpKMcrR4cdf8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

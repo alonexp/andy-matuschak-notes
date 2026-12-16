@@ -1,0 +1,9 @@
+{
+  "slug": "z7KwpMPQEP36AxsvMYcY9Ch",
+  "title": "Hickey - 2026 - 'AI' is Not a Tool",
+  "contentMarkdown": "# Hickey - 2026 - 'AI' is Not a Tool\n\n```yaml\nreferenceArchiveUUID: \"54ba2231-e23e-457a-93ba-5fdc1178627e\"\nfullTitle: \"'AI' is Not a Tool\"\nauthors: [\"Rich Hickey\"]\n```\n\n“A tool is something you {wield}.”\n\nwield: to use especially with {full command or power}: {handle}, {manipulate}, {control}\n\nQ. Why is it important for Rich that tools be held in the hand?\nA. “a source of both control and feedback, and an indication of intimacy”\n\n“Control: {intention} and {continuous directing of the course of events}”\n\n“Tools are implements with which {1::**you**} do something, they do not {1::do things for you}.”\n\nQ. Latin root of “expertise”?\nA. experiri: to try\n\nFor Rich, LLMs are not tools; they are {automation}.\n\n“automation - {working by itself with little or no direct human control}”\n\nQ. In what sense is AI like a drive-thru?\nA. A drive-thru isn’t a tool for cooking; it is an automation for avoiding cooking. Likewise, AI is not a tool with which you write code; it is an automation with which you avoid writing code.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "zT8XEeFLdnpYheco8XxSicY",
+  "title": "Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen",
+  "contentMarkdown": "# Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen\n\n[Using spaced repetition systems to see through a piece of mathematics](https://cognitivemedium.com/srs-mathematics)\n\n[[Michael Nielsen]] explores a method for deepening one’s understanding of a mathematical result, to the point that one becomes so familiar with the pieces that you can almost *see* the result directly. The method is expressed in terms of writing [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts, but as he notes near the end of the piece, the SRS format isn’t really necessary to the process. It just provides some pressure to piece apart the ideas into fine-grained atoms. (Note-writing does something similar for me, at a coarser grain: [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) But the advantage of writing these pieces as SRS prompts, of course, is that one will remember the results.\n\nHe suggests two rough phases: first, understand the proof through iterative grazing. You’ll make repeated passes, writing prompts which represent individual elements of the proof. You’ll try to make these as concise and focused as possible, and you’ll look for “multiple different ways of thinking about the ‘same’ mathematical ideas”—finding connections between the pieces, coming up with variations, explaining in multiple ways, etc.\n\nMichael aspires to end this phase with [[zJGFwgcC4YLRt6K2vVDFEvR:::Forcing questions]]: i.e. distilling the whole proof to one simple prompt—articulating its essence.\n\n[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]], and Michael argues that this is particularly true here: for him, most of the value is not really in the remembering, but rather in the process of picking apart and understanding more deeply. In fact, the more deeply he understands, the less legible that understanding is likely to be to others; many of his cards have blank or inscrutable reverses because they’re referencing representations he can’t externalize.\n\nMichael has some notes about understanding via [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]: [[zV7JyZE547zrC5Wkm1iymGg:::Learning increasingly complex ideas may amount to forming larger effective chunk sizes]]\n\nMichael’s second phase is “pushing the boundaries”: changing the assumptions of the proof, exploring what happens when you weaken its conditions, finding alternative proofs, “poking at it in various ways and seeing what happens”.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Writing good spaced repetition memory prompts is hard",
+      "linkingNoteSlug": "zKy4FsHTcf8LdkgXkMueeGL",
+      "contextBlocks": [
+        "[[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learning increasingly complex ideas may amount to forming larger effective chunk sizes",
+      "linkingNoteSlug": "zV7JyZE547zrC5Wkm1iymGg",
+      "contextBlocks": [
+        "[[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What kind of memory support do proofs want?",
+      "linkingNoteSlug": "zHfnJGF5Y8e6uMJ2AK3bUR",
+      "contextBlocks": [
+        "[[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forcing questions",
+      "linkingNoteSlug": "zJGFwgcC4YLRt6K2vVDFEvR",
+      "contextBlocks": [
+        "From [[Michael Nielsen]], [[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s particularly difficult to write consistently-remembered prompts for non-technical mnemonic texts",
+      "linkingNoteSlug": "z6o8Aojmr6o9RyBqocdVEWf",
+      "contextBlocks": [
+        "See also [[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Michael Nielsen",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zNUaiGAXp21eorsER1Jm9yU",
+    "zJGFwgcC4YLRt6K2vVDFEvR",
+    "zAPNwLWboaoymgEAPyUwjnT",
+    "zXxUPAFZBthh97wAKBEj7Tq",
+    "zV7JyZE547zrC5Wkm1iymGg"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

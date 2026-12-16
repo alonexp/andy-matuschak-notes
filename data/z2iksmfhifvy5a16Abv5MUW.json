@@ -1,0 +1,56 @@
+{
+  "slug": "z2iksmfhifvy5a16Abv5MUW",
+  "title": "Pocket memo pad to capture into writing inbox while out",
+  "contentMarkdown": "# Pocket memo pad to capture into writing inbox while out\n\nI use a perforated A7 memo pad (Maruman Mnemosyne N193A) to take transient notes while I’m out. Striking ideas from conversations, ideas while walking, and so on all get captured here. I usually include a bit of context to help orient me later: a date, a place, a person, etc.\n\nThese notes don’t stay in the memo pad: it’s effectively an inbox which feeds [[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]. Intermittently, during [[zHTevHGZQPu8QHpRhUmtsuK:::My morning writing practice]], I process memo pad notes by developing them into [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], by transferring them into my writing inbox, or by discarding them.\n\nI tear off sheets as I process them, so I always know the notebook’s state: any non-blank pages still have to be processed.\n\nEach idea gets its own tiny page. This helps me process them ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]): a good conversation might generate half a dozen memo pad pages, but each might require very different mental contexts to process.\n\nI use this memo pad to help me [[zB74H9CuWrosEuqve7jZyCo:::Write about what you read to internalize texts deeply]]. While reading a book, I’ll capture notes about what I find interesting in the memo pad. Each idea gets one memo pad page, as before. I also include a page number and date.\n\n![](BearImages/0DEDAC20-A7CE-48F2-8C13-02C700F1EFFB/09985A95-428D-49C6-B1B9-9A9126FFC900.png)\n\nThe memo pad fits easily in my pocket, and vinyl cover is quite durable, so I carry one at all times, along with a pen. \n\n## Purchasing\n\n*   <https://www.amazon.com/gp/product/B00T9CHYZO/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1> ($22.99 / 10, free shipping with Prime)\n*   [Maruman Mnemosyne N193A Memo Pad - Twin Ring - Modified A7 - 5 mm Rule | JetPens](https://www.jetpens.com/Maruman-Mnemosyne-N193A-Memo-Pad-Twin-Ring-Modified-A7-5-mm-Rule/pd/11413) ($2.10 / ea, costly shipping)\n\nThey have 50 sheets, so each sheet costs 4.5c. Not trivially cheap! A very interesting book might cost $2 to process. I guess that’s fine.\n\nI use the Uni-ball Signo UM-151, which costs about a dollar. The pen feels well-balanced, its cap is reliable, it’s durable, and the inking action is very even.\n\n## References\n\n[Create Zettel from Reading Notes • Zettelkasten Method](https://zettelkasten.de/posts/create-zettel-from-reading-notes/)\n\n> So I always carry a small **A7 tear-off notepad** and a **0.5mm mechanical pencil** (soft 2B leads) with me. This is my truly ubiquituous capturing device. I use it to take reading notes when I’m not at home, too.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Use phones to collect and triage, not (usually) to read",
+      "linkingNoteSlug": "z5WxoE5azJstBPkERETy5kv",
+      "contextBlocks": [
+        "In a pinch, I can use my [[z2iksmfhifvy5a16Abv5MUW:::Pocket memo pad to capture into writing inbox while out]] to take notes while reading on my phone, but it requires a stable, flat surface: otherwise I’d need one hand for the phone, one hand for the memo pad, and one hand for the pen."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A writing inbox for transient and incomplete notes",
+      "linkingNoteSlug": "zUP4GuzPF33dWkZPiu9N6V5",
+      "contextBlocks": [
+        "While I’m at my computer, I capture notes directly into my writing inbox. I also feed it with: [[z2iksmfhifvy5a16Abv5MUW:::Pocket memo pad to capture into writing inbox while out]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to collect observations while reading",
+      "linkingNoteSlug": "zME6gV6mc1mQ2KDE5acyho8",
+      "contextBlocks": [
+        "Write couple-word thoughts on a slip of A7 paper ([[z2iksmfhifvy5a16Abv5MUW:::Pocket memo pad to capture into writing inbox while out]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My morning writing practice",
+      "linkingNoteSlug": "zHTevHGZQPu8QHpRhUmtsuK",
+      "contextBlocks": [
+        "If my inbox is relatively low, I’ll get out my memo pad ([[z2iksmfhifvy5a16Abv5MUW:::Pocket memo pad to capture into writing inbox while out]]) and fill my inbox with those notes. I don’t force it: if none of the prompts seem interesting, I’ll archive the ones which seem most boring and move on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[z2iksmfhifvy5a16Abv5MUW:::Pocket memo pad to capture into writing inbox while out]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zUP4GuzPF33dWkZPiu9N6V5",
+    "zHTevHGZQPu8QHpRhUmtsuK",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zNUaiGAXp21eorsER1Jm9yU",
+    "zB74H9CuWrosEuqve7jZyCo"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

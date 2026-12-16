@@ -1,0 +1,30 @@
+{
+  "slug": "zLDhUERmVEJP8pydsNSaMaC",
+  "title": "McNamara et al. - 2004 - iSTART",
+  "contentMarkdown": "# McNamara et al. - 2004 - iSTART\n\n```yaml\nreferenceArchiveUUID: \"8af6cf5b-e022-4515-a0d4-25a3214395fc\"\nfullTitle: \"iSTART: Interactive strategy training for active reading and thinking\"\nauthors: [\"Danielle S. McNamara\",\"Irwin B. Levinstein\",\"Chutima Boonthum\"]\n```\n\nThis paper introduces [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]], which attempts to automate delivery of the [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategy training described in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]. This article focuses on the design of the system and on validating that its automated assessment capabilities are sufficiently accurate.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Self-explanation",
+      "linkingNoteSlug": "zCQYRYZTQRmrR4bFGCzCMkR",
+      "contextBlocks": [
+        "[[zLDhUERmVEJP8pydsNSaMaC:::McNamara et al. - 2004 - iSTART]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "iSTART",
+      "linkingNoteSlug": "zVXYW2pJPC8iY8JhCCRKbMp",
+      "contextBlocks": [
+        "[[zLDhUERmVEJP8pydsNSaMaC:::McNamara et al. - 2004 - iSTART]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVXYW2pJPC8iY8JhCCRKbMp",
+    "zCQYRYZTQRmrR4bFGCzCMkR",
+    "z7FLRWQNjaUQSvRQJYiqNQm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

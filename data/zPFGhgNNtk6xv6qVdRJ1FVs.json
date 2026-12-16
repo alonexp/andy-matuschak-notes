@@ -1,0 +1,18 @@
+{
+  "slug": "zPFGhgNNtk6xv6qVdRJ1FVs",
+  "title": "Iverson - 1980 - Notation as a tool of thought",
+  "contentMarkdown": "# Iverson - 1980 - Notation as a tool of thought\n\n```yaml\nreferenceArchiveUUID: \"163b10bb-8c70-496b-83c9-dee7c3809b0c\"\nfullTitle: \"Notation as a tool of thought\"\nauthors: [\"Kenneth E. Iverson\"]\n```\n\nKenneth Iverson’s Turing Award lecture; delivered in 1979, published in 1980.\n\nSome nice quotes:\n\n> By relieving the brain of all unnecessary work, a good notation sets it free to concentrate on more advanced problems, and in effect increases the mental power of the race.\n\n— Alfred North Whitehead\n\nQ. What deficiencies does Iverson identify with mathematical notation?\nA. It’s not universal: interpretation depends on the topic, author, context. [☉](orbit://task/LsLGMv_uTzC01qw8at3OLA)\n\nQ. What three advantages does Iverson see in programming languages over mathematical notation as a tool of thought?\nA. They’re universal (i.e. general-purpose), executable, and unambiguous. [☉](orbit://task/ySKwzXOsSl2JIeeaMCjeZw)\n\nQ. Thesis?\nA. Notation increases our mental capacity; there’s an opportunity to combine the advantages of mathematical notation with the advantages of programming languages. [☉](orbit://task/1-XlbI_1RkCJ6jdYkx3lBA)\n\nQ. What is a *suggestive* notation?\nA. A notation is suggestive if the forms of the expressions arising in one set of problems suggest related expressions which find application in other problems. [☉](orbit://task/0EqnzQcVRzSlpZHyeDNiqw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Tools for thought",
+      "linkingNoteSlug": "z88M2wwQ8FggV7p8Wu1b8LG",
+      "contextBlocks": [
+        "Term originated in [[zPFGhgNNtk6xv6qVdRJ1FVs:::Iverson - 1980 - Notation as a tool of thought]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

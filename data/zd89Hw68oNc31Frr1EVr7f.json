@@ -1,0 +1,36 @@
+{
+  "slug": "zd89Hw68oNc31Frr1EVr7f",
+  "title": "Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.",
+  "contentMarkdown": "# Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.\n\n```yaml\nreferenceArchiveUUID: \"ff57dd5d-27d7-40e8-813c-2ee17fb258f1\"\nfullTitle: \"The use of advance organizers in the learning and retention of meaningful verbal material.\"\nauthors: [\"David P. Ausubel\"]\n```\n\nThe authors gave an experimental group an [[zAkgXnwHwuvrTjaFM49S5P1:::Textbook problem sets aren’t great reading comprehension checks]]. A control group got additional background information relevant to the test passage. Students then studied a test passage and took an exam. Students in the experimental group performed better by roughly a half SD.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Adjunct questions",
+      "linkingNoteSlug": "zSoTbuyrXFnDHibaSeEzPRx",
+      "contextBlocks": [
+        "Less directly related: [[zd89Hw68oNc31Frr1EVr7f:::Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kintsch - 1994 - Text comprehension, memory, and learning",
+      "linkingNoteSlug": "zBHPw9pNzXjh84EutqH25o1",
+      "contextBlocks": [
+        "For example, he cites a study which compared advance organizers ([[zd89Hw68oNc31Frr1EVr7f:::Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.]])  organized so as to be consistent or inconsistent with a target text. Consistent organizers improve memory performance better, but inconsistent organizers produce much more improvement on inference tasks (i.e. learning)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Advance organizer",
+      "linkingNoteSlug": "zEKjyJzYTbKEVyuKwY89EVh",
+      "contextBlocks": [
+        "A learning aid which structures a topic under study by providing a high-level overview to “organize and anchor” the subsequent material. See e.g. [[zd89Hw68oNc31Frr1EVr7f:::Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zAkgXnwHwuvrTjaFM49S5P1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

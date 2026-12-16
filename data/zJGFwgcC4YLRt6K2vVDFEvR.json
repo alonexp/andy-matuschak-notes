@@ -1,0 +1,21 @@
+{
+  "slug": "zJGFwgcC4YLRt6K2vVDFEvR",
+  "title": "Forcing questions",
+  "contentMarkdown": "# Forcing questions\n\nFrom [[Michael Nielsen]], [[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]\n\n> I also impose on myself a set of aspirational goals, all variations on the idea of distilling the entire proof to one question and (simple) answer. The aim is to fill in the answers to questions having forms like:\n>\n> Q: In one sentence, what is the core reason a (complex) normal matrix is diagonalizable?\n>\n> And:\n>\n> Q: What is a simple visual representation of the proof that (complex) normal matrices are diagonalizable?\n>\n> I think of these question templates as boundary conditions or forcing functions. They’re things to aim for, and I try to write questions that will help me move toward answers. That starts with grazing, but over time moves to more structural questions about the proof, and about how elements fit together.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen",
+      "linkingNoteSlug": "zT8XEeFLdnpYheco8XxSicY",
+      "contextBlocks": [
+        "Michael aspires to end this phase with [[zJGFwgcC4YLRt6K2vVDFEvR:::Forcing questions]]: i.e. distilling the whole proof to one simple prompt—articulating its essence."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Michael Nielsen",
+    "zT8XEeFLdnpYheco8XxSicY"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

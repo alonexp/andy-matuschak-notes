@@ -1,0 +1,66 @@
+{
+  "slug": "zBcm1RNbzedjDMTt8rRxoWt",
+  "title": "Mass mediums mostly lack an authored time dimension beyond a day",
+  "contentMarkdown": "# Mass mediums mostly lack an authored time dimension beyond a day\n\nFilmmakers, composers, and playwrights carefully author the time dimension of their work. A pregnant pause, a slow-burn conflict, and an accelerando feel the way they do because of how they’re experienced by viewers over time. Those mediums express a few hours’ evolving experience—but what about days, months, years?  Cultural institutions often author their experiences over those time scales (e.g. multi-year religious coming-of-age rituals), but mass mediums rarely do. That’s an unfortunate limitation: mass mediums give authors enormous reach. (see also [[zGNVRh1q5gGeF88PbmYu4BB:::Enacted experiences are hard to distribute]])\n\nThis prospect is what I’m calling [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]].\n\n## Books have a longer time dimension, but it’s generally unauthored\n\nBooks often take weeks or months to read. But books almost never have an *authored* time dimension like that of films or plays. The days, weeks, and months aren’t usually specified by the author in the way the minutes are by a filmmaker. Lots of ideas take time to sink in: [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] aside, people must engage with them on many occasions before their real meaning becomes clear.\n\nConsider a real expert–apprentice relationship. The expert can introduce an idea, then observe it as it blooms in the apprentice over the ensuing weeks, perhaps referencing it a few times in various ways to nudge its evolution. Then after the apprentice has had enough time to thoroughly absorb the idea, the expert can introduce some consequence of that idea at a time when it’ll make the most impact. This isn’t just about the problems described in [[z2zCVix7FhroZGyufoXSXbx:::Most explanatory media make participants run their own feedback loops]]: the expert is curating the time component of the apprentice’s experience.\n\nBy contrast, if an author wants to introduce both an idea and some nuanced consequence of that idea, those points can only separated by pages in a book’s spine. Occasionally authors will write notes like “don’t read this chapter until…” but this approach is obviously quite limited.\n\n## Cohorted MOOCs introduce a longer time dimension, but it’s largely unauthored\n\nSome MOOCs begin at specific times, collecting students into cohorts who move through the syllabus together. If the course includes collaborative learning components, the shared timelines may meaningfully affect students’ experiences. But as far as I’ve seen, MOOC designers aren’t carefully authoring how that experience unfolds over weeks and months: they convene a group of people, then have them do mostly-time-independent things together over some period of time.\n\nMOOC instructional materials often “unlock” over time, but the material doesn’t meaningfully interact with that timeline. It’s generally more as if an author had written a complete book, but the publisher later decided to serialize it, mailing subscribers a chapter at a time for their convenience. Sure, there’s an experience over time—yet there’s no authorial intent. This arrangement leaves much on the table.\n\n### The Aro meditation course is written in a mass medium, has a multi-month authored time dimension\n\nBy contrast, consider Rinpoche and [[z83F29TWgrsqBb531bdQRFS:::David Chapman]]’s [Aro meditation course](http://aromeditation.org). It’s a sequence of 18+ emails, one automatically sent each week after you sign up. But the emails aren’t written like MOOC materials: the passing weeks are carefully woven into each letter. They spiral back, returning to earlier ideas as a refresher after a few weeks have passed. They intentionally leave space for concepts to sink in before returning several weeks later. They lean on the reader’s growing trust, which e.g. anyone still reading at the 3-month point must possess. This series of emails, simple as they are, feel like a much more profound evolution relative to books than MOOCs represent relative to traditional courses.\n\n## Games often have a longer authored time dimension\n\nGames with high replay value are explicitly designed with second, minute, hour, day, and month+ timelines. Casual games like Bejeweled make sure that new players experience success instantly. They’ll evolve to a qualitatively different “level” of play at the hour scale. They’ll introduce a feeling of progression over multiple days to keep players coming back every day. And they’ll layer on rare collectibles, meta-games, and advanced goals to keep the experience unfolding over months.\n\nLikewise, MOOGs like World of Warcraft carefully choreograph players’ incentives and environments to create a feeling of an ever-expanding horizon over many months. The design elements aren’t about a raw number of hours: they’re more about how the character of a play session changes from week to week.\n\nSome single-player narrative games take 50-100 hours to complete, but these are treated much like films: the experience doesn’t meaningfully involve the fact that days or weeks might be passing for the player.\n\nGames are unusual in this regard: [[z611NYK3NCXzSWMbdZmuqXK:::Dynamic mediums usually lack an authored time dimension]].\n\n---\n\nExcitingly: [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can be adapted to author an experience which unfolds over time",
+      "linkingNoteSlug": "zKRrv2DmKp3VyDEp3oXrKXQ",
+      "contextBlocks": [
+        "The medium creates a context in which readers repeatedly return to the author’s material. It should be possible to use that context to unfold an authored experience over time. This would be unusual in a mass medium: [[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Timeful text",
+      "linkingNoteSlug": "zAb9R6nYuTyN6PBC4rQY9aY",
+      "contextBlocks": [
+        "[[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]. This seems like a powerful authorial dimension to explore, as illustrated by e.g. [[zSNDTj75ULnYMo7pGm2Frg7:::Guided meditation apps are naturally spread over time]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic texts could be serialized in small sections over time, timed to reader recall",
+      "linkingNoteSlug": "zJaSxZHpWr5fq7vQtHUVuMp",
+      "contextBlocks": [
+        "One might incorporate the extended calendar schedule into one’s writing: if you know that the reader won’t reach chapter 5 until two months after chapter 1, that may significantly change the relationship authors develop with readers in their prose. ([[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "The format also allows its designers to author founders’ experience over a multi-month period, while [[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps are naturally spread over time",
+      "linkingNoteSlug": "zSNDTj75ULnYMo7pGm2Frg7",
+      "contextBlocks": [
+        "But a [[z4exmF6rnZTE9GjCnpFBKUT:::Guided meditation app]]’s experience is stretched out in time. Each day’s session can introduce some new idea: [[zC4sWYDcheVSeCxpQPA9w88:::Guided meditation apps bundle instruction with daily sessions]]. Intermittent repetition of old ideas can keep them active in the back of students’ minds until they’re ready to really engage with them. Rather than delivering a bound monograph on meditation, the ideas can be slowly unfurled (a kind of [[zAb9R6nYuTyN6PBC4rQY9aY:::Timeful text]]). This is an unusual property for a mass medium: [[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mass mediums are typically bad at helping people translate ideas to practice",
+      "linkingNoteSlug": "zHjz9JSan5WNzDR7MXxjLix",
+      "contextBlocks": [
+        "There’s an important disconnect between the experience of consuming the informational media and the experience of *doing* something with it. This is partially a temporal issue: the material needs to transcend the confined time period in which you read it ([[zBcm1RNbzedjDMTt8rRxoWt:::Mass mediums mostly lack an authored time dimension beyond a day]]). But there’s also a context issue here."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGNVRh1q5gGeF88PbmYu4BB",
+    "zAb9R6nYuTyN6PBC4rQY9aY",
+    "z4KScVkQCD2XmVwvSDUbZtn",
+    "z2zCVix7FhroZGyufoXSXbx",
+    "z83F29TWgrsqBb531bdQRFS",
+    "z611NYK3NCXzSWMbdZmuqXK",
+    "zKRrv2DmKp3VyDEp3oXrKXQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

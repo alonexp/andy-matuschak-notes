@@ -1,0 +1,31 @@
+{
+  "slug": "zDN6nH4MHc78Tq6opuSaRmw",
+  "title": "Backlit displays limit computers to interiors",
+  "contentMarkdown": "# Backlit displays limit computers to interiors\n\nLiving in California, we have so many perfect days. It would be so lovely to spend lots of time working outside, but computers’ backlit displays just don’t work in that context.\n\nI don’t need a whole workstation: I’d be thrilled if I could do even simple tasks like reading and writing documents outside. One could use physical documents, of course, but that excludes [[zCStysqNYgEuTWs1s1KFML7:::Computer-supported thinking]].\n\nE-ink displays are an exciting alternative, but they haven’t yet been used to seriously solve this problem. Even if considered only as a reading device, the Kindle fares terribly; see: [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]. [[zY3ztn1J5d9EJ1zDD9UZC36:::reMarkable]] is one promising (but unfortunately quite handicapped) attempt.\n\nThe [[zGg4pGq7kkLtuFzDPquqaHC:::Dasung Paperlike HD]] is a promising direction: just connect an e-ink display to your computer. There are also several e-ink Android tablets (notably from Boox), but I worry that the software stacks are still quite primitive.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Reading texts on computers is unpleasant",
+      "linkingNoteSlug": "z2bSwDuxY2Jbv1ntLKB3SL1",
+      "contextBlocks": [
+        "[[zDN6nH4MHc78Tq6opuSaRmw:::Backlit displays limit computers to interiors]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Vision Pro",
+      "linkingNoteSlug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "contextBlocks": [
+        "It is very pleasant taking AVP outside to my unfinished rooftop, where it’s ordinarily much too bright and glare-y to use a computer. Escaping [[zDN6nH4MHc78Tq6opuSaRmw:::Backlit displays limit computers to interiors]]! I could feel the sun and breeze on my skin while still reading sharp displays. Lovely."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCStysqNYgEuTWs1s1KFML7",
+    "z2bSwDuxY2Jbv1ntLKB3SL1",
+    "zY3ztn1J5d9EJ1zDD9UZC36",
+    "zGg4pGq7kkLtuFzDPquqaHC"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

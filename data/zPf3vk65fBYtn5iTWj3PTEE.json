@@ -1,0 +1,62 @@
+{
+  "slug": "zPf3vk65fBYtn5iTWj3PTEE",
+  "title": "Educational game",
+  "contentMarkdown": "# Educational game\n\nAn educational game is an authored experience which attempts to convey knowledge or values in a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], often motivating through emotional and aesthetic drives rather than explicit learning goals. The core design mechanism: [[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]].\n\nBut: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Because [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], people imagine that it’s possible to make a viable [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] which “teaches” specific skills. This usually doesn’t work for several structural reasons:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "A game is an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]], so in games like [[Braid]] (unlike in a naive [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]]), players don’t feel that they are being “taught.” Emotionally, their experience is that they’re constructing their own understanding, which can be intensely satisfying; see also [[zJxSaJaCeXZsY7pH2Q6t89t:::Enacted experiences can create intense personal connection to authored targets]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skill development in games is subservient to other intrinsically meaningful purposes",
+      "linkingNoteSlug": "zKt9wffdgJVT97ca4roAUWD",
+      "contextBlocks": [
+        "[[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] designers ignore this observation and make skill-building itself the primary purpose. Sometimes the player’s presented with some other ostensible purpose (“beat the high score!”), but that’s a thin veneer; it’s obviously not the primary consideration for the designers. These games subvert their own aims: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games try to teach through enacted experiences",
+      "linkingNoteSlug": "zB3bu9n53v6UCnqUYKxdAtG",
+      "contextBlocks": [
+        "Conceptually, the core mechanism [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] designers try to use is [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. They try to design game activities such that natural participation in the game environment produces an experience of *understanding.* At least instinctually, the underlying motivation for this circuitous approach to instructional design here is that [[zJxSaJaCeXZsY7pH2Q6t89t:::Enacted experiences can create intense personal connection to authored targets]]. In other words, they hope to “Make kids love learning!”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer is fundamentally an educational game",
+      "linkingNoteSlug": "zR6yKT7q1nZfQwYFy5Y3kqT",
+      "contextBlocks": [
+        "[[zAQzpA63fdnYZKr9MqkePR3:::The Primer’s goal is to produce creative, subversive youth]], but practically speaking, the activities in [[zCjT6omFavtr7Zx2S5do6qC:::The Young Lady’s Illustrated Primer]] have the same goals as an [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]]: building skills, instilling values, and conveying knowledge. The fundamental theory for both forms is that it’s possible to design activities which achieve those goals as an inevitable consequence of participation, without coercion ([[zQkR2gKvL12K9HCM5MFWaEV:::The Primer doesn’t appear to coerce its students]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anchored instruction",
+      "linkingNoteSlug": "zHZJPK2nrvAzRstzA6XdmoG",
+      "contextBlocks": [
+        "[[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] design often looks very similar to this."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRWEWHx4cQyqQWRh26gp7ad",
+    "zB3bu9n53v6UCnqUYKxdAtG",
+    "zUVBJdPc4kBud5fsLmPFpbw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

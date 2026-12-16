@@ -1,0 +1,26 @@
+{
+  "slug": "zXNJTso2rYMJdX9smdQVSF8",
+  "title": "Don’t make me think - Krug",
+  "contentMarkdown": "# Don’t make me think - Krug\n\nMostly focused on issues of (primarily-static) web design, but includes a solid overview of many important principles of information design and typography, presented clearly.\n\n---\n\nQ. Having explained that people don’t read web pages, don’t make optimal choices, and don’t actually figure out how things work, what memorable advice is given for an exasperated designer?\nA. “If your audience is going to act like you’re designing billboards, then design great billboards.” [☉](orbit://task/QrSoMmkURYesHmpr5MXiSA)\n\nBecause people are scanning—rather than reading—your web site, you should think about your work as if you’re designing a {billboard}. [☉](orbit://task/6VBSF1OwRfGz-Y_3pOgG0w)\n\nQ. How does Krug propose to resolve tensions between clarity and consistency?\nA. If you can make something significantly clearer by making it slightly inconsistent, choose in favor of clarity. [☉](orbit://task/MQz__Q3dQpWjnb2YzHFKNA)\n\nQ. Steve Krug’s counter-intuitive stance on minimizing clicks?\nA. Number of clicks doesn’t matter so long as each click is painless and feels like progress. [☉](orbit://task/_xmcTXZpRF-qa0Aiaqg2Aw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "There’s no “standard text” on user interface design",
+      "linkingNoteSlug": "zBUktBLEGNFkSQW9PfUm6Ct",
+      "contextBlocks": [
+        "[[zXNJTso2rYMJdX9smdQVSF8:::Don’t make me think - Krug]]: focused on web sites and info arch, not much discussion of interactive interfaces"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Books on user interface design",
+      "linkingNoteSlug": "zLRLMS1F877u3yfLGWGUcgS",
+      "contextBlocks": [
+        "[[zXNJTso2rYMJdX9smdQVSF8:::Don’t make me think - Krug]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

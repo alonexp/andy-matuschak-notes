@@ -1,0 +1,18 @@
+{
+  "slug": "zDpsCF3Z9r2FJ5KLG7fKtKN",
+  "title": "Educational technology",
+  "contentMarkdown": "# Educational technology\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Academic software interfaces generally aren’t suitable for serious use",
+      "linkingNoteSlug": "zEiXiw8qdUzdsEMemnwXn25",
+      "contextBlocks": [
+        "Particularly in the field of [[Human-computer interaction]] and [[zDpsCF3Z9r2FJ5KLG7fKtKN:::Educational technology]], academic work often involves creating software systems which instantiate the researchers’ ideas. This can work well for computational ideas, but when the ideas are about interfaces, these systems are typically executed at too low a fidelity to deeply understand their impact in authentic environments (contra [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "zNQV445UEcyLXVsRVgoVSfv",
+  "title": "Most people use notes as a bucket for storage or scratch thoughts",
+  "contentMarkdown": "# Most people use notes as a bucket for storage or scratch thoughts\n\nPeople don’t want to forget an idea or a conversation or a task or quote from a book, so they write it down in Evernote or something. What’s the purpose? Probably: “To make sure I don’t forget.\" Maybe: “Just writing it down helps me remember.”\n\nIn this conception, notes are a way to [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]], not to accumulate insight. The “real” work happens outside the notes; the notes are just a reference system which stores information which might help, or a write-once pile of “messy” thoughts (Khoe).\n\nThese are not [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. Most “storage-oriented” notes will never be useful again ([[zKGjQtsTKgscAoq271ZzKqw:::Most people take only transient notes]]). More importantly, this framing misses that it’s possible for  note-writing to *be* the “real” work ([[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]]). \n\n---\n\n## References\n\nKhoe, M.-L. (2016, December 21). Messy thought, neat thought. Retrieved September 17, 2019, from Khan Academy Early Product Development website: <https://klr.tumblr.com/post/154784481858/messy-thought-neat-thought>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen note-writing as fundamental unit of knowledge work",
+      "linkingNoteSlug": "zR6RRbCfY5rFkiimFnaJZKB",
+      "contextBlocks": [
+        "If you had to set one metric to use as a leading indicator for yourself as a knowledge worker, the best I know might be the number of [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] written per day. [[zUGqAeGGbJAMSucBQerZ9Nt:::Note-writing can be a virtuosic skill]], but [[zNQV445UEcyLXVsRVgoVSfv:::Most people use notes as a bucket for storage or scratch thoughts]] and [[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most people take only transient notes",
+      "linkingNoteSlug": "zKGjQtsTKgscAoq271ZzKqw",
+      "contextBlocks": [
+        "In contrast to [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], [[zNQV445UEcyLXVsRVgoVSfv:::Most people use notes as a bucket for storage or scratch thoughts]]. These are very convenient to write, but after a year of writing such notes, they’ll just have a pile of dissociated notes. The notes won’t have *added up* to anything: they’re more like fuel, written and discarded to help the author process their ongoing experiences."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My morning writing practice",
+      "linkingNoteSlug": "zHTevHGZQPu8QHpRhUmtsuK",
+      "contextBlocks": [
+        "As part of my [[zSve33D7x1qe5WUjojDcM9y:::My daily routine]], mornings are often spent writing and revising [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. This is typically the most challenging work I do all day, so I like to do it when I have the most clarity and focus. It’s not for “note-taking” in a traditional sense—writing down other people’s ideas, or recording things that happened—it’s for developing ideas. (i.e. [[zNQV445UEcyLXVsRVgoVSfv:::Most people use notes as a bucket for storage or scratch thoughts]] vs. [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Note-writing can be a virtuosic skill",
+      "linkingNoteSlug": "zUGqAeGGbJAMSucBQerZ9Nt",
+      "contextBlocks": [
+        "Most people don’t seem to take note-writing very seriously as a skill. For some, that’s because they see it as a simple utility (e.g. [[zNQV445UEcyLXVsRVgoVSfv:::Most people use notes as a bucket for storage or scratch thoughts]]). For others, their indifference may arise because they notice that [[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFuk9QqspNYHAgvzZc33ZGH",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zKGjQtsTKgscAoq271ZzKqw",
+    "zR6RRbCfY5rFkiimFnaJZKB"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "z2aivbS2NFosHESapexx7ZE",
+  "title": "Balaji Srinivasan",
+  "contentMarkdown": "# Balaji Srinivasan\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can surface “proof of memory” social signals",
+      "linkingNoteSlug": "zQLzzf8VcSgTHn75yiEU7mJ",
+      "contextBlocks": [
+        "A striking framing from [[z2aivbS2NFosHESapexx7ZE:::Balaji Srinivasan]]: “It’s like a way to track active installs for ideas.” <https://twitter.com/balajis/status/1291146642003906560>"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Early 2021 proof of memory experiment on 1729",
+      "linkingNoteSlug": "z7HFVGjcRSb5fAEEnsJyqak",
+      "contextBlocks": [
+        "In April 2021, I launched a low-stakes “proof of memory” experiment with [[z2aivbS2NFosHESapexx7ZE:::Balaji Srinivasan]], [on his bounty-centric blog, 1729](https://1729.com/quantum-computing-and-proof-of-memory/), based on the ideas described in [[zQLzzf8VcSgTHn75yiEU7mJ:::The mnemonic medium can surface “proof of memory” social signals]]. We offered $10 each to 100 people who read [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]] and collected all the prompts. Then we gave $100 to 10 people who actually kept up with the reviews for a month (defined as completing each review session within 72 hours after notification for a month)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

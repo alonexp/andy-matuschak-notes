@@ -1,0 +1,18 @@
+{
+  "slug": "zRvHriNAzfGL4Fkm1pWW3Va",
+  "title": "Julia Evans",
+  "contentMarkdown": "# Julia Evans\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Questions by Julia Evans",
+      "linkingNoteSlug": "z3iB7xdmj5jzrd8nsL9TsYN",
+      "contextBlocks": [
+        "[Questions](https://questions.wizardzines.com) is an unusual medium designed by [[zRvHriNAzfGL4Fkm1pWW3Va:::Julia Evans]] in which the form of the writing is a series of questions. If you’re reading a guide on Git commits, one example is “does git store file permissions?” The answer might help you realize that there was a detail you didn’t quite know (e.g. Git only stores the executable bit). You mark the answers where you learned something so that you might dive deeper into those bits."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

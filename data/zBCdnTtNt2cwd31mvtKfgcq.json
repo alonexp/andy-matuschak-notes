@@ -1,0 +1,9 @@
+{
+  "slug": "zBCdnTtNt2cwd31mvtKfgcq",
+  "title": "Converting EPUBs to PDFs",
+  "contentMarkdown": "# Converting EPUBs to PDFs\n\nIt’s a nightmare. Calibre produces poor and inconsistent results.\n\nOne approach that sort of works is to convert to DOCX and then to manually fix issues, then convert to PDF.\n\nThis produced vaguely acceptable results:\n\n    pandoc -f epub -t latex -V fontsize=12pt -V geometry:margin=1in -V pagestyle=empty -V geometry:paperwidth=7.3in -V geometry:paperheight=9.3in -o ~/Desktop/Harrison.pdf —pdf-engine=lualatex /Users/andym/Work/Archive/Inbox/The\\ Sunken\\ Land\\ Begins\\ to\\ Rise\\ Again_nodrm.epub \n\nIn the future I think I’ll avoid reading EPUBs if their PDFs aren’t available.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

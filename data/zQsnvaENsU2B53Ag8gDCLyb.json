@@ -1,0 +1,26 @@
+{
+  "slug": "zQsnvaENsU2B53Ag8gDCLyb",
+  "title": "Rewind",
+  "contentMarkdown": "# Rewind\n\n<https://rewind.ai>\n\nRecord my screen at all times; OCR it all; build a database; let me query it and rewind time. A nice conception.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dot",
+      "linkingNoteSlug": "zBmgU9c2rjvApZvTa68YfAr",
+      "contextBlocks": [
+        "The emphasis on memory strikes me as the right one. The logical conclusion of the conversational assistant modality seems surely to be an assistant which has panoptic information about you and your life. Probably we’ll end up letting these agents see everything we see, [[zQsnvaENsU2B53Ag8gDCLyb:::Rewind]]-style."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "The device’s responses to queries which include the word “I” or “my” are likewise enriched: “Have I been there before?” “Don’t my notes include something about this?” I imagine that many people will end up giving basically unlimited context about their lives to these models—e.g. via [[zQsnvaENsU2B53Ag8gDCLyb:::Rewind]], every piece of text I’ve ever viewed on a screen."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

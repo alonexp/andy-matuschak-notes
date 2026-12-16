@@ -1,0 +1,80 @@
+{
+  "slug": "zFUBZG5yY1aKJ4hpak2jWPA",
+  "title": "Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping",
+  "contentMarkdown": "# Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping\n\n```yaml\nreferenceArchiveUUID: \"93e39d07-50fc-4910-a281-eae3718ff188\"\nfullTitle: \"Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping\"\nauthors: [\"J. D. Karpicke\",\"J. R. Blunt\"]\n```\n\nExperiment comparing [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]] (invoking [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]) vs. retrieval practice (invoking [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) on memory. Like Karpicke and Smith (2012), this paper is also interested in whether the effects of retrieval practice seem to be *due to* elaborative encoding, or whether there’s some other process going on.\n\nThe experiment also demonstrates that retrieval practice promotes learning of conceptual knowledge—not just declarative knowledge.\n\nRetrieval practice produced better improved performance on various measures (recall, inference, short answer, even concept mapping!) compared to elaborative encoding.\n\nWorth noting that students *expected* concept mapping to be more effective than retrieval practice.\n\nUnfortunately, they don’t clearly document exactly what the students were studying, other than it was a “science text” and that in the second experiment, they used texts with enumeration structures and sequence structures.\n\n![](BearImages/752B874D-6277-4C25-9924-1BB73DD59159/37F858C0-EF1E-40A2-B6B5-0E32EFBAA5FC.png)\n![](BearImages/752B874D-6277-4C25-9924-1BB73DD59159/5E6B9A51-37AF-4517-8CE8-8F884C4F86E5.png)\n\nSome theorizing on mechanism:\n\n> There are several theoretical reasons to ex- pect that the processes involved in retrieving knowledge differ fundamentally from the pro- cesses involved in elaborative studying. During elaboration, subjects attain detailed representa- tions of encoded knowledge by enriching or increasing the number of encoded features, but during retrieval, subjects use retrieval cues to reconstruct what happened in a particular place at a particular time. In free recall, subjects must establish an organizational retrieval structure (23) and then discriminate and recover individ- ual concepts within that structure (24). Retrieval practice likely enhances the diagnostic value of retrieval cues, which refers to how well a cue spec- ifies a particular piece of knowledge to the exclu- sion of other potential candidates (25–27). Rather than multiplying or increasing the number of encoded features, which occurs during elaboration, retrieval practice may improve cue diagnosticity by restricting the set of candidates specified by a cue to be included in the search set (23, 25–27). Thus, mechanisms involved in retrieving knowledge play a role in producing learning.\n\nRelated: [[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]]\n\n[[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "[[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Elaborative encoding",
+      "linkingNoteSlug": "z9Uq4yzBT1QaBU8twwyvm7P",
+      "contextBlocks": [
+        "[[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding",
+      "linkingNoteSlug": "z799fHyRM3qXFTLeEXUZQV7",
+      "contextBlocks": [
+        "Related: [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "[[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]] demonstrates a substantial testing effect for conceptual questions."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice appears to be a more effective learning activity than elaborative encoding",
+      "linkingNoteSlug": "zEK6pjc61VLLZDNYssz7W7M",
+      "contextBlocks": [
+        "[[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog & Sweller - 2015 - Not New, but Nearly Forgotten",
+      "linkingNoteSlug": "zMjGz9ddgwjxadBRxQCnnWY",
+      "contextBlocks": [
+        "Element interactivity wasn’t actually a manipulated variable in the cited experiments. (But it was in [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]], which they marked as having low/medium element interactivity)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Does concept mapping involve implicit retrieval practice?",
+      "linkingNoteSlug": "z3J3QxG3TkZfqkKWTx9cBvi",
+      "contextBlocks": [
+        "Naively, I would expect this activity to evoke [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]], but [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]] find otherwise, and so does Kornell (2012) (as cited in [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2crTaHNqd6APCtmzXk7x6W",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z799fHyRM3qXFTLeEXUZQV7",
+    "z6d4D1bSzhdaGpnAKGBX3FT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

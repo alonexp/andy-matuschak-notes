@@ -1,0 +1,9 @@
+{
+  "slug": "zJLVqbW2XfgZXfmKKsbyhfj",
+  "title": "Leaky integrator",
+  "contentMarkdown": "# Leaky integrator\n\nA leaky integrator computes the {integral of an input} but gradually {leaks a small amount of input over time}. [☉](orbit://task/_gFDjmFeU0GSLGpiMNFNSA)\n\n![](BearImages/8C6442C3-E13B-410D-A2E8-B7A73FAB2206/AB3F7DF2-FAB1-48E3-8FAD-F6B9B4295A3F.png)\n\nQ. What’s the equation of a leaky integrator?\nA. $dx/dt = -Ax + C$ [☉](orbit://task/GPPu9aOsWHmZ71SLFridMw)\n\nQ. What is $A$ in the equation of a leaky integrator?\nA. The rate of the leak. [☉](orbit://task/Ywmb4udqU5i6WeCQG5ZN0A)\n\nQ. What is $C$ in the equation of a leaky integrator?\nA. The value of the input. [☉](orbit://task/oc07bCdSVey4_IcgtZ2Fmg)\n\nQ. If I suddenly change the input to a leaky integrator from 0 to 1, what’s the shape of the response?\nA. Rises quickly then asymptotes as the leak balances the input. [☉](orbit://task/St0BOLDjVb2ko5TawM_WRw)\n\nQ. If I suddenly change the input to a leaky integrator from 1 to 0, what’s the shape of the response?\nA. Falls according to an inverse exponential. [☉](orbit://task/CfWQMPEbWO6qhWx5uUA6JA)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "zLbcu9oqrVCF3qbVmHLQUnG",
+  "title": "Cal Newport",
+  "contentMarkdown": "# Cal Newport\n\nAuthor of various books on personal productivity and work culture. Also a professor of computer science at Georgetown, researching distributed systems.\n\nI’m curious: how effective is Cal *as a researcher*, as opposed to as a self-help author? As of early 2022, I see that he’s an associate prof with an endowment—the chair is a good sign. It’s hard to look into the impact of his academic work on Google Scholar because those papers are drowned out  by his pop stuff. Hard for me to evaluate the contributions myself—distributed systems aren’t my field.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Effective deep work depends on both time and intensity",
+      "linkingNoteSlug": "zWTgG8ddRz5h1WbNMYnrnqX",
+      "contextBlocks": [
+        "[[zY4QE4Q6NJpGZZh4Binv2xB:::Process over product]], and one solution is to focus on measuring inputs instead. Measuring the time spent on a problem is a good start (see e.g. notes on [[zUc2ssyE7CrHCFX57zhgpgx:::Pomodoro technique]]); measuring the time spent authentically, without distraction, is better; but really what matters is closer to “time multiplied by intensity”, as [[zLbcu9oqrVCF3qbVmHLQUnG:::Cal Newport]] observes in *Deep Work*."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

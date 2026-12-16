@@ -1,0 +1,132 @@
+{
+  "slug": "zKPm7dRfoX7TPXR9KvBCAeM",
+  "title": "Cognitive load theory",
+  "contentMarkdown": "# Cognitive load theory\n\nOriginated by [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]. See also [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]].\n\nQ. Central claim?\nA. limited WM capacity is the bottleneck for acquiring new knowledge [☉](orbit://task/lTTmSMvQRhaG0mm3wCJofA)\n\nFive principles of CLT: {information store}, {borrowing and reorganization}, {randomness as genesis}, {narrow limits of change}, {environmental organizing and linking} [☉](orbit://task/0907BigSSX6QTpKKyZ-mRQ)\n\n{information-store principle}: {people can store large amounts of info in LTM} [☉](orbit://task/DBP46pJeRkWQpeB7qvHGRw)\n\n{borrowing-and-reorganization principle}: {most new info stored in LTM comes from others (via speech, writing, observation), and is reorganized by combining with existing knowledge} [☉](orbit://task/y2ZOuTIFRHaZAS1wUapz_g)\n\n{randomness-as-genesis principle}: {when new knowledge can’t be gotten from others, we create it (inefficiently) during problem solving using trial and error} [☉](orbit://task/50qP-HZEQ5mGBzdMkJJpCw)\n\n{narrow-limits-of-change principle}: {new info is constrained because it must be processed in WM before storage in LTM} [☉](orbit://task/YLYB-i9HTyi5HTL9opVqXw)\n\n{environmental-organizing-and-linking principle}: {external environments provide triggers to use info from LTM to generate actions} [☉](orbit://task/aptYC7_rQGShJRQab24doQ)\n\nQ. How do schemas interact with the environmental organizing and linking principle?\nA. As a learner builds more complex schemas, triggers from the environment will bring more information (and more precise information) into WM. [☉](orbit://task/CtTQXOTJTjC5HaoKiJGemg)\n\nQ. Give some examples of “extraneous cognitive load”.\nA. distracting classroom; intrusive thoughts; interpreting complex problems without schemas [☉](orbit://task/dtqmfztfRSu1R6Yb8qcUxw)\n\n{split-attention effect}: {students learn more from one integrated source of information than from multiple sources distributed in time or space} [☉](orbit://task/smCK4ju-Rhax7wL7p0HJ1w)\n\nQ. Surprising primary conflict between the split-attention effect and other cognitivist findings?\nA. Integrating information from multiple sources requires more processing ([[Comprehension - Kintsch]]); difficulties seem desirable ([[Desirable difficulty]]) [☉](orbit://task/CiquJgEbQr6MXYq3JI_ISQ)\n\nQ. Two main factors which determine a task’s intrinsic cognitive load?\nA. Complexity of the task ([[Element interactivity]]) and the person’s prior knowledge (schemas) [☉](orbit://task/6kjD7qpiT32iNlDyCS4oRw)\n\nQ. What is germane cognitive load?\nA. Load caused by productive learning process—e.g. constructing (or re-construct) schemas. [☉](orbit://task/9vB-EQ-vR7u_S78_oplj-g)\n\nQ. When might one want to *increase* cognitive load?\nA. Increasing germane cognitive load can produce better performance, so long as total load remains below limit. (So one usually has to reduce extraneous load first.) [☉](orbit://task/FqFpejagTMesn_9KUimQiQ)\n\nQ. Give an example of an instructional intervention which would usefully increase germane cognitive load.\nA. (Assuming extraneous cognitive load is low) increase variability, which should produce better [[Transfer learning]]; see [[Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]]. [☉](orbit://task/dFWvsRMPQq6F6KhCT9mEFQ)\n\n## References\n\n*   [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]\n*   [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]\n*   [[zAfNBYHdvA9nVmVEJJy4WM1:::Paas & Van Merriënboer - 1994 - Instructional control of cognitive load in the training of complex cognitive tasks]]\n*   [[zMbuRKNDzLXba2nEcCa6MKV:::Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]]\n*   [[zBjmQuuhR8d1WsimXGX7srF:::Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design]]\n*   Sweller, J., van Merriënboer, J. J. G., & Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. Educational Psychology Review, 31(2), 261–292. <https://doi.org/10.1007/s10648-019-09465-5>\n*   Paas, F., & van Merriënboer, J. J. G. (2020). Cognitive-Load Theory: Methods to Manage Working Memory Load in the Learning of Complex Tasks. *Current Directions in Psychological Science*, *29*(4), 394–398. ~<https://doi.org/10.1177/0963721420922183>~\n\n### To read\n\nSweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. <https://doi.org/10.1007/978-1-4419-8126-4>\n\nSweller, J., van Merriënboer, J. J. G., & Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. Educational Psychology Review, 31(2), 261–292. <https://doi.org/10.1007/s10648-019-09465-5>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "Q. Relate the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] to intrinsic, extrinsic, and germane [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive scaffolding",
+      "linkingNoteSlug": "zWSH2QNUsrTGP4V15JBaaEv",
+      "contextBlocks": [
+        "Scaffolding is often discussed in the context of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and [[zQgeXp15RWkzyiUv9WQsLtA:::Cognitive apprenticeship]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Element interactivity",
+      "linkingNoteSlug": "zBk3AaWYp4spoTbc1f5aYvC",
+      "contextBlocks": [
+        "Originated in [[zBjmQuuhR8d1WsimXGX7srF:::Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design]]. A central concept of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "[[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] researcher, known for his role in introducing [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]].",
+        "Q. How was I introduced to the work of John Sweller?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "But see [[zMbuRKNDzLXba2nEcCa6MKV:::Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]] for an example which reconciles concern with transfer with a [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] framing"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills",
+      "linkingNoteSlug": "zMbuRKNDzLXba2nEcCa6MKV",
+      "contextBlocks": [
+        "Connections between [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] and [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]], along with [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+      "linkingNoteSlug": "zS33ebqMsefTfnh8cwgHYFR",
+      "contextBlocks": [
+        "[[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] makes more general predictions about learning being more difficult in these contexts, beyond memory limitations"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra",
+      "linkingNoteSlug": "zYHdLJ7TFdpcwGtqDChMNbm",
+      "contextBlocks": [
+        "The first paper to suggest [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] (AFAICT), by [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] and Graham Cooper. The paper predates [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] but its claims are clearly starting to point in that direction."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1985 - Intelligent Tutoring Systems",
+      "linkingNoteSlug": "zJVYdtDqVvFbBDaF1fbW5ZT",
+      "contextBlocks": [
+        "The authors claim that “many errors…are due to failures of working memory rather than to failures of understanding”, so the tutor “encode[s] on the computer screen much of the information that a student is likely to forget.” (See [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]; here Anderson differs from Sweller in that—as far as I can tell—there’s no discussion of abstraction or chunking as a mechanism to combat working memory limitations)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller - 1988 - Cognitive load during problem solving",
+      "linkingNoteSlug": "z9oJyCh2UgEHU1LrkqNGDxm",
+      "contextBlocks": [
+        "Foundational paper introducing [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] from [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]. Also central to the literature on the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]:",
+        "a few experiments from the nascent [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] literature are cited; I haven’t reviewed these yet; the main take-away is that when goals become less important in problem solving, students seem to acquire schemas more effectively "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design",
+      "linkingNoteSlug": "zBjmQuuhR8d1WsimXGX7srF",
+      "contextBlocks": [
+        "[[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] asks: what makes some problems harder than others? What makes some material harder to understand than other material? He suggests that [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] can help us understand."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "Theoretical summary integrating recent studies demonstrating a failure of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] in situations where [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] is high. They extrapolate to suggest that [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in general may be undesirable when element interactivity is high, by reasoning in terms of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and working memory availability. This logic may also explain the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Paas & Van Merriënboer - 1994 - Instructional control of cognitive load in the training of complex cognitive tasks",
+      "linkingNoteSlug": "zAfNBYHdvA9nVmVEJJy4WM1",
+      "contextBlocks": [
+        "The authors argue that instructional designers must find methods for achieving *instructional control of cognitive load*—“instruction should optimize the cognitive load ([[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]). For the training of complex cognitive tasks, that means that cognitive load should be substantially decreased.” This also would involve more directly measuring cognitive load, so that tasks can be refined. When cognitive load is high, “novices cannot pay attention to relevant problem characteristics necessary for learning”."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hartman et al. - 2022 - Improving student success in chemistry through cognitive science",
+      "linkingNoteSlug": "zQaw87ErFw4uiJSWdRUbTYg",
+      "contextBlocks": [
+        "This is a nice review of the [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] literature around learning, as specifically applied to the challenges of learning chemistry. The central thesis is based on [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]; the recommendations are largely [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] oriented; the implication is that [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPgXrAJFwMCMLBTZiKaPtvD",
+    "zD8D8PPRBDEFk3JeM2vaWrn",
+    "zYHdLJ7TFdpcwGtqDChMNbm",
+    "z9oJyCh2UgEHU1LrkqNGDxm",
+    "zAfNBYHdvA9nVmVEJJy4WM1",
+    "zMbuRKNDzLXba2nEcCa6MKV",
+    "zBjmQuuhR8d1WsimXGX7srF"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

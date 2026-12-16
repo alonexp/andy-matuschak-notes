@@ -1,0 +1,51 @@
+{
+  "slug": "zSKTbk3MzrCU4Dv9nFUrqS7",
+  "title": "What if the mnemonic medium were reframed as a means to engage more deeply with a text?",
+  "contentMarkdown": "# What if the mnemonic medium were reframed as a means to engage more deeply with a text?\n\nThe [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] encodes—in its name, even—its focus on helping readers build detailed memory of what they read. This is clearly quite helpful for platform knowledge ([[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]]), but detailed memory usually isn’t the primary goal for other genres of writing.\n\nIn thinking about [[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]], one approach is to use the prompts less as a means for building detailed memory and more as a means for prompting deeper engagement (a la [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]), not just during the reading experience but stretching through time ([[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]]).\n\nA related potential mechanism: [[zGZAVcDnNSnWF3oPLn2JmQp:::Embedded prompt templates may actively scaffold prompt-writing for mnemonic medium readers]]\n\n*“Bringing ideas into your orbit”*\n\n[[Using memory systems to memorize text passages - Michael Nielsen]] suggests some strategies for elaboration and deeper processing in the context of verbatim memorization.\n\n## References\n\nReminds me of [[Alec Resnick]]:\n\n> “I think the general question, “Given a moment of interest or resonance, how does one go deeper?” is a deeply underappreciated question compared to “How do we interest people in ideas we identify as deep?”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zSKTbk3MzrCU4Dv9nFUrqS7:::What if the mnemonic medium were reframed as a means to engage more deeply with a text?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium enable readers in genres outside platform knowledge?",
+      "linkingNoteSlug": "z6eSdsLVZLGWuR7m3WQGgAY",
+      "contextBlocks": [
+        "One framing that bears on this question: [[zSKTbk3MzrCU4Dv9nFUrqS7:::What if the mnemonic medium were reframed as a means to engage more deeply with a text?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Current conception of Orbit is overly memory-focused; where’s the poetry?",
+      "linkingNoteSlug": "zCTE5aQmFCnq5mXsDfMpe6B",
+      "contextBlocks": [
+        "[[zSKTbk3MzrCU4Dv9nFUrqS7:::What if the mnemonic medium were reframed as a means to engage more deeply with a text?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Using memory systems to memorize text passages - Michael Nielsen",
+      "linkingNoteSlug": "Using memory systems to memorize text passages - Michael Nielsen",
+      "contextBlocks": [
+        "References [research](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=noice+memory&btnG=) by Noice on actors’ and musicians’ memorization strategies through elaboration. Would be good to dig into that if I want to go deeper on verbatim memory, but also maybe for memory systems to support elaboration ([[zSKTbk3MzrCU4Dv9nFUrqS7:::What if the mnemonic medium were reframed as a means to engage more deeply with a text?]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zLgARWxc2xbGQP7LC3s1CSe",
+    "z6eSdsLVZLGWuR7m3WQGgAY",
+    "z5aepnaCuu6XiPqB4LgBDkH",
+    "zCQuiDgcNqncwB6pTvhdRWk",
+    "zGZAVcDnNSnWF3oPLn2JmQp",
+    "Using memory systems to memorize text passages - Michael Nielsen",
+    "Alec Resnick"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

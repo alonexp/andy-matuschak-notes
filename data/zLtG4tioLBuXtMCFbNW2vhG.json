@@ -1,0 +1,12 @@
+{
+  "slug": "zLtG4tioLBuXtMCFbNW2vhG",
+  "title": "Huh et al. - 2025 - Vid2Coach",
+  "contentMarkdown": "# Huh et al. - 2025 - Vid2Coach\n\n```yaml\nreferenceArchiveUUID: \"e908e04d-a6bc-41ba-9e7b-3c057fde995b\"\nfullTitle: \"Vid2Coach: Transforming How-To Videos into Task Assistants\"\nauthors: [\"Mina Huh\",\"Zihui Xue\",\"Ujjaini Das\",\"Kumar Ashutosh\",\"Kristen Grauman\",\"Amy Pavel\"]\n```\n\n<http://arxiv.org/abs/2506.00717>\n\nA creative pipeline transforms instructional videos into realtime augmented reality assistants. The test case is a cooking video for preparing eggs benedict, as performed by a blind and low-vision person. It’s intended as an accessibility-oriented intervention, but the approach seems like quite an interesting contribution in general for [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]]. Senior author [[Amy Pavel]].\n![](BearImages/A105DA2C-5C68-4E6E-A70F-DD702826332B/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z7vwT25ymfiJN9N4Dzp4uFd",
+    "Amy Pavel"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

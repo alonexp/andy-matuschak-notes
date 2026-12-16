@@ -1,0 +1,34 @@
+{
+  "slug": "zTqMd4acQkC6dmrigEhWoE",
+  "title": "Inspectional reading",
+  "contentMarkdown": "# Inspectional reading\n\n---\n\n## References\n\nAdler, M., & van Doren, C. (1972). *How to Read a Book*. Simon & Schuster, Inc.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Comprehension - Kintsch",
+      "linkingNoteSlug": "zES5WRczfGgXptmM9tSCwvy",
+      "contextBlocks": [
+        "I’ve just done [[zTqMd4acQkC6dmrigEhWoE:::Inspectional reading]] so far. Chapter 8 (on long-term short-term memory) seems particularly interesting and relevant to my work. The rest is probably a notch too low-level for my purposes, though it looks very interesting. Chapter 9 is quite relevant, too: it tries to provide a more mechanistic definition of deep and shallow understanding."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skillful reading is often non-linear",
+      "linkingNoteSlug": "zGyuqjqaSGWzT9ndJJVxiaw",
+      "contextBlocks": [
+        "Books are almost always written with highly linear structures, and the form of the medium itself encourages the reader to move through the text linearly. But skillful readers rarely read linearly. Sometimes they read with intention—looking for how the book can help them answer a specific question. Or they might do a sparse first pass to understand the book’s structure (see [[zTqMd4acQkC6dmrigEhWoE:::Inspectional reading]]). Or they might start with the index and focus on the most relevant \u0005\u0005\u0005passages."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Maintaining multiple reading positions is difficult when reading digitally",
+      "linkingNoteSlug": "zJ4k4feCLspoCid7C4mzmvL",
+      "contextBlocks": [
+        "When reading physical books (particularly during [[zTqMd4acQkC6dmrigEhWoE:::Inspectional reading]]), a skilled reader naturally maintains their reading position in multiple sections of the book simultaneously. \u0004For example, this might be a “stack” operation (keeping their place while referencing another), a “dog-earing” operation (accumulating a set of places to focus on; see Askwall), or a parallel reading operation (comparing several passages). Digital readers make this kind of operation very difficult."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

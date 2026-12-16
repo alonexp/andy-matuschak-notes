@@ -1,0 +1,30 @@
+{
+  "slug": "z6Dd9qGVLLBchS8R9wow4sk",
+  "title": "Conversations incorporating multiple discussants’ evergreen notes may promote collaborative sense-making",
+  "contentMarkdown": "# Conversations incorporating multiple discussants’ evergreen notes may promote collaborative sense-making\n\n[[z4RDymitJVXdYzjNgDYWqQK:::Evergreen notes can increase conversational bandwidth]], but something particularly interesting happens when multiple people have written [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] related to a single discussion topic. Instead of figuratively “comparing notes” on an idea conversationally, the discussants can *literally* compare notes around some idea. Each person will have factored their notes somewhat differently, so it usually won’t be possible to make a 1:1 correspondence—and that’s the whole point. Each person will approach the idea from a different angle, notice different implications, frame it within different contexts.\n\nThe instinct, then, is to actually connect the systems, but [[zHcouiwcynak2Xu5wh8FbFj:::Collaborative knowledge management systems tend to decay]].\n\nThis is mostly a theoretical observation: I haven’t had enough conversations like this to really understand them.\n\n---\n\n## References\n\nConversation with Ben Reinhardt, 2020-03-15\n\n*   Ben adorably calls this notion a “Zettelconversation.”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes can increase conversational bandwidth",
+      "linkingNoteSlug": "z4RDymitJVXdYzjNgDYWqQK",
+      "contextBlocks": [
+        "This effect is particularly striking when multiple people’s notes are involved: [[z6Dd9qGVLLBchS8R9wow4sk:::Conversations incorporating multiple discussants’ evergreen notes may promote collaborative sense-making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[z6Dd9qGVLLBchS8R9wow4sk:::Conversations incorporating multiple discussants’ evergreen notes may promote collaborative sense-making]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4RDymitJVXdYzjNgDYWqQK",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zHcouiwcynak2Xu5wh8FbFj"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

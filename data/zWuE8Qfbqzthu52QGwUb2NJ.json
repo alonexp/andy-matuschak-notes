@@ -1,0 +1,39 @@
+{
+  "slug": "zWuE8Qfbqzthu52QGwUb2NJ",
+  "title": "Rich understanding is about connection",
+  "contentMarkdown": "# Rich understanding is about connection\n\nSee e.g. [[zBHPw9pNzXjh84EutqH25o1:::Kintsch - 1994 - Text comprehension, memory, and learning]]; [[zEhhkJX9v4jSdcBx7X9Quxk:::Understanding by Design - Wiggins and McTighe]]; [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]].\n\nThis is in part about [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should encode ideas from multiple angles",
+      "linkingNoteSlug": "zEm3fU6X2i4YViURG8cd3Zx",
+      "contextBlocks": [
+        "Flashcards, like those of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], get a deservedly bad reputation in part because they remind people of rote school learning. People remember being forced to memorize isolated facts like the names of different categories of cloud—and they remember parroting back those answers without building any enduring understanding. Part of the problem is that [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]: you probably didn’t really care about learning that material. But that issue aside, these isolated exercises are particularly brittle because they develop knowledge which can only be used in one context, disconnected from broader conceptual frameworks and understandings: [[zWuE8Qfbqzthu52QGwUb2NJ:::Rich understanding is about connection]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should connect and relate ideas",
+      "linkingNoteSlug": "z3whk8UxFRFLgUQX9f7Fr2o",
+      "contextBlocks": [
+        "When using a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] to learn facts, the naive approach leads to learning a lot of facts in isolation: the name of a protein, the date of an event, the size of a physical constant. But because [[zWuE8Qfbqzthu52QGwUb2NJ:::Rich understanding is about connection]], it’s better to relate these facts to other ideas. This will both help you remember more reliably (due to [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]) but also help you develop a richer understanding that goes beyond simple facts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How does understanding happen?",
+      "linkingNoteSlug": "zLHGHDeu8NbfRM9vo9HUZPm",
+      "contextBlocks": [
+        "[[zWuE8Qfbqzthu52QGwUb2NJ:::Rich understanding is about connection]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBHPw9pNzXjh84EutqH25o1",
+    "zEhhkJX9v4jSdcBx7X9Quxk",
+    "zES5WRczfGgXptmM9tSCwvy",
+    "z9Uq4yzBT1QaBU8twwyvm7P"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

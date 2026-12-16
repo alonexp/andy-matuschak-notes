@@ -1,0 +1,103 @@
+{
+  "slug": "z26C6ing3sqiZMHRVFuT6xn",
+  "title": "Generation effect",
+  "contentMarkdown": "# Generation effect\n\nThe generation effect suggests that people are better able to remember material which they themselves generate, compared to material which they read or which is presented to them.\n\nFor instance, Slamecka and Graf (who coined the name for this effect in 1978) showed that memory performance was better when people had to generate a target word in an association pair (rhyme: wave / c??e) than when they read an association pair (rhyme: wave / cave).\n\nThis effect is sometimes equated with the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]: when students are asked to produce answers from memory (as in free recall tests), some part of the impact on recall may be due to the processing involved in generating the answers. But experiments by Karpicke and Zaromb (2010) suggest that the two effects are distinct and can be to some extent isolated. People who studied by trying to generating targets ended up with poorer recall than people who study by attempting to recall.\n\nKarpicke and Zaromb (2010) point to some references (which I’ve not yet read) that suggest the effect may be minimal in harder free recall tasks (contra the fourth and fifth experiments from Slamecka, which did indeed show only small effects):\n\n> Thus there is often no difference in free recall of read vs. generated lists, and in fact sometimes there is an advan- tage of reading over generating (e.g. Nairne et al., 1991; Schmidt & Cherry, 1989). The enhanced item processing that occurs in a pure list of generated items is not sufficient to counteract disrupted order processing and produce an advantage in free recall relative to a pure list of read items.\n\n## References\n\n[[zbtc1h8QyVdG8jeWLcPKuu:::Karpicke & Zaromb - 2010 - Retrieval mode distinguishes the testing effect from the generation effect]]\n\n[[zWvCEwYz4Uv1dMHXynq3H5w:::Slamecka & Graf - 1978 - The generation effect]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "The testing effect is generally measured to be more pronounced for production tests (short answer, essay) than for discrimination (multiple choice / true-false) (e.g. Kang et al, 2007). This may be due to the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-explanation effect",
+      "linkingNoteSlug": "zF9BD4B7W9MaknXXn3Uhvox",
+      "contextBlocks": [
+        "Presumably related to [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]], and [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kang et al. - 2007 - Test format and corrective feedback modify the effect of testing on long-term retention",
+      "linkingNoteSlug": "zTxLkeaWCdBHQYW73o5n6Ka",
+      "contextBlocks": [
+        "On the relationship to the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note maintenance approximates spaced repetition",
+      "linkingNoteSlug": "zWbMsEFW9LD4vsoVhaDcF4u",
+      "contextBlocks": [
+        "This isn’t an efficient spaced repetition, memory-wise: you’re not really taking advantage of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. But it does take advantage of something like the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], and it may be a useful lens to think about managing your attention across the corpus of ideas you accumulate over time. Specifically, this practice will encourage you to repeatedly give attention to past ideas which seem relevant to your present work. And because you may find yourself revising your notes on those past ideas, the attention may be quite effortful."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Karpicke & Zaromb - 2010 - Retrieval mode distinguishes the testing effect from the generation effect",
+      "linkingNoteSlug": "zbtc1h8QyVdG8jeWLcPKuu",
+      "contextBlocks": [
+        "Are the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] simply the same thing? They’re often equated, and indeed, I’d equated them in my own notes. This paper describes a series of experiments which attempt to demonstrate that a different underlying mechanism drives the two phenomena, and that retrieval practice has a greater impact on memory than generation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Slamecka & Graf - 1978 - The generation effect",
+      "linkingNoteSlug": "zWvCEwYz4Uv1dMHXynq3H5w",
+      "contextBlocks": [
+        "First paper reporting the distilled existence of the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] via a number of experiments."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "Theoretical summary integrating recent studies demonstrating a failure of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] in situations where [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] is high. They extrapolate to suggest that [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in general may be undesirable when element interactivity is high, by reasoning in terms of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and working memory availability. This logic may also explain the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Elaborative verbal rehearsal",
+      "linkingNoteSlug": "zUR6RM21Sa88cFDfC47svVv",
+      "contextBlocks": [
+        "[[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-graded spaced repetition memory systems are more efficient than machine-graded systems",
+      "linkingNoteSlug": "zTdvNo5ScxFo88ECREkzNjA",
+      "contextBlocks": [
+        "Some machine-graded systems dodge the input cost by making their prompts multiple-choice. But this transforms a generation task into a discrimination task—much less effective for memory encoding; see [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Writing one’s own spaced repetition prompts seems to promote understanding",
+      "linkingNoteSlug": "zL3dp2Zri9y1wHKC5NZNA53",
+      "contextBlocks": [
+        "Part of what’s going on here is likely the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]. See e.g. [[z3X7hMWZcQnyMdgNevS5BBq:::Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards]], which finds benefits of d=0.45 and d=0.29 for self-authored definition and application questions.",
+        "Related: [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most experimental psychology on learning involves people learning things they don’t care about",
+      "linkingNoteSlug": "zaDSgGYrcUSuQty6WSMm2H",
+      "contextBlocks": [
+        "Head-to-head relative effects, like the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]], are probably safer from this objection than absolute measures, like [[zAjmbn5vyb2HskGDLBBR3aP:::Pressley et al. - 1990 - Sometimes Adults Miss the Main Ideas and Do Not Realize It]]. But I’d expect the magnitude of relative effects often to attenuate when intrinsic interest is greater."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "zbtc1h8QyVdG8jeWLcPKuu",
+    "zWvCEwYz4Uv1dMHXynq3H5w"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "zG2RNJeLaP4i6rk3PF6aRzN",
+  "title": "Deck of cards as non-fiction medium",
+  "contentMarkdown": "# Deck of cards as non-fiction medium\n\nA fascinating medium I’d like to understand better. Some very interesting entrants:\n\n*   IDEO Method Cards\n*   The Art of Game Design: a Deck of Lenses\n*   [[zEN8hot27CioXgmohqQ86kE:::Oblique Strategies]]\n*   [[idk]]\n*   “Know Yourself” and other decks by The School of Life\n\nIs there a proper term for this medium?\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Oblique Strategies",
+      "linkingNoteSlug": "zEN8hot27CioXgmohqQ86kE",
+      "contextBlocks": [
+        "An instance of [[zG2RNJeLaP4i6rk3PF6aRzN:::Deck of cards as non-fiction medium]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Concept - linters and generative decks for design process",
+      "linkingNoteSlug": "zCZzdma17o1Yr527hT5wRZm",
+      "contextBlocks": [
+        "A “linter” framing can be tricky in design because heuristics are often fuzzy; “best practices” don’t always apply. A complementary framing might be a generative [[zG2RNJeLaP4i6rk3PF6aRzN:::Deck of cards as non-fiction medium]]. Example prompts might include:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zEN8hot27CioXgmohqQ86kE",
+    "idk"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "zDV9WUPTpX5MbZb4UJEwXr1",
+  "title": "People generally develop skills to a plateau and then stop",
+  "contentMarkdown": "# People generally develop skills to a plateau and then stop\n\nPeople build thousands of skills in their lives—chopping vegetables, reading books, handwriting, making a budget, etc. These skills usually don’t improve linearly over a person’s life. Instead, people focus on a skill for some initial period, then it reaches some “good enough” plateau, then it mostly stays there. Some significant later event might cause the skill to suddenly start improving again, but it’s generally a punctuated equilibrium.\n\nThis happens because [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. Once that plateau is reached, it takes renewed effort to keep making progress: [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. At that point, the extra effort may not be worth it, or it might not be clear how to improve. Or the possibility of improvement may not be *salient:* [[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]].\n\nPer Thorndike (1921, p. 178):\n\n> The main reason why we write slowly and illegibly, add slowly and with frequent errors, delay our answers to simple questions and our easy decisions between courses of action, …  forget people’s names and our own engagements, lose our tempers, and the like, is not that we are doing the best that we are capable of in that particular. It is that we have too many other improvements to make, or do not know how to direct our practice, or do not really care enough about improving, or some mixture of these three conditions.\n\nIt’s rarely the case that people are anywhere near their limit, or even that marginal improvement is terribly difficult. One fun example he cites: Aschaffenburg (1896) administered daily speed tests to experienced type-setters, and without any other inducement, observed them improve their speed each day.\n\nOne big manifestation of this observation: [[zMX9Lfuz8sGfDUivWZcyWT:::Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do]].\n\n---\n\n## References\n\nAschaffenburg, G. (1896). Praktische Arbeit unter Alkoholwirking [Work under the influence of alcohol]. *Psychologische Arbeit, 1*, 608–626\n\nEricsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review*, *100*(3), 363. [[Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance]]\n\n> In their classic studies of Morse Code operators, Bryan and Harter (1897, 1899) identified plateaus in skill acquisition, when for long periods subjects seemed unable to attain further improvements. (p. 365)\n\nThorndike, E. (1921). *The Psychology of Learning*. Teachers College, Columbia University.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Note-writing practices are generally ineffective",
+      "linkingNoteSlug": "zDfV5GX8kKScLkE8Dq1rFUk",
+      "contextBlocks": [
+        "In part because [[zUhd6Hb5dk35PPpnCHvd6bV:::Note-writing practices provide weak feedback]], people don’t even notice how ineffective their note-writing practices are. They develop some baseline level of note-writing skill and mostly stay there ([[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]]). Expert performance is not well-defined, so it’s not obvious that people aren’t performing well ([[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]). All this is true of other core knowledge work skills, too: [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Salience of improvement drives skill development",
+      "linkingNoteSlug": "zQeW31KRF1tk2zCPPGWc7UD",
+      "contextBlocks": [
+        "I suspect that this is one key reason why [[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]], and in particular why [[zMX9Lfuz8sGfDUivWZcyWT:::Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do]]. If you’ve never heard of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s probably not obvious that memory can be made a solved problem. If you’ve never heard of [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], it’s probably not obvious that [[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance",
+      "linkingNoteSlug": "zEkCRJXM9NYCXxzFoDaNhL",
+      "contextBlocks": [
+        "[[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge workers usually have no specific methods for developing ideas over time",
+      "linkingNoteSlug": "zQUKGy9JpHnWRDJh7X6yP9t",
+      "contextBlocks": [
+        "My intuition is that most knowledge workers develop ideas intuitively, often using tacit processes, but that the process is largely undirected and based on hope that insight emerges at some point. They generally develop some provisional methods and rarely work to subsequently improve them ([[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]]). I suspect that this is mostly because it’s not obvious that this is an improvable skill ([[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zALB77pBFKPZae7f5kD3ro1",
+    "zS1N4F9fUeMQ1kYHVAvwVAU",
+    "zQeW31KRF1tk2zCPPGWc7UD",
+    "zMX9Lfuz8sGfDUivWZcyWT",
+    "Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

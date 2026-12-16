@@ -1,0 +1,115 @@
+{
+  "slug": "zG1S2XhBhJa7PWeSkKna2Y2",
+  "title": "Deep collaborations between tool-makers and tool-users may support insight through making",
+  "contentMarkdown": "# Deep collaborations between tool-makers and tool-users may support insight through making\n\nOne of the key claims of [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] is that [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. But [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]], so it’s difficult to create powerful contexts for thinking thorough making. [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]. One approach is to closely pair a tool-maker with a tool-user. Ideally they’re deeply immersed in each other’s work, perhaps to the point that they can  produce (bad) original insight in their counterpart’s domain.\n\nThis approach also allows each person to remain focused and avoid switching costs: [[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]].\n\nMore on these collaborations:\n\n*   [[zJip1ikfjnqm8veu4GE4SmK:::Collaborations between tool-makers and tool-users depend on building effective “armories” of tool ideas]]\n*   [[z2MeZGv57tNcz5rh64ebSNz:::Collaborations between tool-makers and tool-users can best iterate via a sequence of different projects]]\n\n## References\n\n[[z435zhcckw5vv4gfxyURGBA:::Brooks - 1977 - computer \"scientist\" as toolsmith]]\n\n> A toolsmith-user pair has several advantages over a combined user-toolsmith person. First, the user is not distracted by tool-implementation issues and can keep his attention on the research problem. This focus on the end problem helps the tool-building. Second, the implementation of such a tool involves rather sophisticated data representations and operations, and the specialized technical knowledge of the computer scientist is very useful. GRIP-71, for example, offers the user two levels of specialized virtual computer, one for molecule manipulation, and an inner one specialized for abstract 3-D geometry. Third, the toolsmith functions as observer in each session to identify the user’s real hierarchy of goals and to see how these might be more easily reached.\n\nBrooks, F. P., Jr. (1994). The Computer Scientist as Toolsmith II [ACM Allen Newell Award Lecture]. SIGGRAPH.\n\n> How can working on the problems of another discipline, for the purpose of enhancing a collaborator, help me as a computer scientist? In many ways:\n> It aims us at relevant problems, not just exercises or toy-scale problems. \n> It keeps us honest about success and failure, so that we don’t fool ourselves so easily. \n> It makes us face the *whole*problem, not just the easy or mathematical parts. In computational geometry, for example, we can’t avoid the cases of collinear point triples or coplanar point quadruples. We can’t assume away ill-conditioned cases. \n> Facing the whole problem in turn forces us to learn or develop new computer science, often in areas we otherwise never would have addressed. \n> Besides all of that, it is just plain fun to look over the shoulders of those discovering how proteins work, or designing submarines, or fabricating on the nanometer scale. \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Insight through making",
+      "linkingNoteSlug": "z6JLcoBBGh7uKrgTiKLcPv2",
+      "contextBlocks": [
+        "[[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mental states of deep software development and deep research thinking are mutually exclusive",
+      "linkingNoteSlug": "z7RGGgVdDVHXkzJ6BVFKws8",
+      "contextBlocks": [
+        "This is one more reason why it might make more sense to collaborate: [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pixar’s movies and technology development act as coupled flywheels",
+      "linkingNoteSlug": "zB7bdhotesiTDgSjHwGr9i4",
+      "contextBlocks": [
+        "Related: [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great tool-makers are often not great tool-users, and vice-versa",
+      "linkingNoteSlug": "zHSk5HpDyrSWCMN669Sg4HU",
+      "contextBlocks": [
+        "So: [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Groups researching tools for thought need enough capacity to build prototypes suitable for serious work",
+      "linkingNoteSlug": "zYUNgBzgTATxnnNbzLFnuLF",
+      "contextBlocks": [
+        "[[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great creative work is usually the product of a single person",
+      "linkingNoteSlug": "zGm1rhtS9vQytd8WNb9TV1",
+      "contextBlocks": [
+        "This observation creates challenges for [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] because [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]; see [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collaborations between tool-makers and tool-users can best iterate via a sequence of different projects",
+      "linkingNoteSlug": "z2MeZGv57tNcz5rh64ebSNz",
+      "contextBlocks": [
+        "[[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]], but one practical obstacle for the tool-user’s work is that [[zFjTBdLjTRYsyoDyqyBEPNN:::It’s difficult to maintain emotional connection to a creative project across delays and breaks]]. The pair can learn plenty about their tool ideas as the tool-user deploys them in serious creative projects, but each project has limited scope for iteration."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collaborations between tool-makers and tool-users depend on building effective “armories” of tool ideas",
+      "linkingNoteSlug": "zJip1ikfjnqm8veu4GE4SmK",
+      "contextBlocks": [
+        "[[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]], and because the tool-user is driving the serious use in these collaborations, they’ll generally be the one to *instigate* the pair’s creative projects. That initial conception is often the result of semi-private tinkering. The pair’s division of responsibility will naturally focus the tool-user’s tinkering on the creative project itself, rather than unanswered questions in the tools. As the tool-user tinkers with ideas which might become new creative projects, they’ll mostly be incorporating tools that are mostly already “within grasp.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard for independent researchers to find full-time collaborators",
+      "linkingNoteSlug": "zWfTX3cjB1mFZhCJkFGu8aH",
+      "contextBlocks": [
+        "My tech circles are full of post-money people, but their skillsets are often duplicative rather than complementary (contra [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "2020-06-15 Patreon update - Armories for tool-maker / tool-user collaborations",
+      "linkingNoteSlug": "zWV2yPQUJWNm6MfbbxT1Tur",
+      "contextBlocks": [
+        "[[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adobe Photoshop",
+      "linkingNoteSlug": "z38y6P8ahLBTMx3NFBSWEAK",
+      "contextBlocks": [
+        "Photoshop is a good example of [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]: it was a collaboration between Thomas Knoll, a computer science graduate student, and his brother, John Knoll, an artist working on special effects at Industrial Light and Magic."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Corporate research lab practices",
+      "linkingNoteSlug": "zKHWU8WK3KKy9peGmq1nTwi",
+      "contextBlocks": [
+        "[[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z6JLcoBBGh7uKrgTiKLcPv2",
+    "z7EQ2nVGus5B1rS9CqT18g6",
+    "zHSk5HpDyrSWCMN669Sg4HU",
+    "zYUNgBzgTATxnnNbzLFnuLF",
+    "z7RGGgVdDVHXkzJ6BVFKws8",
+    "zJip1ikfjnqm8veu4GE4SmK",
+    "z2MeZGv57tNcz5rh64ebSNz",
+    "z435zhcckw5vv4gfxyURGBA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

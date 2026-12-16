@@ -1,0 +1,11 @@
+{
+  "slug": "z4fR8B2MwwTQ4VUGoDpWw43",
+  "title": "Olah et al. - 2020 - Zoom In",
+  "contentMarkdown": "# Olah et al. - 2020 - Zoom In\n\n```yaml\nreferenceArchiveUUID: \"c22b7352-992c-456b-b24f-4e548769847a\"\nfullTitle: \"Zoom In: An Introduction to Circuits\"\nauthors: [\"Chris Olah\",\"Nick Cammarata\",\"Ludwig Schubert\",\"Gabriel Goh\",\"Michael Petrov\",\"Shan Carter\"]\n```\n\n<https://distill.pub/2020/circuits/zoom-in/>\n\nBy [[Chris Olah]] et al.\n\nQ. What’s the rhetorical significance of “Zoom In” w.r.t. NN circuits?\nA. Parallels to microscopes, x-ray crystallography, etc allowing science to “zoom in.” [☉](orbit://task/1PSmfQW3STSXwVNv-K0sYQ)\n\nQ. What is meant by the view that features in neural networks correspond to *directions?*\nA. Think of a feature as a direction vector formed by linearly combining the neurons in a layer. [☉](orbit://task/r7__2oEMSFCaEBHkZsB7iw)\n\nQ. What is meant by a “circuit” in a neural network?\nA. A computational subgraph: features and the edges between them. [☉](orbit://task/YD_6hQ3fRdi8B5Ux2xS7xQ)\n\nQ. What’s a polysemantic neuron?\nA. Neuron which responds to multiple unrelated inputs. [☉](orbit://task/aLREbczdRzmlFgJ7KMNVoA)\n\nQ. What three circuit-based arguments support the claim that units in InceptionV1 mixed3b are curve detectors?\nA. Reading the weights off the circuit; their downstream use (circles, spirals); re-creatable with hand-written circuits. [☉](orbit://task/HXi02HEsQ4Wd0IdXfR0DFg)\n\nFour non-circuit-based arguments support the claim that units in InceptionV1 mixed3b are curve detectors: {visualizing the feature (by optimizing input) produces curves}; {training set images which maximize firing are curves}; {they respond as expected to synthetic examples}; {their response is jointly tuned with adjacent orientations’ curve detectors}. [☉](orbit://task/rea8IEWCSKiY8y8R42L0-w)\n\nQ. What is the universality claim?\nA. Analogous features and circuits form across models and tasks. [☉](orbit://task/KOAmZPwDSo-qx6AsxtneaA)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "Chris Olah"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

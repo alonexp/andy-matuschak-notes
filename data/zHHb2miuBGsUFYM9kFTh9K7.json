@@ -1,0 +1,26 @@
+{
+  "slug": "zHHb2miuBGsUFYM9kFTh9K7",
+  "title": "End-user programming",
+  "contentMarkdown": "# End-user programming\n\nQ. Appeal to the history of literacy from [[2022-09 Fey Computer Festival]]?\nA. Imagine if only 1 in 400 people oculd write! All the literature and art and producitvity which would remain unwritten… [☉](orbit://task/moc07YuySsOKQN81RpL3ug)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Weiser - 1999 - computer for the 21st century",
+      "linkingNoteSlug": "zC19qWHvd5Ln8mauXu5HDoP",
+      "contextBlocks": [
+        "[[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]’s aims substantially overlap, though it’s less interested in putting the computation in the physical objects, and it has various other additional goals ([[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]], [[zHHb2miuBGsUFYM9kFTh9K7:::End-user programming]], etc)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Engraft",
+      "linkingNoteSlug": "zUZsaw2x7vYRLs25VYndWsm",
+      "contextBlocks": [
+        "One way to think about the “live programming” problem space is in terms of augmenting traditional programmers, helping them see and work more effectively. But the first example, “Randompedia”, is motivated by a non-programmer artist wanting to make a custom web site. This sounds a lot like “[[zHHb2miuBGsUFYM9kFTh9K7:::End-user programming]]” to me! How do you parse the difference between the aspirations of live programming and end-user programming, both generally, and for your project in particular?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

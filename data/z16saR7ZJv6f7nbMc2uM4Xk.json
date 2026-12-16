@@ -1,0 +1,37 @@
+{
+  "slug": "z16saR7ZJv6f7nbMc2uM4Xk",
+  "title": "Distributed web",
+  "contentMarkdown": "# Distributed web\n\nThe WWW, as originally designed, centers on URLs, which are designed to describe how to access data at “well-known” locations, owned by fixed entities.\n\nThis arrangement causes durability issues, because the entities maintaining the servers at those addresses shift and decay. The arrangement also introduces privacy issues, since whatever organization controls that server also necessarily knows about all your traffic to it.\n\nThese are the classic distributed web arguments—a mixture of libertarian and archivist tendencies. I’m interested in a weird different frame, though: escaping maintenance responsibilities! If I want to experiment with a web-based application which other people can use, I’m implicitly committing to running and maintaining servers and that domain name, indefinitely. Even if I open source the system, it doesn’t help others very much, since they’d need to deploy and maintain their own parallel servers if they want to run their own! And then there’s potentially a challenging data-porting story between the services. I think this state of affairs suppresses experimentation and iteration.\n\n## Elements of the distributed web\n\n*   Distributed storage\n    *   “Disk”\n    *   IPFS\n    *   Not truly distributed, but pursuing many of the same goals: [[zWESrVASnr33aH3V86WHora:::Solid (self-hosted web storage architecture)]]\n    *   Application-level\n    *   [Ceramic](https://blog.ceramic.network/ceramic-network-clay-testnet)\n    *   [ThreadDB](https://docs.textile.io/threads)\n    *   Indexing\n    *   [The Graph](thegraph.com)\n*   [[zUJyUCSCqwJktucjSru765k:::Distributed identity system]]\n*   Compute?\n*   Notification systems?\n*   DNS bridging?\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Solid (self-hosted web storage architecture)",
+      "linkingNoteSlug": "zWESrVASnr33aH3V86WHora",
+      "contextBlocks": [
+        "This project tries to solve the problem described in [[Cloud software encourages data to be siloed in the application]]. There are some key differences between this architecture and [[z16saR7ZJv6f7nbMc2uM4Xk:::Distributed web]] storage paradigms. Solid’s approach is more like *indirected* storage than *distributed* storage. Your “pod” is still stored on some single server, and you provide that well-known URL to relying parties for storage access."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Distributed identity system",
+      "linkingNoteSlug": "zUJyUCSCqwJktucjSru765k",
+      "contextBlocks": [
+        "A key problem to solve for the [[z16saR7ZJv6f7nbMc2uM4Xk:::Distributed web]] is identity. Instead of signing up with a user name and password stored in some central server, users must be able to associate their data with some stable identity which they can prove they own."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloud software architectures encourage user data siloing",
+      "linkingNoteSlug": "z8SJfaDYKU4mtqkzdfDtM8V",
+      "contextBlocks": [
+        "This is the main problem [[zUQKBZwUMVLRY6T5Q1h4oGo:::Tim Berners-Lee]] is trying to solve with [[zWESrVASnr33aH3V86WHora:::Solid (self-hosted web storage architecture)]]. The [[z16saR7ZJv6f7nbMc2uM4Xk:::Distributed web]] also attempts to solve this problem."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWESrVASnr33aH3V86WHora",
+    "zUJyUCSCqwJktucjSru765k"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

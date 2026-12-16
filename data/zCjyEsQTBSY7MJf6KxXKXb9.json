@@ -1,0 +1,48 @@
+{
+  "slug": "zCjyEsQTBSY7MJf6KxXKXb9",
+  "title": "Traditional spaced repetition memory prompts are atomized",
+  "contentMarkdown": "# Traditional spaced repetition memory prompts are atomized\n\nThe prompts in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] are an unordered, unstructured set. Each prompt is intentionally quite fine-grained and atomic, since that’s what seems to work best for effective memorization (([[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]). But this lack of structure creates a feeling of wandering through a forest, able to see only one leaf at a time.\n\nIn some domains, this type of atomization is appropriate. For instance, if you’re studying hiragana, or a large set of foreign-language vocabulary, the inter-prompt structure may not be terribly meaningful—you really do have a huge sack of atoms to memorize.\n\nBut in other domains—say, physics or math—the atoms only have meaning as part of a broader structure. When prompts in these domains work well, I suspect it’s because they’re hanging on some invisible, broader structure that’s already in the reviewer’s head.\n\nThis atomization is the primary reason that [[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]]. It also limits their suitability for long-term personal notes: [[zMXZQANJPzCDUFPrUAYAFrn:::Existing spaced repetition systems discourage evergreen notes]].\n\nSee also: [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts",
+      "linkingNoteSlug": "z8e98xn7t5QNHr5cf8oqjbJ",
+      "contextBlocks": [
+        "But these designs also de-emphasize interleaved review ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]), focusing on the task of helping readers save prompts they find interesting to review later. I worry that the interleaved review may actually be quite important to the effect described in this note. Without it, the prompts saved while reading may feel atomized, similar to those in downloadable SRS decks: [[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts alone are a poor communications medium",
+      "linkingNoteSlug": "zHV9RymMTYzjYv8ioA3xaAs",
+      "contextBlocks": [
+        "[[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]. Each little prompt must stand on its own, presentable in any order at any time. But that makes it difficult to use the prompts to effectively communicate an idea which is itself highly structured and ordered. In practice, ideas generally depend on other ideas, and emotional salience requires relating those ideas to a meaningful larger whole (contra [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]). Narrative excels in these regards ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Existing spaced repetition systems discourage evergreen notes",
+      "linkingNoteSlug": "zMXZQANJPzCDUFPrUAYAFrn",
+      "contextBlocks": [
+        "Though notes in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] are atomic in the same way as [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]), they’re in many ways *too* atomized ([[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]). The form discourages incremental synthesis and distillation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "They’re so atomized as to make it very difficult to see the whole. ([[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]], vs. [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zFgK9ArxAXq57iMukRsVVE9",
+    "zHV9RymMTYzjYv8ioA3xaAs",
+    "zMXZQANJPzCDUFPrUAYAFrn",
+    "z8e98xn7t5QNHr5cf8oqjbJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

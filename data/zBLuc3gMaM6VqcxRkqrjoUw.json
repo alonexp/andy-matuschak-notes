@@ -1,0 +1,29 @@
+{
+  "slug": "zBLuc3gMaM6VqcxRkqrjoUw",
+  "title": "Argument maps",
+  "contentMarkdown": "# Argument maps\n\nArgument maps are a structured visual representation of a set of statements, their supporting/undercutting arguments, the evidence for those arguments, and so on.\n\n*   [[zG9M5sBxRsydq5tyQCYP5D1:::Kialo]] is a polished wiki-style argument map platform\n*   [[zDFYqgNK4VArEm2sXBPitGR:::Argdown]] is a modified Markdown syntax which can render argument maps\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Argdown",
+      "linkingNoteSlug": "zDFYqgNK4VArEm2sXBPitGR",
+      "contextBlocks": [
+        "Markdown syntax which can produce [[zBLuc3gMaM6VqcxRkqrjoUw:::Argument maps]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kialo",
+      "linkingNoteSlug": "zG9M5sBxRsydq5tyQCYP5D1",
+      "contextBlocks": [
+        "Collaborative [[zBLuc3gMaM6VqcxRkqrjoUw:::Argument maps]] web platform. <https://www.kialo.com>"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zG9M5sBxRsydq5tyQCYP5D1",
+    "zDFYqgNK4VArEm2sXBPitGR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

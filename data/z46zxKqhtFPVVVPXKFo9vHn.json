@@ -1,0 +1,37 @@
+{
+  "slug": "z46zxKqhtFPVVVPXKFo9vHn",
+  "title": "MIT Media Lab",
+  "contentMarkdown": "# MIT Media Lab\n\n*   [[z7Q7BrrK6K4HAbX7hrNBgdF:::Hiroshi Ishii]]: Tangible Media Group\n*   [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]]: Fluid Media Group\n*   Mitch Resnick: Lifelong Kindergarden\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmental",
+      "linkingNoteSlug": "zQjRoZhSh3GTHgNt8HUf1Eb",
+      "contextBlocks": [
+        "Co-founder: [Tomás Vega](https://twitter.com/tomasmas), formerly of [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]]’s group at [[z46zxKqhtFPVVVPXKFo9vHn:::MIT Media Lab]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AlterEgo",
+      "linkingNoteSlug": "z9qN9FXjeUS42C3a1DkbihC",
+      "contextBlocks": [
+        "Surface electromyography-based [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] project by [[zDaBAuDF7bsCxaRcrAMnRN6:::Arnav Kapur]], in [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]]’s group at [[z46zxKqhtFPVVVPXKFo9vHn:::MIT Media Lab]]. First publication in 2018. Its key innovation (AFAICT) is to bring contemporary deep learning practices to the EMG signal processing."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Arnav Kapur",
+      "linkingNoteSlug": "zDaBAuDF7bsCxaRcrAMnRN6",
+      "contextBlocks": [
+        "Graduate student with [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]] at [[z46zxKqhtFPVVVPXKFo9vHn:::MIT Media Lab]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7Q7BrrK6K4HAbX7hrNBgdF",
+    "zFGxUhgWwhyY43iWCakDHKk"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

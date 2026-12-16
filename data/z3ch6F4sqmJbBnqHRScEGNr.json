@@ -1,0 +1,38 @@
+{
+  "slug": "z3ch6F4sqmJbBnqHRScEGNr",
+  "title": "Retrieval-augmented generation",
+  "contentMarkdown": "# Retrieval-augmented generation\n\nMore or less a workaround for the context window limitations of today’s [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]]: given the context of the conversation, fetch the most relevant information (from a too-large set of tokens) and supply it along with the request.\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Dot",
+      "linkingNoteSlug": "zBmgU9c2rjvApZvTa68YfAr",
+      "contextBlocks": [
+        "“Memory”: supplies context for conversation through information from previous conversations, presumably through [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "The primary interaction pattern with the device is to press and hold its face plate, and to speak a query aloud. What distinguishes this interaction from Siri and its ilk? The query is evaluated not via POFAI-style heuristic trees, but rather via GPT-3.5 and [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]], with [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]] through appropriate contextual information like location and user data (calendar, messages, contacts, recent queries, etc). It also appears to implement something like the [[zBzzyxdsc9WbM8NrdPtgDuK:::Reason+Act pattern]], so that for instance information about music or specific locations can be supplied to response generation; the model can output action plans which include things like sending a message, playing a song, and so on.",
+        "Actions begin with natural-language queries, so there’s no traditional home screen or app switcher. Instead, the device appears to use something closer to the [blackboard pattern](https://en.wikipedia.org/wiki/Blackboard_%28design_pattern%29): various services can supply information and actions to the query, as contextually appropriate (again, presumably through a combination of [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]] and something like the [[zBzzyxdsc9WbM8NrdPtgDuK:::Reason+Act pattern]]). ",
+        "But a much more interesting difference is the way you can use words like “this”. “How much protein is in this?” “What’s the best way to get to the meeting this afternoon?” “When was this park built?” You can *point* to things, or times, or places, or things, and the device’s sensors and prior activity surface the context necessary to make answers possible via [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "DSPy",
+      "linkingNoteSlug": "zGnNuxhdDYDNevzV3dDSm12",
+      "contextBlocks": [
+        "For example, if you use [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]] or [[z4wArCCX2McNMcxRTWKgSzH:::Chain-of-thought reasoning]], those intermediate outputs won’t be included in the few-shot demos."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

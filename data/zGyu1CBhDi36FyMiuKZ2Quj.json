@@ -1,0 +1,34 @@
+{
+  "slug": "zGyu1CBhDi36FyMiuKZ2Quj",
+  "title": "Fox et al. - 2020 - Towards a dynamic multiscale personal information space",
+  "contentMarkdown": "# Fox et al. - 2020 - Towards a dynamic multiscale personal information space\n\n```yaml\nreferenceArchiveUUID: \"b8ac86cd-ae17-4db1-ab70-9830f3bf8149\"\nfullTitle: \"Towards a dynamic multiscale personal information space: beyond application and document centered views of information\"\nauthors: [\"Amy Rae Fox\",\"Philip Guo\",\"Clemens Nylandsted Klokmose\",\"Peter Dalsgaard\",\"Arvind Satyanarayan\",\"Haijun Xia\",\"James D. Hollan\"]\n```\n\nA manifesto of sorts. Rare in academic [[Human-computer interaction]]! The authors argue that “we lack a cognitively convivial space for intellectual work” and insist that “information should be lively, helpful, responsive, and enjoyable to interact with.” This is only possible “if information transcends applications and has the flexibility to dynamically alter its representation to support the changing state of a task as it evolves.”\n\nThe authors envision information which:\n\n*   carries behavior (i.e. [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]])\n*   can be spatialized]\n*   can be presented in multiple representations and multiple levels of abstraction (a la [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]])\n*   carries context of its activity\n*   comports with [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]] notions, e.g. “instrumental interaction”\n\nThey suggest that they’re going to develop environments “operating according to empirically-grounded principles of behavior”, but I don’t think the cogsci is strong enough to be a high-order guiding bit here.\n\nA few favorites among the authors: [[Philip Guo]], [[zJa6rMP7uRwsVXGjrh8BR5S:::Peter Dalsgaard]], [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "[[zGyu1CBhDi36FyMiuKZ2Quj:::Fox et al. - 2020 - Towards a dynamic multiscale personal information space]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Malleable software",
+      "linkingNoteSlug": "zGL5Kx3PXVwb6b8h2xUKqNd",
+      "contextBlocks": [
+        "[[zGyu1CBhDi36FyMiuKZ2Quj:::Fox et al. - 2020 - Towards a dynamic multiscale personal information space]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction",
+    "zHYYdRPrLvyWy4xxXpNn4kE",
+    "z6dYBNwwiFPkvUXRzhWGyQm",
+    "zGL5Kx3PXVwb6b8h2xUKqNd",
+    "Philip Guo",
+    "zJa6rMP7uRwsVXGjrh8BR5S",
+    "zHjCNQ5JvPCd1Htwo38ChLf"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

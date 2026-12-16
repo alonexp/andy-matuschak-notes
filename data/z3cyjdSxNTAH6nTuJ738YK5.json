@@ -1,0 +1,26 @@
+{
+  "slug": "z3cyjdSxNTAH6nTuJ738YK5",
+  "title": "Ericsson & Kintsch - 1995 - Long-term working memory",
+  "contentMarkdown": "# Ericsson & Kintsch - 1995 - Long-term working memory\n\n```yaml\nreferenceArchiveUUID: \"c0de205d-8e7b-43a6-bd18-40227aa74d0b\"\nfullTitle: \"Long-term working memory\"\nauthors: [\"K. Anders Ericsson\",\"Walter Kintsch\"]\n```\n\n==to read==\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "We have limited working memory, but those limits don’t really apply to long-term memory (see [[z3cyjdSxNTAH6nTuJ738YK5:::Ericsson & Kintsch - 1995 - Long-term working memory]]); when relying on working memory to solve a problem, we can’t actually learn; see author [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]’s articles e.g. [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology",
+      "linkingNoteSlug": "zGUDT5KyGRkfacvBktdXj26",
+      "contextBlocks": [
+        "Much of this is repeated from [[z3cyjdSxNTAH6nTuJ738YK5:::Ericsson & Kintsch - 1995 - Long-term working memory]], which itself has quite a lot in common with [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

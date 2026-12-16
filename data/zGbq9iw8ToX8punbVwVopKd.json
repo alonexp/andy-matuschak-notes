@@ -1,0 +1,22 @@
+{
+  "slug": "zGbq9iw8ToX8punbVwVopKd",
+  "title": "Protocol Labs",
+  "contentMarkdown": "# Protocol Labs\n\nEntity created by [[Juan Benet]] to operationalize [[z6M8yZZQxfSchkh2Lh3jfsX:::IPFS]] and Filecoin, now grown to include a substantial research lab, led by [[zLPVdmydK8QhsiLoAct1FQf:::Evan Miyazono]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evan Miyazono",
+      "linkingNoteSlug": "zLPVdmydK8QhsiLoAct1FQf",
+      "contextBlocks": [
+        "Director of research at [[zGbq9iw8ToX8punbVwVopKd:::Protocol Labs]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Juan Benet",
+    "z6M8yZZQxfSchkh2Lh3jfsX",
+    "zLPVdmydK8QhsiLoAct1FQf"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

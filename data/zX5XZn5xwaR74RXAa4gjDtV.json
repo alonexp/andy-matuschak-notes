@@ -1,0 +1,32 @@
+{
+  "slug": "zX5XZn5xwaR74RXAa4gjDtV",
+  "title": "Pooja Agarwal",
+  "contentMarkdown": "# Pooja Agarwal\n\nCognitive psychologist at WUStL with many papers on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]; also does science communications work evangelizing same.\n\n*   [[zXj6XXj1iJWsmHHKTCdNa1H:::Agarwal et al. - 2008 - Examining the testing effect with open- and closed-book tests]]\n*   [[zRWFTbAvXoJTcRYxrhJoHBw:::Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity]]\n*   [[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]\n*   [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning",
+      "linkingNoteSlug": "zV1xNteVY4otyHP5gCcanVN",
+      "contextBlocks": [
+        "A systematic review from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] and colleagues examining “apples-to-apples” comparisons of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] versus “business as usual” practice in classroom, typically lecture, but including any activities which don’t qualify as retrieval (including [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]], see [[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]). Highly focused on single-measure quantitative outcomes. Covers 50 experiments across 37 publications."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+      "linkingNoteSlug": "zCAASkbEEbYcDdG49n1HKVi",
+      "contextBlocks": [
+        "This paper from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] questions the sequentiality of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]], contra e.g. [[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]. Provides evidence around [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zXj6XXj1iJWsmHHKTCdNa1H",
+    "zRWFTbAvXoJTcRYxrhJoHBw",
+    "zCAASkbEEbYcDdG49n1HKVi",
+    "zV1xNteVY4otyHP5gCcanVN"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

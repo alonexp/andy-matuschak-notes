@@ -1,0 +1,66 @@
+{
+  "slug": "zR5H2t4iYJECveXmu1DnYvS",
+  "title": "The initial mnemonic medium is implicitly authoritarian in premise",
+  "contentMarkdown": "# The initial mnemonic medium is implicitly authoritarian in premise\n\nThe [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], as presented in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] (and in [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s initial versions), asks readers to bind themselves tightly to the author, memorizing all their key points in the form they’re presented. This is a significant request, and it’s one which only makes sense when readers are willing to fully defer to the author’s authority, not just on the details of the content, but also on the question of what deserves (recurring) attention.\n\nMechanically:\n\n*   readers are expected to interact with all questions:\n    *   you can’t skip a question in the middle of a set (only the entire set)\n    *   you can’t delete or disable a question once it’s “collected”\n    *   the progress mechanics assume you’re trying to collect all the questions and “penalize” you if you don’t\n*   questions are not modifiable\n    *   readers can’t add their own questions or situate them relative to their own thinking\n\nIt’s a powerful stance to take when that really is the reader’s stance—perhaps they really do want to sit at the feet of this author and drink deeply of all they know on this subject (a mechanism for strong teacher–student bonds, as suggested by [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]]). But it’s not a stance I usually want to adopt, and I think the same goes for most people.\n\nAs a reader, I *do* want a medium which supports authors in expressing their views as strongly as possible. I want to (have the option of) understanding exactly what they think is important, and how specifically they think about the material. But I don’t (usually) want to be *shackled* to that structure. I want my collection of prompts to feel under my control. For more on this: [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]].\n\nPractically speaking, it’s very difficult for authors to write a text which is compatible with this kind of authority: [[z3SGU4D3T6unE1YRJgSe1N7:::Mnemonic medium readers sometimes feel impeded by authors’ wording choices]]. But I don’t think the right way to deal with this is with a “trap-door” for readers to use when they don’t like a questions wording. I think we should make the medium less authoritarian at a conceptual level.\n\n## References\n\n*   [[Gary Wolf’s 2021-07-10 email to me on serious contexts of use]]\n    *   Gary points out that in an era where most people talk about the importance of independence in learning, it’s “nicely counter-cultural” that we’ve built an “instrument of authority.”\n    *   He suggests that it might make sense to do this as an “enthusiast and adherent,” to deepen one’s bond with the author, relating to some of the “most important, often unsupported, mechanisms of cultural transmission and innovation.”\n    *   That’s quite striking and creative, but I don’t think it’s what I want to make!\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium should give readers control over the prompts they collect",
+      "linkingNoteSlug": "z8kPkXQZ3wVR5DfJ79uhnuz",
+      "contextBlocks": [
+        "[[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]. These mechanics:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may push readers to read more slowly and attentively",
+      "linkingNoteSlug": "z5aepnaCuu6XiPqB4LgBDkH",
+      "contextBlocks": [
+        "The flip side of this property is that the medium *demands* more attention than a typical written medium. Being pushed to read more slowly and attentively will feel unpleasant if you aren’t trying to engage in high-attention reading. See e.g. [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]; [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing",
+      "linkingNoteSlug": "zPkuLaEFFPqkcWpLcPzbW6i",
+      "contextBlocks": [
+        "[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]], but we believe the mnemonic medium can solve this by taking prompt-writing much more seriously and by embedding them in a narrative structure ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]). A key problem with this approach: [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium works well for linear primers in established fields",
+      "linkingNoteSlug": "zP8MVDmomB7UrTddVY34E1B",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is particularly well suited to this context because [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]: it assumes you want to defer to the author’s authority on the subject and memorize every prompt. That assumption is disproportionately likely to hold for a primer, when the reader may not have many ideas or preconceptions of their own about the subject. The reader doesn’t want to jump around or pick and choose—they don’t know enough to do that. They want to follow a clear path laid out before them."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The early mnemonic medium’s structures are too rigid for others to help define the medium",
+      "linkingNoteSlug": "zMYvLZwa3oW9oUYrz5B5et4",
+      "contextBlocks": [
+        "A problem, then, for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is that I’ve made it very difficult for others to become anything other than passive participants. As an author, you can write something in a Quantum Country-like medium, but you have basically zero latitude to experiment with what the medium is for or how it might be used. You have even less latitude as a reader ([[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "zDRdgSZguFsSj49gtbf1dJg",
+    "zHdZxnBmCLdrvFrP2E5VZFM",
+    "z8kPkXQZ3wVR5DfJ79uhnuz",
+    "z3SGU4D3T6unE1YRJgSe1N7",
+    "Gary Wolf’s 2021-07-10 email to me on serious contexts of use"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

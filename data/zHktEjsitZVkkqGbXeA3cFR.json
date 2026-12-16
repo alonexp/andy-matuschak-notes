@@ -1,0 +1,29 @@
+{
+  "slug": "zHktEjsitZVkkqGbXeA3cFR",
+  "title": "Keiichi Matsuda",
+  "contentMarkdown": "# Keiichi Matsuda\n\nFormer creative director at [[zWvqcPLFgxgU4uvwQBFe6gp:::Leap Motion]], later worked on HoloLens design at Microsoft; started his own studio in 2021. Lots of visionary concepts around possibilities in [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Leap Motion",
+      "linkingNoteSlug": "zWvqcPLFgxgU4uvwQBFe6gp",
+      "contextBlocks": [
+        "See also [[zHktEjsitZVkkqGbXeA3cFR:::Keiichi Matsuda]], former creative director."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Keiichi Matsuda - GODS",
+      "linkingNoteSlug": "zWM8579H2Lg89ND7PMkvyXD",
+      "contextBlocks": [
+        "[[zHktEjsitZVkkqGbXeA3cFR:::Keiichi Matsuda]] wrote this manifesto of sorts arguing that the right metaphor for [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]] is basically *animism*. Because AR is about extending existing places and objects, it makes sense to represent those augmentations by local agents. The notion of an agent (perhaps idiosyncratic, vindictive, self-interested) located in a stone or a fountain is Shinto-esque. Keiichi casts this unruly polytheism in contrast to a monotheistic \"Siri\" etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWvqcPLFgxgU4uvwQBFe6gp",
+    "zCTbQSbvZcetaunR2MEgKLW"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "zGXgn3UjMpmMiTtFBxAa8GQ",
+  "title": "Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention",
+  "contentMarkdown": "# Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention\n\n```yaml\nreferenceArchiveUUID: \"595e62f1-5355-47f0-b93b-c7de8153e217\"\nfullTitle: \"Predicting and Improving Memory Retention: Psychological Theory Matters in the Big Data Era\"\nauthors: [\"Michael C. Mozer\",\"Robert V. Lindsey\"]\n```\n\nThis book chapter is a condensed summary of the major project from Lindsey’s thesis (2014) and an elaboration on the related 2014 paper from Lindsey et al.\n\nIt builds on the prior multi-scale context model (Mozer et al, 2009) in two main ways: first, by introducing item-difficulty and student-ability parameters which better capture non-uniform content and student populations; and second, by adding parameters which are used to summarize a student’s study history.\n\nThe key innovation here is that the authors constrain general-purpose machine learning models with terms corresponding to psychological models of memory and learning. The insight is that if you’re trying to learn a tensor describing how students behave on item i at time t, the time points aren’t independent: they’re meaningfully related in a way described by the mechanics of memory.\n\nIn the first major section, the authors describe how traditional item-response theory can be combined with the established power-law [[z26AXzY1oNUMSENevADMhGV:::Forgetting curve]] function to create a predictive model for forgetting after a single study session using relatively few parameters (one per student, one per item, and a time scaling parameter).\n\nThe second major section extends that work by incorporating a term for the study history.\n\nThey use this model to construct a scheduler which prioritizes items by how close they are to a forgetting threshold. They find that models which omit study history or the latent parameters don’t do as well.\n\nQ. How does collaborative filtering apply to the problem of predicting student knowledge?\nA. Imagine a tensor of students x problems x time; you’re trying to predict the missing cells. [☉](orbit://task/Ku_3zrrNUeSNRU_sQJWTFA)\n\nQ. Key difference in approach, relative to purely data-driven knowledge state models?\nA. Incorporates constraints based on psychological models of memory [☉](orbit://task/Fx8TL0xvWuSg-eW9ICLIaQ)\n\nQ. Broadly, what two approaches do they use to incorporate varying skill levels and difficulty into the forgetting curve?\nA. Modified decay rate; modified initial memory strength constant [☉](orbit://task/77zpiZxNWO2-v12EBHqv4g)\n\nQ. What are the two parameters of the 1PL model of IRT?\nA. $d*i$, the difficulty of the item; and $a*s$, the ability of the student. [☉](orbit://task/B2ZGBOItTACg4BkVkH_BtA)\n\nQ. What is the predicted response of the 1PL model of IRT?\nA. $Logistic[a - d]$, i.e. $\\\\frac{1}{1 + exp(d - a)}$ [☉](orbit://task/EI-oXKRnQTOluqkGGWpVUQ)\n\nQ. What does the DASH model stand for?\nA. Difficulty, ability, study history [☉](orbit://task/GmyopZzGXkSUrASygebemw)\n\nQ. Schematically, what’s DASH’s predicted response?\nA. $Logistic[a - d + h]$, where $h$ captures the study history. [☉](orbit://task/Bw5ltREkX7Ot3iKrmUDWPw)\n\n## References\n\nLindsey, R. (2014). *Probabilistic Models of Student Learning and Forgetting*. University of Colorado.\n\nLindsey, R. V., Shroyer, J. D., Pashler, H., & Mozer, M. C. (2014). Improving Students’ Long-Term Knowledge Retention Through Personalized Review. Psychological Science, 25(3), 639–647. <https://doi.org/10.1177/0956797613504302>\n\n[[zUmDmZLaCb8DsJp8dGrNVM8:::Mozer et al. - 2009 - Predicting the Optimal Spacing of Study]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spacing effect",
+      "linkingNoteSlug": "z4KScVkQCD2XmVwvSDUbZtn",
+      "contextBlocks": [
+        "[[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Optimizing spaced repetition system schedules",
+      "linkingNoteSlug": "zYK41LaWjuWkRmv3ZGnNmoF",
+      "contextBlocks": [
+        "[[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How rapidly do people forget practical knowledge?",
+      "linkingNoteSlug": "zWLc4EeSqTwXijonS7SWAxn",
+      "contextBlocks": [
+        "(via [[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Nioche et al. - 2021 - Improving Artificial Teachers by Considering How People Learn and Forget",
+      "linkingNoteSlug": "z84mHH1ddxH3uThVSgVMHGj",
+      "contextBlocks": [
+        "They compare a simple Leitner model with a model-based recall estimator, and compares two planning approaches in the latter case: the first is a simple threshold based approach (like in [[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]]); the second is a holistic planning optimization. In a study of students learning Kanji, the former does better. This is awfully convenient, since it’s simpler to implement and more flexible!"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z26AXzY1oNUMSENevADMhGV",
+    "zUmDmZLaCb8DsJp8dGrNVM8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "zADYGiM6rnN6iTBHqVa6kiu",
+  "title": "Metacognitive supports require dynamic, participatory environments",
+  "contentMarkdown": "# Metacognitive supports require dynamic, participatory environments\n\n[[zXaviMzj3x8DPjDDiUgJhoC:::Metacognition is inherently dynamic]], so to design an environment which offers metacognitive supports, that environment must dynamically behave and respond to participants’ engagement with the material.\n\nEnvironments which are dynamic but non-participatory (like most “explorables”) have nothing to behave and respond *to.*\n\nEnvironments which are participatory but non-dynamic (like Make Magazine) can’t alter their message or behavior in response to participants’ actions.\n\nThis is one reason that [[z2zCVix7FhroZGyufoXSXbx:::Most explanatory media make participants run their own feedback loops]]: most explanatory media are static.\n\nStatic media sometimes try to provide metacognitive supports by presenting fixed metacognitive “programs” for participants to “execute,” like “if you’re unfamiliar with the use of XOR in this context, consult page 240.” These are obviously limited; they still make the participant do lots of work.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Most explanatory media make participants run their own feedback loops",
+      "linkingNoteSlug": "z2zCVix7FhroZGyufoXSXbx",
+      "contextBlocks": [
+        "My theory as to why this is true: [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments focus on doing what’s enabled",
+      "linkingNoteSlug": "z2etsLyP1LJUwNDPCwvRdUG",
+      "contextBlocks": [
+        "One challenge here is that [[zPrYC99kH227c1otipAefyQ:::Novices in enabling environments often can’t do what’s enabled]]. In fact, that’s part of what *keeps* novices novices. Once novices can participate to some extent, then the environment can integrate powerful dynamic scaffolds to enable them further (see [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]]). For instance, a coach might suggest which exercises might best help an athlete achieve his goals on a given day ([[zL2zRTTRhWf1Lx4x9p2uCDt:::Metacognitive supports as cognitive scaffolding]]). Minecraft’s single-player experience builds players’ construction skills by hiding increasingly complex materials in locations which require progressive mastery to reach."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive scaffolding",
+      "linkingNoteSlug": "zWSH2QNUsrTGP4V15JBaaEv",
+      "contextBlocks": [
+        "One particularly important type of dynamic scaffolding is metacognitive supports. Among media forms, games are particularly effective at supporting metacognition. See [[zL2zRTTRhWf1Lx4x9p2uCDt:::Metacognitive supports as cognitive scaffolding]] and [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Metacognition is inherently dynamic",
+      "linkingNoteSlug": "zXaviMzj3x8DPjDDiUgJhoC",
+      "contextBlocks": [
+        "Implication: [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer positive note titles to promote systematic theory",
+      "linkingNoteSlug": "z63PA5ATVi8oyhyLgeGvL3p",
+      "contextBlocks": [
+        "[[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]], not “Passive environments can’t offer good metacognitive support”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most explanatory media place heavy metacognitive demands on participants",
+      "linkingNoteSlug": "zo6qizTMapyWk2rh8amnF1",
+      "contextBlocks": [
+        "My theory as to why this is true: [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXaviMzj3x8DPjDDiUgJhoC",
+    "z2zCVix7FhroZGyufoXSXbx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "zFgK9ArxAXq57iMukRsVVE9",
+  "title": "Spaced repetition memory prompts should usually focus on one atomic unit",
+  "contentMarkdown": "# Spaced repetition memory prompts should usually focus on one atomic unit\n\nIf you’ve just learned a new way to cook peas, you might write a prompt for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] like: “Q. How do I cook peas sous vide?” “A. 18m @ 70°C”. But I find that questions like this are usually a struggle—I’ll frequently forget the answer. Questions which draw on multiple independent ideas seem to trip over this problem.\n\nNote, however, that the research literature on broader applications of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] paints a more ambivalent picture: [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]\n\nWhy is it important that questions focus on one idea? Michael Nielsen (2018) suggests:\n\n> I suspect it’s partly about focus. When I made mistakes with the combined question, I was often a little fuzzy about where exactly my mistake was. That meant I didn’t focus sharply enough on the mistake, and so didn’t learn as much from my failure. When I fail with the atomic questions my mind knows exactly where to focus.\n\nWhat constitutes “one idea”? That depends on your prior context; “one idea” seems to consist of one step on top of whatever knowledge you’ve already deeply internalized. Another way to look at that might be relative to  [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]: a single idea is expressed in one “chunk,” whatever that might mean for you.\n\nThe fix in such instances is simple: break the question down into multiple simpler questions. Then, perhaps, add another question which integrates those two simpler questions. (This seems like an opportunity for [[zU1bKxJc9hY14jVWFXgPTJL:::Spaced repetition and knowledge modeling]]). The process of writing questions which focus precisely on one idea does seem to help sharpen my focus on the key elements of a topic (one angle on [[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]]).\n\nWozniak (1999) supplies a good example (also demonstrating [[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]):\n\n> **Ill-formulated knowledge - Complex and wordy**\n> Q: What are the characteristics of the Dead Sea?\n> A: Salt lake located on the border between Israel and Jordan. Its shoreline is the lowest point on the Earth’s surface, averaging 396 m below sea level. It is 74 km long. It is seven times as salty (30% by volume) as the ocean. Its density keeps swimmers afloat. Only simple organisms can live in its saline waters\n> **Well-formulated knowledge - Simple and specific**\n> Q: Where is the Dead Sea located?\n> A: **on the border between Israel and Jordan**\n> Q: What is the lowest point on the Earth’s surface?\n> A: **The Dead Sea shoreline**\n> Q: What is the average level on which the Dead Sea is located?\n> A: **400 meters** (below sea level)\n> Q: How long is the Dead Sea?\n> A: **70 km**\n> Q: How much saltier is the Dead Sea than the oceans?\n> A: **7 times**\n> Q: What is the volume content of salt in the Dead Sea?\n> A: **30%**\n> Q: Why can the Dead Sea keep swimmers afloat?\n> A: **due to high salt content**\n> Q: Why is the Dead Sea called Dead?\n> A: **because only simple organisms can live in it**\n> Q: Why only simple organisms can live in the Dead Sea?\n> A: **because of high salt content**\n\n---\n\nQ. SRS prompts should usually focus on one atomic unit. How is “one atomic unit” defined?\nA. Depends on the complexity of your prior knowledge. One idea is a simple combination of chunks you’ve already encoded. [☉](orbit://task/mCX_5lkmV-mmuFpINNz-3Q)\n\nQ. Why does MN think SRS prompts focused on more than one idea don’t work well?\nA. When making a mistake with a combined question, it’s harder to focus sharply on exactly where the mistake was. [☉](orbit://task/50FHiCixT52lvMJeKA-mNQ)\n\n---\n\n## References\n\nNielsen, M. (2018). *Augmenting Long-term Memory*. <http://augmentingcognition.com/ltm.html>\n\n[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "It’s worth noting, too, that the cogpsy basis of spaced repetition (the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]) has been demonstrated for conceptual knowledge as well as for declarative knowledge (see Karpicke and Blunt, 2011). But should you practice integrative tasks for conceptual learning instead of atomic tasks (per [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]])? Probably, at least in part: [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How complex should tasks be for test-enhanced learning?",
+      "linkingNoteSlug": "z4jkVxd8nCgsfsz5mYGPU4z",
+      "contextBlocks": [
+        "Commonplace practice typically advises the former ([[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]), but the balance of research is more ambivalent:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "[[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]], but cloze deletions are usually narrative prose, which generally isn’t so focused."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be concise",
+      "linkingNoteSlug": "z9vSQjkBVL6dCVC6QhCu4Br",
+      "contextBlocks": [
+        "Related to but distinct from [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]], it’s generally best to keep [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts concise."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension",
+      "linkingNoteSlug": "zV5b7Nezzjhy4pgRaGoDL7K",
+      "contextBlocks": [
+        "This calls into question [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]] in the context of [[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Traditional spaced repetition memory prompts are atomized",
+      "linkingNoteSlug": "zCjyEsQTBSY7MJf6KxXKXb9",
+      "contextBlocks": [
+        "The prompts in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] are an unordered, unstructured set. Each prompt is intentionally quite fine-grained and atomic, since that’s what seems to work best for effective memorization (([[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]). But this lack of structure creates a feeling of wandering through a forest, able to see only one leaf at a time."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition prompt design is about designing tasks for your future self",
+      "linkingNoteSlug": "z53zJy6y76MGuJuWW4Qvab9",
+      "contextBlocks": [
+        "How do we go about designing such a task? If the idea is fairly simple, it may be possible to directly conceive a task which reliably lights all those bulbs. But when the idea has too many important facets, it’s hard to design a task which reliably stimulates all those elements. So it’s best to break concepts down into their simplest units: [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rule of thumb: write more spaced repetition prompts than seems natural",
+      "linkingNoteSlug": "zXteepWVP13Ch2snpGHHSSG",
+      "contextBlocks": [
+        "This rule is a natural consequence of [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]], [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]], and [[z3whk8UxFRFLgUQX9f7Fr2o:::Spaced repetition memory prompts should connect and relate ideas]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z4jkVxd8nCgsfsz5mYGPU4z",
+    "zXxUPAFZBthh97wAKBEj7Tq",
+    "zU1bKxJc9hY14jVWFXgPTJL",
+    "zL3dp2Zri9y1wHKC5NZNA53",
+    "z9vSQjkBVL6dCVC6QhCu4Br",
+    "z96Xr88dMaAGrn3CobJnMUD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

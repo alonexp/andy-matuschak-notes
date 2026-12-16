@@ -1,0 +1,64 @@
+{
+  "slug": "z4K9PDXjy4z5Sa9KkJdKY4f",
+  "title": "Quadratic funding of public goods",
+  "contentMarkdown": "# Quadratic funding of public goods\n\nVitalik Buterin and [[zDBZFsgnPcSSJpiuMxWp4Nh:::Glen Weyl]] propose that [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] can be used to efficiently determine the value of a public good, which can then guide the disbursement of philanthropic or public funds. [[zR6iWHJheupeWUcix3oq4Ha:::Matt Clancy]] gave this notion a great name: “Optimal Kickstarter.”\n\n[[zJChm6ckdY4WG1znneHs2mP:::GitCoin]] has experimentally implemented this procedure using funds provided by the Ethereum Foundation.\n\n[clr.fund](https://blog.clr.fund) aspires to implement this mechanism permissionlessly.\n\n[GitHub - gitcoinco/quadratic-funding: This is an open source implementation of quadratic funding, a design for philanthropic and publicly-funded seeding, which allows for optimal provisioning of funds to an ecosystem of public goods.](https://github.com/gitcoinco/quadratic-funding)\n\n---\n\n## References\n\nButerin, V., Hitzig, Z., & Weyl, G. E. (2018). Liberal Radicalism: A Flexible Design For Philanthropic Matching Funds. SSRN. <https://dx.doi.org/10.2139/ssrn.3243656>\n\nClancy, M. (2020, May 14). Optimal Kickstarter. <https://mattsclancy.substack.com/p/optimal-kickstarter>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Matt Clancy",
+      "linkingNoteSlug": "zR6iWHJheupeWUcix3oq4Ha",
+      "contextBlocks": [
+        "Author of newsletter *New Things under the Sun*, which first helped me understand [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]]. Education-focused Econ prof at Iowa State University. He’s experimented with SRS in his classroom using [[z7ZZGEjL2qUcZPZAq6qBiT6:::LearnItFast]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent can quadratic funding provision tools for thought?",
+      "linkingNoteSlug": "zEKbJBpotnfKePTyXxdYnNn",
+      "contextBlocks": [
+        "[[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] are difficult to fund, in large part because [[zMikabAu6jHsU6MzpuEGXZ9:::Novel user interface ideas are public goods]]. Can [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] help?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GitCoin",
+      "linkingNoteSlug": "zJChm6ckdY4WG1znneHs2mP",
+      "contextBlocks": [
+        "Experimental platform executing [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]]. Their online platform focuses on crypto open-source projects."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Quadratic funding lacks incentives to compensate researchers for pre-proposal speculative work",
+      "linkingNoteSlug": "zWNRA7LLehNAmCjMTFiV2np",
+      "contextBlocks": [
+        "[[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] assesses the value of a proposal according to the value voters would derive if the described good were provided. This can fund the implementation or development of the described good, but in an R&D context, it doesn’t fund the (potentially years of) speculative conceptual work done before the good was made legible to the public."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The crowd probably can’t reliably assess early-stage research",
+      "linkingNoteSlug": "zJaEbvaTLaC3ukapG8wYj1U",
+      "contextBlocks": [
+        "[[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] assigns resources efficiently when the public can accurately assess the value of prospective public goods. But in its early stages, a research program’s value is often not obvious to a wide audience (or even to the investigator). This is already a problem in scientific funding: philanthropic and governmental program officers often struggle to understand the value of especially original research—and that’s their full-time job! Perhaps there are some visionary believers in the crowd, but on the whole, asking the crowd seems likely to exacerbate the issue, and to lead to chronic under-funding."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retroactive public goods funding",
+      "linkingNoteSlug": "zGxVf7sRgT7B4wRUcXhmJfJ",
+      "contextBlocks": [
+        "Programs like [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] attempt to distribute funds for [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]] projects according to people’s estimates of how valuable the project will be. But people are often much more sure in hindsight how valuable a project was. So Optimism (an [[zCTeFQfhW4JMiPvpLAvK7wz:::Ethereum]]-centric company) and [[zDiSJ3LS2ESqC9L9o3a2XbD:::Vitalik Buterin]] propose that retroactive public goods funding, in which a “Results Oracle” commits to rewarding projects recognized to have delivered value.",
+        "Of course, this model can be combined with a [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] model by e.g. initially issuing the project tokens using a [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] scheme from experts."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDBZFsgnPcSSJpiuMxWp4Nh",
+    "z3jCUDrVBqehbaiy9nEd6Gv",
+    "zR6iWHJheupeWUcix3oq4Ha",
+    "zJChm6ckdY4WG1znneHs2mP"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

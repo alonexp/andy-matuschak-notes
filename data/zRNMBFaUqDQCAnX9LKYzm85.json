@@ -1,0 +1,44 @@
+{
+  "slug": "zRNMBFaUqDQCAnX9LKYzm85",
+  "title": "ACT-R",
+  "contentMarkdown": "# ACT-R\n\nTheory of cognition per [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive Tutor",
+      "linkingNoteSlug": "zQVrSw6FWAKUCee81YaaZjY",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s approach to [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], which involve [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]]-inspired modeling of the student’s live production rules. See [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pardos et al. - 2023 - OATutor",
+      "linkingNoteSlug": "z6baPVwxrEvANeZytRiLTXE",
+      "contextBlocks": [
+        "I find [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]] incredibly tantalizing, intellectually. And I admire how [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s [[zQVrSw6FWAKUCee81YaaZjY:::Cognitive Tutor]]s take cognitive architecture seriously in a way that more simplistic KA-style exercises don’t. I’m very interested in JRA’s anecdotes about the tutors being so beloved that the cause disciplinary problems. But I *hate* using this ITS, in much the way I’d imagined I might given my read of the prior papers."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chi et al. - 1989 - Self-explanations",
+      "linkingNoteSlug": "zEM6D2693bMZcQHJTozqn87",
+      "contextBlocks": [
+        "The authors suggest that self-explanations help problem solving by creating [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]]-style production rules (“inference rules”) which allow the student to know the conditions where certain actions or ideas should be applied."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson & Schunn - 2000 - Implications of the ACT-R Learning Theory",
+      "linkingNoteSlug": "zARS7ixzXqcRupCJhXHoV6X",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] and Christian Schuss examine some of the implications of [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]] for learning. Some of the key claims include:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFNsXgqNKRmNCM1J9FBeGFP"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

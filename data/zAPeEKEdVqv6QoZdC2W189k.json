@@ -1,0 +1,22 @@
+{
+  "slug": "zAPeEKEdVqv6QoZdC2W189k",
+  "title": "Drosos & Guo - 2021 - Streamers Teaching Programming, Art, and Gaming",
+  "contentMarkdown": "# Drosos & Guo - 2021 - Streamers Teaching Programming, Art, and Gaming\n\n```yaml\nreferenceArchiveUUID: \"6709024a-b5dd-49a3-ad4c-821983806f1e\"\nfullTitle: \"Streamers Teaching Programming, Art, and Gaming: Cognitive Apprenticeship, Serendipitous Teachable Moments, and Tacit Expert Knowledge\"\nauthors: [\"Ian Drosos\",\"Philip J. Guo\"]\n```\n\n<https://pg.ucsd.edu/publications/livestreaming-cognitive-apprenticeship_VLHCC-2021.pdf>\n\nSurvey of 20 streaming videos which demonstrate expert practice, trying to distill common patterns. No interviews with creators or viewers. Supervised by [[Philip Guo]].\n\nThey note a few patterns of interest which seem to reflect elements of [[zQgeXp15RWkzyiUv9WQsLtA:::Cognitive apprenticeship]] at scale:\n\n*   improvised solutions to unexpected problems\n*   improvised examples adding depth to explanation\n*   explanatory tangents inspired by workflow\n*   pausing for high-level advice or commiseration\n\nAnd a few barriers of [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]]:\n\n*   pattern irreducibility: impulses that resist reduction to rules / generalization\n*   context dependence: overwhelming contingency\n*   routinization: emphasis on practice, automaticity, unconscious action\n\n{instructional workflow} stream: streams which demonstrate “{naturalistic workflow with the intent of teaching skills to others}” [☉](orbit://task/LUy-RRjrTZGdytbMaujCfQ)\n\n{serendipitous teachable moments} in streams: {improvised content which might not normally appear in a tutorial video but which provides value by emulating what would happen in cognitive apprenticeship} [☉](orbit://task/LceHzatNQLe8gg_mEprEEQ)\n\nTweets from me: <https://twitter.com/andy_matuschak/status/1536530292076294144>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Could streaming help convey tacit knowledge?",
+      "linkingNoteSlug": "z3kjeq9MUehXyKwhZn7EshT",
+      "contextBlocks": [
+        "[[zAPeEKEdVqv6QoZdC2W189k:::Drosos & Guo - 2021 - Streamers Teaching Programming, Art, and Gaming]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Philip Guo",
+    "zQgeXp15RWkzyiUv9WQsLtA",
+    "zMdKRBZStQ4tCJJhomSYxvG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "zR6iWHJheupeWUcix3oq4Ha",
+  "title": "Matt Clancy",
+  "contentMarkdown": "# Matt Clancy\n\nAuthor of newsletter *New Things under the Sun*, which first helped me understand [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]]. Education-focused Econ prof at Iowa State University. He’s experimented with SRS in his classroom using [[z7ZZGEjL2qUcZPZAq6qBiT6:::LearnItFast]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Quadratic funding of public goods",
+      "linkingNoteSlug": "z4K9PDXjy4z5Sa9KkJdKY4f",
+      "contextBlocks": [
+        "Vitalik Buterin and [[zDBZFsgnPcSSJpiuMxWp4Nh:::Glen Weyl]] propose that [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] can be used to efficiently determine the value of a public good, which can then guide the disbursement of philanthropic or public funds. [[zR6iWHJheupeWUcix3oq4Ha:::Matt Clancy]] gave this notion a great name: “Optimal Kickstarter.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "LearnItFast",
+      "linkingNoteSlug": "z7ZZGEjL2qUcZPZAq6qBiT6",
+      "contextBlocks": [
+        "[[zR6iWHJheupeWUcix3oq4Ha:::Matt Clancy]] prototyped [a microeconomics course on this platform](https://learnitfast.io/@mattsclancy/intermediate-micro-fall-2019-isu-1kkg6h/1207). Hard to say what to learn from his experiences. Only a small fraction of students actually did the reviews, but that may be because LIF doesn’t notify or otherwise encourage reviews."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved mnemonic medium prompts promote a feeling of safety",
+      "linkingNoteSlug": "zWDbxJ2Ffc2EtFqvXMZEkte",
+      "contextBlocks": [
+        "[[zR6iWHJheupeWUcix3oq4Ha:::Matt Clancy]] says of his students: “they liked being able to watch the videos and have confidence that they got what they were supposed to get out of it, since the questions followed immediately after”"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4K9PDXjy4z5Sa9KkJdKY4f",
+    "z7ZZGEjL2qUcZPZAq6qBiT6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

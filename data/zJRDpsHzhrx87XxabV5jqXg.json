@@ -1,0 +1,35 @@
+{
+  "slug": "zJRDpsHzhrx87XxabV5jqXg",
+  "title": "GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance",
+  "contentMarkdown": "# GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance\n\nBy combining the following insights, I’ve had success with [[zd4676MfH9HmGKhuneoHTZ:::GPT-4]] in [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]], usually on the first try:\n\n*   [[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]]. In these examples, I choose the targets (i.e. by pointing to phrases within a larger passage). The model’s job is to generate effective prompts given those specific targets.\n*   [[zPXE9jtKyU7AQRBmAUQrbWQ:::In prompt generation, LLMs may perform better when given prompt-writing principles]]; I provide those principles.\n*   [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]; I provide those hints.\n*   [[zHRwF3FnuQnSUt67g9LYkww:::In prompt generation, LLMs may perform better with ample context]]; I provide that context.\n\nThis works fairly well for simple statements, but not for more conceptual material: [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]\n\nAn example prompt: [[zBSKRS5A7XtzLeJazV3jPc5:::20230614123022]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zJRDpsHzhrx87XxabV5jqXg:::GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material",
+      "linkingNoteSlug": "zGkLPdiEs7Qohkesq7TNiBe",
+      "contextBlocks": [
+        "I’ve had some success in [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]] for simple declarative knowledge ([[zJRDpsHzhrx87XxabV5jqXg:::GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance]]), but much less for more complex conceptual material. The problem here is not exactly that the system generates “bad” prompts (at least with [[zPXE9jtKyU7AQRBmAUQrbWQ:::In prompt generation, LLMs may perform better when given prompt-writing principles]]); it’s more that the resulting prompts just reinforce the surface—what is said, rather than what it *means* or why it matters (to riff on [[zFSbY4oPcbeKpotrJVf1A8P:::How to Read a Book - Adler and van Doren]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zd4676MfH9HmGKhuneoHTZ",
+    "zBjh9jUahGSm7VpFtEjvKqT",
+    "zPZqDQquq8TAxRVqCQTkxkq",
+    "zPXE9jtKyU7AQRBmAUQrbWQ",
+    "zRQJZytpQme5JHS83MSboQ4",
+    "zHRwF3FnuQnSUt67g9LYkww",
+    "zGkLPdiEs7Qohkesq7TNiBe",
+    "zBSKRS5A7XtzLeJazV3jPc5"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

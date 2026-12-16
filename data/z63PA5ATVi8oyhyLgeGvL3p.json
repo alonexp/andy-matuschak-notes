@@ -1,0 +1,30 @@
+{
+  "slug": "z63PA5ATVi8oyhyLgeGvL3p",
+  "title": "Prefer positive note titles to promote systematic theory",
+  "contentMarkdown": "# Prefer positive note titles to promote systematic theory\n\nWhen writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], it’s tempting to write notes like “X is bad” or “Y doesn’t work.”  Prefer instead to write note titles which express the property or requirement in a positive sense.\n\nIf you’ve thought them through, negatively-oriented notes usually contain a descriptive theory of why the missing/flawed property is important. By bringing that theory to the foreground, you make it easier to see the claims in a systematic context, which, in turn, makes it easier to build on.\n\nFor example:\n\n*   [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]], not “Passive environments can’t offer good metacognitive support”\n*   [[z5WxoE5azJstBPkERETy5kv:::Use phones to collect and triage, not (usually) to read]], not “Don’t read on your phone”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen note titles are like APIs",
+      "linkingNoteSlug": "zDh1yhNFQNxDEre12B4zd8k",
+      "contextBlocks": [
+        "Some effective note “API design” techniques: separation of concerns ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]), sharp titles ([[zLhoRUyjKU665EY16u4XXJy:::Prefer note titles with complete phrases to sharpen claims]]), and positive framings ([[z63PA5ATVi8oyhyLgeGvL3p:::Prefer positive note titles to promote systematic theory]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[z63PA5ATVi8oyhyLgeGvL3p:::Prefer positive note titles to promote systematic theory]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zADYGiM6rnN6iTBHqVa6kiu",
+    "z5WxoE5azJstBPkERETy5kv"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

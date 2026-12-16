@@ -1,0 +1,46 @@
+{
+  "slug": "zB7bdhotesiTDgSjHwGr9i4",
+  "title": "Pixar’s movies and technology development act as coupled flywheels",
+  "contentMarkdown": "# Pixar’s movies and technology development act as coupled flywheels\n\nPixar began as a technology company, developing 3D rendering systems mostly for advertising purposes. But now we know it primarily as a movie studio. In fact, it’s both, and each side makes the other possible.\n\nPixar tells powerful stories. That’s true of many movie studios, but Pixar’s stories are often unique because they’re told in a medium which it has invented, and which it continues to evolve. The needs of the stories drive evolution of its media technology; the new frontiers of 3D animation enable new kinds of stories to be told.\n\nPixar has been quite successful as a business, but not at all due to direct sale of their technology: [[zTXimXrTsccVtL8aKZW2MgZ:::RenderMan sales are probably not important to Pixar’s business]].\n\nThis appears to be a powerful strategy in general: [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]].\n\nRelated: [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "Likewise, when Pixar created its revolutionary animation tools, many teams had been working on computer graphics for years, but Pixar’s systems emerged from a zealous pursuit of a storytelling dream: [[zB7bdhotesiTDgSjHwGr9i4:::Pixar’s movies and technology development act as coupled flywheels]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Effective system design requires insights drawn from serious contexts of use",
+      "linkingNoteSlug": "z7EQ2nVGus5B1rS9CqT18g6",
+      "contextBlocks": [
+        "Pixar’s a good example of an organization which creates serious contexts of use, which in turn drive system design: [[zB7bdhotesiTDgSjHwGr9i4:::Pixar’s movies and technology development act as coupled flywheels]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "RenderMan sales are probably not important to Pixar’s business",
+      "linkingNoteSlug": "zTXimXrTsccVtL8aKZW2MgZ",
+      "contextBlocks": [
+        "So at least historically, technology was a significant cost center for Pixar. This is important to keep in mind when considering [[zB7bdhotesiTDgSjHwGr9i4:::Pixar’s movies and technology development act as coupled flywheels]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Corporate research lab practices",
+      "linkingNoteSlug": "zKHWU8WK3KKy9peGmq1nTwi",
+      "contextBlocks": [
+        "[[zB7bdhotesiTDgSjHwGr9i4:::Pixar’s movies and technology development act as coupled flywheels]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTXimXrTsccVtL8aKZW2MgZ",
+    "z2huUCj3ko99HdzFcmEDfZD",
+    "zG1S2XhBhJa7PWeSkKna2Y2"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

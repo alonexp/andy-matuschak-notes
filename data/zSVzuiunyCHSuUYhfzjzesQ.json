@@ -1,0 +1,18 @@
+{
+  "slug": "zSVzuiunyCHSuUYhfzjzesQ",
+  "title": "COGS 101B - Lecture 14 - Attention",
+  "contentMarkdown": "# COGS 101B - Lecture 14 - Attention\n\n{Stroop interference}: it’s harder to name the colors of printed words when those words are {color names}. [☉](orbit://task/SN8wrLfkV1-QppptduiBpA)\n\nAttention may explain Stroop interference: we read words automatically, and executive control is needed to override that process. People with disorders impairing executive control see more diminished effects.\n\n![](BearImages/CE80FAD1-3D78-44F8-A759-8DD3DF254047/BCFD052B-7875-4F09-850C-73C416C7865E.png)\n\nThese tests work similarly:\n\n![](BearImages/CE80FAD1-3D78-44F8-A759-8DD3DF254047/54C17184-808F-4677-A856-A07479DA2392.png)\n\n(most of this lecture was a lab)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Log: improve background domain knowledge",
+      "linkingNoteSlug": "z4aHDptpw3omTUsaMq1wRpj",
+      "contextBlocks": [
+        "[[zSVzuiunyCHSuUYhfzjzesQ:::COGS 101B - Lecture 14 - Attention]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

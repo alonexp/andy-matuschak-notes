@@ -1,0 +1,121 @@
+{
+  "slug": "z4geAr5cERWdJPrdhU5gy3N",
+  "title": "Peripheral vision",
+  "contentMarkdown": "# Peripheral vision\n\nMy physical workspace is full of subtle cues. The books I read or bought most recently are lying out. Papers I’ve accumulated are lying in stacks on my desk, very roughly arranged by their relationship to each other. I notice a broken door every time I walk by it. These cues together give me a kind of “peripheral vision”: when I’m doing one thing, it’s easy for me to fluidly notice other nearby things. So long as the peripheral vision is reasonably dynamic, anyway—[[zYLNg1BLCBM9jECoNnHvysL:::Unchanging peripheral vision desensitizes]].\n\nSoftware systems, by contrast, often lack this kind of peripheral vision. (Though there have been some attempts; see e.g. [[zPMX7HYXAg2cyetFH1JTcpd:::Just-in-time information retrieval agents]])\n\n## Peripheral vision can spontaneously prompt actions\n\nDigital task lists live in a dedicated app. I have no natural reason to look at the contents of that app. If I need to fix a broken door, I’ll be reminded of that task intermittently as I walk around the house. But if the tasks live primarily on a digital task list, I’ll need to establish a habit of explicitly reviewing my task list.\n\n## Peripheral vision emphasizes the concrete\n\nUnread digital books and papers live in some folder or app, invisible until I decide that “it’s reading time.” But that confuses cause and effect. When I leave books lying on my coffee table, I’ll naturally notice them at receptive moments, and I’ll decide to start reading based on my reaction to a specific book. In these cases, the motivation to read physical books comes from my actual interest in a concrete work; the motivation to read digital books comes from my abstract interest in the habit of reading.\n\nThis is a big issue with the system described in [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]].\n\n## Peripheral vision offers context\n\nIf I mark up a physical book, then later flip through to see my margin notes, I’ll always see them in the context of the surrounding text. By contrast, digital annotation listings usually display only the text I highlighted, removed from its context. The primary “unit” in such systems is a single highlight or note, but that’s not how I think. Margin marks have fuzzy boundaries, and I often think of a page’s worth of markings as a single unit.\n\n[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] is a lovely counterexample: it works hard to display annotations in context. See also [[PeekQuotes]].\n\n---\n\nAll this is part of why I like a [[zJoiMVErMjbYAdjjFsgMqsF:::Studio environment]]: constantly being physically surrounded by the work is very different from needing to choose to “pull up” some element of the work.\n\n---\n\n## References\n\nMy Twitter thread on this note: [Andy Matuschak on Twitter: “Software interfaces undervalue peripheral vision! (a thread)My physical space is full of subtle cues. Books I read or bought most recently are lying out. Papers are lying in stacks on my desk, roughly arranged by their relationships.… https://t.co/jaLLpxXh3y”](https://twitter.com/andy_matuschak/status/1202663202997170176)\n\nMark Weiser and John Seely Brown. “Designing Calm Technology”. \n<https://calmtech.com/papers/designing-calm-technology.html>\n\n> Technologies encalm as they empower our periphery. This happens in two ways. First, as already mentioned, a calming technology may be one that easily moves from center to periphery and back. Second, a technology may enhance our peripheral reach by bringing more details into the periphery. An example is a video conference that, by comparison to a telephone conference, enables us to attune to nuances of body posture and facial expression that would otherwise be inaccessible. This is encalming when the enhanced peripheral reach increases our knowledge and so our ability to act without increasing information overload.\n\nRelated, Bret (2015) on “[Virtual sprawl”](https://dynamicland.org/archive/2015/Virtual_sprawl). That is, lack of peripheral vision in computer interfaces is a symptom of a broader problem: the infinitely scrolling and storing rectangle encourages sprawl, peek-a-boo, endless accretion, hiding under the rug, etc.\n\nMalone, T. W. (1983). How do people organize their desks? Implications for the design of office information systems. *ACM Transactions on Information Systems (TOIS)*, *1*(1), 99–112. ~<https://doi.org/10.1145/357423.357430>~\n\n> A very important function of desk organization is to remind the user of things to do, not just to help the user find desired information. Failing to support this function may seriously impair the usefulness of electronic office systems, and explicitly facilitating it may provide an important advantage for automated office systems over their nonautomated predecessors.\n\n---\n\nQ. Taylor’s experiment to solve the emotional problems of digital books? (from [[2022-09 Fey Computer Festival]])\nA. Hire an UpWorker to associate GoodReads quotes with all the books in his to-read list, so he’s reacting to quotes in his inbox, rather than to abstract titles. [☉](orbit://task/3gogAw5cQf-Xu4Je93RX4g)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Work with the garage door up",
+      "linkingNoteSlug": "zCMhncA1iSE74MKKYQS5PBZ",
+      "contextBlocks": [
+        "Interesting to note that in a way, Robin’s looking for [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]] in this aspiration."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Unchanging peripheral vision desensitizes",
+      "linkingNoteSlug": "zYLNg1BLCBM9jECoNnHvysL",
+      "contextBlocks": [
+        "When the same stack of papers are on my desk for a month, I stop noticing them. [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]] only directs attention when {it changes somewhat consistently}. When {it stays the same}, it can actually desensitize the observer. [☉](orbit://task/zWvHQNcJWVuLixfTzivfRA)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The detail-in-context problem",
+      "linkingNoteSlug": "zVSgguwnF89ubssKDcfeuXQ",
+      "contextBlocks": [
+        "This appears to be a central framing of the problems confronting my work in creating [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]] for [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] graph structure."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to navigate to unlinked “neighbors” in associative note systems",
+      "linkingNoteSlug": "zPpqLzE6VWKxXF6BpsAfr4C",
+      "contextBlocks": [
+        "One example: if you have many small notes about techniques for solving problems in cloud systems, it may be helpful to see those “neighbor” notes when viewing a particular note. They’re not directly related, so it doesn’t make sense for them all to link to each other. You could make a “hub” note called “Solving problems in cloud systems” which contains links to all those notes, but you still wouldn’t be able to see those neighbors *from* a given note. You lose the [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]] of the backlinks section—you’d have to navigate to the “hub” note first."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Physical cut and paste is a parallel act involving informal intermediate states",
+      "linkingNoteSlug": "zCRXo3avHi3fNuw43BHM8ch",
+      "contextBlocks": [
+        "This is vaguely connected to [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]: you want to be able to see and manipulate the whole and the parts simultaneously here, but you can’t."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Just-in-time information retrieval agents",
+      "linkingNoteSlug": "zPMX7HYXAg2cyetFH1JTcpd",
+      "contextBlocks": [
+        "Related: [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ambient computing",
+      "linkingNoteSlug": "z8GnHvaCgd77ZgMs3v5EZhX",
+      "contextBlocks": [
+        "[[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "BumpTop",
+      "linkingNoteSlug": "zHztbCiRSE2LzMqkEN7HJiB",
+      "contextBlocks": [
+        "People brought up this interface several times in my Twitter thread on [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]], but I don’t really think the ideas here meaningfully help with the issues I pointed at."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Calm technology",
+      "linkingNoteSlug": "zRjguCrsEK2Yh31J1vjXKMu",
+      "contextBlocks": [
+        "Originally coined by [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]] and [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], this [[Human-computer interaction]] vision emphasizes unobtrusive computers embedded in everyday objects, in [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Digital note-writing systems fixate on the presentation and manipulation of individual notes, mostly ignoring inter-note sense-making",
+      "linkingNoteSlug": "zsRuFxYgckGS81tr2eiBAP",
+      "contextBlocks": [
+        "If I’m writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] onto physical index cards, I’ll naturally arrange them on my desk as I write them. Several notes that are related will likely end up in a small cluster or pile. Notes which follow from others will probably sit physically to the right of “more fundamental” notes. As I’m writing a new note, I’ll see all the other notes I’ve been writing, physically arranged adjacent to it. This is a kind of [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cookbooks may make good timeful texts",
+      "linkingNoteSlug": "zQnjf98LNYEQs9fxe58jRck",
+      "contextBlocks": [
+        "When reading a non-fiction book on a topic, it’s relatively easy to “index”—to vaguely remember what ideas were discussed because they make a coherent whole. But recipes in cookbooks are more of a disconnected jumble; building a mental index is much harder. You might turn down the corners on a few pages that catch your eye, and start cooking one or two things in the coming weeks. But when corn comes into season three months later, will you remember which of your cookbooks included an interesting recipe for corn? When winter comes around and you want something warm, will you remember that stew on page 216? Even if you turned the page down, what will trigger you to pick up the book and look through those pages again? It almost feels as if the cookbook is too “opaque” as an object; the contents are out of your [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Gingko",
+      "linkingNoteSlug": "zCG5nh9ZibpSGagZGGGqu9Y",
+      "contextBlocks": [
+        "Authors write by creating “cards,” initially in the leftmost column. That column is meant to hold “top-level” summary writing. Each card can have expanded cards expanding on that topic in the middle column, and so on, into the third column (or deeper). In this fashion, writers can work at high and low levels of detail at the same time, maintaining [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]. One of the deep columns will end up being the final manuscript."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Vision Pro",
+      "linkingNoteSlug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "contextBlocks": [
+        "**Ubiquitous computing, spatial computational objects:** The Vision Pro is “spatial computing”, insofar as windows are arranged in space around you. But it diverges from the classic visions along these lines ([[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]], [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]) in that the computation lives in virtual windows, without more than a loose spatial connection to anything physical in the world. What if programs live in places, live in physical objects in your space? For instance, you might place all kinds of computational objects in your kitchen: timers above your stove; knife work reference overlays above your cutting board; a representation of your fridge’s contents; a catalog of recipes organized by season; etc. Books and notes live not in a virtual 2D window but “out in space”, on my coffee table (solving problems of [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]). When physical, they’re augmented—with cross-references, commentary from friends, practice activities, etc. Some are purely digital. But both signal their presence clearly from the table while I’m wearing the headset. My memory system is no longer stuck inside an abstract practice session; practice activities appear in context-relevant places, ideally integrating with “real” activities in my environment, as I perform them."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zYLNg1BLCBM9jECoNnHvysL",
+    "zPMX7HYXAg2cyetFH1JTcpd",
+    "zDXBGEWk7msyonQ2Ngnrf8h",
+    "zN9pG99Y6GY8f6YjUTiKi5Z",
+    "PeekQuotes",
+    "zJoiMVErMjbYAdjjFsgMqsF"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z2rkBELKD97GKffwFbLAe8i",
+  "title": "Tools for evaluating and improving LLM pipelines",
+  "contentMarkdown": "# Tools for evaluating and improving LLM pipelines\n\n[EvalLM](https://evallm.kixlab.org/)\n\n*   interface displaying outputs of two prompts side by side on the same inputs\n*   automatically evaluates outputs according to natural-language user-defined criteria\n*   includes “best practice” criteria from prior papers\n*   automatic analysis of criteria can suggest refinement, splitting, etc\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

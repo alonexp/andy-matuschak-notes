@@ -1,0 +1,39 @@
+{
+  "slug": "zVJzGg7mUtvY8FH6AnZ2tqG",
+  "title": "Obsidian",
+  "contentMarkdown": "# Obsidian\n\nHighly extensible, closed-source [[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]] based on [[zT5ig6GJpSBmaYtS3rhSiWq:::Electron]]. \n\nMarkdown is central to its conceptual model: all data is stored in Markdown plaintext; the editor puts Markdown front and center.\n\nA recent “live editor” offers a hybrid experience: it mostly hides the Markdown syntax, but the syntax is “still there.” When your cursor is positioned in/near some relevant syntax, that syntax is displayed. And so “arrowing” around the document sometimes involves moving targets.\n\nI like their philosophy and their commitment to open formats.\n\nObsidian Publish, one of their two paid products, is basically a commercial adaptation of my personal notes web site design.\n\n## Plugin resources\n\n*   [Liam Cain](https://liamca.in/hello) - Obsidian developer’s notes\n*   [Obsidian Typings](https://fevol.github.io/obsidian-typings/) - private API documentation\n*   <https://publish.obsidian.md/hub/00+-+Start+here>: mostly notes on usage\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Networked note-writing software",
+      "linkingNoteSlug": "zJRmoVPc9vyv8QxSD5voijR",
+      "contextBlocks": [
+        "[[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "An [[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]] [plugin](https://github.com/weichenw/obsidian-hypothesis-plugin) imports those into my Markdown notes",
+        "There’s an [[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]] plugin which imports directly from [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]]; I’ll try to switch to that.",
+        "[[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]] still has enough rough edges that I find myself not wanting to use it to actually write… but I’m OK with using it just to run the import plugin. Probably someone has written some command-line script I could just run instead?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Peeking backlinks",
+      "linkingNoteSlug": "zpXGmjTGTXKfujTuQJ1L7j",
+      "contextBlocks": [
+        "[[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]] uses hovering popovers"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJRmoVPc9vyv8QxSD5voijR",
+    "zT5ig6GJpSBmaYtS3rhSiWq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

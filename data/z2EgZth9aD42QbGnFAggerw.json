@@ -1,0 +1,30 @@
+{
+  "slug": "z2EgZth9aD42QbGnFAggerw",
+  "title": "Application prompts are much harder to write than recall prompts",
+  "contentMarkdown": "# Application prompts are much harder to write than recall prompts\n\n[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. One challenge is that such prompts are much more taxing to write than recall prompts are.\n\nOne reason is that recall prompts are mostly rephrasing material that’s already in the text—turning declarative statements into questions. Application prompts, by definition, require constructing some situation that isn’t in the text. This requires some creativity; simultaneously, authors must make sure to keep the prompts simple.\n\n[[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]. Generating those variations is costly, and [[z3NDe3nR9hvqRqWWtvZdxe7:::Application prompt variations are challenging to automate]].\n\n---\n\n## References\n\nConversation with Michael Nielsen, 2020-01-20\n\n> Generating the variations is surprisingly high cost, as an author.  This matters not just for me, but for future authors.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium can help readers apply what they’ve learned through simple application prompts",
+      "linkingNoteSlug": "zJoWJEpRvrjnm2zL3gdxBjg",
+      "contextBlocks": [
+        "[[z2EgZth9aD42QbGnFAggerw:::Application prompts are much harder to write than recall prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompt variations are challenging to automate",
+      "linkingNoteSlug": "z3NDe3nR9hvqRqWWtvZdxe7",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]], but [[z2EgZth9aD42QbGnFAggerw:::Application prompts are much harder to write than recall prompts]]. It’s tempting to try automatically generating these variations, but in practice that seemed challenging in 2020."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJoWJEpRvrjnm2zL3gdxBjg",
+    "zSisETSpZBCgZH4rFNHRcnC",
+    "z3NDe3nR9hvqRqWWtvZdxe7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

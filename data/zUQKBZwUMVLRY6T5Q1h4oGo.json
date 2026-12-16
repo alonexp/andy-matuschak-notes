@@ -1,0 +1,26 @@
+{
+  "slug": "zUQKBZwUMVLRY6T5Q1h4oGo",
+  "title": "Tim Berners-Lee",
+  "contentMarkdown": "# Tim Berners-Lee\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Solid (self-hosted web storage architecture)",
+      "linkingNoteSlug": "zWESrVASnr33aH3V86WHora",
+      "contextBlocks": [
+        "See [Home · Solid](https://solidproject.org). The principal is [[zUQKBZwUMVLRY6T5Q1h4oGo:::Tim Berners-Lee]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloud software architectures encourage user data siloing",
+      "linkingNoteSlug": "z8SJfaDYKU4mtqkzdfDtM8V",
+      "contextBlocks": [
+        "This is the main problem [[zUQKBZwUMVLRY6T5Q1h4oGo:::Tim Berners-Lee]] is trying to solve with [[zWESrVASnr33aH3V86WHora:::Solid (self-hosted web storage architecture)]]. The [[z16saR7ZJv6f7nbMc2uM4Xk:::Distributed web]] also attempts to solve this problem."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

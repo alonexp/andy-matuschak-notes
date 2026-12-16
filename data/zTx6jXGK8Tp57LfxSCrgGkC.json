@@ -1,0 +1,9 @@
+{
+  "slug": "zTx6jXGK8Tp57LfxSCrgGkC",
+  "title": "20220208103440",
+  "contentMarkdown": "# 20220208103440\n\n    const samples = 1000;\n    const p = 0.7;\n    const initialInterval = 7;\n    const repetitions = 5;\n    const ease = 2;\n\n    const results = [];\n\n    for (let i = 0; i < samples; i++) {\n    \tlet interval = 7;\n    \tlet bestInterval = 0;\n    \tfor (let r = 0; r < repetitions; r++) {\n    \t\tif (Math.random() < p) {\n    \t\t\tbestInterval = interval;\n    \t\t\tinterval *= ease;\n    \t\t} else {\n    \t\t\tinterval = Math.max(interval / ease, initialInterval);\n    \t\t}\n    \t}\n    \tresults.push(bestInterval);\n    }\n\n    results.sort((a, b) => a-b);\n\n    let currentValue = null;\n    let currentCount = 0;\n    for (const result of results) {\n    \tif (result !== currentValue) {\n    \t\tif (currentValue !== null) {\n    \t\t\tconsole.log(currentValue, currentCount / samples * 100);\n    \t\t}\n    \t\tcurrentValue = result;\n    \t\tcurrentCount = 0;\n    \t}\n    \tcurrentCount++;\n    }\n    console.log(currentValue, currentCount / samples * 100);\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "zF99FY5PtnuKnn8JyQ4qSD8",
+  "title": "Grit",
+  "contentMarkdown": "# Grit\n\nSee also [[z3QKv5mY5mprx5hMJdkHefG:::Growth mindset]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Growth mindset",
+      "linkingNoteSlug": "z3QKv5mY5mprx5hMJdkHefG",
+      "contextBlocks": [
+        "See also [[zF99FY5PtnuKnn8JyQ4qSD8:::Grit]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Moreau et al. - 2018 - Overstating the Role of Environmental Factors in Success",
+      "linkingNoteSlug": "zJ94Hv21ULzFGwmwLrKr4cN",
+      "contextBlocks": [
+        "Survey article skeptical of [[z3QKv5mY5mprx5hMJdkHefG:::Growth mindset]], [[zF99FY5PtnuKnn8JyQ4qSD8:::Grit]], brain training, etc. Also points out that contra [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]], [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] isn’t enough to explain differences in expert-level performance: there must also be some heritable component."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z3QKv5mY5mprx5hMJdkHefG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

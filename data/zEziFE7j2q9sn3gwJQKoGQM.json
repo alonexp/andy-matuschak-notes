@@ -1,0 +1,37 @@
+{
+  "slug": "zEziFE7j2q9sn3gwJQKoGQM",
+  "title": "The Primer doesn’t make experts better at anything",
+  "contentMarkdown": "# The Primer doesn’t make experts better at anything\n\nIn *The Diamond Age,* the Primer contains a nano fabrication facility, a telescope, a microscope, and other countless wonders—but none of these is superior to those an expert practitioner would already possess. The Primer isn’t an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] for experts. It only aspires to be one for children, not by “raising the ceiling” on what anyone can do but by “lowering the floor.”\n\nThis is a limited approach: [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]].\n\n---\n\n## References\n\nStephenson, N. (2003). *The Diamond Age: Or, a Young Lady’s Illustrated Primer* (Reprint edition). Spectra.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The Primer isn’t a viable enabling environment",
+      "linkingNoteSlug": "z9R3ho4NmDFScAohj3J8J3Y",
+      "contextBlocks": [
+        "[[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]], but [[zEziFE7j2q9sn3gwJQKoGQM:::The Primer doesn’t make experts better at anything]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer is one big “onboarding” experience for the rest of Nell’s life",
+      "linkingNoteSlug": "zQns3rccKB1grnjrDjgd6Vs",
+      "contextBlocks": [
+        "Because [[zEziFE7j2q9sn3gwJQKoGQM:::The Primer doesn’t make experts better at anything]], it’s not meaningfully extending the frontier: it’s about expanding access."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Minecraft vs. the Primer",
+      "linkingNoteSlug": "zWuZgwauG22b2cWuB7YQ2EN",
+      "contextBlocks": [
+        "An expert 3D modeler using Minecraft might actually find that the voxel representation gives them useful new perspectives, while [[zEziFE7j2q9sn3gwJQKoGQM:::The Primer doesn’t make experts better at anything]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "zY3aLuvtsYS54QnymGKFGwg"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

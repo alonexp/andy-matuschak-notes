@@ -1,0 +1,54 @@
+{
+  "slug": "zHAGZzVW1jygpT2SoFXZwSA",
+  "title": "“Find the fun”",
+  "contentMarkdown": "# “Find the fun”\n\nThe central activity in game design: “find the fun.” Principles, frameworks, processes, etc. are all secondary to this goal. I first heard the phrase from Daniel Cook.\n\nThis core fact immediately illuminates one core reason why [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]. See also [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]].\n\nThe “fun” is expressed through *action*; see [[z1oPWxPot5pYAfDu5Crtuh:::Games are an aesthetic medium of action]].\n\n---\n\n## References\n\nFrank Lantz, 2019-05-07 video chat\n*Frank Lantz called this notion “making it get up and dance.”*\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Educational game developers usually fail to see that empirically, game design is all about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]. [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]] and [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]]. That’s not an accident: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]; learning objectives are usually not themselves intrinsically meaningful *or* fun. Particularly when they’re being foisted upon players. More generally speaking, for this reason and several others, [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skill development in games is subservient to other intrinsically meaningful purposes",
+      "linkingNoteSlug": "zKt9wffdgJVT97ca4roAUWD",
+      "contextBlocks": [
+        "[[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but that’s not the point of the experience: the skills are incidental to intrinsically meaningful purposes—aesthetic, social, narrative, etc. The true purpose is aesthetic, not practical: [[z1oPWxPot5pYAfDu5Crtuh:::Games are an aesthetic medium of action]]. And that aesthetic is generally guided by [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer’s activities are only intrinsically meaningful to Nell because her life is impoverished",
+      "linkingNoteSlug": "zEEc8f3AEk3NfwQJEaC9hBY",
+      "contextBlocks": [
+        "Sometimes the Primer frames its purpose aesthetically: it’s a grand adventure, full of mystery, fun, and wonder! If aesthetic experience is the intrinsically meaningful purpose it enables, the Primer places itself in competition against all other sources of great aesthetic experience. It might be the best source of aesthetic experience for Nell, but that’s only because her life is otherwise empty. Other games can outcompete the Primer for fun because they can focus on [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]] without the extra constraint of needing to teach arithmetic. See also [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "but games are an aesthetic medium; they’re about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]; they’re not externally-oriented like non-fiction and YC: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Minecraft vs. the Primer",
+      "linkingNoteSlug": "zWuZgwauG22b2cWuB7YQ2EN",
+      "contextBlocks": [
+        "Minecraft’s not *trying* to “teach.” Its design is about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]. [[zR6yKT7q1nZfQwYFy5Y3kqT:::The Primer is fundamentally an educational game]], and [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zUVBJdPc4kBud5fsLmPFpbw",
+    "zKt9wffdgJVT97ca4roAUWD",
+    "z1oPWxPot5pYAfDu5Crtuh"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

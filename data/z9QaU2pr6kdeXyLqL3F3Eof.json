@@ -1,0 +1,36 @@
+{
+  "slug": "z9QaU2pr6kdeXyLqL3F3Eof",
+  "title": "Enacted experiences require blocking on participant action",
+  "contentMarkdown": "# Enacted experiences require blocking on participant action\n\nContingency is important in creating an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]].\n\nThe “default state” of a game is one which *blocks on player action.* The story, battle, construction, etc. simply *will not proceed* until the player takes an action. From time to time, the game might “take control” and unfold narrative without player input, but it can’t do this too long before disrupting the feeling of enaction.\n\nConsider this memorable passage in *Diamond Age*:\n\n> Then she realized that the book hadn’t said anything for a long time. “What happened then?“ she said. The Young Lady’s Illustrated Primer said nothing. “Nell looked for a safe way down,“ Nell essayed. Her vantage point began to move. A patch of snow swung into view. “No, wait!“ she said, “Nell stuffed some clean snow into her water bottles.“ (p. 308)\n\nThe Primer had been giving Nell more and more control as the chapters unfolded. From this point in the story, Primer-Nell’s not going to going anywhere unless real-Nell tells her to.\n\nI suspect this property is one reason why participants in immersive theater often don’t feel that they’re enacting the proceedings.\n\n---\n\n## References\n\nStephenson, N. (2003). *The Diamond Age: Or, a Young Lady’s Illustrated Primer* (Reprint edition). Spectra.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enacted experience",
+      "linkingNoteSlug": "z92TGMiBsnraf5KXxSTNkBJ",
+      "contextBlocks": [
+        "[[z9QaU2pr6kdeXyLqL3F3Eof:::Enacted experiences require blocking on participant action]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences require participant-situated cause and effect",
+      "linkingNoteSlug": "zXEtC5KNkZ3kERSyyuJ9sy1",
+      "contextBlocks": [
+        "Relatedly, though not identically: [[z9QaU2pr6kdeXyLqL3F3Eof:::Enacted experiences require blocking on participant action]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons unfurl their prose in response to reader interaction",
+      "linkingNoteSlug": "zWeMGj1huQaESSBTmRWSvD5",
+      "contextBlocks": [
+        "[[z9QaU2pr6kdeXyLqL3F3Eof:::Enacted experiences require blocking on participant action]]; so is Execute Program an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]? No: [[zXEtC5KNkZ3kERSyyuJ9sy1:::Enacted experiences require participant-situated cause and effect]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z92TGMiBsnraf5KXxSTNkBJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

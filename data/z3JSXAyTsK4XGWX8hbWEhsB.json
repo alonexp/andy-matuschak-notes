@@ -1,0 +1,18 @@
+{
+  "slug": "z3JSXAyTsK4XGWX8hbWEhsB",
+  "title": "Mermaid",
+  "contentMarkdown": "# Mermaid\n\nDiagramming markup format, akin to Markdown.\n\n[mermaid - Markdownish syntax for generating flowcharts, sequence diagrams, class diagrams,      gantt charts and git graphs.](https://mermaid-js.github.io/mermaid/#/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "It’s hard to maintain design artifacts across different levels of fidelity",
+      "linkingNoteSlug": "zQnC2TAkng7HtDYgqmpqKqQ",
+      "contextBlocks": [
+        "Another approach might be to lighten the burden involved in creating each of these stages from the last. It’s enough of a hassle to make a conceptual model or wireframe that designers often don’t bother—even though it’s “good for them.” For instance, [[Taylor Rogalski]] prototyped a [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] prompt which generates a conceptual model (in [[z3JSXAyTsK4XGWX8hbWEhsB:::Mermaid]]) from a high-level textual description of a program. The machine doesn’t need to get it totally right, so long as the provisional model is fludily editable by the designer afterwards. (see [[zYNAcyhCgCn1tR6wMy4jrtE:::Heer - 2019 - Agency plus automation]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "zJAsDX559bChJj1P2U2kPca",
+  "title": "Aithal et al. - 2021 - Automatic question-answer pairs generation and question similarity mechanism in question answering system",
+  "contentMarkdown": "# Aithal et al. - 2021 - Automatic question-answer pairs generation and question similarity mechanism in question answering system\n\n```yaml\nreferenceArchiveUUID: \"f4f40aea-74c3-4d20-abcb-3387422d5a74\"\nfullTitle: \"Automatic question-answer pairs generation and question similarity mechanism in question answering system\"\nauthors: [\"Shivani G. Aithal\",\"Abishek B. Rao\",\"Sanjay Singh\"]\n```\n\nThis paper generates question/answer pairs from a passage by first {generating questions using ProphetNet fine-tuned on SQuAD}, then {filtering those questions by computing similarity to known-good questions from SQuAD, a question-answering dataset}, then using {BERT to generate answers}. [☉](orbit://task/ipyDFSjEQGeeCUJ_yH-qYg)\n\n[[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]]\n\nThe results are sometimes pretty decent, though of course they still need a great deal of human filtering. \n\n## Example\n\n**Table 7**This table illustrates the generated question-answer pairs from the given passage \n**Passage 2:**The availability of the Bible in vernacular languages was important to the spread of the Protestant movement and the development of the Reformed church in France. The country had a long history of struggles with the papacy by the time the Protestant Reformation finally arrived. Around 1294, a French version of the Scriptures was prepared by the Roman Catholic priest, Guyard de Moulin. A two-volume illustrated folio paraphrase version based on his manuscript, by Jean de Rely, was printed in Paris in 1487. \nG1. what was important to the protestant movement in france ? \nG2. why did france struggle with the papacy before the protestant reformation ? \nG3. what did france have a long history of with the papacy ? \nG4. france had a long history of struggles with what group by the time what finally arrived ? \nG5. when did the protestant reformation arrive in france ?\nG6. what did guyard de moulin prepare around 1294 ?\nG7. what did guyard de moulin do with the french version of the Bible? G8. what religion was guyard de moulin ?\nG9. who prepared a french version of the scriptures around 1294 ? G10. what was printed in Paris in 1487 ? \nG11. on what manuscript was jean de rely ’s version of the Bible-based ?\nG12. what was jean de rely ’s version based on ?\nG13. who created the illustrated folio paraphrase version of the bible in 1487 ? G14. how was jean de rely ’s version of the bible published ?\nG15. where was jean de rely ’s version of the Bible printed ? \nA1. the availability of the Bible in vernacular languages A2. the country had a long history\nA3 . struggles\nA4 . the papacy \nA5 . around 1294\nA6. a french version of the scriptures A7 . prepared\nA8 . roman catholic\nA9 . guyard de moulin \nA10 . a two-volume illustrated folio paraphrase version based on his manuscript \nA11 . guyard de moulin\nA12 . manuscript\nA13 . jean de rely\nA14 . two-volume illustrated folio paraphrase A15 . paris \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zJAsDX559bChJj1P2U2kPca:::Aithal et al. - 2021 - Automatic question-answer pairs generation and question similarity mechanism in question answering system]] use ProphetNet (fine-tuned on SQuAD) to generate questions from passages and BERT to answer those questions"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

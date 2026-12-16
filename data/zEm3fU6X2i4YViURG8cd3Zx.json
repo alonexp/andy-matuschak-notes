@@ -1,0 +1,96 @@
+{
+  "slug": "zEm3fU6X2i4YViURG8cd3Zx",
+  "title": "Spaced repetition memory prompts should encode ideas from multiple angles",
+  "contentMarkdown": "# Spaced repetition memory prompts should encode ideas from multiple angles\n\nFlashcards, like those of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], get a deservedly bad reputation in part because they remind people of rote school learning. People remember being forced to memorize isolated facts like the names of different categories of cloud—and they remember parroting back those answers without building any enduring understanding. Part of the problem is that [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]: you probably didn’t really care about learning that material. But that issue aside, these isolated exercises are particularly brittle because they develop knowledge which can only be used in one context, disconnected from broader conceptual frameworks and understandings: [[zWuE8Qfbqzthu52QGwUb2NJ:::Rich understanding is about connection]].\n\nEffective spaced repetition memory prompts reinforce an idea by accessing it from multiple angles. For instance, in addition to showing a photo of a cumulonimbus cloud and asking what type it is, you might also reinforce that knowledge with these related questions:\n\n*   **Causes:** What conditions are necessary for the formation of a cumulonimbus cloud?\n*   **Explanations:** What causes the top of a cumulonimbus cloud to be flat?\n*   **Generate an example:** Visualize a cumulonimbus cloud.\n*   A related special case: [[z3whk8UxFRFLgUQX9f7Fr2o:::Spaced repetition memory prompts should connect and relate ideas]]\n    *   **Comparison:** What key features distinguish a cumulonimbus cloud and a cumulus cloud?\n    *   **Significance / effects / “so what?”:** What type of weather does a cumulonimbus cloud typically produce at ground level?\n\n---\n\n## References\n\nFor cogpsy background on why this might be important for recall and inference, see [[zBHPw9pNzXjh84EutqH25o1:::Kintsch - 1994 - Text comprehension, memory, and learning]].\n\nNielsen, M. (2019, January). Using spaced repetition systems to see through a piece of mathematics. <http://cognitivemedium.com/srs-mathematics>\n\n> People inexperienced at mathematics sometimes memorize proofs as linear lists of statements. A more useful way is to think of proofs is as interconnected networks of simple observations. Things are rarely true for just one reason; finding multiple explanations for things gives you an improved understanding. This is in some sense “inefficient”, but it’s also a way of deepening understanding and improving intuition. You’re building out the network of the proof, making more connections between nodes.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Readwise",
+      "linkingNoteSlug": "zAt1K9ARQYguinoHH8cfaqQ",
+      "contextBlocks": [
+        "If the goal were to produce good SRS recall prompts, I’d worry that this wouldn’t work well: [[Cloze deletion prompts seem to produce less understanding than question/answer pairs in spaced repetition memory systems]], and people mostly won’t write good Q/A prompts because [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]. This interface also encodes a 1:1 relationship between passages and prompts, which is not good for thoroughly learning material: [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to develop conceptual understanding",
+      "linkingNoteSlug": "z9Vi7YVx7NzxU2wawNgsJbk",
+      "contextBlocks": [
+        "[[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]; writing good conceptual prompts is much more so. The techniques used to encode abstract, conceptual knowledge are not well or widely understood. See [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]] for more. Particularly relevant here: [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "All this is why we advise that [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]. But in practice, this often feels like an abuse of the system:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "[[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]], but a cloze deletion just captures one."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kintsch - 1994 - Text comprehension, memory, and learning",
+      "linkingNoteSlug": "zBHPw9pNzXjh84EutqH25o1",
+      "contextBlocks": [
+        "He explains this by way of his construction-integration model: learning requires using a text to construct a situation model encompassing both the text’s propositions and prior knowledge. This is not the same as being able to remember the text: one could do that with only on episodic memory (albeit with limits). But with a well-connected situation model, elements of the text can be retrieved through various routes, permitting both increased recall and more paths for inference. ([[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In what senses is the mnemonic medium more than an annotation layer on ordinary prose?",
+      "linkingNoteSlug": "zM9UeA4hLHZBYD4kdAmbCNk",
+      "contextBlocks": [
+        "They’ll also sometimes comment on specific prompts after their corresponding areas. For instance, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] points out a prompt which seems to duplicate an earlier one, and explains why that makes sense in this instance (i.e. [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can probably estimate whether one prompt will spoil retrieval of another",
+      "linkingNoteSlug": "zK9Y15pCnRMLoxUahLCzdyc",
+      "contextBlocks": [
+        "One low-priority challenge for orchestration of [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] sessions is [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]], but often that means that practicing one prompt will “give away” the answer to another. The most trivial instances of this are “reverse” prompts (“The wave function is notated as…? $\\\\Psi$; What does $\\\\Psi$ denote in QM? The wave function.”) and prompts with multiple independent [[zG9hDg1vtEAZUnzreuqT738:::Cloze deletion]] regions. SRSs can sometimes special-case those instances. But it’s a general problem. Often it seems like it would really be best if a “cluster” of prompts about a single idea were always smeared out onto consecutive days, or at least separated by several minutes within a single session."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Avoid yes-no spaced repetition memory prompts",
+      "linkingNoteSlug": "z4jRNWgKHL9dq1fH9qq3JhM",
+      "contextBlocks": [
+        "Yes/no questions can usually be transformed into more elaborated forms: [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]]. For example, if you’re reading [[zAQj4GEE7PWDDcSreCGHTP9:::In the Cells of the Eggplant - Chapman]], you might have just learned that meta-rationality isn’t an “alternative to” rationality—it’s its own thing. So you could ask: “Is meta-rationality an ‘alternative to’ rationality?” But knowing that the answer is “no” isn’t very helpful.. A better question would be “Why isn’t meta-rationality san ‘alternative to’ rationality?” "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rule of thumb: write more spaced repetition prompts than seems natural",
+      "linkingNoteSlug": "zXteepWVP13Ch2snpGHHSSG",
+      "contextBlocks": [
+        "This rule is a natural consequence of [[zFgK9ArxAXq57iMukRsVVE9:::Spaced repetition memory prompts should usually focus on one atomic unit]], [[zEm3fU6X2i4YViURG8cd3Zx:::Spaced repetition memory prompts should encode ideas from multiple angles]], and [[z3whk8UxFRFLgUQX9f7Fr2o:::Spaced repetition memory prompts should connect and relate ideas]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z2pjEUvJy7Ge6yDaBo66zEu",
+    "zWuE8Qfbqzthu52QGwUb2NJ",
+    "z3whk8UxFRFLgUQX9f7Fr2o",
+    "zBHPw9pNzXjh84EutqH25o1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

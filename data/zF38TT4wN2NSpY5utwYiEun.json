@@ -1,0 +1,23 @@
+{
+  "slug": "zF38TT4wN2NSpY5utwYiEun",
+  "title": "Huang et al. - 2021 - AdapTutAR",
+  "contentMarkdown": "# Huang et al. - 2021 - AdapTutAR\n\n```yaml\nreferenceArchiveUUID: \"6e5be1b5-998d-4eb6-9cc5-ad19d0ef8be2\"\nfullTitle: \"AdapTutAR: An Adaptive Tutoring System for Machine Tasks in Augmented Reality\"\nauthors: [\"Gaoping Huang\",\"Xun Qian\",\"Tianyi Wang\",\"Fagun Patel\",\"Maitreya Sreeram\",\"Yuanzhi Cao\",\"Karthik Ramani\",\"Alexander J. Quinn\"]\n```\n\nNice paper demonstrating an [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]] which includes auto-adaptive [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] with a lightweight [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] model.\n\nThe feedback echoes [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]].\n\n![](BearImages/71AC0612-6A01-4582-AB2C-D46EB80BCAA1/2259C395-5247-4004-B874-D40687B8BDAD.png)\n![](BearImages/71AC0612-6A01-4582-AB2C-D46EB80BCAA1/A4E01774-DD8E-4610-B895-EBD6256F91B1.png)\n[3411764.3445283_videofigure.mp4](BearImages/71AC0612-6A01-4582-AB2C-D46EB80BCAA1/3411764.3445283_videofigure.mp4)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reality environment for situated learning",
+      "linkingNoteSlug": "z7vwT25ymfiJN9N4Dzp4uFd",
+      "contextBlocks": [
+        "[[zF38TT4wN2NSpY5utwYiEun:::Huang et al. - 2021 - AdapTutAR]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7vwT25ymfiJN9N4Dzp4uFd",
+    "zWSH2QNUsrTGP4V15JBaaEv",
+    "zBy91z6f7RW6wn8iagJyCqG",
+    "z9VDvQzzC4JD4DBWMVaVGjk"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

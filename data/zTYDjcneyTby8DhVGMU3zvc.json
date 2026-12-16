@@ -1,0 +1,56 @@
+{
+  "slug": "zTYDjcneyTby8DhVGMU3zvc",
+  "title": "Spaced repetition memory prompts should unambiguously produce a specific answer",
+  "contentMarkdown": "# Spaced repetition memory prompts should unambiguously produce a specific answer\n\nWhen writing prompts for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s easy to accidentally write a question which has correct answers besides the one you intend. You must include enough context that reasonable alternative answers are clearly wrong, while not including so much context that you violate concision ([[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]) or encourage pattern matching ([[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]).\n\nFor example, if you just read a recipe for making an omelette, it might feel natural to ask: “What’s the first step to cook an omelette?” The answer might seem obvious relative to the recipe you just read: step one is clearly “heat butter in pan”! But six months from now, when you come back to this question, there are many reasonable answers: whisk eggs; heat butter in a pan; mince mushrooms for filling; etc.\n\nOne solution is to give the question extremely specific context: “What’s the first step in the Bon Appetit Jun ’18 omelette recipe?” But this framing suggests the knowledge is much more provincial than it really is. When possible, general knowledge should be expressed generally, so long as you can avoid ambiguity. This may mean finding another angle on the question; for instance: “When making an omelette, how must the pan be prepared before you add the eggs?”\n\n[[zB2cf1tzHqvLRg5Px4rBNbq:::Soren Bjornstad]] [points out](https://controlaltbackspace.org/memory/designing-precise-cards/#questions-should-be-context-free) that a prompt which fails to exclude alternative correct answers requires that you also memorize “what the prompt is asking.”\n\nThis principle doesn’t apply to non-memory-focused spaced repetition prompts, which are often explicitly designed to produce different answers each time: [[z4KxfCZPkVEf2R8nayLJZBG:::Spaced repetition memory systems can be used to prompt application, synthesis, and creation]]\n\n---\n\nQ. What’s the problem with the SRS prompt “What’s the first step to cook an omelette?”\nA. There are many reasonable answers to that question. [☉](orbit://task/m4d35FcKVj2BUyg823ARAw)\n\nMemory-focused SRS prompts must unambiguously exclude {alternative correct} answers. [☉](orbit://task/WS7bZeWjX3aWesoc7_l6ow)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletions often create frustrations in non-technical mnemonic texts",
+      "linkingNoteSlug": "zLH8T1q526KdPKayK2G52jj",
+      "contextBlocks": [
+        "Many people felt that what they were forgetting was *my wording*—rather than some well-defined exogenous piece of knowledge ([[z3SGU4D3T6unE1YRJgSe1N7:::Mnemonic medium readers sometimes feel impeded by authors’ wording choices]]). That’s probably true in some sense. Cloze deletions may require readers to additionally remember *what the question is asking of them* to a greater degree: see [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]] for more discussion of this issue. This means cloze prompts usually fail the [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "Cloze deletions often have problems with ambiguity, since they use syntactical structure to suggest what they’re asking; see [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]] and [[zPKBfnnCWUEb2F8SNCWzNn8:::Prompts must make clear what “shape” of answer they expect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prompts must make clear what “shape” of answer they expect",
+      "linkingNoteSlug": "zPKBfnnCWUEb2F8SNCWzNn8",
+      "contextBlocks": [
+        "Related: [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Brainscape",
+      "linkingNoteSlug": "zT6KEBUbkS4yrBKciQh1xtY",
+      "contextBlocks": [
+        "Another bad screenshot from that deck ([[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z9vSQjkBVL6dCVC6QhCu4Br",
+    "zSiuztCZ594AZuCweRghcXT",
+    "zB2cf1tzHqvLRg5Px4rBNbq",
+    "z4KxfCZPkVEf2R8nayLJZBG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "zEnsGdNuLsFmamHqj4oeKiN",
+  "title": "I don’t know how to effectively deploy large amounts of capital against tools for thought",
+  "contentMarkdown": "# I don’t know how to effectively deploy large amounts of capital against tools for thought\n\nThat’s true in a narrow sense for my own projects ([[My work has no model for turning marginal capital into marginal insight]]), but it’s true in a broader sense: if I were a “[[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]” program officer for some grant making agency, I wouldn’t be able to deploy much capital. There just aren’t enough people who can credibly make progress in this field.\n\nIt seems likely that we’ll first need a wave of people making reliable progress and developing shared practices which can become a real proto-field. In the short term, my time is better spent working towards building real velocity on my own projects, rather than working at the meta-level.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Tools for thought",
+      "linkingNoteSlug": "z88M2wwQ8FggV7p8Wu1b8LG",
+      "contextBlocks": [
+        "[[zEnsGdNuLsFmamHqj4oeKiN:::I don’t know how to effectively deploy large amounts of capital against tools for thought]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“5-year whiskey,” after David Holz",
+      "linkingNoteSlug": "z31USob4HPLgMVQJBHhobd6",
+      "contextBlocks": [
+        "David suggests that this applies to the issues described in [[zEnsGdNuLsFmamHqj4oeKiN:::I don’t know how to effectively deploy large amounts of capital against tools for thought]]. If I started supporting and cultivating enthusiastic people now, then maybe in a few years there would be a significant crop of people doing good work. The Explorables Slack is a pretty good counter-argument, though: Nicky put a lot of work into that, and I don’t think it’s generated meaningful advances on the margin."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "My work has no model for turning marginal capital into marginal insight",
+    "z88M2wwQ8FggV7p8Wu1b8LG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

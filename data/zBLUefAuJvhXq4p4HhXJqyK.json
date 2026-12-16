@@ -1,0 +1,28 @@
+{
+  "slug": "zBLUefAuJvhXq4p4HhXJqyK",
+  "title": "Transclusion is limited by the data model’s composability",
+  "contentMarkdown": "# Transclusion is limited by the data model’s composability\n\nOn Wikipedia, you can include one article’s subsection into another. In Xanadu, you can include arbitrary text blocks into another document. In Roam, you can include subtrees in other subtrees. The expressive capacity of [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] is hugely dependent on how composable the transcludable objects are.\n\nIn all the examples above, the objects in question are not particularly composable! Arbitrary prose paragraphs aren’t effectively usable in multiple places: good prose depends on arc, narrative, context. Text transclusion is almost always disjointed. I fear that most of the system designers who have been excited about this approach are in love with an idea about technology, rather than an idea about writing or communication.\n\nFigma “components” are an interesting example of where something like transclusion seems to work much better. Visual elements can often be repurposed in multiple related contexts, particularly when they’re partially parametrizable.\n\n---\n\nQ. What’s an example of a transclusion operation that seems to work well?\nA. Figma design components [☉](orbit://task/mP08x5DIXbGmjdeOVP57sg)\n\nQ. Why does textual transclusion often produce disjointed writing?\nA. Arbitary sentences, paragraphs, and text ranges are not generally written to work in any context or sequence. They’re not reusable blocks; they’re highly dependent on the preceding prose. [☉](orbit://task/sBuMgEPsVk6Sql3F4gtTgw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Transclusion",
+      "linkingNoteSlug": "zVLVGffrkZiYmahXqFPQtP4",
+      "contextBlocks": [
+        "[[zBLUefAuJvhXq4p4HhXJqyK:::Transclusion is limited by the data model’s composability]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "RemNote",
+      "linkingNoteSlug": "zvZiz35n9aN8RJSEoa4yE5",
+      "contextBlocks": [
+        "It has some [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] features (“portals”), so that concept hierarchies can be composed into different “documents.” Like [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]], the model encodes the belief that text blocks, structured in this model, can be made into reusable units. I’m worried about their composability: [[zBLUefAuJvhXq4p4HhXJqyK:::Transclusion is limited by the data model’s composability]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVLVGffrkZiYmahXqFPQtP4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

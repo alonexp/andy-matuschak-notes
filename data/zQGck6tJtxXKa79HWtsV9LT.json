@@ -1,0 +1,48 @@
+{
+  "slug": "zQGck6tJtxXKa79HWtsV9LT",
+  "title": "Implicit retrieval practice",
+  "contentMarkdown": "# Implicit retrieval practice\n\n[[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] which occurs implicitly in the course of other, possibly more authentic activities. Unclear whether and in what scenarios this has the same effect as explicit retrieval practice.\n\n*   [[zTdKd8YdaLP9XWmRUWcCfBN:::Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention]] find that [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] produces a smaller effect on memory than explicit retrieval practice. This could be evidence either that [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] doesn’t involve covert retrieval, or that covert retrieval has a smaller effect than overt retrieval.\n*   [[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Does concept mapping involve implicit retrieval practice?",
+      "linkingNoteSlug": "z3J3QxG3TkZfqkKWTx9cBvi",
+      "contextBlocks": [
+        "Naively, I would expect this activity to evoke [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]], but [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]] find otherwise, and so does Kornell (2012) (as cited in [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Judgment of learning",
+      "linkingNoteSlug": "z4uqS1yRWtoe1hE5xuyFSfA",
+      "contextBlocks": [
+        "Possibly related: [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension",
+      "linkingNoteSlug": "zV5b7Nezzjhy4pgRaGoDL7K",
+      "contextBlocks": [
+        "The authors compare the effects of low-level and high-level [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] on subsequent recall and inferential questions. They hold constant the textual coverage, i.e. writing more low-level questions to ensure that the same set of material is interrogated by the two question groups. They find no significant difference in recall performance, but ==students with high-level questions perform much better on inference questions which require deep comprehension==. Also, the students answering high-level questions take less total time. I don’t really understand this—maybe it’s because they’re required to compose answers, unlike as in [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention",
+      "linkingNoteSlug": "zTdKd8YdaLP9XWmRUWcCfBN",
+      "contextBlocks": [
+        "One mechanism proposed for delayed JOLs is the “{covert retrieval hypothesis},” which suggests that delayed JOLs improve recall because they {evoke [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]]}. This hypothesis can’t fully explain the data, since {overt retrieval fared better than delayed JOLs}. [☉](orbit://task/Uud-6iljRL24Md3VGTpDxQ)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zTdKd8YdaLP9XWmRUWcCfBN",
+    "z4uqS1yRWtoe1hE5xuyFSfA",
+    "z4uqS1yRWtoe1hE5xuyFSfA",
+    "z3J3QxG3TkZfqkKWTx9cBvi"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "zV7tdLF8wT7YDsN7xuMfxJB",
+  "title": "Brian Tobal",
+  "contentMarkdown": "# Brian Tobal\n\nFormer CEO of [[zTN1FzV6WJG4xZX4DGGPhCd:::Hickory Training]] and head of academics at Flatiron School.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Hickory Training",
+      "linkingNoteSlug": "zTN1FzV6WJG4xZX4DGGPhCd",
+      "contextBlocks": [
+        "Defunct startup which attempted to sell a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] as a service to companies, for training purposes. The CEO was {[[zV7tdLF8wT7YDsN7xuMfxJB:::Brian Tobal]]}. [☉](orbit://task/y6NDntkSUEykiFFYJZF-2g)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rob Cobb",
+      "linkingNoteSlug": "zAQd8LXuB1uRHyGMy5bs4Hu",
+      "contextBlocks": [
+        "Former Schoolhouse and Flatiron School instructor / engineer. Worked with [[zV7tdLF8wT7YDsN7xuMfxJB:::Brian Tobal]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTN1FzV6WJG4xZX4DGGPhCd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

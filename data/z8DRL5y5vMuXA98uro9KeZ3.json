@@ -1,0 +1,117 @@
+{
+  "slug": "z8DRL5y5vMuXA98uro9KeZ3",
+  "title": "Augmented reading",
+  "contentMarkdown": "# Augmented reading\n\n*   Mine\n    *   [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]\n    *   [[BookBridge]]\n    *   [[BookLeap]] and [[QuoteLeap]]\n    *   [[Latticework]]\n*   Others’\n    *   [[zHwr5v9VJGX3MzHyzz4V8wt:::Incremental reading]]\n    *   [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]]\n    *   [[zEUmzThvX3KnnzFaRUDvE4r:::Schilit et al. - 1998 - Beyond paper]]\n    *   [[zCLKyGcDyU3MR2qt6GrSb1C:::Graham - 1999 - The reader's helper]]\n    *   [[z6b8dLPVoC57KBQWKCY2Dgq:::Romat, H., Pietriga, E., Riche, N. H., Hinckley, K., & Appert, C. (2019, October 1). SpaceInk: Making Space for In-Context Annotations. UIST 2019 32nd ACM User Interface Software and Technology Symposium]]\n    *   [[zDjypZqjWxMfUTXpNhT8HkR:::Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols]]\n    *   [[z4kayGbfikK87vCDdevq5a5:::Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719]]\n    *   [[zUbz83wq7djxG9xaFhceZE4:::August et al. - 2023 - Paper Plain]]\n    *   [[zDEG215yevAzznYMZCvBEA:::Kim et al. - 2023 - Papeos]]\n    *   [[zGKvhgZ4hFNqMyzaEo2Gtvj:::Chang et al. - 2023 - CiteSee]]\n    *   [[z7PvB1dwdm48sLP3Q3YKhAD:::Fok et al. - 2023 - Scim]]\n    *   [[zYDaEHgMh5jBEwnvSF8bE2q:::Fok et al. - 2024 - Qlarify]]\n    *   [[z61Dmzfo8JGFLNfLSgNCdQ9:::Basti et al. - 2025 - CitePeek]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Skillful reading is often non-linear",
+      "linkingNoteSlug": "zGyuqjqaSGWzT9ndJJVxiaw",
+      "contextBlocks": [
+        "Some [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] systems focus on this, e.g.:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fok et al. - 2023 - Scim",
+      "linkingNoteSlug": "z7PvB1dwdm48sLP3Q3YKhAD",
+      "contextBlocks": [
+        "An [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface which highlights key sentences in academic papers to support skimming (e.g. goals, novelty, methods, results)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Graham - 1999 - The reader's helper",
+      "linkingNoteSlug": "zCLKyGcDyU3MR2qt6GrSb1C",
+      "contextBlocks": [
+        "An [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] intended to help people read “horizontally”, rather than “vertically”—i.e. skimming across many documents to find relevant information (see [[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]], [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]). Key design elements include:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols",
+      "linkingNoteSlug": "zDjypZqjWxMfUTXpNhT8HkR",
+      "contextBlocks": [
+        "Introduces ScholarPhi, an [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] which adds interactions for understanding the meaning of special symbols/terms (“nonce words”) and acronyms local to a specific paper. Some details:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Head et al. - 2022 - Math Augmentation",
+      "linkingNoteSlug": "zL8HjfUvGXNqaiNXopKDEC6",
+      "contextBlocks": [
+        "A survey of documents featuring augmented math notation (see also [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]]). Relates to prior work from Head and Hearst on ScholarPhi: [[zDjypZqjWxMfUTXpNhT8HkR:::Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chang et al. - 2023 - CiteSee",
+      "linkingNoteSlug": "zGKvhgZ4hFNqMyzaEo2Gtvj",
+      "contextBlocks": [
+        "This [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] project adds some special features to inline citations in papers:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "August et al. - 2023 - Paper Plain",
+      "linkingNoteSlug": "zUbz83wq7djxG9xaFhceZE4",
+      "contextBlocks": [
+        "[[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface intended to make papers written for domain experts accessible to interested individuals. Especially for healthcare consumers who want to engage with medical and biological literature."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Basti et al. - 2025 - CitePeek",
+      "linkingNoteSlug": "z61Dmzfo8JGFLNfLSgNCdQ9",
+      "contextBlocks": [
+        "An elaboration on projects like [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] and [[z4kayGbfikK87vCDdevq5a5:::Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719]]—an [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface emphasizing in-situ information about cited works. The interesting extra detail in this one, for me, is an affordance to view the reference with the most relevant sentences / paragraphs highlighted:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kim et al. - 2023 - Papeos",
+      "linkingNoteSlug": "zDEG215yevAzznYMZCvBEA",
+      "contextBlocks": [
+        "An [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interaction design aimed at linking article and video representations of research artifacts. Design elements:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Schilit et al. - 1998 - Beyond paper",
+      "linkingNoteSlug": "zEUmzThvX3KnnzFaRUDvE4r",
+      "contextBlocks": [
+        "An early [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] system, XLibris, demonstrating pen-on-tablet ink annotation. A few non-imitative design elements:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719",
+      "linkingNoteSlug": "z4kayGbfikK87vCDdevq5a5",
+      "contextBlocks": [
+        "An [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface for showing *forward* citations—i.e. papers which cite the present paper—as well as papers cited by this paper. What’s interesting about their approach is that they attempt to localize the “citance” (citing sentence): that is, to figure out what region of the present paper is being pointed to by the citing paper. If the model is confident enough, it’ll localize to a particular sentence; otherwise, to the nearest section header. Then the forward citation is displayed in the margins at that location. On click, a user can view information about the citing paper, the “citance”, the surrounding paragraph, the abstract, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "BookBridge",
+    "BookLeap",
+    "QuoteLeap",
+    "Latticework",
+    "zHwr5v9VJGX3MzHyzz4V8wt",
+    "zN9pG99Y6GY8f6YjUTiKi5Z",
+    "zEUmzThvX3KnnzFaRUDvE4r",
+    "zCLKyGcDyU3MR2qt6GrSb1C",
+    "z6b8dLPVoC57KBQWKCY2Dgq",
+    "zDjypZqjWxMfUTXpNhT8HkR",
+    "z4kayGbfikK87vCDdevq5a5",
+    "zUbz83wq7djxG9xaFhceZE4",
+    "zDEG215yevAzznYMZCvBEA",
+    "zGKvhgZ4hFNqMyzaEo2Gtvj",
+    "z7PvB1dwdm48sLP3Q3YKhAD",
+    "zYDaEHgMh5jBEwnvSF8bE2q",
+    "z61Dmzfo8JGFLNfLSgNCdQ9"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

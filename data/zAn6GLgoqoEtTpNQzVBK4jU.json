@@ -1,0 +1,28 @@
+{
+  "slug": "zAn6GLgoqoEtTpNQzVBK4jU",
+  "title": "E-reading popularity sharply trails all book-reading",
+  "contentMarkdown": "# E-reading popularity sharply trails all book-reading\n\nIn [a 2018 Pew survey](https://www.pewresearch.org/fact-tank/2019/09/25/one-in-five-americans-now-listen-to-audiobooks/), the plurality of respondents read print books only. About 3/4 of respondents read any book in the past year; only 1/4 read an e-book in the past year. The trend is flat-to-downwards. But audiobooks are on the rise.\n\nPossible cause: [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]].\n\n---\n\n## References\n\nPew Research Center. (2019). 2019 survey on book reading formats. Retrieved from <https://www.pewresearch.org/wp-content/uploads/2019/09/FT_19.09.25_BookReadingFormats_Methodology_Topline.pdf>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers",
+      "linkingNoteSlug": "zVBFE2LDCotxGFucwap8rRt",
+      "contextBlocks": [
+        "Unfortunately, [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]. Maybe that’s part of why [[zAn6GLgoqoEtTpNQzVBK4jU:::E-reading popularity sharply trails all book-reading]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Authors may make more from print sales (when also selling ebooks)",
+      "linkingNoteSlug": "z4ST9gz1Youz5x19f4Nfr8r",
+      "contextBlocks": [
+        "I’m not sure how true this is, but anecdotally, of authors I know who have published both hard-copy and EPUB editions, they make much more from sales of the former. Presumably it’s an issue of volume rather than royalty structure or something like that: [[zAn6GLgoqoEtTpNQzVBK4jU:::E-reading popularity sharply trails all book-reading]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2bSwDuxY2Jbv1ntLKB3SL1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

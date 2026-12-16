@@ -1,0 +1,29 @@
+{
+  "slug": "zD9nfQpyBzc6CkTVSbaAdoJ",
+  "title": "Poor man’s brain-computer interface",
+  "contentMarkdown": "# Poor man’s brain-computer interface\n\nWe’re not going to get intracortical [[z7dxuJewoUHQZyoDMLodTGc:::Brain-computer interface]] anytime soon. But I find it quite generative to ask—how close can we get to the sorts of interfaces we might want, through modalities we might achieve today?\n\n*   [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] is one promising direction.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmental",
+      "linkingNoteSlug": "zQjRoZhSh3GTHgNt8HUf1Eb",
+      "contextBlocks": [
+        "OK, so within certain parameters, this satisfies some of the characteristics of a [[zD9nfQpyBzc6CkTVSbaAdoJ:::Poor man’s brain-computer interface]]: it offers omnipresent, hands-free, screen-free, invisible, multi-axis input. That’s worth taking seriously."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Vision Pro",
+      "linkingNoteSlug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "contextBlocks": [
+        "It’s remarkable how well the gaze interactions work for text. I can *almost* position the cursor by just looking at where I want to go. I get an exact match ~half the time. It’s off by a line up or down the rest of the time. This is quite remarkable—it’s sort of like what [`avy`](https://github.com/abo-abo/avy) and Raskin’s Canon Cat “LEAP” interaction want to be. “Go where I’m looking.” It’s not there yet, but in a few years, it’ll feel like a [[zD9nfQpyBzc6CkTVSbaAdoJ:::Poor man’s brain-computer interface]], I think."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7dxuJewoUHQZyoDMLodTGc",
+    "zFNrLkCqVyTK22wRfDKDsqy"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

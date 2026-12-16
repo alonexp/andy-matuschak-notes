@@ -1,0 +1,43 @@
+{
+  "slug": "zXo7vt8C47Wj8Wh2ZNfozZ",
+  "title": "We lack UI patterns for linked representations for arrangements on a 2D canvas",
+  "contentMarkdown": "# We lack UI patterns for linked representations for arrangements on a 2D canvas\n\n[[zTTKcEY5M9mb8Gc1yovh6wM:::Linked representations]] are an essential design pattern of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]]. [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] often link representations between multiple figures; tools like Descript link audio and textual representations; [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] links text when simultaneously presented in several contexts. Tools like these let us make sense of information by moving interactively between several ways of presenting the same content, or between several levels of abstraction (see e.g. [[zT6QcspwtJ55KAasV5jHwjJ:::Up and Down the Ladder of Abstraction - Bret Victor]]). But we lack good linking patterns when one of the representations is an arrangement on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]].\n\nFor example, imagine that you’d like to make a rapid wireframing tool where you can move fluidly between a textual outliner and a 2D canvas. When you add a line to the outliner, a frame is added to the 2D canvas, and vice versa. The same goes for rearrangement. You’d need to invent affordances to create the conceptual connection between canvas elements and outliner items, and to anticipate the expected editing behaviors.\n\nOr, imagine a brainstorming tool where everyone can dump their stickies onto some central board. Then each person has their own synthesis board where they can freely rearrange the stickies into clusters that make sense to them. But everyone’s synthesis boards are “connected”, so that you can easily compare arrangements and see, for instance, where a particular sticky ended up across everyone’s boards. Maybe you can quickly scrub through alternate arrangements, watching the stickies animate into place as you try each person’s board. Comments made on stickies in the synthesis boards are shared and aggregated on the corresponding sticky on everyone else’s board—you’re not commenting on a copy. You’d have to do a lot of thoughtful UI work to set appropriate expectations in a system like this, because people aren’t familiar with patterns for linked arrangements on 2D canvases.\n\n## References\n\nThis observation came up during a jam session with [[Taylor Rogalski]] on [[2022-10-17]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Figma",
+      "linkingNoteSlug": "zF6yhcVZ2yT7xpRQTWBzstB",
+      "contextBlocks": [
+        "[[zXo7vt8C47Wj8Wh2ZNfozZ:::We lack UI patterns for linked representations for arrangements on a 2D canvas]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Figma is a surprisingly general-purpose infinite canvas",
+      "linkingNoteSlug": "zCkrFxaFTaxma4qvnLtyZLr",
+      "contextBlocks": [
+        "[[zXo7vt8C47Wj8Wh2ZNfozZ:::We lack UI patterns for linked representations for arrangements on a 2D canvas]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We lack UI patterns for non-destructive filtering and rearrangement on a 2D canvas",
+      "linkingNoteSlug": "zSL87LuijMXkMput8dd1f61",
+      "contextBlocks": [
+        "But on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]]? We’ve got very little! Imagine that you’ve just done a sticky note brainstorm. Everyone’s put little voting stickers on their favorite. You’d like to regroup around the votes, and perhaps leave the non-voted items off to the side. But if you took the time to arrange the stickies into clusters, this is a destructive operation! How to allow “sort by” or “arrange by” or “filter by” operations on a 2D canvas? Ideally in a way which permits comparisons across multiple arrangements? ([[zXo7vt8C47Wj8Wh2ZNfozZ:::We lack UI patterns for linked representations for arrangements on a 2D canvas]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTTKcEY5M9mb8Gc1yovh6wM",
+    "zHYYdRPrLvyWy4xxXpNn4kE",
+    "zRXEyTA5YxgqiBP3UE3C6si",
+    "zVLVGffrkZiYmahXqFPQtP4",
+    "zT6QcspwtJ55KAasV5jHwjJ",
+    "zF6yhcVZ2yT7xpRQTWBzstB",
+    "Taylor Rogalski",
+    "2022-10-17"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

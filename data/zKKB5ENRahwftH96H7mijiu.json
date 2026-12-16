@@ -1,0 +1,47 @@
+{
+  "slug": "zKKB5ENRahwftH96H7mijiu",
+  "title": "Premature scaling can stunt system iteration",
+  "contentMarkdown": "# Premature scaling can stunt system iteration\n\nParticularly in Silicon Valley, when one has a prototype or an inkling that works well, the temptation is to scale it out. Make it work for more people and more use cases, turn it into a platform, make the graphs go up and to the right, etc. This is obviously a powerful playbook, but it should be deployed with careful timing because it tends to freeze the conceptual architecture of the system.\n\n## Why\n\nGeneral infrastructure simply takes time to build. You have to carefully design interfaces, write documentation and tests, and make sure that your systems will handle load. All of that is rival with experimentation, and not just because it takes time to build: it also makes the system much more rigid.\n\nOnce you have lots of users with lots of use cases, it’s more difficult to change anything or to pursue radical experiments. You’ve got to make sure you don’t break things for people or else carefully communicate and manage change.\n\nThose same varied users simply consume a great deal of time day-to-day: a fault which occurs for 1% of people will present no real problem in a small prototype, but it’ll be high-priority when you have 100k users.\n\nOnce this playbook becomes the primary goal, your incentives change: your goal will naturally become making the graphs go up, rather than answering fundamental questions about your system (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]]).\n\n## On remaining small\n\nOne huge advantage to scaling up is that you’ll get far more feedback for your [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] process. It’s true that [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]], but it’s possible to create small-scale serious contexts of use which will allow you to answer many core questions about your system. Indeed: technologists often instinctively scale their systems to increase the chances that they’ll get powerful feedback from serious users, but that’s quite a stochastic approach. You can accomplish that goal by carefully structuring your prototyping process. This may be better in the end because [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]]\n\nEventually, of course, you’ll need to generalize the system to answer certain questions, but at least in terms of research outcomes, it’s best to make scaling *follow* the need expressed by those questions. In that sense, it’s an instrumental end, not an ultimate end.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Focus on power over scale for transformative system design",
+      "linkingNoteSlug": "zRHGYaDyQDBypztBaFYZgtR",
+      "contextBlocks": [
+        "A system which seems only modestly powerful—no matter how broadly applicable—probably can’t be evolved in-place into something transformative. The primitive abstraction will need to change. It’ll be easier to figure out how to do that with a highly focused context of use ([[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]), and much harder if you’ve prematurely scaled ([[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aggressively scaling the mnemonic medium in 2020 is premature",
+      "linkingNoteSlug": "zAMGD5ZWBpmzRD3tMgVqfg1",
+      "contextBlocks": [
+        "Because [[zqetsQERteJhyPitmRoaeE:::Effects of the mnemonic medium on reader memory]], it’s extremely tempting to scale it up. Yet the arguments described in [[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]] suggest that platformization and generalization must be carefully timed."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "About these notes",
+      "linkingNoteSlug": "zWfAoTKF7wKKivTbh7kQLPK",
+      "contextBlocks": [
+        "PS: Many people ask, so I’ll just note here: no, I haven’t made this system available for others to use. It’s still an early research environment, and [[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some outcomes are only achievable when working with very high intensity",
+      "linkingNoteSlug": "zC7zLF4Q7fzxffNXiEkyt53",
+      "contextBlocks": [
+        "[[Rob Ochshorn]] points out that architecture students often wait until the night before a project is due to start building. This isn’t just procrastination or laziness: waiting gives them the maximum amount of time to ponder and sketch before finally making that idea physical. Because the remaining time is short, they prevent themselves from “editing” too much further conceptually, so they can focus on execution. Sort of related to [[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRHGYaDyQDBypztBaFYZgtR",
+    "z6JLcoBBGh7uKrgTiKLcPv2",
+    "z7EQ2nVGus5B1rS9CqT18g6",
+    "zT2CnA38ERsCY2NKGw2thSL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

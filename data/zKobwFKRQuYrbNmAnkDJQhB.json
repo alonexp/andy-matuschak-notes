@@ -1,0 +1,37 @@
+{
+  "slug": "zKobwFKRQuYrbNmAnkDJQhB",
+  "title": "Fund people, not projects",
+  "contentMarkdown": "# Fund people, not projects\n\nThis Alan Kay coinage summarizes the stance that [[z6a7YYpN3hcEfdhgdzQFgfE:::Talented people are the high-order bit]], so if you’re a hiring manager or a funder, you should think primarily about choosing the *people* you want to hire/fund—and don’t worry so much about the specifics of a given project.\n\nIt’s not clear that this is always the best strategy. Probably it varies by research area and various other factors. See Artir’s [meta-review](https://nintil.com/hhmi-and-nih) of the efficacy question.\n\nRelated: [[z5HDKXK36oJSEmNDgu1dSZm:::Talented researchers should be funded, not managed]].\n\n## References\n\nKay, A. (2004, February 24). *The Power Of The Context*. Remarks upon being awarded the Charles Stark Draper Prize of the National Academy of Engineering.\n\n> Thus the “people not projects” principle was the other cornerstone of ARPA/PARC’s success. Because of the normal distribution of talents and drive in the world, a depressingly large percentage of organizational processes have been designed to deal with people of moderate ability, motivation, and trust. We can easily see this in most walks of life today, but also astoundingly in corporate, university, and government research. ARPA/PARC had two main thresholds: self-motivation and ability. They cultivated people who “had to do, paid or not” and “whose doings were likely to be highly interesting and important”. Thus conventional oversight was not only not needed, but was not really possible. “Peer review” wasn’t easily done even with actual peers. The situation was “out of control”, yet extremely productive and not at all anarchic. \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Talented people are the high-order bit",
+      "linkingNoteSlug": "z6a7YYpN3hcEfdhgdzQFgfE",
+      "contextBlocks": [
+        "See also [[zKobwFKRQuYrbNmAnkDJQhB:::Fund people, not projects]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Talented researchers should be funded, not managed",
+      "linkingNoteSlug": "z5HDKXK36oJSEmNDgu1dSZm",
+      "contextBlocks": [
+        "Related: [[zKobwFKRQuYrbNmAnkDJQhB:::Fund people, not projects]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The crowd probably can’t reliably assess early-stage research",
+      "linkingNoteSlug": "zJaEbvaTLaC3ukapG8wYj1U",
+      "contextBlocks": [
+        "One way to solve this problem might be to use [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] to assess the *investigator* rather than the project, then to assign long-term, investigator-aligned funds, akin to HHMI’s Investigator: [[zKobwFKRQuYrbNmAnkDJQhB:::Fund people, not projects]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z6a7YYpN3hcEfdhgdzQFgfE",
+    "z5HDKXK36oJSEmNDgu1dSZm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "z96Xr88dMaAGrn3CobJnMUD",
+  "title": "Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge",
+  "contentMarkdown": "# Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge\n\n<https://www.supermemo.com/en/archives1990-2015/articles/20rules>\nBy [[zT8N3LTbePn2LVD7ZhJ5TLr:::Piotr Wozniak]]\n\nFirst text I know addressing the topic of how to write effective spaced repetition prompts.\n\n*   [[z7nmQ12agpmDmFoonENsQQN:::Learn before you memorize]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learn before you memorize",
+      "linkingNoteSlug": "z7nmQ12agpmDmFoonENsQQN",
+      "contextBlocks": [
+        "One classic piece of advice from [[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]] is that spaced repetition is best used to help you reinforce something you have *already* understood. Think of it as a way to “save state”—you have to be in a sufficiently good state before you apply the practice technique."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be concise",
+      "linkingNoteSlug": "z9vSQjkBVL6dCVC6QhCu4Br",
+      "contextBlocks": [
+        "[[z96Xr88dMaAGrn3CobJnMUD:::Piotr Wozniak - Effective learning - Twenty rules of formulating knowledge]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zT8N3LTbePn2LVD7ZhJ5TLr",
+    "z7nmQ12agpmDmFoonENsQQN"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

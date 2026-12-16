@@ -1,0 +1,37 @@
+{
+  "slug": "zTnTob5JrFYF9NpU73Zg5a1",
+  "title": "Inboxes shouldn’t be split into multiple places",
+  "contentMarkdown": "# Inboxes shouldn’t be split into multiple places\n\n[[zGKqPvetpYbvbXmPmuuvfx8:::Inboxes only work if you trust how they’re drained]], but it’s hard to keep them that way. It’s even harder to do this if a single conceptual inbox (e.g. “things to read”) is spread across many different places.\n\nReliable inboxes require that departure rates >= arrival rates, but if an inbox is spread across many places, it’s difficult to see and manage those rates (e.g. by dropping or deferring items).\n\nOne solution may be to create virtual inboxes which present a unified interface to several “places” where that conceptual inbox’s items live; see [[z4aipv9wyMg4qZGANaVjkrJ:::My implementation of a reading inbox]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "My implementation of a reading inbox",
+      "linkingNoteSlug": "z4aipv9wyMg4qZGANaVjkrJ",
+      "contextBlocks": [
+        "Reading comes in many flavors, and different tools are appropriate for capturing and reading different types of media, but I “drain” all items from this inbox at the same time. [[zTnTob5JrFYF9NpU73Zg5a1:::Inboxes shouldn’t be split into multiple places]], so I create a “virtual” inbox which presents a unified layer across these items. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zTnTob5JrFYF9NpU73Zg5a1:::Inboxes shouldn’t be split into multiple places]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Inboxes and attention management",
+      "linkingNoteSlug": "zShQzFXDGrA1bTMCnbM9Qud",
+      "contextBlocks": [
+        "[[zTnTob5JrFYF9NpU73Zg5a1:::Inboxes shouldn’t be split into multiple places]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGKqPvetpYbvbXmPmuuvfx8",
+    "z4aipv9wyMg4qZGANaVjkrJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

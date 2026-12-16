@@ -1,0 +1,20 @@
+{
+  "slug": "z9nYwuenw8Ny3pqB6qpVY4u",
+  "title": "Ken Perlin",
+  "contentMarkdown": "# Ken Perlin\n\nProfessor at NYU. Historically focused on graphics and VR / AR. Creator of [[zMeiNdikQgUWc9qqBkuKcLB:::ChalkTalk]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "ChalkTalk",
+      "linkingNoteSlug": "zMeiNdikQgUWc9qqBkuKcLB",
+      "contextBlocks": [
+        "By [[z9nYwuenw8Ny3pqB6qpVY4u:::Ken Perlin]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMeiNdikQgUWc9qqBkuKcLB"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

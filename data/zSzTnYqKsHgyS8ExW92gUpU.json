@@ -1,0 +1,48 @@
+{
+  "slug": "zSzTnYqKsHgyS8ExW92gUpU",
+  "title": "Hypertext",
+  "contentMarkdown": "# Hypertext\n\nText interconnected with other text by links. Term coined by [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]. The documents may themselves be interactive apart from the links. See also [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]].\n\nExamples:\n\n*   [[zDqGVfpruc2PHU1ffPG3epp:::Hypertext books]]\n*   [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]: [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Release valves for non-linear thought may support improved linear output",
+      "linkingNoteSlug": "zDGk8tvVDD1mbTgpMMB5UGh",
+      "contextBlocks": [
+        "Likewise, in a [[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]] [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]], tangential thoughts can always be captured in another note and linked in: [[zSKD44o2VTbQuQYqmjupo4B:::Evergreen notes lower the emotional stakes in editing manuscripts]]. But this benefit isn’t necessarily about building up a well-connected ontology (as described in [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]); it’s more about maintaining hygiene and attention."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hypertext books",
+      "linkingNoteSlug": "zDqGVfpruc2PHU1ffPG3epp",
+      "contextBlocks": [
+        "Collecting a list of books which are “written in” [[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hypermedia",
+      "linkingNoteSlug": "z8YSXfqKSx8KmFsJ1wCc7oo",
+      "contextBlocks": [
+        "[[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]], generalized to all media forms (imagery, sound, video, etc). Coined by [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer linear work products but non-linear working environments",
+      "linkingNoteSlug": "z6qBF9B8jKGQ37EH8WJsVju",
+      "contextBlocks": [
+        "[[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]] is not actually appealing for long-form reading; narrative and linearity are too powerful: [[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]. But we don’t *think* linearly; our thinking environments must support non-linear working methods in generating linear work products."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSYx6qqLStC6TVg4uDDNXAf",
+    "z8YSXfqKSx8KmFsJ1wCc7oo",
+    "zDqGVfpruc2PHU1ffPG3epp",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zF8xCU4BwXwbmSyp7tmff9i"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

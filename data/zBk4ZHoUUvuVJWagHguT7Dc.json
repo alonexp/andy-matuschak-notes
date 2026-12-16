@@ -1,0 +1,24 @@
+{
+  "slug": "zBk4ZHoUUvuVJWagHguT7Dc",
+  "title": "Informational videos are difficult to scan and navigate",
+  "contentMarkdown": "# Informational videos are difficult to scan and navigate\n\nLecture videos, tutorials, and livestreams are somewhat opaque objects. The medium is most naturally viewed linearly. That works well for narratives, but much less well for informational content, which is sometimes best consumed (or referred to) non-linearly.\n\nSome attempts to solve this:\n\n*   Twitch et al’s “clips” / “highlights” features, which allow post-hoc segments to be labeled and surfaced\n*   [[zBPigiLGDFzXnZrpkxCrT7f:::Pavel et al. - 2014 - Video digests]]\n*   [[zRNazYE8jwPBdfsfMvZ6U7L:::Lu et al. - 2018 - StreamWiki]]\n\nRelated:\n\n*   [[z3kjeq9MUehXyKwhZn7EshT:::Could streaming help convey tacit knowledge?]]\n*   [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]\n*   [[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Could streaming help convey tacit knowledge?",
+      "linkingNoteSlug": "z3kjeq9MUehXyKwhZn7EshT",
+      "contextBlocks": [
+        "[[zBk4ZHoUUvuVJWagHguT7Dc:::Informational videos are difficult to scan and navigate]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBPigiLGDFzXnZrpkxCrT7f",
+    "zRNazYE8jwPBdfsfMvZ6U7L",
+    "z3kjeq9MUehXyKwhZn7EshT",
+    "zGyuqjqaSGWzT9ndJJVxiaw",
+    "zEhGSbBPbgmh7Ce1VQS2RPk"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

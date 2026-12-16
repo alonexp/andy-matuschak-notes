@@ -1,0 +1,153 @@
+{
+  "slug": "zXxUPAFZBthh97wAKBEj7Tq",
+  "title": "“Chunks” in human cognition",
+  "contentMarkdown": "# “Chunks” in human cognition\n\nWhen considering human information processing capacity, [[zAhASsrt9VhRDzh25hsLsyD:::Working memory span is mostly independent of item complexity]], so we must distinguish between the *number* of items being processed (a **”chunk”**, limited by [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]]) and the *complexity* of each item (separately limited by [[zMQK1sFXWbVMbSQAsjSTUvm:::Span of absolute judgment]]).\n\nMiller writes (1956, p. 92):\n\n> I have fallen into the custom of distinguishing between *bits* of information and *chunks* of information. Then I can say that the number of bits of information is constant for absolute judgment and the number of chunks of information is constant for immediate memory.\n\nCritically: [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]] and [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]].\n\nEspecially with more complex recoding schemes, chunks can represent fairly abstract attributes: e.g. a musician thinking about “tension” when improvising, or a chess player thinking about “lines of force.”\n\n---\n\n## References\n\nMiller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97. <https://doi.org/10.1037/h0043158> [[zNCrrN6aGXeuiVXgnoiT7ND:::Miller - The magical number seven, plus or minus two]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Miller - The magical number seven, plus or minus two",
+      "linkingNoteSlug": "zNCrrN6aGXeuiVXgnoiT7ND",
+      "contextBlocks": [
+        "Coined in this paper: [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human channel capacity increases with bits-per-chunk",
+      "linkingNoteSlug": "zRTbHLYsFnL2hThAZL6tVqD",
+      "contextBlocks": [
+        "One common workaround for [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]] appears to be making a sequence of smaller observations, rather than a single complex absolute judgment. This only works if you can hold the sequence in your head, so it’s limited by your [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]]. Happily, [[zAhASsrt9VhRDzh25hsLsyD:::Working memory span is mostly independent of item complexity]]. So you can increase your effective channel capacity by increasing the number of bits in each observed chunk ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "This coinage builds on “chunking” ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]). See detailed notes in [[zNCrrN6aGXeuiVXgnoiT7ND:::Miller - The magical number seven, plus or minus two]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Span of working memory",
+      "linkingNoteSlug": "z3zo16mx2Dp3PB4J1ty1DGy",
+      "contextBlocks": [
+        "A person’s *span of working memory* is the theoretical maximum number of items ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]) they can remember simultaneously, without committing any to long-term memory."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "What exactly is the daylight between the concept of a “schema” and the concept of a “chunk” ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]])?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Writing good spaced repetition memory prompts is hard",
+      "linkingNoteSlug": "zKy4FsHTcf8LdkgXkMueeGL",
+      "contextBlocks": [
+        "capture one precise thought (likely reflective of [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Working memory span is mostly independent of item complexity",
+      "linkingNoteSlug": "zAhASsrt9VhRDzh25hsLsyD",
+      "contextBlocks": [
+        "See: [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learning increasingly complex ideas may amount to forming larger effective chunk sizes",
+      "linkingNoteSlug": "zV7JyZE547zrC5Wkm1iymGg",
+      "contextBlocks": [
+        "[[z7JRyqSwVbW2a8U44w2RkR6:::Complex ideas may be hard to learn in part because their components overflow working memory]]. But [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], and [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]. So when you’re finally able to learn something that’s eluded you, it may be because you’ve finally encoded large enough chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]) representing the constituents."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expertise requires building sophisticated chunk recoding schemes",
+      "linkingNoteSlug": "zK3Qi3FKpVtNp5Ss47d8136",
+      "contextBlocks": [
+        "In many fields, experts become experts mostly by developing more sophisticated mental representations ([[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]), which amounts to increasing the size of their mental chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]). This increases their information processing capacity ([[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]). This happens through practice: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen",
+      "linkingNoteSlug": "zT8XEeFLdnpYheco8XxSicY",
+      "contextBlocks": [
+        "Michael has some notes about understanding via [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]: [[zV7JyZE547zrC5Wkm1iymGg:::Learning increasingly complex ideas may amount to forming larger effective chunk sizes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chase and Simon - Perception in chess",
+      "linkingNoteSlug": "zS64tidr4brqfuEo5xs2ySy",
+      "contextBlocks": [
+        "The authors suspect that de Groot’s results mean chess masters have an {ordinary limited} [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], but that they perceive chess boards with {larger “chunk” sizes ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]], [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]])}. The implication is that chess mastery comes from \u0004{internalizing increasingly sophisticated representations of the board ([[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]])}. [☉](orbit://task/YKmtG9zYUp6XQtzq-zqqDQ)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should usually focus on one atomic unit",
+      "linkingNoteSlug": "zFgK9ArxAXq57iMukRsVVE9",
+      "contextBlocks": [
+        "What constitutes “one idea”? That depends on your prior context; “one idea” seems to consist of one step on top of whatever knowledge you’ve already deeply internalized. Another way to look at that might be relative to  [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]: a single idea is expressed in one “chunk,” whatever that might mean for you."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mental representations, after Ericsson and Pool",
+      "linkingNoteSlug": "zSQhVMNeFNGfggB9Pg6MMDX",
+      "contextBlocks": [
+        "Ericsson and Pool (2016) use the term “mental representations” as vernacular shorthand for the chunking schema ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]) a person uses in some domain ([[zDg4aPkDSdzDCNNetyitsr7:::Efficient chunk schemas usually encode domain-specific attributes]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Efficient chunk schemas usually encode domain-specific attributes",
+      "linkingNoteSlug": "zDg4aPkDSdzDCNNetyitsr7",
+      "contextBlocks": [
+        "As people develop more efficient chunks for some domain ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]), they often incorporate abstract, domain-specific attributes into their encodings. For instance, a chess master perceives chessboards in terms of “Pawn chains” and “attacking files” (Chase and Simon, 1973, p. 80)—rather than a bunch of positions of pieces. Their mental representation of the state of a game of chess is abstract, high-variance, high-dimensional, and relatively illegible to a novice. An improvising musician might think in terms of “tension” and “anticipation.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klein et al. - 2007 - data-frame theory of sensemaking",
+      "linkingNoteSlug": "zYUYmp1aA5TQxpBuS5JsTri",
+      "contextBlocks": [
+        "My read of p119’s background suggests that frames (as Klein construes them) are very similar to [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]] and the sort of “schema acquisition” discussed in [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Plans are worthless, but planning is everything",
+      "linkingNoteSlug": "zW6n1miCtJLdMh6BKgBgHFY",
+      "contextBlocks": [
+        "This paradoxical phrase explains a great deal. Time and time again I’ve found myself forced to discard the results of some lengthy planning exercise… but I’m always so much better off than if I’d simply improvised the whole thing. Concretely, this may be a matter of precomputing some of the branches and considerations involved, which might make it easier to think on my feet later. Very loose interpretation of [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chunks can be organized hierarchically",
+      "linkingNoteSlug": "zSbygL1i54zMj32DFqSqmzv",
+      "contextBlocks": [
+        "Refers to [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zAhASsrt9VhRDzh25hsLsyD",
+    "z3zo16mx2Dp3PB4J1ty1DGy",
+    "zMQK1sFXWbVMbSQAsjSTUvm",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "z3p78NbwsU2Pi1t3Q24psfB",
+    "zNCrrN6aGXeuiVXgnoiT7ND"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

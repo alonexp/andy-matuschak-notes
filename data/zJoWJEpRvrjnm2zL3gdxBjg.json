@@ -1,0 +1,145 @@
+{
+  "slug": "zJoWJEpRvrjnm2zL3gdxBjg",
+  "title": "The mnemonic medium can help readers apply what they’ve learned through simple application prompts",
+  "contentMarkdown": "# The mnemonic medium can help readers apply what they’ve learned through simple application prompts\n\nThe [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] helps readers remember specific details from what they’ve read, but many readers instinctively feel that their recall may be too rigid—limited to parroting memorized answers to familiar questions. They intuit that real understanding is more fluid than that, that it should be deployable in novel situations (i.e. [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]). Many readers say they know they begin to feel they understand something when they can *use* that understanding, practically or socially.\n\nTo *really* make that possible—to create an environment along the lines described in [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]]—we’d need to make [[zWxp9Cw9Nc7ixAGAaXwqq3H:::The Primer++]]. But we’ve already seen that [[z4KxfCZPkVEf2R8nayLJZBG:::Spaced repetition memory systems can be used to prompt application, synthesis, and creation]], so we can take a step in that direction by extending the mnemonic medium to include simple questions which ask readers to **use** what they’ve learned, possibly in **combination**, in a **novel** situation. Such questions should help readers develop flexibility and build confidence in their knowledge. These questions would expand the mnemonic medium’s reach one significant level up the ladder of understanding.\n\nFor example, in addition to prompts asking the reader to recall the matrix representation of the quantum  `X` gate, we might ask the reader to *apply* that knowledge by finding the output of a circuit with the `X` gate applied to `(|0> - |1>) / sqrt(2)`. And then next time, we might ask the reader `What is X(0.8|0> + 0.6|1>)?`: [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]].\n\nThis kind of question is good in part because it’s a very small step away from your memorized knowledge. You don’t have to strategize. You don’t have to identify the procedure to perform, and the procedure itself is trivial. You don’t have to combine lots of details in a novel way.\n\nWe deployed application prompts in *Quantum mechanics distilled* on [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. What we’ve found so far:\n\n*   [[zRWhksKQuUrhBQLBANgEL8y:::Simple application prompts can be presented the same way as recall prompts in the mnemonic medium]]\n*   [[z2EgZth9aD42QbGnFAggerw:::Application prompts are much harder to write than recall prompts]]\n*   [[User research on application prompts]]\n\nSome more complex variations of this idea:\n\n*   [[zDj8fr7QG4TQP4MPdD6kiq8:::Application prompts can systematically test combinations of details in the text]]\n*   [[zS5Zs5eThXhh4onMEYamBAY:::The mnemonic medium could include prompts which support near transfer]]\n\nSome questions:\n\n*   [[zMPNEnSC5ihp5MNMdxNJNdJ:::To what extent can application prompts supplant recall prompts in the mnemonic medium?]]\n*   [[z9scXHYcuNgY9sT2hpPLGgg:::Should application prompts be visually distinguished from recall prompts?]]\n\n---\n\n## References\n\nConversation with Michael Nielsen, 2019-12-30\nConversation with Michael Nielsen, 2020-01-01\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems can be used to prompt application, synthesis, and creation",
+      "linkingNoteSlug": "z4KxfCZPkVEf2R8nayLJZBG",
+      "contextBlocks": [
+        "One limit to these types of questions is that because *you* authored them, you have to leave the context relatively vague: “apply the lens of utilitarianism to a recent decision,” rather than “apply the lens of utilitarianism to the death penalty.” The latter question’s not very helpful if you wrote it: you would have already thought through the answer, so it’d really just be a memory prompt when you saw it again later. This limitation makes the idea described here promising: [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be written to discourage shallow “pattern matching”",
+      "linkingNoteSlug": "zSiuztCZ594AZuCweRghcXT",
+      "contextBlocks": [
+        "Another approach is to prompt users to use their knowledge flexibly in novel contexts (e.g. [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]). I’m not quite sure how you could do this for the John Preskill example, but it could work better for memorized constants."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompts should vary when repeated",
+      "linkingNoteSlug": "zSisETSpZBCgZH4rFNHRcnC",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]], but [[zXAYq9zGTGq99CqwBtLwyGq:::Answers to application prompts shouldn’t be drawn from memory]]. Our simple solution is that we’ll ask readers different questions each time, so that readers are always computing the answer anew."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Answers to application prompts shouldn’t be drawn from memory",
+      "linkingNoteSlug": "zXAYq9zGTGq99CqwBtLwyGq",
+      "contextBlocks": [
+        "The tasks described in [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]] push readers to *use* what they’ve learned to produce an answer. These prompts won’t do their job if readers can just memorize the answers: then they’ll become recall prompts. Our simple solution is [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium support readers in building more complex understanding?",
+      "linkingNoteSlug": "z85VbMd4D4Z3SrYgaXENKAm",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] helps readers remember what they’ve read, and that’s an important first step to understanding ([[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]). We also use these prompts to help readers acquire conceptual knowledge: [[z9Vi7YVx7NzxU2wawNgsJbk:::Spaced repetition memory systems can be used to develop conceptual understanding]]. And we’ve gone beyond recall: [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. So. How might we continue up [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] to support more complex types of understanding? Related early experiments suggests that this may be possible: [[z4KxfCZPkVEf2R8nayLJZBG:::Spaced repetition memory systems can be used to prompt application, synthesis, and creation]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompt variations are challenging to automate",
+      "linkingNoteSlug": "z3NDe3nR9hvqRqWWtvZdxe7",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]], but [[z2EgZth9aD42QbGnFAggerw:::Application prompts are much harder to write than recall prompts]]. It’s tempting to try automatically generating these variations, but in practice that seemed challenging in 2020."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium could include prompts which support near transfer",
+      "linkingNoteSlug": "zS5Zs5eThXhh4onMEYamBAY",
+      "contextBlocks": [
+        "The approach described in [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]] would help readers build confidence in what they’ve read by using that knowledge in simple, rote situations. To develop a more fluid understanding, though, readers must become able to creatively apply what they’ve learned in unfamiliar situations ([[zRTw8KaPErhSCyC2NYGHyP7:::Retrieval practice and transfer learning]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s prompts act both as application prompts and recall prompts",
+      "linkingNoteSlug": "zUoZHzEPeQFKaUTYctg9fqq",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s basic prompt type is an atomic recall prompt in the typical [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] style: highly atomic, strictly testing your memory. By contrast, [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]]’s basic prompt type is—or at least looks like—an application prompt (see [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Simple application prompts can be presented the same way as recall prompts in the mnemonic medium",
+      "linkingNoteSlug": "zRWhksKQuUrhBQLBANgEL8y",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. Such prompts share many features with our existing recall prompts:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompts are much harder to write than recall prompts",
+      "linkingNoteSlug": "z2EgZth9aD42QbGnFAggerw",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. One challenge is that such prompts are much more taxing to write than recall prompts are."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent can application prompts supplant recall prompts in the mnemonic medium?",
+      "linkingNoteSlug": "zMPNEnSC5ihp5MNMdxNJNdJ",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. With such prompts implemented, to what extent does one also need traditional atomic recall prompts?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompts can systematically test combinations of details in the text",
+      "linkingNoteSlug": "zDj8fr7QG4TQP4MPdD6kiq8",
+      "contextBlocks": [
+        "[[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. The simplest application prompt might involve only one detail from the text. For example, one might transform the declarative prompt `What’s the matrix representation of the X gate` \u0004into a simple application prompt: `What’s the output of the X gate applied to [0 1]?`.  But a more complex application prompt might be `What's the output of this circuit? [Picture of a circuit with |+> as input, passing through X]`. This prompt requires using several details simultaneously: simple circuit notation, the definition of `|+>`, and the definition of `X`. This might help with [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]; see also [[z3whk8UxFRFLgUQX9f7Fr2o:::Spaced repetition memory prompts should connect and relate ideas]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Should application prompts be visually distinguished from recall prompts?",
+      "linkingNoteSlug": "z9scXHYcuNgY9sT2hpPLGgg",
+      "contextBlocks": [
+        "We were pretty unsure about this when we launched application prompts (see [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]). I’m still not sure."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aggressively scaling the mnemonic medium in 2020 is premature",
+      "linkingNoteSlug": "zAMGD5ZWBpmzRD3tMgVqfg1",
+      "contextBlocks": [
+        "We feel confident that *we don’t know what the medium wants to be.* For example, we only just recently discovered that [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]. Those experiments represent potentially enormous changes to the medium. Further, [[zKRrv2DmKp3VyDEp3oXrKXQ:::The mnemonic medium can be adapted to author an experience which unfolds over time]], and we’ve barely scratched that surface."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z7ffiDfqTR9pPcEEUUbCL7C",
+    "z2etsLyP1LJUwNDPCwvRdUG",
+    "zWxp9Cw9Nc7ixAGAaXwqq3H",
+    "z4KxfCZPkVEf2R8nayLJZBG",
+    "zSisETSpZBCgZH4rFNHRcnC",
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "zRWhksKQuUrhBQLBANgEL8y",
+    "z2EgZth9aD42QbGnFAggerw",
+    "User research on application prompts",
+    "zDj8fr7QG4TQP4MPdD6kiq8",
+    "zS5Zs5eThXhh4onMEYamBAY",
+    "zMPNEnSC5ihp5MNMdxNJNdJ",
+    "z9scXHYcuNgY9sT2hpPLGgg"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

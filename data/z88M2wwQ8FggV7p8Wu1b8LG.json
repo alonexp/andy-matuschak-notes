@@ -1,0 +1,162 @@
+{
+  "slug": "z88M2wwQ8FggV7p8Wu1b8LG",
+  "title": "Tools for thought",
+  "contentMarkdown": "# Tools for thought\n\nTerm originated in [[zPFGhgNNtk6xv6qVdRJ1FVs:::Iverson - 1980 - Notation as a tool of thought]]\n\n*   On funding:\n    *   [[zMikabAu6jHsU6MzpuEGXZ9:::Novel user interface ideas are public goods]]\n    *   [[zEKbJBpotnfKePTyXxdYnNn:::To what extent can quadratic funding provision tools for thought?]]\n    *   [[z67aAVem1TJCMcAMNkCypbA:::To what extent can patronage fund the creation of tools for thought?]]\n    *   [[zEnsGdNuLsFmamHqj4oeKiN:::I don’t know how to effectively deploy large amounts of capital against tools for thought]]\n    *   [[My work has no model for turning marginal capital into marginal insight]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Insight through making",
+      "linkingNoteSlug": "z6JLcoBBGh7uKrgTiKLcPv2",
+      "contextBlocks": [
+        "Studio design practices can’t create the most powerful [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]: [[zHWJbw8ZE19ri3AWbnaEphd:::Inventing the Hindu-Arabic numerals requires both design genius and mathematical genius]]",
+        "This insight is particularly important in the development of [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mental states of deep software development and deep research thinking are mutually exclusive",
+      "linkingNoteSlug": "z7RGGgVdDVHXkzJ6BVFKws8",
+      "contextBlocks": [
+        "[[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] in [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] requires developing new software interfaces which express domain theories, then studying those interfaces and their usage to improve your theories. In practice, it’s quite difficult to think deeply about theories while in the midst of a significant software development project. And it’s hard to build momentum on software development when spending much of one’s day in reflection and writing. Worse: [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Novel user interface ideas are public goods",
+      "linkingNoteSlug": "zMikabAu6jHsU6MzpuEGXZ9",
+      "contextBlocks": [
+        "One core challenge for [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] is that their core insights are generally expensive to produce but cheap to duplicate. For example, Adobe developed countless interactions and metaphors in Photoshop and Illustrator which Sketch and Figma could copy and improve without paying for years of R&D. Apple spent years developing modern multi-touch interfaces; Google copied them in under a year and suffered little in the ensuing lawsuits. A novel interface idea is roughly a [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]]: they’re  non-excludable ([[zEui2XWZHT9MeeLinujV2ft:::Excludability]]), modulo the relatively smaller costs for a competitor to duplicate the idea. Happily (for society), such ideas are non-rivalrous ([[zFWyTyHzXGmdUnCAbr81Shs:::Rivalry]]) or even anti-rivalrous."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Groups researching tools for thought need enough capacity to build prototypes suitable for serious work",
+      "linkingNoteSlug": "zYUNgBzgTATxnnNbzLFnuLF",
+      "contextBlocks": [
+        "[[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. This raises the bar for any group hoping to explore ideas around [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]: you must have not only the capacity to develop the idea conceptually, but also the design and technical capacity to develop prototypes to the point that they can be used as serious tools for serious work. Only at that point can you clearly see your ideas refracted through the system’s use—i.e. [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Focus on power over scale for transformative system design",
+      "linkingNoteSlug": "zRHGYaDyQDBypztBaFYZgtR",
+      "contextBlocks": [
+        "There’s an analogue to [[z4GDrXLY7RaUDcvZLim3mfA:::Gall’s law]] in system design: if you want a transformatively powerful system (e.g. [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]) that applies in many contexts for many people, you probably need to evolve it from a system which had truly transformative power in some narrow context."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent can quadratic funding provision tools for thought?",
+      "linkingNoteSlug": "zEKbJBpotnfKePTyXxdYnNn",
+      "contextBlocks": [
+        "[[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] are difficult to fund, in large part because [[zMikabAu6jHsU6MzpuEGXZ9:::Novel user interface ideas are public goods]]. Can [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] help?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tool-makers usually lack connection to a serious context of use",
+      "linkingNoteSlug": "z7vdiuQK7HuFyi4V5EemF3e",
+      "contextBlocks": [
+        "People making [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] often say they’re trying to help people do math, or make art, or whatever. But in reality, the people making these tools are rarely connected very deeply with the actual creative practices they’re trying to amplify. The work is often more of a tech demo or a toy or a “sandbox.” As we wrote in *How can we develop transformative tools for thought?*: “Tools for writing that aren’t used by actual writers. Tools for mathematics that aren’t used by actual mathematicians.” Deep down, such system designers are generally *developing a system for its own sake*—not because there’s some creative problem they’re desperately trying to solve."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great creative work is usually the product of a single person",
+      "linkingNoteSlug": "zGm1rhtS9vQytd8WNb9TV1",
+      "contextBlocks": [
+        "This observation creates challenges for [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] because [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]; see [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "I don’t know how to effectively deploy large amounts of capital against tools for thought",
+      "linkingNoteSlug": "zEnsGdNuLsFmamHqj4oeKiN",
+      "contextBlocks": [
+        "That’s true in a narrow sense for my own projects ([[My work has no model for turning marginal capital into marginal insight]]), but it’s true in a broader sense: if I were a “[[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]” program officer for some grant making agency, I wouldn’t be able to deploy much capital. There just aren’t enough people who can credibly make progress in this field."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought collaboration seems to prefer either part-time contractor help, or deep full-time partners, with a big chasm between",
+      "linkingNoteSlug": "zCPXepV6zuoDDGosHBY62ai",
+      "contextBlocks": [
+        "A key problem for developing [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] is that [[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]], and [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]. A natural response is to hire help—designers, engineers, project managers, etc. But a challenge I’ve noticed here is that because [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]], it’s very difficult to externalize a long runway of legible work which can be accomplished by a typical contractor or intern. Most of the time I can only see a short distance ahead of myself. I’m sure I could get better at looking around corners, but I suspect there’s some immutable component of this too."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent can patronage fund the creation of tools for thought?",
+      "linkingNoteSlug": "z67aAVem1TJCMcAMNkCypbA",
+      "contextBlocks": [
+        "[[zMikabAu6jHsU6MzpuEGXZ9:::Novel user interface ideas are public goods]], so business are disincentivized to invest in [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]. Patronage appears to be a promising alternative model, at least at small scale. How broadly can it work? What’s the best way to deploy this model?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought should be evaluated in the context of intrinsically meaningful purposes",
+      "linkingNoteSlug": "zKtYU4Uk7aTCGyqHr9Ca3Sb",
+      "contextBlocks": [
+        "In this sense, “[[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]” is a somewhat distorting term. It pushes us to think about “thought” as the end-goal. We’re really trying to construct “contexts for meaning.” Note too that a “context” could be a plain old-fashioned essay!"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Freitas et al. - 2017 - Introduction to Silent Speech Interfaces",
+      "linkingNoteSlug": "zAs9mqUkrLpirPjSejPFz3f",
+      "contextBlocks": [
+        "At the end of the book, I found myself interested in more coverage of “non-audible murmur” microphones (see page 43)—they might be quiet enough for [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] purposes. See e.g. [[zP3rFsKCXqB5FKmnaEDm8Jb:::Fukumoto - 2018 - SilentVoice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tech industry culture rarely produces transformative tools for thought",
+      "linkingNoteSlug": "z9u6vyghiV3M1QaGhbYoWtR",
+      "contextBlocks": [
+        "Why are [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] so rarely produced by industry work?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jess Martin",
+      "linkingNoteSlug": "zCP6L3hFRwdFSAH5Fn7hpbR",
+      "contextBlocks": [
+        "Entrepreneur and technologist, thinking about a move into [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] and adjacent augmentation-ish research areas. Formerly of [[zGP4Chrs5KCe365KygBgLiE:::Lambda School]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Marr’s levels of analysis",
+      "linkingNoteSlug": "zQnTUMfm4YPLyi8GFA1Ym1e",
+      "contextBlocks": [
+        "It’s interesting to analogize these as lenses for thinking about [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]. In my study of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], for example:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "New tools for thought can sometimes be created by repurposing existing tools and platforms",
+      "linkingNoteSlug": "zF6c27hrSfQhK9ogommXn4a",
+      "contextBlocks": [
+        "The temptation, particularly for engineers, is to imagine that new [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] must be purpose-built. But some very promising tools for thought can be at least prototyped—and perhaps realized completely—through creative use of existing tools."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought are individual-centric",
+      "linkingNoteSlug": "z5xneoJYjCJ7wJhbUXNCebj",
+      "contextBlocks": [
+        "Most of the classic computerized [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] are single-player in their focus. They conceptualize augmentation in terms of individuals interacting with a machine. This seems like an unfortunately narrow conception. What about augmenting groups of people doing things together? What about augmenting people *through* their interactions with others?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPFGhgNNtk6xv6qVdRJ1FVs",
+    "zMikabAu6jHsU6MzpuEGXZ9",
+    "zEKbJBpotnfKePTyXxdYnNn",
+    "z67aAVem1TJCMcAMNkCypbA",
+    "zEnsGdNuLsFmamHqj4oeKiN",
+    "My work has no model for turning marginal capital into marginal insight"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

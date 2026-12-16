@@ -1,0 +1,74 @@
+{
+  "slug": "z8eC2mAbCzijcsYbCveu7Hd",
+  "title": "Commercial open-source software",
+  "contentMarkdown": "# Commercial open-source software\n\nCompanies in this category develop open-source software but pursue commercial business models around additional features, enterprise support and services, professional services, etc.\n\nSee the [[zQQudhEwfNHqJ7zrKfGjSxL:::Commercial open-source software company index]]\n\n## Selling proprietary features / “open-core” business model\n\nSome companies make some core version of their software available under unrestrictive licenses, but offer additional features under proprietary licenses. This model is often called “{open-core}.” [☉](orbit://task/Ygxk2VM2XnOG2dl9XfHyew)\n\n[[zH7d1Yn4i8wKWBzQMxM6Qh8:::Elastic]], [[z7DGPsvD623pt383cn1ZsZx:::GitLab]], [[zV3f15LvoL8G74yfoPX3fo7:::Redis Labs]], and [[zQ2vjssuHu3869yDHpTmYbm:::Confluent]] all offer a core version of their product under a permissive open-source license, then offer many extra features (particularly those which might be interesting to enterprise customers) under proprietary licenses. \n\nOpen-core businesses often use “source-available” licenses for their proprietary features, usually meaning that customers may {access and modify the source code}, but they may not {redistribute or create competing services} with it. Examples include: {[The Commons Clause](https://commonsclause.com),  the [Elastic License](https://github.com/elastic/elasticsearch/blob/master/licenses/ELASTIC-LICENSE.txt), the [Confluent Community License | Confluent](https://www.confluent.io/confluent-community-license)} [☉](orbit://task/sUFuHT6UX8KiAjUaEsRa7Q)\n\nWhen the boundaries between the open-source components and the proprietary components are drawn well, it appears that these companies get to have their cake and eat it too. Large communities contribute to their open-source software, and the public projects represent a great distribution and sales channel, but they also sustain their business by selling the proprietary features.\n\nEmpirically, open-core models seem to have the most success when the proprietary features primarily appeal to {enterprise customers}. My best theory: because community open-source developers are {less interested in developing such features}, while those customers are {relatively price insensitive}. [☉](orbit://task/rMXTU5fKUmi-7mISqUTtHQ)\n\nQ. What’s an example of a business with an “open-core” model?\nA. [Redis, GitLab, Elastic, Confluent] [☉](orbit://task/8OhuPzyYUBGG3hlF7BPmug)\n\n## Dual-licensing\n\nCompanies pursuing this model offer their software as open-source, but under a license which inhibits commercial use (e.g. [[zMCZwtjWkzF7oFAr22nQ8r7:::Affero General Public License]]). Then they sell a proprietary license which removes these encumbrances.\n\nThis model seems to work best when your source code would likely be used as a library in a larger software system.\n\nExamples of products pursuing dual-licensing models include: {MySQL, MongoDB, RethinkDB, Berkeley DB, Asterisk, and Qt.} [☉](orbit://task/UkOBCjJHVDyuxDweN-d2aA)\n\nSugarCRM initially pursued a dual licensing strategy, but later {stopped contributing updates to the open-source repository}. [☉](orbit://task/twk4hMUZXke4-foX5KENKg)\n\nOracle NetBeans pursued this strategy for 20 years, but eventually donated the project to the Apache foundation, where it is now fully OSS.\n\n## Cloud services\n\nSome open-source developers drive revenue primarily by offering hosting services. For example, Automattic develops WordPress, an open-source publishing platform, but earns its revenue primarily through WordPress.com, a hosted service.\n\nThis model seems to make the most sense in combination with another model. I don’t know of any companies using this alone as a value-add offering. My understanding is that the commercial WordPress offering makes most of its money not through hosting services but through enterprise consulting (e.g. to NYT).\n\nMany “open-core” businesses also offer cloud services. This is a core value-add for Elastic, GitLab, Redis, and Confluent.\n\n## Selling support subscriptions\n\nOne of the oldest open-source business models is to sell support and professional services. Red Hat was perhaps the best exemplar.\n\n---\n\n## References\n\nConversation with Adam D’Angelo, 2020-02-23\n[Business models for open-source software - Wikipedia](https://en.wikipedia.org/wiki/Business_models_for_open-source_software)\n[Open-core model - Wikipedia](https://en.wikipedia.org/wiki/Open-core_model)\n[Multi-licensing - Wikipedia](https://en.wikipedia.org/wiki/Multi-licensing)\n\nA nice success story from [[zTHByoPVkdDQTEFCFDyLiHX:::Ghost]]: [Democratising publishing](https://john.onolan.org/democratising-publishing/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ghost",
+      "linkingNoteSlug": "zTHByoPVkdDQTEFCFDyLiHX",
+      "contextBlocks": [
+        "Ghost is a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] platform for publishers. It’s a [[z2cxZs6zaxTaBjNvCbmiipV:::Headless CMS]] which sustains itself by offering hosted cloud instances of the service. It’s fairly blog-centric; “posts” are central data types, and they’re assumed to be displayed reverse chronologically."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Commercial open-source software company index",
+      "linkingNoteSlug": "zQQudhEwfNHqJ7zrKfGjSxL",
+      "contextBlocks": [
+        "This spreadsheet tracks core details of $100M+ [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] businesses."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Elastic",
+      "linkingNoteSlug": "zH7d1Yn4i8wKWBzQMxM6Qh8",
+      "contextBlocks": [
+        "Elastic builds and sells services around {Elasticsearch} (a scalable search engine) using a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] business model. [☉](orbit://task/gTcL7E1VVNSfoudMBiLRTQ)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GitLab",
+      "linkingNoteSlug": "z7DGPsvD623pt383cn1ZsZx",
+      "contextBlocks": [
+        "GitLab is an “open core” [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] business offering code collaboration tools. It started as a GitHub knockoff but grew to compete with Atlassian’s collaboration suite. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Redis Labs",
+      "linkingNoteSlug": "zV3f15LvoL8G74yfoPX3fo7",
+      "contextBlocks": [
+        "Redis Labs builds and offers services around Redis, an in-memory data store. They have a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] business model."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Crowdfunded open-source software",
+      "linkingNoteSlug": "z7bM7ZHjez8MyFSR1kd315a",
+      "contextBlocks": [
+        "Some [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] attempts to bootstrap their efforts through sponsorships and philanthropic contributions. These companies aren’t a volunteer effort, though: they’re businesses with teams."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Meteor was a viable business, but not a viable venture-backed business",
+      "linkingNoteSlug": "zPxp9yCEtCbpPx8X9SwyFX2",
+      "contextBlocks": [
+        "Meteor, a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] company with exciting new ideas around building interfaces, launched with a boom. It held the #1 spot on Hacker News for *multiple days.* But its host company pivoted to another project, and mostly left Meteor to languish."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQQudhEwfNHqJ7zrKfGjSxL",
+    "zH7d1Yn4i8wKWBzQMxM6Qh8",
+    "z7DGPsvD623pt383cn1ZsZx",
+    "zV3f15LvoL8G74yfoPX3fo7",
+    "zQ2vjssuHu3869yDHpTmYbm",
+    "zMCZwtjWkzF7oFAr22nQ8r7",
+    "zTHByoPVkdDQTEFCFDyLiHX"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "zKiPNZsc9Eqk7Hvxx7TavqM",
+  "title": "Behaviorism",
+  "contentMarkdown": "# Behaviorism\n\nBehaviorism was a prominent theory of psychology in the early twentieth century, intended to make human behavior more susceptible to quantitative experiment. Its philosophy is that psychology should be understood in terms of what’s observable: current/historical environmental stimuli and their consequent behaviors. Learning is assumed to be an automatic process, shaping behavior in response to associations between events and their consequences.\n\nA key challenge for this approach is that behavior is often the result of interpretation, beliefs, conceptions, memories—internal, non-observable phenomena. If we don’t include them in our theories, we’ll be misled. See [[zQ7SznVVFocQtB24Db6feG8:::The cognitive revolution]]\n\n## Key figures\n\n*   [[zUeeyt9uUoq1DrcfTRZ3d8B:::John Watson]]\n*   [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]\n*   [[z9KJ4qdLM6dqHvXt17g349F:::Ivan Pavlov]]\n\n## Key theories\n\n*   [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]]\n*   [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]]\n\n---\n\nQ. What motivated behaviorism’s emphasis on stimuli and behaviors?\nA. A drive to form theories based only on what’s observable. [☉](orbit://task/DjUXtrV-VJScZMLdc4S96w)\n\nQ. What’s the problem for behaviorism with your response to “This needs sodium chloride; could you help?”\nA. You’d pass the salt, but that’s not a conditioned response to a stimulus: you’re using your knowledge to understand what the request means. [☉](orbit://task/LN7qF2EWWyKs4PuPElJotw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive psychology",
+      "linkingNoteSlug": "z5h4qfsMg1t1vC9EnfiAdK1",
+      "contextBlocks": [
+        "Early 1900s: [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]: no we can’t!"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Classical conditioning",
+      "linkingNoteSlug": "z7DEBj8tSRKL4jbwXQTi49b",
+      "contextBlocks": [
+        "A primary idea in [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], pioneered by [[z9KJ4qdLM6dqHvXt17g349F:::Ivan Pavlov]]. The key idea: pairing a neutral conditioned stimulus with an unconditioned stimulus that elicits a response eventually causes the conditioned stimulus to elicit a response. It’s a kind of learning by association."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The cognitive revolution",
+      "linkingNoteSlug": "zQ7SznVVFocQtB24Db6feG8",
+      "contextBlocks": [
+        "By {the mid twentieth century}, many scholars had pointed out the limitations of [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]: behavior depends on {non-observable internal phenomena} like {memories and beliefs}, which behaviorists exclude from their experimental methods because {they’re subjective}.  [☉](orbit://task/4mPSFZ4hWfGhQFA80et1_A)",
+        "{Edward Tolman}’s 1948 rat experiments demonstrated the role of {knowledge} in behavior by {letting rats explore a maze for several days}, then testing them by {placing food in the maze}. He observed that {the rats were able to immediately find the food in the maze}, which suggests that they’d acquired a “{cognitive map}”. This contradicts [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]’s theory that learning can be understood as {a change in behavior}. [☉](orbit://task/n2folr3iURW7ZJiPFle6xQ)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "B. F. Skinner",
+      "linkingNoteSlug": "zTSp2CfdD1wQWDW8jjiXqWr",
+      "contextBlocks": [
+        "Pioneer of radical [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], which extends [[zUeeyt9uUoq1DrcfTRZ3d8B:::John Watson]]’s conception of behaviorism to include covert behaviors like emotion and cognition, without accepting mental phenomena as *causes* of physical behaviors. He extended the theory of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] to [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]], which tries to account for a broader range of human behavior."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Operant conditioning",
+      "linkingNoteSlug": "zJsAFwrLCXymvs33Lsm95ub",
+      "contextBlocks": [
+        "Key explanatory framework of [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], pioneered by [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]. Unlike the behaviors in [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] (“respondent behaviors”), operant conditioning involves “operant behaviors” which are voluntary and affected by their consequences (the provision/withdrawal of rewards/punishments), possibly in the presence of some discriminative stimulus (like a light being on)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ivan Pavlov",
+      "linkingNoteSlug": "z9KJ4qdLM6dqHvXt17g349F",
+      "contextBlocks": [
+        "Pioneer of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] and [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Watson",
+      "linkingNoteSlug": "zUeeyt9uUoq1DrcfTRZ3d8B",
+      "contextBlocks": [
+        "A pioneer of [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]. Hoping to create a stronger empirical science of psychology, he argued that we should form theories based only on observables—stimulus and response—rather than thoughts and concepts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive science",
+      "linkingNoteSlug": "z9S1FAfAadbdvdR5QWZyXug",
+      "contextBlocks": [
+        "It was born at the Symposium on Information Theory at MIT in 1956 with a theory of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] at its foundations, a reaction to [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1997 - Situative Versus Cognitive Perspectives",
+      "linkingNoteSlug": "zQmSCJ2G8pw6ct6nJJR4Hhz",
+      "contextBlocks": [
+        "The most persuasive argument here is that this is not merely a philosophical argument. [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] developed in response to [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]’s concrete failures to model complex human competence. By developing “an understanding of the mental processes of learning”, cognitivism has demonstrated concrete ways to make progress in the problems of learning. Situated learning advocates don’t seem to be engaged in the same project of developing these kind of modeling and prediction tools—in fact in many cases they actively oppose these kinds of formalisms—and so, on wonders: how exactly does it propose to make progress?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "Rutherford also suggests that the inherent [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]] slant may have doomed PI: the programs aren’t meant to “teach” but rather to “shape complex forms of behavior” (i.e. via [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]]).",
+        "It’s particularly interesting to read Pressey’s remarks, given that he’s credited for the original conception of the automated teaching machine later elaborated and promoted by [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]. Roughly speaking, Pressey advocates for a move away from [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]] and toward [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Log: improve background domain knowledge",
+      "linkingNoteSlug": "z4aHDptpw3omTUsaMq1wRpj",
+      "contextBlocks": [
+        "See [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]] and [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQ7SznVVFocQtB24Db6feG8",
+    "zUeeyt9uUoq1DrcfTRZ3d8B",
+    "zTSp2CfdD1wQWDW8jjiXqWr",
+    "z9KJ4qdLM6dqHvXt17g349F",
+    "z7DEBj8tSRKL4jbwXQTi49b",
+    "zJsAFwrLCXymvs33Lsm95ub"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

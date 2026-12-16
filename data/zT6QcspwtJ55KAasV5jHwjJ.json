@@ -1,0 +1,28 @@
+{
+  "slug": "zT6QcspwtJ55KAasV5jHwjJ",
+  "title": "Up and Down the Ladder of Abstraction - Bret Victor",
+  "contentMarkdown": "# Up and Down the Ladder of Abstraction - Bret Victor\n\n[Up and Down the Ladder of Abstraction](http://worrydream.com/LadderOfAbstraction/) by [[Bret Victor]]\n\n(stub)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "We lack UI patterns for linked representations for arrangements on a 2D canvas",
+      "linkingNoteSlug": "zXo7vt8C47Wj8Wh2ZNfozZ",
+      "contextBlocks": [
+        "[[zTTKcEY5M9mb8Gc1yovh6wM:::Linked representations]] are an essential design pattern of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]]. [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] often link representations between multiple figures; tools like Descript link audio and textual representations; [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] links text when simultaneously presented in several contexts. Tools like these let us make sense of information by moving interactively between several ways of presenting the same content, or between several levels of abstraction (see e.g. [[zT6QcspwtJ55KAasV5jHwjJ:::Up and Down the Ladder of Abstraction - Bret Victor]]). But we lack good linking patterns when one of the representations is an arrangement on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Linked representations",
+      "linkingNoteSlug": "zTTKcEY5M9mb8Gc1yovh6wM",
+      "contextBlocks": [
+        "e.g. [[zT6QcspwtJ55KAasV5jHwjJ:::Up and Down the Ladder of Abstraction - Bret Victor]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Bret Victor"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

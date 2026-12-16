@@ -1,0 +1,53 @@
+{
+  "slug": "zBcEii9Hf2Rv7vsUSB7pBoP",
+  "title": "GPT-3 can generate shallow variations of spaced repetition prompt questions",
+  "contentMarkdown": "# GPT-3 can generate shallow variations of spaced repetition prompt questions\n\nRather than trying to generate full question/answer pairs, a much easier task for [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]] is to use [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] to generate *variations* on question text, so that it’s phrased differently every time you see it, but reinforcing the same basic retrieval pattern. i.e. this is one way to automate [[z2HrihbnTYxjcu382ihWE9P:::Would spaced repetition memory systems perform better with varied question texts?]] and to accomplish [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]].\n\n[[2023-06-14]]: this is working pretty well in simple experiments: [[zXXivCExZQX6jNYeN3r1D1V:::20230614100259]], with both GPT-4 and GPT-3.5-turbo (slightly better results for the former)\n\nMy guess is that a lesser language\n\n## See also\n\n*   [[zK9Y15pCnRMLoxUahLCzdyc:::GPT-4 can probably estimate whether one prompt will spoil retrieval of another]]\n*   [[zD2WjXZBgbYhQambBLt1N1t:::GPT-3 can transform cloze deletion prompts into question-answer prompts]]\n\n## References\n\n[[zHkAG5PgYyNBxLRQq4Lv2mb:::Giacomo Randazzo]] proposed this idea in conversation on [[2020-09-02]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Would spaced repetition memory systems perform better with varied question texts?",
+      "linkingNoteSlug": "z2HrihbnTYxjcu382ihWE9P",
+      "contextBlocks": [
+        "One problem often encountered with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is that one learns a question’s text too literally and responds to its surface features, rather than really thinking about its content: [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]. Maybe it’d be better to arrange for varied forms of the question text to be displayed during review sessions, either created by the author or machine generated ([[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Application prompt variations are challenging to automate",
+      "linkingNoteSlug": "z3NDe3nR9hvqRqWWtvZdxe7",
+      "contextBlocks": [
+        "It probably *will* be valuable to notice the techniques we use as we generate application prompt variations, and to turn those into a kind of “playbook” for generating future variations; see e.g. [[z8d1Rq2d13fdQCjQiWzJybD:::A pattern language of prompt-writing]]. And maybe 2023-era [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] can help: [[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "[[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]], but variations generated from a specific prompt might be narrower than those generated from the idea which gave rise to the prompt."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT",
+    "zBe9vHWwqLoyaeA7eJfLnBA",
+    "z2HrihbnTYxjcu382ihWE9P",
+    "zSiuztCZ594AZuCweRghcXT",
+    "2023-06-14",
+    "zXXivCExZQX6jNYeN3r1D1V",
+    "zK9Y15pCnRMLoxUahLCzdyc",
+    "zD2WjXZBgbYhQambBLt1N1t",
+    "zHkAG5PgYyNBxLRQq4Lv2mb",
+    "2020-09-02"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

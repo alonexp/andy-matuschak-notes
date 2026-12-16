@@ -1,0 +1,61 @@
+---
+title: "It’s hard to do difficult creative work for more than a few hours a day"
+slug: "zEjyrAtUG7LbgKYWCBC1fpT"
+source_url: "https://notes.andymatuschak.org/zEjyrAtUG7LbgKYWCBC1fpT"
+fetched_at: "2026-12-16T10:51:22Z"
+---
+
+# It’s hard to do difficult creative work for more than a few hours a day
+
+I notice that when working on difficult creative projects, I usually can’t meaningfully work for more than 4 or 5 hours a day, and most days it’s more like 3. By contrast, when I’m programming or doing other relatively more mechanical work, diminishing returns occur at more like 8 or 9 hours. Sometimes more if the work is somewhat varied, or if it’s very well-specified.
+
+After a few hours of intense creative work in a day, the marginal hour usually starts to feel much more difficult. I’ll have trouble maintaining focus. I’ll notice myself becoming detached and caring less (which can lead to awful persistent knock-on effects!).
+
+This surprisingly low limit is a common trope among writers, who often write in a focused session in the morning, then spend the rest of the day doing other tasks and relaxing. And yet… this is not always true: [[zLxj4xVQa4ZQNH2kgX4NTaT:::Some people have extraordinary energy for creative work]]
+
+While many creatives report doing only a few hours of core work per day, they often gain more effective hours by {working on the weekend}. [☉](orbit://task/2A9dVQULQxebKoRYbXrkrw)
+
+Related:
+
+*   [[z9TuEpnqEtLdy2TWWVicLsU:::Inappropriate time pressures often harm creative work]]
+*   [[zDbtYWz1F7MzeihPJvnTuD3:::Constraints often breed creativity]]
+*   [[Timekeeper]]
+
+## References
+
+[[Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance]]
+
+> Almost without exception, [writers] tend to schedule 3–4 hr of writing every morning and to spend the rest of the day on walking, correspondence, napping, and other less demanding activities (Cowley, 1959; Plimpton, 1977).
+
+[How to Work Hard](http://paulgraham.com/hwh.html)
+
+> Once you know the shape of real work, you have to learn how many hours a day to spend on it. You can’t solve this problem by simply working every waking hour, because in many kinds of work there’s a point beyond which the quality of the result will start to decline.
+>
+> That limit varies depending on the type of work and the person. I’ve done several different kinds of work, and the limits were different for each. My limit for the harder types of writing or programming is about five hours a day. Whereas when I was running a startup, I could work all the time. At least for the three years I did it; if I’d kept going much longer, I’d probably have needed to take occasional vacations. [~5~]
+
+<https://twitter.com/michael_nielsen/status/1411700590661472260?s=20>
+
+> Mason Curry has a book on the daily work habits of (very successful) writers and artists. And it’s strikingly similar to this - the median seems to be about 4 hours per day of real work, usually in the morning, with a lot of outliers.
+
+Some related references at [What Is The Morning Writing Effect? · Gwern.net](https://www.gwern.net/Morning-writing)
+
+[Unemployment Part 2 - How to Save Yourself | Applied Divinity Studies](https://applieddivinitystudies.com/2020/09/03/quitting-II/)
+
+> Accept that you max out at 4 hours a day, and make sure you actually hit it every day.
+
+[[zRW4hZmuiYpg2vbedUScDVU:::Kevin Kelly]]:
+
+> Efficiency is highly overrated; Goofing off is highly underrated. Regularly scheduled sabbaths, sabbaticals, vacations, breaks, aimless walks and time off are essential for top performance of any kind. The best work ethic requires {a good rest ethic}.
+> [The Technium: 103 Bits of Advice I Wish I Had Known](https://kk.org/thetechnium/103-bits-of-advice-i-wish-i-had-known/) [☉](orbit://task/IKuWUELkTZOEeWx0cNFs7Q)
+
+Neal Stephenson, “[Cow Milking, Cud Chewing, and Flying Monkeys](https://nealstephenson.substack.com/p/cow-milking-cud-chewing-and-flying)”:
+
+> I get the best results by spending a couple of hours in the morning writing new material, then spending the rest of the day working on unrelated projects. This makes it possible for some kind of background process to happen such that when I sit down again the next morning I actually have something to write.
+>
+> When that process is up and running, I call it Milking the Cow.
+>
+> You can’t milk a cow 24/7, you have to milk her for a short time and then let her go out to pasture and be a cow for the rest of the day, chewing her cud and so on. Likewise with writing or any other form of focused creative work.
+
+
+
+

@@ -1,0 +1,11 @@
+{
+  "slug": "zY5QQ2SnYAGdggktuMZEGw3",
+  "title": "Huang et al. - 2020 - General Multi-method Approach to Design-Loop Adaptivity in Intelligent Tutoring Systems",
+  "contentMarkdown": "# Huang et al. - 2020 - General Multi-method Approach to Design-Loop Adaptivity in Intelligent Tutoring Systems\n\n```yaml\nreferenceArchiveUUID: \"e4bf4725-1675-472b-9a54-be8f92c4b361\"\nfullTitle: \"A General Multi-method Approach to Design-Loop Adaptivity in Intelligent Tutoring Systems\"\nauthors: [\"Yun Huang\",\"Vincent Aleven\",\"Elizabeth McLaughlin\",\"Kenneth Koedinger\"]\n```\n\nA brief account of an experiment using a data-driven approach to iteratively improve an [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]. Experimental results are not terribly impressive, but the idea is interesting, and the citations may be useful.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zBy91z6f7RW6wn8iagJyCqG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

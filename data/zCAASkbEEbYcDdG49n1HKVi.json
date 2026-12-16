@@ -1,0 +1,78 @@
+{
+  "slug": "zCAASkbEEbYcDdG49n1HKVi",
+  "title": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+  "contentMarkdown": "# Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy\n\n```yaml\nreferenceArchiveUUID: \"531e05f8-e872-4b53-ade5-4a1cb2578e7b\"\nfullTitle: \"Retrieval Practice & Bloom's Taxonomy: Do Students Need Fact Knowledge Before Higher Order Learning?\"\nauthors: [\"Pooja Agarwal\"]\n```\n\nThis paper from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] questions the sequentiality of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]], contra e.g. [[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]. Provides evidence around [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]].\n\nMethodologically, this paper includes an interesting application of [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]] to authoring [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] questions: it gives a scheme for creating retrieval practice questions for apply, analyze, evaluate, create.\n\nThe authors hoped to find evidence which can distinguish between three possible frameworks which might apply: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]], [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]], and “foundation of factual knowledge” (i.e. sequentialist [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]]).\n\n### Experiment 1\n\n*   Within-subjects design of 48 people with a 4x2 design ([study once, study twice, fact quiz, higher order quiz] x [fact test, higher order test]) in varying orders. Two sessions: study, then test (two days later).\n    *   At test time, the question stems were rephrased and multiple-choice alternatives were reordered.\n*   Delayed test performance ~10pp improved for the quiz conditions vs. study conditions.\n*   Findings consistent with [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]] and contrary to the other two: \n    *   Experiment 1 finds retrieval practice of higher-order questions indistinguishable from re-study condition on delayed fact test; likewise for retrieval practice of factual questions on a delayed higher-order test.\n    *   “In sum, initial retrieval practice enhanced final test performance, but only when the initial quiz type (fact or higher-order) matched the final test type (fact or higher order, respectively).”\n\n### Experiment 2\n\n*   Designed to explore impact of mixing factual and higher order question practice\n*   Another within-subjects design of 48 students, this time with practice conditions varying between one higher order quiz, two higher order quizzes, two fact quizzes, two mixed quizzes. Same basic design otherwise, same 2-day delay.\n*   Findings still most consistent with [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]]; the mixed condition had the highest average result on the final tests but matched conditions (fact–fact, higher-order–higher-order) had the highest separate scores.\n\n### Experiment 3\n\n*   Attempted replication with different demographic (sixth graders) and content (world history) in an authentic classroom environment.\n*   3x2 within-subjects design ([higher-order quiz, mixed quiz, nonquizzed] x [fact test, higher-order text]) in similar interleave fashion to previous experiments\n*   Findings consistent with previous two experiments, though interestingly, mixed quizzes produced *better* higher-order test scores than higher-order-only quizzes.\n    *   Effects were quite large, shifting final scores from roughly a D to roughly an A\n\n---\n\nQ. Finding regarding the notion that factual information supports transfer to higher-order learning?\nA. Students who practiced with factual quizzes didn’t do better than students who simply re-studied on delayed higher-order quizzes. [☉](orbit://task/Dy2CZEFETtKnyMMJh0Az3g)\n\nQ. Which theoretical framework relating factual and higher-order knowledge was best supported by this study?\nA. [[Transfer-appropriate processing]] [☉](orbit://task/RFYJnM6VQ_CGSaOSTrrt3w)\n\nQ. Which practice modality produced the highest *average* results (across test types) in the latter two experiments?\nA. Mixed [☉](orbit://task/RAwFLiCHTfKcU-FBSuzaxA)\n\nQ. Population for experiments 1 and 2?\nA. Undergrads. [☉](orbit://task/CuvdgXPCQUiUn9VBY89K5g)\n\nQ. Purpose of experiment 2?\nA. Explore benefits of mixing factual and higher-order quiz questions in practice. [☉](orbit://task/S4SFhEhDRJK4wAZnHIdATg)\n\nQ. Population for experiment 3?\nA. Sixth graders. [☉](orbit://task/78FSN7e-TNGYeL3LjMcubQ)\n\nQ. Purpose of experiment 3?\nA. Replicate first two experiments with middle school kids. [☉](orbit://task/efHU_aSSRtifN9hmyHRzNg)\n\nQ. In experiment 2, which practice modalities produced the highest test results?\nA. Matching modalities: factual quizzes for factual tests, higher-order quizzes for higher-order tests. [☉](orbit://task/0XGUP8LVSwK9k8vjQMBMrw)\n\nQ. In experiment 3, how did higher-order quiz practice fare on  factual questions?\nA. Same as non-quizzed. [☉](orbit://task/Zn19JGL3RSuSZIleBgXPbw)\n\nQ. In experiment 3, which practice modality fared best on higher-order test questions?\nA. Mixed (surprisingly) [☉](orbit://task/V_AWlj30QeSj7cfAuIM1LQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "[[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Transfer-appropriate processing",
+      "linkingNoteSlug": "z6TYDg3hS2xeHNjpQdNHxss",
+      "contextBlocks": [
+        "[[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deep understanding requires detailed knowledge of fundamentals",
+      "linkingNoteSlug": "zDxwRLcf5pn3crwNN2EqSYM",
+      "contextBlocks": [
+        "[[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How complex should tasks be for test-enhanced learning?",
+      "linkingNoteSlug": "z4jkVxd8nCgsfsz5mYGPU4z",
+      "contextBlocks": [
+        "[[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pooja Agarwal",
+      "linkingNoteSlug": "zX5XZn5xwaR74RXAa4gjDtV",
+      "contextBlocks": [
+        "[[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension",
+      "linkingNoteSlug": "zV5b7Nezzjhy4pgRaGoDL7K",
+      "contextBlocks": [
+        "This seems consistent with the finding in [[zCAASkbEEbYcDdG49n1HKVi:::Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy]] that performance on higher-order test questions requires higher-order practice. It also seems consistent with the finding in [[zC1oBp6yE72b7YHzaJZmjXf:::Pan & Rickard - 2018 - Transfer of test-enhanced learning]] that “broad encoding methods” produce more transfer."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zX5XZn5xwaR74RXAa4gjDtV",
+    "zFFTdRczpgGBy1P5QgeP635",
+    "zDxwRLcf5pn3crwNN2EqSYM",
+    "z4jkVxd8nCgsfsz5mYGPU4z",
+    "zFFTdRczpgGBy1P5QgeP635",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zYB7kwEFRu8QALcbzbcoy9T",
+    "z6TYDg3hS2xeHNjpQdNHxss",
+    "zFFTdRczpgGBy1P5QgeP635",
+    "z6TYDg3hS2xeHNjpQdNHxss",
+    "z6TYDg3hS2xeHNjpQdNHxss"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

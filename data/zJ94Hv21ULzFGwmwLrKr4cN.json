@@ -1,0 +1,23 @@
+{
+  "slug": "zJ94Hv21ULzFGwmwLrKr4cN",
+  "title": "Moreau et al. - 2018 - Overstating the Role of Environmental Factors in Success",
+  "contentMarkdown": "# Moreau et al. - 2018 - Overstating the Role of Environmental Factors in Success\n\n```yaml\nreferenceArchiveUUID: \"64a818b7-c26c-43f0-8dd8-c33f49b6e365\"\nfullTitle: \"Overstating the Role of Environmental Factors in Success: A Cautionary Note\"\nauthors: [\"David Moreau\",\"Brooke Macnamara\",\"Zach Hambrick\"]\n```\n\nSurvey article skeptical of [[z3QKv5mY5mprx5hMJdkHefG:::Growth mindset]], [[zF99FY5PtnuKnn8JyQ4qSD8:::Grit]], brain training, etc. Also points out that contra [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]], [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] isn’t enough to explain differences in expert-level performance: there must also be some heritable component.\n\n## Highlights\n\n*   Page 28: \"brain  training,  mind-set,  grit,  deliberate  practice,  and  the  bilingual advantage\"\n\n*   Page 28:\n\n    > We suggest that overemphasizing the malleability of abilities and other traits can have negative consequences\n\n*   Page 29:\n\n    > Melby-Lervåg and Hulme (2013) found \"no convincing evidence of the generalization of working memory training to other skills\"\n\n*   Page 29:\n\n    > Large-sample research  has  failed  to  replicate  findings  of  beneficial effects  of  mind-set  interventions\n\n*   Page 29:\n\n    > Sisk et al. (2018) found that the effectiveness of mind-set interventions on academic achievement was very weak overall, with almost all  analyses  yielding  small  or  null  effects.  They  concluded  that \"those  seeking  more  than  modest  effects or  effects  for  all  students  are  unlikely  to  find  them\" (p. 568).\n\n*   Page 30:\n\n    > current environmental factors such as how parents raise their children or approaches schools take to teaching do not appear to influence grit\n\n*   Page 30:\n\n    > In a recent meta-analysis, Macnamara, Hambrick,  and  Oswald  (2014)  found  that  deliberate practice leaves the majority of variance in performance across individuals unexplained and potentially explainable by other factors\n\n*   Page 30:\n\n    > Paap, Johnson, and Sawi (2015) pointed  out  that  over  80%  of  the  tests  assessing  the bilingual advantage since 2011 yielded null findings.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "To what extent is exceptional ability heritable?",
+      "linkingNoteSlug": "z3CX38AdFzNGcujEwctVj5X",
+      "contextBlocks": [
+        "[[zJ94Hv21ULzFGwmwLrKr4cN:::Moreau et al. - 2018 - Overstating the Role of Environmental Factors in Success]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z3QKv5mY5mprx5hMJdkHefG",
+    "zF99FY5PtnuKnn8JyQ4qSD8",
+    "zEwJDpZiu1YQoXYznxioznL",
+    "zTkRoDEXnMQqwb6uDxyA8Us"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

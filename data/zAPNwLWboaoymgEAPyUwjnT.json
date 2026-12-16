@@ -1,0 +1,83 @@
+{
+  "slug": "zAPNwLWboaoymgEAPyUwjnT",
+  "title": "Studying another person’s spaced repetition memory prompts is usually ineffective",
+  "contentMarkdown": "# Studying another person’s spaced repetition memory prompts is usually ineffective\n\nOnce one understands that [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]] and that [[zV7JyZE547zrC5Wkm1iymGg:::Learning increasingly complex ideas may amount to forming larger effective chunk sizes]], it’s awfully tempting to gobble up new knowledge by downloading others’ decks of [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts. But assuming you’ve never studied it before, you’re much better off reading a textbook chapter on cell biology than you would be memorizing someone else’s deck: you must [[z7nmQ12agpmDmFoonENsQQN:::Learn before you memorize]]. Separately, [[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]]; you still need the textbook’s narrative to ground the material.\n\nIt also happens that most downloadable SRS decks are badly made: [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]].\n\nSee also: the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], which tries to solve this problem.\n\nRelated: [[zL3dp2Zri9y1wHKC5NZNA53:::Writing one’s own spaced repetition prompts seems to promote understanding]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen",
+      "linkingNoteSlug": "zT8XEeFLdnpYheco8XxSicY",
+      "contextBlocks": [
+        "[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]], and Michael argues that this is particularly true here: for him, most of the value is not really in the remembering, but rather in the process of picking apart and understanding more deeply. In fact, the more deeply he understands, the less legible that understanding is likely to be to others; many of his cards have blank or inscrutable reverses because they’re referencing representations he can’t externalize."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing",
+      "linkingNoteSlug": "zPkuLaEFFPqkcWpLcPzbW6i",
+      "contextBlocks": [
+        "[[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]], but we believe the mnemonic medium can solve this by taking prompt-writing much more seriously and by embedding them in a narrative structure ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]). A key problem with this approach: [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts alone are a poor communications medium",
+      "linkingNoteSlug": "zHV9RymMTYzjYv8ioA3xaAs",
+      "contextBlocks": [
+        "One important implication: [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The limiting factor in spaced repetition system capacity is writing enough good prompts",
+      "linkingNoteSlug": "z2ySBuuMjHwuewNBi65YmXD",
+      "contextBlocks": [
+        "[[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]. The obvious solution is to pool prompts like [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] and others do, but [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]]. The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is one solution: [[zJSUEFHrJLVspreiCpnAnKJ:::The mnemonic medium may help scaffold prompt-writing through author-provided prompts]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "And: “A writer for Harper’s Magazine, himself a developer of programmed texts…reported the opinion held by some critics that the learning offered by programmed instruction actually helped no one but the programmer.“ (really echoes [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Brainscape",
+      "linkingNoteSlug": "zT6KEBUbkS4yrBKciQh1xtY",
+      "contextBlocks": [
+        "Seems to have the typical problems described in [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]]; e.g. this is, somehow, the *primary* screenshot for the MCAT deck!"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Questions by Julia Evans",
+      "linkingNoteSlug": "z3iB7xdmj5jzrd8nsL9TsYN",
+      "contextBlocks": [
+        "This is an interestingly different approach from the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] in that the questions themselves carry the content: there’s no narrative besides the cards. But the cards are written somewhat narratively, unlike e.g. [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] flash cards. It doesn’t trip on [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]] quite so badly as a result."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSTqsQ4ATXB61k3Z43TforN",
+    "zV7JyZE547zrC5Wkm1iymGg",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z7nmQ12agpmDmFoonENsQQN",
+    "zHV9RymMTYzjYv8ioA3xaAs",
+    "zKy4FsHTcf8LdkgXkMueeGL",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zL3dp2Zri9y1wHKC5NZNA53"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

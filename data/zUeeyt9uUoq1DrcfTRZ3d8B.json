@@ -1,0 +1,28 @@
+{
+  "slug": "zUeeyt9uUoq1DrcfTRZ3d8B",
+  "title": "John Watson",
+  "contentMarkdown": "# John Watson\n\nA pioneer of [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]. Hoping to create a stronger empirical science of psychology, he argued that we should form theories based only on observables—stimulus and response—rather than thoughts and concepts.\n\nLived: 1878–1958\n\n---\n\nQ. When did John Watson publish his “behaviorist manifesto”?\nA. 1913 [☉](orbit://task/YUzwGzUuWx2ccDBLB9qUbQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Behaviorism",
+      "linkingNoteSlug": "zKiPNZsc9Eqk7Hvxx7TavqM",
+      "contextBlocks": [
+        "[[zUeeyt9uUoq1DrcfTRZ3d8B:::John Watson]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "B. F. Skinner",
+      "linkingNoteSlug": "zTSp2CfdD1wQWDW8jjiXqWr",
+      "contextBlocks": [
+        "Pioneer of radical [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], which extends [[zUeeyt9uUoq1DrcfTRZ3d8B:::John Watson]]’s conception of behaviorism to include covert behaviors like emotion and cognition, without accepting mental phenomena as *causes* of physical behaviors. He extended the theory of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] to [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]], which tries to account for a broader range of human behavior."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKiPNZsc9Eqk7Hvxx7TavqM"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

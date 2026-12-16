@@ -1,0 +1,28 @@
+{
+  "slug": "z6DtbPrtXusexrHwnhuzQBF",
+  "title": "Ben Shneiderman",
+  "contentMarkdown": "# Ben Shneiderman\n\nPioneering [[Human-computer interaction]] researcher—hyperlinks and hypertext, direct manipulation, infoviz, treemaps.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Direct manipulation",
+      "linkingNoteSlug": "zCBTcn2pWTgk7axwHUAdoEc",
+      "contextBlocks": [
+        "The term was coined by {[[z6DtbPrtXusexrHwnhuzQBF:::Ben Shneiderman]]} in 1983. [☉](orbit://task/Nm3Rr5-8QPaq0rjwC4l9dA)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "There’s no “standard text” on user interface design",
+      "linkingNoteSlug": "zBUktBLEGNFkSQW9PfUm6Ct",
+      "contextBlocks": [
+        "Designing the User Interface ([[z6DtbPrtXusexrHwnhuzQBF:::Ben Shneiderman]] et al): huge breadth of coverage, but surprisingly little detail about how to actually go about designing a user interface, concretely; academic perspective feels disconnected from actual industry practices"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

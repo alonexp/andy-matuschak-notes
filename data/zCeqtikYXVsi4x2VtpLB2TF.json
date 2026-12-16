@@ -1,0 +1,42 @@
+{
+  "slug": "zCeqtikYXVsi4x2VtpLB2TF",
+  "title": "Sutherland - 1963 - Sketchpad",
+  "contentMarkdown": "# Sutherland - 1963 - Sketchpad\n\n```yaml\nreferenceArchiveUUID: \"6448332e-7bb8-43c5-98a0-f06dc3c02ee2\"\nfullTitle: \"Sketchpad: A man-machine graphical communication system\"\nauthors: [\"Ivan Edward Sutherland\"]\n```\n\nWhat matters in this thesis is not the specific system or its implementation but the general mechanisms and paradigms discovered, which influenced so many subsequent systems.\n\nAnother key output from this thesis is in distilling the situations where the insights apply: repetitive drawings, as an input device for graph operations (circuit simulations), etc.\n\nSketchpad makes a key distinction between on-screen objects and the constraints/definitions which are applied to them. (I don’t yet understand the distinction between constraints and definitions, though Sutherland says that “copying definitions” (along with “recursive merging”) are the most important contributions of his system).\n\nQ. When was the Sketchpad thesis published?\nA. 1963. [☉](orbit://task/9vowV2gHVpqieEEHPyuczw)\n\nQ. How might you make a hexagon in Sketchpad?\nA. Make six lines with attached vertices, attach each vertex to a circle, copy one line’s definition to the others to make them the same length. [☉](orbit://task/IPTQkBa_V-W53By2WjTfgg)\n\nQ. How long did Sutherland take to get an initial prototype of Sketchpad running?\nA. About 3 months. [☉](orbit://task/p9D6vypMVsyDWl1V0QUaRQ)\n\nQ. How long did Sutherland take between starting on Sketchpad and implementing the final iteration?\nA. About a year. [☉](orbit://task/44PP5yCeW3mJZmsyVTdcQQ)\n\n![](BearImages/5E5D2CE3-53CD-4C8F-9BFE-DE5723A798F6/37DD304C-F33A-4BC8-8721-66786C6D9790.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "I do not need to “play academic” or run “rigorous experiments”",
+      "linkingNoteSlug": "zT4YJwMweHc4M7axkp6HnK6",
+      "contextBlocks": [
+        "My work often references academic [[Human-computer interaction]] and [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]. Bread-and-butter articles in those fields typically center on some kind of empirical evaluation or experiment, with statistical analyses. So I sometimes find myself thinking along similar lines: “now how can I set up a rigorous experiment to evaluate…” No. Screw that. [[I’m trying to invent powerful new systems]]. The work I find most interesting doesn’t have that flavor at all. [[z1fqh8txMVUJHREZLfq36U:::Douglas Engelbart]] didn’t include an “evaluation” in the MoAD. [[zCeqtikYXVsi4x2VtpLB2TF:::Sutherland - 1963 - Sketchpad]] centers on case studies, and they’re pretty thin."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Direct manipulation",
+      "linkingNoteSlug": "zCBTcn2pWTgk7axwHUAdoEc",
+      "contextBlocks": [
+        "A user interface design pattern in which representations of objects are manipulated by interacting with the representation directly, rather than e.g. issuing commands with the object as the “direct object.” For example: in Sketchpad ([[zCeqtikYXVsi4x2VtpLB2TF:::Sutherland - 1963 - Sketchpad]]), you can move the vertices of a polygon by pointing at them and dragging—rather than issuing a “move vertex” command, then indicating a vertex. The latter model was dominant in early interfaces."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ivan Sutherland",
+      "linkingNoteSlug": "zFVASUgDxHRoXjSVfUQJyjW",
+      "contextBlocks": [
+        "[[zCeqtikYXVsi4x2VtpLB2TF:::Sutherland - 1963 - Sketchpad]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Myers - 1998 - brief history of human-computer interaction technology",
+      "linkingNoteSlug": "zHoVxjLuTL6EqdePWkqo55k",
+      "contextBlocks": [
+        "The arguments seem quite strong here. Why does the situation seem to be so different today? *Is* it different today—or does it just seem that way? How much is there in academic HCI which has the flavor of [[zCeqtikYXVsi4x2VtpLB2TF:::Sutherland - 1963 - Sketchpad]]?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

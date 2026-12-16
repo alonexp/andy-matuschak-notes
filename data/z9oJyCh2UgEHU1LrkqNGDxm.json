@@ -1,0 +1,64 @@
+{
+  "slug": "z9oJyCh2UgEHU1LrkqNGDxm",
+  "title": "Sweller - 1988 - Cognitive load during problem solving",
+  "contentMarkdown": "# Sweller - 1988 - Cognitive load during problem solving\n\n```yaml\nreferenceArchiveUUID: \"3ba7cd29-c8f4-4d69-8f5a-d1950debd86f\"\nfullTitle: \"Cognitive load during problem solving: Effects on learning\"\nauthors: [\"John Sweller\"]\n```\n\nFoundational paper introducing [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] from [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]. Also central to the literature on the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]:\n\n1.  Domain expertise is largely a matter of the possession of schemas (“a structure which allows problem solvers to recognize a problem state as belonging to a particular category…that normally require particular moves”)\n2.  Schema acquisition may be diminished by the heavy cognitive load of traditional novice problem-solving practice (i.e. “means-ends analysis”)\n    *   a few experiments from the nascent [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] literature are cited; I haven’t reviewed these yet; the main take-away is that when goals become less important in problem solving, students seem to acquire schemas more effectively \n    *   experimental support w.r.t. worked examples vs. problem solving is provided by [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]\n3.  Yet we heavily emphasize problem-solving practice as a learning method in education. Uh oh.\n\nQ. According to this paper, what’s a “schema”?\nA. “a structure which allows problem solvers to recognize a problem state as belonging to a particular category…that normally require particular moves” [☉](orbit://task/9D4frRbJT_Kl5VaiMmBegQ)\n\nQ. Central claim?\nA. Expertise is largely about schema acquisition, but it’s hard for novices to acquire schemas during problem solving when they’re burning so much cognitive capacity on means-ends analysis. [☉](orbit://task/_ud2Kk4ET3OhknjBqz53pA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "[[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive load theory",
+      "linkingNoteSlug": "zKPm7dRfoX7TPXR9KvBCAeM",
+      "contextBlocks": [
+        "[[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "[[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "We have limited working memory, but those limits don’t really apply to long-term memory (see [[z3cyjdSxNTAH6nTuJ738YK5:::Ericsson & Kintsch - 1995 - Long-term working memory]]); when relying on working memory to solve a problem, we can’t actually learn; see author [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]’s articles e.g. [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1985 - Intelligent Tutoring Systems",
+      "linkingNoteSlug": "zJVYdtDqVvFbBDaF1fbW5ZT",
+      "contextBlocks": [
+        "To learn something in ACT\\* is to “acquire” a new production rule, through a process called “knowledge compilation”. (This rhymes a lot with [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]’s notion of schema acquisition; see [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]]). The authors claim that “new productions are formed only during problem solving”, and so “instruction is effective to the degree that it can be integrated with problem-solving.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Paas & Van Merriënboer - 1994 - Instructional control of cognitive load in the training of complex cognitive tasks",
+      "linkingNoteSlug": "zAfNBYHdvA9nVmVEJJy4WM1",
+      "contextBlocks": [
+        "They recapitulate the argument in [[z9oJyCh2UgEHU1LrkqNGDxm:::Sweller - 1988 - Cognitive load during problem solving]] that novice problem-solving strategies create high cognitive load. Complex skill and goal hierarchies (unless automated) will also create higher cognitive load. Experimentally, these situations seem to lead to less learning."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zPgXrAJFwMCMLBTZiKaPtvD",
+    "zD8D8PPRBDEFk3JeM2vaWrn",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zYHdLJ7TFdpcwGtqDChMNbm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

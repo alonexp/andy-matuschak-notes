@@ -1,0 +1,108 @@
+{
+  "slug": "zSiuztCZ594AZuCweRghcXT",
+  "title": "Spaced repetition memory prompts should be written to discourage shallow “pattern matching”",
+  "contentMarkdown": "# Spaced repetition memory prompts should be written to discourage shallow “pattern matching”\n\nOne challenge for the efficacy of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is that sometimes users memorize answers to questions shallowly, through “pattern matching,” rather than by integrating the knowledge more deeply or actually thinking about the question. But [[zENFxxXLVZqyJz2qaXxuy2p:::Spaced repetition memory prompts should ensure reviewers must retrieve answers from memory]].\n\nFor example, in [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]], there’s only one “who”-type question, i.e. one which asks for a person’s name. After a few repetitions, readers may learn that whenever they see a “who”-type question about quantum computing, the answer is John Preskill. But that shallow knowledge won’t serve them well in real creative work.\n\nOne approach to solving this problem is to construct variations on the question (with the same answer), making pattern matching more difficult.\n\nA different but related approach is to encode the information from many different angles: not just different questions with the same answer, but different question/answer pairs illustrating how the information fits into a broader context (i.e. [[z3whk8UxFRFLgUQX9f7Fr2o:::Spaced repetition memory prompts should connect and relate ideas]]). For instance, if you added some questions about the specifics of what John Preskill has discovered, why it matters, and how his work relates to others’, his name would be attached to a richer set of knowledge. Arguably, the John Preskill example in QCVC is an “orphan prompt” ([[z3uFvLFRt8ognrjd6ADZMJc:::Avoid orphan spaced repetition memory prompts]]). Such prompts seem more susceptible to this phenomenon; adding more connections would make it no longer an orphan.\n\nAnother approach is to prompt users to use their knowledge flexibly in novel contexts (e.g. [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]). I’m not quite sure how you could do this for the John Preskill example, but it could work better for memorized constants.\n\nI’ve noticed in my own practice that shorter prompts are somewhat less susceptible to this problem, perhaps because there’s less detail to pattern match on. This is another reason [[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]].\n\n[[zPueW4ayXXVeoekvqjwQ9Sp:::Is there a way to detect spaced repetition memory prompts which are likely to be answered through pattern matching?]]\n\n---\n\nQ. How does SRS prompt connectivity relate to pattern matching?\nA. Low-connectivity prompts (especially “orphans”) are more likely to be pattern matched. [☉](orbit://task/_go79w1sUJe_4APk4JI9Sg)\n\nQ. How might application prompts help with SRS pattern matching?\nA. They make you use your knowledge in new contexts. [☉](orbit://task/nNQ29BuOVwyzhuVYq29SAA)\n\nQ. How does SRS prompt length relate to pattern matching?\nA. Shorter prompts seem harder to pattern match. [☉](orbit://task/nKHOsmBvRr-jVWxl-kjoYg)\n\n---\n\n## References\n\nWe’ve received many comments about this phenomenon from [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers. e.g.:\n\n> For some of the review questions in this essay, i know the answers by rote now due to the number of times I’ve seen those questions but I can’t say I understand the algorithm to the extent I would prefer (such that I could explain it to somebody else). I’m not sure if I need to read this essay many more times to fully grasp the algorithm.\n\n— Srinath K R  [Re: Hello from Quantum Country!](message:%3CCACcuoXNT0SGfo09yZjkPYhKS+xMPipLCVyz+r+D5OaB5UrGaNA@mail.gmail.com%3E)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Would spaced repetition memory systems perform better with varied question texts?",
+      "linkingNoteSlug": "z2HrihbnTYxjcu382ihWE9P",
+      "contextBlocks": [
+        "One problem often encountered with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is that one learns a question’s text too literally and responds to its surface features, rather than really thinking about its content: [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]. Maybe it’d be better to arrange for varied forms of the question text to be displayed during review sessions, either created by the author or machine generated ([[zBcEii9Hf2Rv7vsUSB7pBoP:::GPT-3 can generate shallow variations of spaced repetition prompt questions]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-3 can generate shallow variations of spaced repetition prompt questions",
+      "linkingNoteSlug": "zBcEii9Hf2Rv7vsUSB7pBoP",
+      "contextBlocks": [
+        "Rather than trying to generate full question/answer pairs, a much easier task for [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]] is to use [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] to generate *variations* on question text, so that it’s phrased differently every time you see it, but reinforcing the same basic retrieval pattern. i.e. this is one way to automate [[z2HrihbnTYxjcu382ihWE9P:::Would spaced repetition memory systems perform better with varied question texts?]] and to accomplish [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "**Avoid pattern matching:** One problem for memory system prompts is that often we learn to pattern match responses to prompts based on shallow surface features ([[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]). It’s hard to escape from this within the static nature of a prompt."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "It’s much easier to write [[zG9hDg1vtEAZUnzreuqT738:::Cloze deletion]] prompts: you can just copy/paste some source text and delete some phrase. But I find that prompts created this way tend to result in shallower understanding. After several repetitions, I’ll remember the answer, but it often feels like I’m pattern matching ([[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]) rather than deeply integrating the idea into my conceptual network. This is probably because cloze deletions usually contain lots of extraneous information one can use as “hints.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should be concise",
+      "linkingNoteSlug": "z9vSQjkBVL6dCVC6QhCu4Br",
+      "contextBlocks": [
+        "As a prompt becomes longer, it becomes more likely that it’ll include a word or texture which will trigger the answer, but without meaningful connection to the answer (“pattern matching”): [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should unambiguously produce a specific answer",
+      "linkingNoteSlug": "zTYDjcneyTby8DhVGMU3zvc",
+      "contextBlocks": [
+        "When writing prompts for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s easy to accidentally write a question which has correct answers besides the one you intend. You must include enough context that reasonable alternative answers are clearly wrong, while not including so much context that you violate concision ([[z9vSQjkBVL6dCVC6QhCu4Br:::Spaced repetition memory prompts should be concise]]) or encourage pattern matching ([[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Avoid orphan spaced repetition memory prompts",
+      "linkingNoteSlug": "z3uFvLFRt8ognrjd6ADZMJc",
+      "contextBlocks": [
+        "You’ll likely have more trouble remembering the answers to these questions, since they won’t be naturally reinforced through your daily life. Even if you do remember the answers, there’s a danger that they’ll be pattern-matched because they don’t connect to other knowledge ([[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can probably estimate whether one prompt will spoil retrieval of another",
+      "linkingNoteSlug": "zK9Y15pCnRMLoxUahLCzdyc",
+      "contextBlocks": [
+        "[[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Math Academy",
+      "linkingNoteSlug": "z4WGXpWwYbbBjrnDQRao6pE",
+      "contextBlocks": [
+        "Review/quiz tasks don’t repeat from lesson—avoids [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Is there a way to detect spaced repetition memory prompts which are likely to be answered through pattern matching?",
+      "linkingNoteSlug": "zPueW4ayXXVeoekvqjwQ9Sp",
+      "contextBlocks": [
+        "See [[zSiuztCZ594AZuCweRghcXT:::Spaced repetition memory prompts should be written to discourage shallow “pattern matching”]]. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zENFxxXLVZqyJz2qaXxuy2p",
+    "zWAH46Pd3DWGrfdiU8bV25A",
+    "z3whk8UxFRFLgUQX9f7Fr2o",
+    "z3uFvLFRt8ognrjd6ADZMJc",
+    "zJoWJEpRvrjnm2zL3gdxBjg",
+    "z9vSQjkBVL6dCVC6QhCu4Br",
+    "zPueW4ayXXVeoekvqjwQ9Sp",
+    "zNVVrcxnkjk7pCabiBvaic1"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "zLvwwM8rcNvB7Z8Vt25SwvV",
+  "title": "The Sciences of the Artificial - Herb Simon",
+  "contentMarkdown": "# The Sciences of the Artificial - Herb Simon\n\nBy [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]]\n\n> The engineer, and more generally the designer, is concerned with how things *ought* to be—how they ought to be in order to *attain goals*, and to *function*.\n\n> The research that was done to design computer time-sharing systems is a good example of the study of computer behavior as an empirical phenomenon. Only fragments of theory were available to guide the design of a time-sharing system or to predict how a system of a specified design would actually behave in an environment of users who placed their several demands upon it. Most actual designs turned out initially to exhibit serious deficiencies, and most predictions of performance were startlingly inaccurate.\n>\n> Under these circumstances ==the main route open to the development and improvement of time-sharing systems was to build them and see how they behaved==. And this is what was done.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Herb Simon",
+      "linkingNoteSlug": "z2khQEBddUwRBv2hXGqNzBq",
+      "contextBlocks": [
+        "[[zLvwwM8rcNvB7Z8Vt25SwvV:::The Sciences of the Artificial - Herb Simon]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Reflective Practitioner - Donald Schön",
+      "linkingNoteSlug": "z5wZoGy72FafNGd1AHgtghs",
+      "contextBlocks": [
+        "Q. Schön’s key criticism of the framing of professional practice in [[zLvwwM8rcNvB7Z8Vt25SwvV:::The Sciences of the Artificial - Herb Simon]]?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2khQEBddUwRBv2hXGqNzBq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

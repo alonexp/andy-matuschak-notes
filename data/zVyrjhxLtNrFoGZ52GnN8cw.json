@@ -1,0 +1,18 @@
+{
+  "slug": "zVyrjhxLtNrFoGZ52GnN8cw",
+  "title": "Willett et al. - 2023 - high-performance speech neuroprosthesis",
+  "contentMarkdown": "# Willett et al. - 2023 - high-performance speech neuroprosthesis\n\n```yaml\nreferenceArchiveUUID: \"72ed291f-4dc7-4e49-b3ce-55abdbbb46be\"\nfullTitle: \"A high-performance speech neuroprosthesis\"\nauthors: [\"Francis R. Willett\",\"Erin M. Kunz\",\"Chaofei Fan\",\"Donald T. Avansino\",\"Guy H. Wilson\",\"Eun Young Choi\",\"Foram Kamdar\",\"Matthew F. Glasser\",\"Leigh R. Hochberg\",\"Shaul Druckmann\",\"Krishna V. Shenoy\",\"Jaimie M. Henderson\"]\n```\n\n<https://doi.org/10.1038/s41586-023-06377-x>\n\nIntracortical BCI using microelectrode array, attempted and internal speech. Achieved 9.1% WER on a 50 word vocabulary and 23.8% WER on 125k word vocabulary (“first successful demonstration of large-vocabulary decoding”). Decoded speech at 62 WPM. All these figures are integer-factor improvements over previous SotA.\n\nPretty simple model, at a high level: threshold crossings are decoded by RNN into phonemes; then onward into Kaldi as usual for ASR.\n\nSame first and senior authors as the very impressive earlier:\n\n> High-performance brain-to-text communication via handwriting. Francis R. Willett, Donald T. Avansino, Leigh R. Hochberg, Jaimie M. Henderson & Krishna V. Shenoy. <https://www.nature.com/articles/s41586-021-03506-2>)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Brain-computer interface",
+      "linkingNoteSlug": "z7dxuJewoUHQZyoDMLodTGc",
+      "contextBlocks": [
+        "[[zVyrjhxLtNrFoGZ52GnN8cw:::Willett et al. - 2023 - high-performance speech neuroprosthesis]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

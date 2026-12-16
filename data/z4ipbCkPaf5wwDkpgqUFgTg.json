@@ -1,0 +1,54 @@
+{
+  "slug": "z4ipbCkPaf5wwDkpgqUFgTg",
+  "title": "Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture",
+  "contentMarkdown": "# Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture\n\nPeople who haven’t actually used a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] often think of it as a tool you might apply “when you want to memorize something.” But this is an awful way to understand how to use an efficient memory system. Without augmentation, explicitly memorizing information is quite onerous, so it’s not something people often do. It’s reserved for extremely important details, details which are worthy of memorization’s high costs.\n\nBut [[z64yjxVfMvJTSAjWFpyEtnA:::Spaced repetition memory systems are extremely efficient]]. Deciding to remember something is not a high-stakes decision; it’s a decision that’ll cost a fraction of a minute over the next couple years. These systems wouldn’t be very interesting if you only used them to memorize the kinds of material you already memorize, because most people don’t explicitly memorize very much. Not only do [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but they make it an *almost costless* choice. Emotionally, it’s closer to choosing what to highlight or write marginalia next to on a book page. And practically speaking, when a once-expensive resource becomes nearly costless, surprising things can happen (e.g. electricity).\n\nThe way I add material to memory systems feels like a *gesture*. It’s something I do habitually, often almost unconsciously. It’s usually not explicitly purposeful—more like a way of mentally “underlining” information. It’s much like how I use the Twitter “like” button. It’s not a bookmark; it’s not a vote; it’s not costly; liking a tweet is a habitual, unconscious way I indicate interest.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems make memory a choice",
+      "linkingNoteSlug": "zSTqsQ4ATXB61k3Z43TforN",
+      "contextBlocks": [
+        "One fascinating consequence of using a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is that they **make memory a choice.** Once you’ve adopted a memory practice, if you want to remember something, you can simply cause it to happen: just take a few moments to write a question about it. Over the next few weeks, you’ll encode it durably into long-term memory. Moreover, it’ll only take you a few minutes cumulatively: [[z64yjxVfMvJTSAjWFpyEtnA:::Spaced repetition memory systems are extremely efficient]]. So not only do these systems make memory a choice, but they make the choice very  low-stakes: [[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems",
+      "linkingNoteSlug": "zPZqDQquq8TAxRVqCQTkxkq",
+      "contextBlocks": [
+        "I see this difficulty as basically fine. It’s very natural to use a highlighter while reading to point at the parts which seem most important or interesting ([[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]). That mostly does the job here. Going back through and writing prompts, *given* those highlights, is quite effortful and time-consuming ([[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]); if models can help with that, that’s great. Even highlights aren’t quite enough: [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collecting material feels more useful than it usually is",
+      "linkingNoteSlug": "zQm6XAB3XXrXLHzF7gahpJ2",
+      "contextBlocks": [
+        "Often a good compromise is to use spaced repetition to cheaply internalize a few key details; you can come back and write real notes later if the material turns out to be valuable. See e.g. [[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People underrate the importance of memory because of bad experiences with rote memorization in school",
+      "linkingNoteSlug": "zBH2vhMvD5xqMRocpFU7xux",
+      "contextBlocks": [
+        "Relatedly, these experiences leave people thinking of memorization as something burdensome, so their sense of where it’s useful to apply is quite narrow. But [[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "Related: [[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z64yjxVfMvJTSAjWFpyEtnA",
+    "zSTqsQ4ATXB61k3Z43TforN"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

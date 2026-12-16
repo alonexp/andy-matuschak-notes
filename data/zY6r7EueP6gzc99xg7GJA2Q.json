@@ -1,0 +1,20 @@
+{
+  "slug": "zY6r7EueP6gzc99xg7GJA2Q",
+  "title": "Wilhelm Wundt",
+  "contentMarkdown": "# Wilhelm Wundt\n\nOne of the pioneers of experimental psychology.\n\nWundt believed that we must study mental phenomena, but because others can’t directly experience them, they must be observed through {introspection}. [☉](orbit://task/njIdn5-gVMuiXq6aQRzACQ)\n\nIntrospection-based observation has obvious limitations and biases, but Wundt and colleagues tried to overcome this by {carefully training “introspectors”, e.g. to use consistent vocabulary and to avoid interpretation in their reports}. [☉](orbit://task/s9e4EwjWVI-Op7RP17y31w)\n\nOne big limitation with the introspection-based approach was that {some thoughts are unconscious}; e.g. you can’t {introspect the steps which occur in your mind} when you answer: {“what’s your middle name?”}. [☉](orbit://task/mBnrppOzXbqY8P1TYCcJLA)\n\nEpistemologically, a key problem with introspection as an experimental method is that {it’s not falsifiable}. [☉](orbit://task/re_LUBghVpqurtJVO-qjmA)\n\n---\n\nQ. In what period did Wundt pursue experimental psychology?\nA. Late 19th century. [☉](orbit://task/k8mlqNmAUQWzmMblsvSfFQ)\n\n## References\n\n[[z978NSCu3SfmCRvFrfzxcqH:::Cognition - Reisberg]] (p. 8-9)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive psychology",
+      "linkingNoteSlug": "z5h4qfsMg1t1vC9EnfiAdK1",
+      "contextBlocks": [
+        "Late 1800s: Yes we can! [[zY6r7EueP6gzc99xg7GJA2Q:::Wilhelm Wundt]], [[zXUmVzxexnpvtmR6zpKBxUp:::Hermann Ebbinghaus]], William James"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z978NSCu3SfmCRvFrfzxcqH"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

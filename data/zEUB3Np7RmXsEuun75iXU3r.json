@@ -1,0 +1,20 @@
+{
+  "slug": "zEUB3Np7RmXsEuun75iXU3r",
+  "title": "Forward testing effect",
+  "contentMarkdown": "# Forward testing effect\n\nRelated to the [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]], presumably, but I’m not yet sure how.\n\n### Queue\n\nYang, C., Potts, R., & Shanks, D. R. (2018). Enhancing learning and retrieval of new information: A review of the forward testing effect. Npj Science of Learning, 3(1), 1–9. <https://doi.org/10.1038/s41539-018-0024-y>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+      "linkingNoteSlug": "zS33ebqMsefTfnh8cwgHYFR",
+      "contextBlocks": [
+        "Another possible mechanism: [[zEUB3Np7RmXsEuun75iXU3r:::Forward testing effect]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCaVdAEo3YDwAbuxLeW9JZ7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

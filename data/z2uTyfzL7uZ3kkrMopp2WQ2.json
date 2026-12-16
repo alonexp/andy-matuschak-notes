@@ -1,0 +1,9 @@
+{
+  "slug": "z2uTyfzL7uZ3kkrMopp2WQ2",
+  "title": "Conditional probability",
+  "contentMarkdown": "# Conditional probability\n\nP(A | B) expresses the probability that A occurs given that B has occurred.\n\nQ. Express a conditional probability in terms of a joint probability and a prior.\nA. $P(A | B) = P(A, B) / P(B)$ [☉](orbit://task/K78dY3XuVlWikGA3muXazw)\n\nQ. Express a joint probability in terms of a conditional probability and a prior.\nA. $P(A, B) = P(A | B) P(B)$ [☉](orbit://task/a16rgCP1WbO6QfspI1qeoA)\n\nQ. When A and B are independent, what is $P(A | B)$ (given that $P(B) \\\\neq 0$?\nA. $P(A)$ [☉](orbit://task/1FrgNIWcRceU61Ujd92RSQ)\n\nQ. When A and B are mutually exclusive, what is $P(A | B)$?\nA. 0 [☉](orbit://task/J-lT4cvrX3qA8r3AVF3oEw)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

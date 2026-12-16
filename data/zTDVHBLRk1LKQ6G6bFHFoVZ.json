@@ -1,0 +1,52 @@
+{
+  "slug": "zTDVHBLRk1LKQ6G6bFHFoVZ",
+  "title": "Henry L. Roediger",
+  "contentMarkdown": "# Henry L. Roediger\n\nExperimental cognitive psychologist. His research often investigates [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Jeffrey Karpicke",
+      "linkingNoteSlug": "z6d4D1bSzhdaGpnAKGBX3FT",
+      "contextBlocks": [
+        "Experimental cognitive psychologist, often studying [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. Worked with [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kang et al. - 2007 - Test format and corrective feedback modify the effect of testing on long-term retention",
+      "linkingNoteSlug": "zTxLkeaWCdBHQYW73o5n6Ka",
+      "contextBlocks": [
+        "Experimental test of multiple choice vs. short answer on the testing effect. [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roediger & Karpicke - 2006 - The Power of Testing Memory",
+      "linkingNoteSlug": "zGfjkW1ociSmSUCLcpbhKjf",
+      "contextBlocks": [
+        "A thorough review paper on the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. This paper covers the history of experiment on the test in laboratory settings and more practical classroom settings and reviews some more recent research by the authors. [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention",
+      "linkingNoteSlug": "zTdKd8YdaLP9XWmRUWcCfBN",
+      "contextBlocks": [
+        "[[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Make it Stick - Brown, Roediger, McDaniel",
+      "linkingNoteSlug": "zYNgdfkzMAT6LuiN154ZoYC",
+      "contextBlocks": [
+        "By [[zTDVHBLRk1LKQ6G6bFHFoVZ:::Henry L. Roediger]] and others. Not really meant for me—a fairly shallow popular introduction to various phenomena in [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]], with a heavy emphasis on [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]. Illustrated with many uplifting anecdotes, per the norm for books of this type."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXA8c6XtMLgRCGwJFGnZUvw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

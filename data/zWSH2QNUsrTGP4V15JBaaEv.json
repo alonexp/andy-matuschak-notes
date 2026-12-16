@@ -1,0 +1,163 @@
+{
+  "slug": "zWSH2QNUsrTGP4V15JBaaEv",
+  "title": "Cognitive scaffolding",
+  "contentMarkdown": "# Cognitive scaffolding\n\nWhen thinking or doing something new and challenging, one common failure mode is that the smallest possible incremental step might still be too difficult to conceive. In these instances, it’s best to adopt an environment which will erect *cognitive scaffolding* to support part of the cognitive load, enabling that next step. As the actor builds capacity, the scaffolding can be gradually removed, either by him or by his environment. The temporary nature of the scaffolding makes this a subset of mechanisms for augmenting cognition.\n\nScaffolding is usually authored. Occasionally unauthored scaffolding occurs; for instance, a series of gradually deepening tide pools might provide a great natural environment for learning to swim.\n\nAuthored scaffolding may be static or dynamic. Books often include static scaffolds like narrative ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]) or constraints ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). A static [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] (like a workbook or Make Magazine) may also include carefully-authored sequences of activities ([[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]).\n\nDynamic scaffolds can be more powerful because they behave and respond to learners. Great teachers maintain highly dynamic scaffolded learning environments in their classrooms—sometimes almost invisibly, nudging and steering conversation to keep support salient to fade it as learners grow.\n\nOne common type of dynamic scaffold is simply a static scaffold, continuously adjusted in response to actors. In this sense, dynamic scaffolds are a superset of static scaffolds.\n\nOne particularly important type of dynamic scaffolding is metacognitive supports. Among media forms, games are particularly effective at supporting metacognition. See [[zL2zRTTRhWf1Lx4x9p2uCDt:::Metacognitive supports as cognitive scaffolding]] and [[zADYGiM6rnN6iTBHqVa6kiu:::Metacognitive supports require dynamic, participatory environments]]. \n\nScaffolding is often discussed in the context of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and [[zQgeXp15RWkzyiUv9WQsLtA:::Cognitive apprenticeship]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "(here’s the opportunity for dynamic [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], [[zQ9BWTY2JK6eJvCSqupc7UF:::Enacted experiences amplify the power of narrative]], and some other Primer design elements)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "For example, Mathematica might contain [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], but its activities are primarily about doing math and science. [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fine-grained task progressions as cognitive scaffolding",
+      "linkingNoteSlug": "zLtDuZSmdcEoAMgWNcxho6Z",
+      "contextBlocks": [
+        "Fine-grained task progressions, provided by an expert, can help create [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]. For example, if you wanted to learn to program, an expert might suggest you first copy a Processing program which says “Hello, Bob!,” then that you might alter the program to print your name instead of “Bob.” Then they might present three different next programs for you to copy and remix: e.g. animating the text across the screen, printing a message multiple times, using color. And so on…"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "An opinion / review paper arguing against [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]], [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], and other methods which emphasize students solving authentic problems in authentic settings, often using [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]-laden versions of the authentic disciplinary methods."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Narrative as cognitive scaffolding",
+      "linkingNoteSlug": "zEhGSbBPbgmh7Ce1VQS2RPk",
+      "contextBlocks": [
+        "A good narrative structures and sequences the key elements of a complex topic, focusing participants’ attention on limited subsets of the ideas so that they’re more able to take each step. This creates [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]. A reference article, which may provide the same information without scaffolding, may be a more efficient summary of the topic for an expert, but the first step of its comprehension may be too large for a novice to take."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive apprenticeship",
+      "linkingNoteSlug": "zQgeXp15RWkzyiUv9WQsLtA",
+      "contextBlocks": [
+        "[[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] (student attempts execution, with help that fades)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Novices in enabling environments often can’t do what’s enabled",
+      "linkingNoteSlug": "zPrYC99kH227c1otipAefyQ",
+      "contextBlocks": [
+        "It’s often possible to improve an environment’s design to support more immediate participation (e.g. with [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]). One powerful design approach: [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "Game designers carefully deploy [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] to ensure players are building the skills they need to enjoy and master the game."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "a shared interface displaying the linked representation of a binary number in several representations (evolving in complexity over time, a la [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Matt Bateman on agency",
+      "linkingNoteSlug": "zWYtAUkGpTQKCJ6GgyQkAth",
+      "contextBlocks": [
+        "Q. How does Matt suggest the competence ingredient of agency can be developed?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most games aren’t enabling environments",
+      "linkingNoteSlug": "zS7EYYnBEDPVcYdqCRTCi5Q",
+      "contextBlocks": [
+        "Minecraft is an interesting counter-example: the single-player experience contains extensive [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] which later enables endless meaningful action in the “creative” mode. Lots of people use that mode for serious creative expression. If all those people had was Blender or Maya, many of them never would have made anything."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Paas & Van Merriënboer - 1994 - Instructional control of cognitive load in the training of complex cognitive tasks",
+      "linkingNoteSlug": "zAfNBYHdvA9nVmVEJJy4WM1",
+      "contextBlocks": [
+        "Having decreased cognitive load, you’ll want to focus learners’ attention on task aspects that facilitate schema acquisition. To help with that, you’ll want to eliminate extraneous elements of the task, or make sure that they’ll be automated away. Or you can provide [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] in the form of worked examples ([[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]) or partially completed problems."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Math Academy",
+      "linkingNoteSlug": "z4WGXpWwYbbBjrnDQRao6pE",
+      "contextBlocks": [
+        "Interleaving progressively scaffolded ([[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]) active learning tasks into the reading experience—i.e. instead of reading for 10-20m, then doing exercises, you read for *1m*, then do a task, then 1m, etc"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences of intellectual discovery could foster Nell’s curiosity and interest (dubious)",
+      "linkingNoteSlug": "zMBNgBSjs2yKGU4Aduda1zn",
+      "contextBlocks": [
+        "Like all [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], these kinds of supports must fade over time ([[zLtfupzphX671R7XBMotwPy:::Enacted experiences exist on a spectrum of participation and authorial control]]). Real discoveries aren’t spoon-fed like this; too many of these enacted experiences would develop harmful intuitions. The Primer removes many of its scaffolds as Nell develops, but its control of Nell’s attention largely remains until she’s finished the book: [[zQns3rccKB1grnjrDjgd6Vs:::The Primer is one big “onboarding” experience for the rest of Nell’s life]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Huang et al. - 2021 - AdapTutAR",
+      "linkingNoteSlug": "zF38TT4wN2NSpY5utwYiEun",
+      "contextBlocks": [
+        "Nice paper demonstrating an [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]] which includes auto-adaptive [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] with a lightweight [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] model."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Minecraft vs. the Primer",
+      "linkingNoteSlug": "zWuZgwauG22b2cWuB7YQ2EN",
+      "contextBlocks": [
+        "Minecraft expands players’ capacity for 3D modeling through novel representation design (voxel editing) and social learning (endless Youtube videos, multiplayer). The Primer enables through [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] and [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Library - Bret Victor",
+      "linkingNoteSlug": "zBbWvLkDE6dLbHGQAqmDPWA",
+      "contextBlocks": [
+        "This is a library for seeing and understanding systems through living models constructed collaboratively by participants via \"activities\" ([[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]) mostly created by other visitors. Visitors learn by building models, and by building tools used to build those models, which itself involves learning the \"meta-tools (or 'programming languages') with which activities are authored in the first place."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“Putting a text into your own words” is in some sense the literal process of learning from text",
+      "linkingNoteSlug": "zTnjFc5SoGEAQxrnq934FLZ",
+      "contextBlocks": [
+        "If you’re reading a topic that’s completely new, so that you *can’t* put it into your own words, I suppose this claim doesn’t really apply. But it does illustrate why it’s so difficult to learn such a topic, why [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] is so essential, and why you need external forces (e.g. [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], problem-solving practice) to re-activate text bases and cause elaboration."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zEhGSbBPbgmh7Ce1VQS2RPk",
+    "z7TJeAJjP5FrruVXwUXheW4",
+    "zRWEWHx4cQyqQWRh26gp7ad",
+    "zLtDuZSmdcEoAMgWNcxho6Z",
+    "zL2zRTTRhWf1Lx4x9p2uCDt",
+    "zADYGiM6rnN6iTBHqVa6kiu",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zQgeXp15RWkzyiUv9WQsLtA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

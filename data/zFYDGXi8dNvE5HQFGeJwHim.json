@@ -1,0 +1,18 @@
+{
+  "slug": "zFYDGXi8dNvE5HQFGeJwHim",
+  "title": "Dario Amodei",
+  "contentMarkdown": "# Dario Amodei\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Emergent capabilities of large foundation models often surprise their creators",
+      "linkingNoteSlug": "zRDdSNnfeT4joohJXpQnWkm",
+      "contextBlocks": [
+        "For example, chain-of-thought reasoning was discovered much after GPT-3’s development ([[z7jNwtTKn3T5q2CMu749jpW:::Bowman - 2023 - Eight Things to Know about Large Language Models]]). See also [this](https://www.washingtonpost.com/technology/2023/02/16/microsoft-bing-ai-chatbot-sydney/) from [[zBkj4qct8s9Z7bH6jUkGEdi:::Anthropic AI]]’s [[zFYDGXi8dNvE5HQFGeJwHim:::Dario Amodei]]:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

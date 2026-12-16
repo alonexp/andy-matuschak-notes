@@ -1,0 +1,9 @@
+{
+  "slug": "zQJ4FjMJkawRqe8hqeMnpQS",
+  "title": "Wang et al. - 2021 - Seeing Beyond Expert Blind Spots",
+  "contentMarkdown": "# Wang et al. - 2021 - Seeing Beyond Expert Blind Spots\n\n```yaml\nreferenceArchiveUUID: \"f3ffeda1-1ede-46e4-a65c-4d3c37519e00\"\nfullTitle: \"Seeing Beyond Expert Blind Spots: Online Learning Design for Scale and Quality\"\nauthors: [\"Xu Wang\",\"Carolyn P Rose\",\"Kenneth R Koedinger\"]\n```\n\nThis paper is primarily concerned with the efficacy of multiple-choice questions versus open-ended response type questions in instructional settings. It draws on a survey of HCI instructors on the value of these two question types to form hypotheses about the underlying mechanisms students must employ when answering these questions, then attempts to validate these hypotheses with real student data.\n\nI don’t find the results very persuasive. In the end, the student data is used to demonstrate that the two classes of questions are of roughly equal difficulty. That’s fine, but I don’t buy the chain of reasoning which concludes that they therefore exercise similar thinking elements. It’s pretty easy for me to imagine a situation in which student performance is quite similar, but the gears involved in answering are quite different.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

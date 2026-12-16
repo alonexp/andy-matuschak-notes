@@ -1,0 +1,26 @@
+{
+  "slug": "zFkB6gDP2j8VYAzWSgGLhmu",
+  "title": "Red sauce",
+  "contentMarkdown": "# Red sauce\n\nTo make 2 quarts (about 8 servings)—adapted from [Serious Eats](https://www.seriouseats.com/recipes/2014/09/the-best-slow-cooked-italian-american-tomato-sauce-red-sauce-recipe.html#comment-anchor-26145):\n\n1.  Crush 4 28oz cans of whole tomatoes with hands; reserve 3C\n2.  Mince 8 cloves of garlic, sweat in 4T butter and 4T OO\n3.  Bloom 1T dried oregano and 1tsp crushed chili in fat, about 1m\n4.  Add non-reserved crushed tomato, 1 halved peeled onion, 1 peeled carrot, a stem of basil. Lightly season (it’ll reduce) and bring to simmer.\n5.  Cook in oven at 300° with lid 1” ajar, stirring every 1-2 hours, for 6 hours\n6.  Let cool somewhat, then add reserved raw tomato and season\n\n## Experiment log\n\n### 2019-12-09\n\nTrying [Kenji’s approach](https://www.seriouseats.com/recipes/2014/09/the-best-slow-cooked-italian-american-tomato-sauce-red-sauce-recipe.html#comment-anchor-26145): using the oven to monitor the simmering while encouraging caramelization.\n\nI didn’t have any fresh basil, so I skipped that component. Went into the oven at 7:40.\n\nBoy, that really worked. Made about eight portions. Super delicious. Not sure I’d change much next time.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Baked ziti",
+      "linkingNoteSlug": "zT7SEBnd8LzvLXSSWdQWgJC",
+      "contextBlocks": [
+        "Toss with 5oz diced mozzarella, 1C [[zFkB6gDP2j8VYAzWSgGLhmu:::Red sauce]], empty into baking dish, and top with 5oz diced mozzarella, 1C red sauce"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Italian-American food",
+      "linkingNoteSlug": "zD6dM28mz34ji4QjPeST5tJ",
+      "contextBlocks": [
+        "[[zFkB6gDP2j8VYAzWSgGLhmu:::Red sauce]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

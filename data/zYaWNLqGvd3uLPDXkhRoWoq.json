@@ -1,0 +1,61 @@
+{
+  "slug": "zYaWNLqGvd3uLPDXkhRoWoq",
+  "title": "Notes should surprise you",
+  "contentMarkdown": "# Notes should surprise you\n\nIf reading and writing notes doesn’t lead to surprises, what’s the point?\n\nIf we just wanted to remember things, we have spaced repetition for that. If we just wanted to understand a particular idea thoroughly in some local context, we wouldn’t bother maintaining a system of notes over time.\n\nThis is why we have dense networks of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]): so that searches help us see unexpected connections.\n\nThis is why we take [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]: so that when writing about an idea that seems new, we stumble onto what we’ve already written about it (perhaps unexpectedly).\n\n---\n\n## References\n\nLuhmann, N. (1992). Communicating with Slip Boxes. In A. Kieserling (Ed.), & M. Kuehn (Trans.), *Universität als Milieu: Kleine Schriften* (pp. 53–61). Retrieved from  <http://luhmann.surge.sh/communicating-with-slip-boxes> \n\n> One of the most basic presuppositions of communication is that the partners can mutually surprise each other. Only in the way can information be produced in the respective other.\n\n[Extend Your Mind and Memory With a Zettelkasten • Zettelkasten Method](https://zettelkasten.de/posts/extend-your-mind-and-memory-with-a-zettelkasten/)\n\n> If you look something up in your *Zettelkasten,* you need to get unexpected results in order to form new thoughts. Surprise is the key ingredient here, as I pointed out in my  [introductory post](https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/)  on this topic. The links between notes make this possible since you’ll generate new ideas by following connections and exploring a part of your web of notes. The non-apparent connections are generally more beneficial to creative thinking than the obvious ones as they generate greater surprise. While your mind usually continues to work with the obvious, your *Zettelkasten* instead shows you the bizarre. It sparks your imagination and blows your mind as it confronts you with the unexpected.\n\n> Also, it opens up opportunities to connect thoughts over the course of years which in turn will generate moments of surprise. This eventually leads to discoveries of unforeseen connections and enables you to think out of the box.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes should be densely linked",
+      "linkingNoteSlug": "zF8xCU4BwXwbmSyp7tmff9i",
+      "contextBlocks": [
+        "Finding the right links requires reading old notes, so it’s also an organic mechanism for intermittently reviewing the notes we’ve written ([[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]). This may lead to surprising discoveries ([[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Executable strategy for writing",
+      "linkingNoteSlug": "zCknixwETdFm1MWdWPwMcXs",
+      "contextBlocks": [
+        "Review notes related to your topic (and a step or two beyond those—[[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "serendipity as a virtue ([[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps reading efforts accumulate",
+      "linkingNoteSlug": "zKiPFE1KYieeAJs3cEaCtdf",
+      "contextBlocks": [
+        "This is why part of why [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]: so that the structure of our notes pushes us to notice the relationships between the ideas in different texts—and in our own work (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]], [[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes are a safe place to develop wild ideas",
+      "linkingNoteSlug": "zE92ANLEszr5pwoYatKzka8",
+      "contextBlocks": [
+        "You can [[z79rMNNuLrUj6R8q1CXSpDm:::Create speculative outlines while you write]] to tie those pieces together, and in time, they’ll accumulate into a more coherent whole. ([[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]] and [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zF8xCU4BwXwbmSyp7tmff9i",
+    "z2hQEhqWkdRLL9JUwfawZZx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

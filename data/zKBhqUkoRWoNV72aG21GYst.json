@@ -1,0 +1,30 @@
+{
+  "slug": "zKBhqUkoRWoNV72aG21GYst",
+  "title": "Are literature notes necessary if we have automatic universal backlinks?",
+  "contentMarkdown": "# Are literature notes necessary if we have automatic universal backlinks?\n\n[[zKzUzQENhyEDnuwPUhh2EQM:::Literature notes are secondary and separate]], but are they necessary at all? Are they only necessary because you might want to *start* a walk through your notes from a specific reference that happened to come up, and it’s awkward to find all the notes which refer to a specific reference?\n\nIn other words, is this just a hold-over from the physical Zettelkasten? If we have a system which easily allows us to see—perhaps without even asking—all the notes associated with a reference, would we still need to keep literature notes at all?\n\nOne reason to advocate for literature notes is that it would create an opportunity to explicitly curate key durable notes associated with a note. This might be important for cutting through the noise, especially if a reference is mentioned frequently.\n\nWould such curated associations even need to be textual? Is it sufficient to form metadata-only associations? [[zqX3qgwcs1XksYoyD5GpZx:::Advantages and disadvantages of using notes to form associations in content]]\n\nRelated: [[zQvbnYfHdG1gARTbtC4pje6:::How should note tagging practices change with ranked link visualization?]]\n\n## References\n\nLuhmann, N. (1992). Communicating with Slip Boxes. In A. Kieserling (Ed.), & M. Kuehn (Trans.), *Universität als Milieu: Kleine Schriften* (pp. 53–61). Retrieved from  <http://luhmann.surge.sh/communicating-with-slip-boxes> \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "How should note tagging practices change with ranked link visualization?",
+      "linkingNoteSlug": "zQvbnYfHdG1gARTbtC4pje6",
+      "contextBlocks": [
+        "Related: [[zKBhqUkoRWoNV72aG21GYst:::Are literature notes necessary if we have automatic universal backlinks?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Literature notes are secondary and separate",
+      "linkingNoteSlug": "zKzUzQENhyEDnuwPUhh2EQM",
+      "contextBlocks": [
+        "Literature notes are typically a lightweight synthesis of observations collected while reading (see [[zME6gV6mc1mQ2KDE5acyho8:::How to collect observations while reading]]). We can keep a quick summary of the work and those observations around for later literature lookup, but the bulk of the value will already have been absorbed into our lasting notes (see [[zEr7kCcH6zUUroDJBwDj2n5:::How to process reading annotations into evergreen notes]]). The reference-specific notes are mostly useful for their links into those lasting notes ([[zKBhqUkoRWoNV72aG21GYst:::Are literature notes necessary if we have automatic universal backlinks?]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKzUzQENhyEDnuwPUhh2EQM",
+    "zqX3qgwcs1XksYoyD5GpZx",
+    "zQvbnYfHdG1gARTbtC4pje6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

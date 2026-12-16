@@ -1,0 +1,20 @@
+{
+  "slug": "zLgcAJuipRnXzF3bwHLsZAU",
+  "title": "FAIR",
+  "contentMarkdown": "# FAIR\n\nFacebook AI research, run by [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "LLaMa",
+      "linkingNoteSlug": "zJVL2EaAnPYiaMdJ17rjvtu",
+      "contextBlocks": [
+        "A [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] trained by [[zLgcAJuipRnXzF3bwHLsZAU:::FAIR]] and released in early 2023. Model weights leaked almost immediately."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zX5joMB2udc23Dd5WXkFvs3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

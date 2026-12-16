@@ -1,0 +1,12 @@
+{
+  "slug": "zNvwnSGWqHUragfeB88GyaB",
+  "title": "Glamorous Toolkit",
+  "contentMarkdown": "# Glamorous Toolkit\n\nPharo-based “moldable development environment.” It’s a type of environment for [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]], using key Smalltalk ideas to allow varied and user-definable interactive representations of computational objects embedded into notebooks.\n\n*   [Glamorous Toolkit](https://gtoolkit.com)\n*   2019 Curry On! talk: [YouTube](https://www.youtube.com/watch?v=Pot9GnHFOVU)\n\nVia [[Taylor Rogalski]].\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zFayZce5hFs4k8Ya699XnmP",
+    "Taylor Rogalski"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

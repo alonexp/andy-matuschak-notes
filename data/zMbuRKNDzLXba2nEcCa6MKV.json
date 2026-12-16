@@ -1,0 +1,47 @@
+{
+  "slug": "zMbuRKNDzLXba2nEcCa6MKV",
+  "title": "Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills",
+  "contentMarkdown": "# Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills\n\n```yaml\nreferenceArchiveUUID: \"710845a8-1391-479a-948e-75be1d8c532a\"\nfullTitle: \"Variability of worked examples and transfer of geometrical problem-solving skills: A cognitive-load approach.\"\nauthors: [\"Fred GWC Paas\",\"Jeroen JG Van Merriënboer\"]\n```\n\nConnections between [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] and [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]], along with [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]].\n\nQ. Main finding?\nA. High variation produced better transfer than low when cognitive load was low (worked examples), but not when cognitive load was high (problem-solving). [☉](orbit://task/bOxzrSGXTAWXKR9An-cNsg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Transfer learning",
+      "linkingNoteSlug": "z7ffiDfqTR9pPcEEUUbCL7C",
+      "contextBlocks": [
+        "[[zMbuRKNDzLXba2nEcCa6MKV:::Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "[[zMbuRKNDzLXba2nEcCa6MKV:::Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive load theory",
+      "linkingNoteSlug": "zKPm7dRfoX7TPXR9KvBCAeM",
+      "contextBlocks": [
+        "Q. Give an example of an instructional intervention which would usefully increase germane cognitive load.",
+        "[[zMbuRKNDzLXba2nEcCa6MKV:::Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "But see [[zMbuRKNDzLXba2nEcCa6MKV:::Paas & Van Merriënboer - 1994 - Variability of worked examples and transfer of geometrical problem-solving skills]] for an example which reconciles concern with transfer with a [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] framing"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7ffiDfqTR9pPcEEUUbCL7C",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zD8D8PPRBDEFk3JeM2vaWrn"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

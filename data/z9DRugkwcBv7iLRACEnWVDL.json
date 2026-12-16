@@ -1,0 +1,32 @@
+{
+  "slug": "z9DRugkwcBv7iLRACEnWVDL",
+  "title": "Readers answer Execute Program’s prompts by executing a program",
+  "contentMarkdown": "# Readers answer Execute Program’s prompts by executing a program\n\nLike the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], Execute Program’s lessons interleave prose with interactive prompts. But the central conceit which gives Execute Program its namesake is that every interaction involves executing a program inside an embedded interpreter. In fact, [[zYCRKm7HujiD6CNtcC9gnmk:::Execute Program doesn’t have non-executable prompts]].\n\nFor instance, a lesson might include several paragraphs introducing the notion that in SQL, you can select only a specific column by using `SELECT column_name`. Then it might offer this prompt:\n\n    exec(`CREATE TABLE cats (name STRING, age INTEGER)`);\n    exec(`INSERT INTO cats (name, age) VALUES (“Boromir”, 3), (“Aragorn”, 15)`);\n    exec(`SELECT name FROM cats`)\n    > \n\nThe reader’s cursor is positioned on the final line; they’re meant to enter what the expression on the first line will evaluate to. Execute Program then evaluates the reader’s input expression (i.e. as Javascript) and compares the resulting value to the test value.\n\nThis *looks* like a Quizlet-style flashcard, in which one must type in the correct answer, but it’s not. It’s a real interpreter, which will really evaluate your program. So you can write `[{name: “Boromir”}, {name: “Aragorn”}]` or `[“Boromir”, “Aragorn”].map(n => ({name: n})`—both are correct. I like that this design model puts the lessons closer to an authentic context: [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]].\n\nMore complex prompts, called “problems,” provide readers with a source listing and a “goal expression”—the desired value for the last line. For example:\n\n    function adds2(input: number) {\n    }\n    adds2(4)\n\n    // GOAL: 6\n\nThe reader is meant to modify the source listing so that the goal expression is produced. When the reader’s ready, they execute their program; it’s evaluated and its output is compared to the goal value.\n\nA related, more ambitious conceit: [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]\n\nAlso related: [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]]\n\n---\n\nQ. Execute Program’s prompts ask readers to input an answer. How is this interaction different from Quizlet’s?\nA. The answer is evaluated in a real interpreter, not just compared verbatim. [☉](orbit://task/3LmuNVRFWrS4nOObXgbqfQ)\n\nQ. Why does it matter that readers’ answers to Execute Program’s prompts are evaluated, not just compared verbatim?\nA. It allows readers some authentic flexibility in solving the prompts. [☉](orbit://task/BmIhpAJITwuH5HX65bwDbA)\n\n---\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Execute Program",
+      "linkingNoteSlug": "zSsjk5UvNPGrYp8B6DEFCMS",
+      "contextBlocks": [
+        "[[z9DRugkwcBv7iLRACEnWVDL:::Readers answer Execute Program’s prompts by executing a program]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program doesn’t have non-executable prompts",
+      "linkingNoteSlug": "zYCRKm7HujiD6CNtcC9gnmk",
+      "contextBlocks": [
+        "[[z9DRugkwcBv7iLRACEnWVDL:::Readers answer Execute Program’s prompts by executing a program]]. [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] doesn’t have any other types of prompts."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zYCRKm7HujiD6CNtcC9gnmk",
+    "z2etsLyP1LJUwNDPCwvRdUG",
+    "zFS2bUsK1vzv1M7cYcMFdCV",
+    "zLNcy2JiH3AGNaZjYkHzK9P"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

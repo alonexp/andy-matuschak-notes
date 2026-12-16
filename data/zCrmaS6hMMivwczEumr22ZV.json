@@ -1,0 +1,28 @@
+{
+  "slug": "zCrmaS6hMMivwczEumr22ZV",
+  "title": "Anderson & Krathwohl - 2001 - A taxonomy for learning, teaching, and assessing",
+  "contentMarkdown": "# Anderson & Krathwohl - 2001 - A taxonomy for learning, teaching, and assessing\n\n```yaml\nreferenceArchiveUUID: \"3a163eed-3105-410a-be61-26d53a602a04\"\nfullTitle: \"A taxonomy for learning, teaching, and assessing: a revision of Bloom's taxonomy of educational objectives\"\nauthors: []\n```\n\nSource for the updated [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Bloom’s taxonomy",
+      "linkingNoteSlug": "zFFTdRczpgGBy1P5QgeP635",
+      "contextBlocks": [
+        "The current updated treatment, with lots of vignettes applying and analyzing \u0005this taxonomy in the context of various real-world lessons plans:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual knowledge",
+      "linkingNoteSlug": "zTKGyWczCfbRmom1Q9tZGiE",
+      "contextBlocks": [
+        "[[zCrmaS6hMMivwczEumr22ZV:::Anderson & Krathwohl - 2001 - A taxonomy for learning, teaching, and assessing]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFFTdRczpgGBy1P5QgeP635"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

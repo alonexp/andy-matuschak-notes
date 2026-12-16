@@ -1,0 +1,139 @@
+{
+  "slug": "zCQYRYZTQRmrR4bFGCzCMkR",
+  "title": "Self-explanation",
+  "contentMarkdown": "# Self-explanation\n\nStudent-generated summaries and interpretations of learning material.\n\nGenerating these produces learning ([[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]]), it seems because doing so implies comprehension monitoring and involves constructing inferences which did not exist within the book. Self-explanations seem to be most effective when they make connections to prior knowledge or to relatively distant parts of the book, rather than just paraphrasing or bridging locally.\n\nInterventions for self-explanation most consistently yield benefits at the level of the textbase, rather than the situation model (see [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]). Students with lower domain knowledge seem to benefit disproportionately. There’s some confusion here: [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]] finds no impact on inference questions and no impact on high-domain-knowledge students; [[zNMAn8KebWV3xqABt5etG2i:::McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART]] finds that self-explanation training improves performance on inference questions (only) for skilled readers.\n\nRelated: [[zUR6RM21Sa88cFDfC47svVv:::Elaborative verbal rehearsal]] (heavier on elaboration)\n\n## References\n\n*   Origination:\n    *   [[zEM6D2693bMZcQHJTozqn87:::Chi et al. - 1989 - Self-explanations]]\n*   Interventions\n    *   [[zXnZ6uskmpYYVwxcij9upCF:::Chi et al. - 1994 - Eliciting self-explanations improves understanding]]\n    *   [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]\n    *   [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]]\n    *   [[zLDhUERmVEJP8pydsNSaMaC:::McNamara et al. - 2004 - iSTART]]\n    *   [[zDKdRk8YAukZ6BJ1uZ6kYbb:::O’Reilly et al. - 2004 - Reading Strategy Training]]\n    *   [[zNMAn8KebWV3xqABt5etG2i:::McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART]]\n    *   Indirectly relevant:\n    *   [[zVK5wwaPssqH5ZoRV2zxYgE:::Wade-Stein & Kintsch - 2004 - Summary Street]]\n        *   (students write summaries of texts; feedback is provided on their summary, and they revise)\n*   [[zAxLfuxcLpv4Mry6AqnhWbp:::Wylie & Chi - 2014 - Self-Explanation Principle in Multimedia Learning]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Reading comprehension",
+      "linkingNoteSlug": "zMybAxZcdkJHKSATuSZbEhz",
+      "contextBlocks": [
+        "[[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-explanation effect",
+      "linkingNoteSlug": "zF9BD4B7W9MaknXXn3Uhvox",
+      "contextBlocks": [
+        "Students who explain what they’re learning to themselves ([[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]) perform better in subsequent recall, comprehension, and application tests. See main article [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] for more.",
+        "Students who explain what they’re learning to themselves ([[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]) perform better in subsequent recall, comprehension, and application tests. See main article [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "McNamara - 2004 - SERT",
+      "linkingNoteSlug": "z7FLRWQNjaUQSvRQJYiqNQm",
+      "contextBlocks": [
+        "RCT with treatment students receiving explicit training in [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] skills associated with more skillful readers. This training helps readers with lower prior domain knowledge as measured by text-based comprehension questions, but doesn’t help higher-domain-knowledge readers, and doesn’t help with questions which require bridging inference (~near [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "iSTART",
+      "linkingNoteSlug": "zVXYW2pJPC8iY8JhCCRKbMp",
+      "contextBlocks": [
+        "Computer-based training system for [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategies, based on SERT ([[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chi et al. - 1994 - Eliciting self-explanations improves understanding",
+      "linkingNoteSlug": "zXnZ6uskmpYYVwxcij9upCF",
+      "contextBlocks": [
+        "First experimental intervention demonstrating [[zF9BD4B7W9MaknXXn3Uhvox:::Self-explanation effect]]: prompting students to generate [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] while reading conceptual material causes improved performance on both recall and [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] tasks. Unlike [[zEM6D2693bMZcQHJTozqn87:::Chi et al. - 1989 - Self-explanations]], this was a controlled experiment; one group of students was prompted to self-explain after every sentence, and one was not. Instead, the latter group read the text twice, to hold study time constant."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "McNamara et al. - 2006 - Improving Adolescent Students' Reading Comprehension with iSTART",
+      "linkingNoteSlug": "zNMAn8KebWV3xqABt5etG2i",
+      "contextBlocks": [
+        "Attempt to automate the [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategy instruction described in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]], via a computer-based training module, [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]]. Students who received training (N=17) produced more and higher-quality self-explanations than those who didn’t (N=21). Treatment improved performance on text-based test questions for students with lower knowledge of reading strategies, and on inference questions for those with higher knowledge of reading strategies."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chi et al. - 1989 - Self-explanations",
+      "linkingNoteSlug": "zEM6D2693bMZcQHJTozqn87",
+      "contextBlocks": [
+        "As far as I know, this is the paper which introduced the term [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]. It’s introduced as a means to study how students construct understandings while reading texts—in particular, worked examples, where lots of inferences are necessary to understand much of the implicit explanation. The authors hypothesize that differences in problem-solving capacity may arise from differences in engagement with the text; they use self-explanation to evaluate that theory."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prompt-writing supports reading comprehension",
+      "linkingNoteSlug": "zSv7fL6SRMchq1bvuoQjrxz",
+      "contextBlocks": [
+        "Writing prompts is a form of [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]. Non-trivial prompt-writing will generally promote deeper processing of the text. It often involves *construction*, i.e. when prompts include inferences which aren’t strictly in the text. And it can involve *integration*, i.e. when a prompt draws connections between different parts of the text, or between the text and prior knowledge. Writing prompts can also be *error-correcting*: you may notice that you find yourself confused, or that you don’t understand the idea well enough to explain it.",
+        "**It’s awfully expensive.** [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]], even if you know how. I find it pretty exhausting—much more so than more traditional [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Elaborative verbal rehearsal",
+      "linkingNoteSlug": "zUR6RM21Sa88cFDfC47svVv",
+      "contextBlocks": [
+        "A reading comprehension strategy in which readers summarize a text and elaborate it by synthesizing, giving examples, and drawing personal connections. Effectively a highly specialized type of [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]]. The literature using this term seems to mostly dead-end in preference to Chi’s term, which also encompasses a wider range of behaviors."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "McNamara et al. - 2004 - iSTART",
+      "linkingNoteSlug": "zLDhUERmVEJP8pydsNSaMaC",
+      "contextBlocks": [
+        "This paper introduces [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]], which attempts to automate delivery of the [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategy training described in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]. This article focuses on the design of the system and on validating that its automated assessment capabilities are sufficiently accurate."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "O’Reilly et al. - 2004 - Reading Strategy Training",
+      "linkingNoteSlug": "zDKdRk8YAukZ6BJ1uZ6kYbb",
+      "contextBlocks": [
+        "Demonstrates that [[zVXYW2pJPC8iY8JhCCRKbMp:::iSTART]], a system which attempts to automate [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] strategies training, performs about as well as the training delivered by humans in [[z7FLRWQNjaUQSvRQJYiqNQm:::McNamara - 2004 - SERT]]. In this experiment, there’s moderate improvement, but only for text-based questions."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Wylie & Chi - 2014 - Self-Explanation Principle in Multimedia Learning",
+      "linkingNoteSlug": "zAxLfuxcLpv4Mry6AqnhWbp",
+      "contextBlocks": [
+        "A review of [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] findings in the context of multimedia learning."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Simpson et al. - 1994 - Elaborative verbal rehearsals and college students' cognitive performance.",
+      "linkingNoteSlug": "z5kWxT1XenaU1mpsxhdZDJL",
+      "contextBlocks": [
+        "Among other issues, they examine which aspects of the rehearsal seem most correlated with performance; they find that “completeness and organization” explains most of the variation. This suggests that [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]] alone may be sufficient, without much explicit elaboration."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "I Can Tolerate Anything Except the Outgroup - Scott Alexander",
+      "linkingNoteSlug": "I Can Tolerate Anything Except the Outgroup - Scott Alexander",
+      "contextBlocks": [
+        "(Written in my prototype for an experiment on [[zCQYRYZTQRmrR4bFGCzCMkR:::Self-explanation]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zF9BD4B7W9MaknXXn3Uhvox",
+    "zES5WRczfGgXptmM9tSCwvy",
+    "z7FLRWQNjaUQSvRQJYiqNQm",
+    "zNMAn8KebWV3xqABt5etG2i",
+    "zUR6RM21Sa88cFDfC47svVv",
+    "zEM6D2693bMZcQHJTozqn87",
+    "zXnZ6uskmpYYVwxcij9upCF",
+    "z7FLRWQNjaUQSvRQJYiqNQm",
+    "zVXYW2pJPC8iY8JhCCRKbMp",
+    "zLDhUERmVEJP8pydsNSaMaC",
+    "zDKdRk8YAukZ6BJ1uZ6kYbb",
+    "zNMAn8KebWV3xqABt5etG2i",
+    "zVK5wwaPssqH5ZoRV2zxYgE",
+    "zAxLfuxcLpv4Mry6AqnhWbp"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

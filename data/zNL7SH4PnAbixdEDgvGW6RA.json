@@ -1,0 +1,43 @@
+{
+  "slug": "zNL7SH4PnAbixdEDgvGW6RA",
+  "title": "Tiddlywiki",
+  "contentMarkdown": "# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\n# Tiddlywiki\n\nOne significant element of Tiddlywiki is its metaprogrammability. People make all kinds of quite elaborate systems and interfaces in it. This is worth exploring in detail. Is it possible to do this in a way that isn’t hopelessly coupled to the DOM?\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "TODO: write comparisons with [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]], [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]] (see 2021-09-06 notebook, page 96)",
+        "[[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rädle et al. - 2017 - Codestrates",
+      "linkingNoteSlug": "z89QUBU4SDWiGFp3CnXTmJa",
+      "contextBlocks": [
+        "The model reminds me of a more general framing of [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]]: you make a new Tiddlywiki by copying an old one; data is stored in the DOM; reprogrammability is possible via self-modification; etc."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "TakeAway",
+      "linkingNoteSlug": "zDqSzDqyvMJpUZ2aGfBogQh",
+      "contextBlocks": [
+        "Implementation of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] by [[zB2cf1tzHqvLRg5Px4rBNbq:::Soren Bjornstad]] integrated into [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]] (and implemented natively *in* TiddlyWiki, impressively!). Implemented for his book, [Grok TiddlyWiki](https://groktiddlywiki.com/read/)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interlinked notes as a publishing platform",
+      "linkingNoteSlug": "z2zfLGo9RZJtFXj2uGx7tFr",
+      "contextBlocks": [
+        "[[zEHsNy5BYuevCMSBdNzeuS1:::Vaughn Tan]] published an annotated index of his book in a [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]]-based library: [index: The Uncertainty Mindset — 2019-2020](https://uncertaintymindset.org/UM1/) (needs more study)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

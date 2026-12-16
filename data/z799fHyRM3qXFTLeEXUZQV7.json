@@ -1,0 +1,48 @@
+{
+  "slug": "z799fHyRM3qXFTLeEXUZQV7",
+  "title": "Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding",
+  "contentMarkdown": "# Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding\n\n```yaml\nreferenceArchiveUUID: \"7d4a5504-4302-4e3d-92d6-d0f9906ab264\"\nfullTitle: \"Separate mnemonic effects of retrieval practice and elaborative encoding\"\nauthors: [\"Jeffrey D. Karpicke\",\"Megan A. Smith\"]\n```\n\nIs the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] produced by [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]]? When you review prompts in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], you give yourself an opportunity to form new connections based on your current context and the different thoughts you have during the review session.\n\nThe authors run a series of experiments which suggest that retrieval practice produces more durable recall through methods other than elaborative encoding.\n\nThey also find relatively muted effects of elaborative encoding; in particular: \n\n> repeated elaborative encoding produced no effect relative to repeated studying under neutral, nonelaborative conditions.\n\nRelated: [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]\n\n[[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "[[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Elaborative encoding",
+      "linkingNoteSlug": "z9Uq4yzBT1QaBU8twwyvm7P",
+      "contextBlocks": [
+        "[[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping",
+      "linkingNoteSlug": "zFUBZG5yY1aKJ4hpak2jWPA",
+      "contextBlocks": [
+        "Related: [[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retrieval practice appears to be a more effective learning activity than elaborative encoding",
+      "linkingNoteSlug": "zEK6pjc61VLLZDNYssz7W7M",
+      "contextBlocks": [
+        "[[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]] "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zFUBZG5yY1aKJ4hpak2jWPA",
+    "z6d4D1bSzhdaGpnAKGBX3FT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "zJTdFxHeAbY5qUNcdtAohrJ",
+  "title": "AI risk",
+  "contentMarkdown": "# AI risk\n\nWe’re creating and concentrating immense amounts of power. How can we avoid catastrophe?\n\n## Types of risk\n\n*   [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]]\n    *   [[zGiBnSUWMvw7HPH1dLddWu4:::AI misinformation risk]]\n*   [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]]\n*   Social upheavals\n    *   [[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]]\n\n## Related\n\n*   [[zReAjWw7AxwzTJE3frkdtvs:::Many eminent AI scientists fear (various kinds of) AI risk]]\n*   [[zXoaAbgiD8FcLP4V6aqNGV8:::AI capabilities research seems to be outpacing AI alignment research]]\n*   [[z786fRYHHBV9sjFrSQ8eD5b:::What is my personal moral responsibility with respect to AI risk?]]\n\nSo what? [[z5c4WnUSNKwyqkKFmXHYw6H:::Slow down AI]]? Accelerate [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] work? Unclear.\n\n---\n\nQ. What’s [[Anthropic AI]]’s capability threshold for ASL-3?\nA. “substantially increase the risk of catastrophic misuse” (i.e. CBRN) or (low-level) autonomous AI R&D capacity ([source](https://www-cdn.anthropic.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf)) [☉](orbit://task/EvCV7QukSMyERllMmqW-qQ)\n\nQ. Which model caused the activation of [[Anthropic AI]]’s ASL-3 deployment and security standards?\nA. Claude Opus 4 ([[2025-05-22]], [source](https://www.anthropic.com/news/activating-asl3-protections))—as a precaution, due to leading indicators around virology assistance, not because it clearly crossed that threshold. [☉](orbit://task/L4cCfVUaTOaE-0ZjmcrWZw)\n\nQ. What new deployment and security commitments did [[Anthropic AI]] make in conjunction with Claude Opus 4?\nA. Realtime monitors to detect and intervene on CBRN-related requests, new systems to detect and prevent universal jailbreaks, egress bandwidth controls on servers with model weights. [☉](orbit://task/d44k5LTVQNa8hsSojEdQxw)\n\n## References\n\n[[zCiaVt5aUKXeJdVJavESWRU:::Weidinger et al. - 2021 - Ethical and social risks of harm from Language Models]]\n[Threat Model Literature Review - LessWrong](https://www.lesswrong.com/s/4iEpGXbD3tQW5atab/p/wnnkD6P2k2TfHnNmt)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Will generative AI cause catastrophic economic dislocation?",
+      "linkingNoteSlug": "z7NPndYSeqqXdiZMNm6FBNm",
+      "contextBlocks": [
+        "One facet of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI misuse",
+      "linkingNoteSlug": "zNFT9pJgVXDAFinFrynrBv7",
+      "contextBlocks": [
+        "One category of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI alignment",
+      "linkingNoteSlug": "zWdH18WY84nxY2YhLVyCyX6",
+      "contextBlocks": [
+        "This is often discussed interchangeably with “AI safety”, or as “the name for the solution to [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]”, but that’s obviously misleading. [[zKq6HTNzSFCPucsDhP8SQtk:::Aligned AI still poses terrible risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI misalignment risk",
+      "linkingNoteSlug": "z9paiurgKkNxYEXXH8PU8E4",
+      "contextBlocks": [
+        "[[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] due to an AI (generally people are worried about ASI here) acting against its operators’ wishes. Generally people worried about this worry about it causing our total extinction, though of course intermediate possibilities also exist. [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] is about preventing this risk."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "i.e. because of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aligned AI still poses terrible risk",
+      "linkingNoteSlug": "zKq6HTNzSFCPucsDhP8SQtk",
+      "contextBlocks": [
+        "[[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] might be part of our solution to the problem of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]], but it’s not enough to prevent catastrophe."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What is my personal moral responsibility with respect to AI risk?",
+      "linkingNoteSlug": "z786fRYHHBV9sjFrSQ8eD5b",
+      "contextBlocks": [
+        "I’ve idly read plenty on [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] over the years, but it’s always been a mild background interest. I’ve never felt like the problem is a good match for my own capacities, and I’ve never had any ideas that felt like they could turn into interesting contributions. So I’ve always thought about it as a problem, but “someone else’s problem”, in much the same sense as nuclear non-proliferation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Bowman - 2023 - Eight Things to Know about Large Language Models",
+      "linkingNoteSlug": "z7jNwtTKn3T5q2CMu749jpW",
+      "contextBlocks": [
+        "A nice overview, from a technical perspective, of some empirical properties of [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] which might be relevant to discussions of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI misinformation risk",
+      "linkingNoteSlug": "zGiBnSUWMvw7HPH1dLddWu4",
+      "contextBlocks": [
+        "I’m mostly not terribly worried about “spambots flooding social media”-type [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] concerns. But collecting instances which seem more worrisome."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many eminent AI scientists fear (various kinds of) AI risk",
+      "linkingNoteSlug": "zReAjWw7AxwzTJE3frkdtvs",
+      "contextBlocks": [
+        "[[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] is not a niche fear; it’s fairly widespread among serious practitioners."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Preventing AI proliferation seems hard",
+      "linkingNoteSlug": "z9jGtMYQjAiLqf6v9JiViBA",
+      "contextBlocks": [
+        "I’m wary of solutions to [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] which involve a small number of organizations maintaining exclusive control over these systems:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chain-of-thought reasoning",
+      "linkingNoteSlug": "z4wArCCX2McNMcxRTWKgSzH",
+      "contextBlocks": [
+        "This is an interesting case study in [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] because the GPT-3 paper was published 19 months earlier. And so, this is an instance of us discovering, a year and a half later, that a publicly-released model was in fact much more capable than we’d thought. This (and related instances) suggest that it may not be possible to reliably “evaluate models’ capabilities before public release”. See [[z7jNwtTKn3T5q2CMu749jpW:::Bowman - 2023 - Eight Things to Know about Large Language Models]] for more discussion on this point."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anthropic - Core Views on AI Safety: When, Why, What, and How",
+      "linkingNoteSlug": "zF3g5FjEexJGhAGH1n3Vrxb",
+      "contextBlocks": [
+        "Unfortunately, I find this awfully unpersuasive on [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chip attrition will have little impact on covert ASI project threat",
+      "linkingNoteSlug": "zH6mjH7CjQrpHQ1BNQsa7vw",
+      "contextBlocks": [
+        "One big branch in mitigating [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] involves international controls on compute production and deployment. But there are a lot of GPUs in the world today, a group could still try to covertly train ASI using a scrounged-together cluster. Maybe it’ll take a long time to train anything with that, but *eventually*, the covert project would be able to train an AI with capabilities which would dominate the regulated AIs."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "List of personal stories of AI impact",
+      "linkingNoteSlug": "zXYYzE7125B4MmcDosrcNgD",
+      "contextBlocks": [
+        "The softer side of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]. We can think about societal-scale impact ([[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]]), but it’s important to stay grounded in the individual."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "When is AGI likely?",
+      "linkingNoteSlug": "zFcfxfF6h9hXTQxzir28p8f",
+      "contextBlocks": [
+        "Timelines have accelerated fairly dramatically in 2022-2023. “AGI” is an essentially ambiguous term, so any speculation here must be made relative to a particular definition. Note also that this question is different from the question of when *ASI* is likely, though in a pessimistic fast takeoff scenario, it may not be *very* different. One’s answer to this question will have enormous influence over one’s fears around [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNFT9pJgVXDAFinFrynrBv7",
+    "zGiBnSUWMvw7HPH1dLddWu4",
+    "z9paiurgKkNxYEXXH8PU8E4",
+    "z7NPndYSeqqXdiZMNm6FBNm",
+    "zReAjWw7AxwzTJE3frkdtvs",
+    "zXoaAbgiD8FcLP4V6aqNGV8",
+    "z786fRYHHBV9sjFrSQ8eD5b",
+    "z5c4WnUSNKwyqkKFmXHYw6H",
+    "zWdH18WY84nxY2YhLVyCyX6",
+    "zCiaVt5aUKXeJdVJavESWRU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

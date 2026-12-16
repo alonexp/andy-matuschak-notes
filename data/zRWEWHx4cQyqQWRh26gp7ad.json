@@ -1,0 +1,107 @@
+{
+  "slug": "zRWEWHx4cQyqQWRh26gp7ad",
+  "title": "Participatory environment",
+  "contentMarkdown": "# Participatory environment\n\nIn some environments, the core activities are fundamentally active; much of the experience is substantially created through the participants’ efforts. I call these *participatory environments*.\n\nParticipatory environments may or may not have been intentionally authored. Media environments are almost always intentionally authored, but many social and natural environments are not. Part of the experience in authored participatory environments may be an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]].\n\n[[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]]\n\nParticipatory environments are often much more pleasurable for participants, perhaps because they induce [[zBJee5cbWYmSdVVwY1uKnFc:::Flow]]; see this description of flow from Daniel Zalewski’s [New Yorker profile](https://www.newyorker.com/magazine/2009/02/23/the-background-hum) of Ian McEwan ([via](https://www.chrishecker.com/Benevolent_Dissociation) [[zADKqoutkmiqJDqtQv46o2v:::Chris Hecker]]; emphasis mine):\n\n> For the past two hours he’s been in a dream of absorption that has dissolved all sense of time, and all awareness of the other parts of his life. Even his awareness of his own existence has vanished. He’s been delivered into a pure present, free of the weight of the past or any anxieties about the future. In retrospect, though never at the time, it feels like profound happiness. It’s a little like sex, in that he feels himself in another medium, but it’s less obviously pleasurable, and clearly not sensual. **This state of mind brings a contentment he never finds with any passive form of entertainment**. Books, cinema, even music can’t bring him to this. . . . This benevolent dissociation seems to require difficulty, prolonged demands on concentration and skills, pressure, problems to be solved, even danger. He feels calm, and spacious, fully qualified to exist. It’s a feeling of clarified emptiness, of deep, muted joy.\n\n## Examples and counter-examples\n\nGames basically always establish participatory environments. Per Lantz (2019): \"Games are the aesthetic medium of action.” But watching someone else play a game on Twitch often does not create a participatory environment.\n\nBooks and films usually don’t establish participatory environments. The core activities of the environments created by these media are usually receptive and passive, for most participants. But counter-examples do exist: Make Magazine; Drawing on the Right Side of the Brain; workout videos; etc.\n\nA dinner party is generally a participatory environment. A climbing wall (natural or man-made) is a participatory environment. A ride on the subway is generally not.\n\nMost software interfaces establish participatory environments. One common class of counter-example is media players: VLC, Pandora, Kindle, etc. This software merely presents media which itself doesn’t establish a participatory environment.\n\nDespite their aspirations, most explorables and [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]] do not establish participatory environments. The default behavior for the participant is to scroll and to read.\n\n## Disclaimer/claimer\n\nThis term has significant overlap with prior concepts in education, cognitive science, and sociology like “active learning environment” and “embodied experiences” and “situated cognition” etc, but I’m trying to transcend those contexts and escape those terms’ baggage, so I’m intentionally building up a new term.\n\n---\n\n## References\n\nConversation with [[zPLafkamDFQ13mYvxRcwdoV:::Frank Lantz]], 2019-05-07\n\n[[zUe2diWMEmBtJCR9XptoUtq:::Shirky, C. (2008, April 23). Gin, Television, and Social Surplus. Web 2.0 Conference.]]\n\n> Here’s something four‐year‐olds know: Media that’s targeted at you but doesn’t include you may not be worth sitting still for.\n> …\n> From now on, that’s what I’m going to tell them: We’re looking for the mouse. We’re going to look at every place that a reader or a listener or a viewer or a user has been locked out, has been served up passive or a fixed or a canned experience, and ask ourselves, “If we carve out a little bit of the cognitive surplus and deploy it here, could we make a good thing happen?” And I’m betting the answer is yes.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enacted experience",
+      "linkingNoteSlug": "z92TGMiBsnraf5KXxSTNkBJ",
+      "contextBlocks": [
+        "Good video games are structured so that at any given moment, players feel as though their cumulative actions have *created* their present experience. And they feel their ongoing actions *enact* future experiences—they’ll bring those states into being. This sense will occur in any [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], but in games, designers can exert strong authorial control over *which* experiences players will enact.",
+        "Definitionally, any environment which produces an enacted experience must be a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive scaffolding",
+      "linkingNoteSlug": "zWSH2QNUsrTGP4V15JBaaEv",
+      "contextBlocks": [
+        "Authored scaffolding may be static or dynamic. Books often include static scaffolds like narrative ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]) or constraints ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). A static [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] (like a workbook or Make Magazine) may also include carefully-authored sequences of activities ([[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "A game is a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]; that’s what distinguishes it from television and movies played on the same TV. And [[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences require participant-situated cause and effect",
+      "linkingNoteSlug": "zXEtC5KNkZ3kERSyyuJ9sy1",
+      "contextBlocks": [
+        "This requirement is one key reason why intelligent tutoring systems rarely create enacted experiences. An ITS might be a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], but the cause-and-effect reaction is situated in the system, not with the student. The student’s perception is that they’re being fed an endless stream of tasks by an automaton. They have some dim notion that their responses to these tasks dictate which tasks come next, but the causation happens inside the black box of the system, not as part of a mechanism they enact."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational game",
+      "linkingNoteSlug": "zPf3vk65fBYtn5iTWj3PTEE",
+      "contextBlocks": [
+        "An educational game is an authored experience which attempts to convey knowledge or values in a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], often motivating through emotional and aesthetic drives rather than explicit learning goals. The core design mechanism: [[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps deliver enacted experiences in a mass medium",
+      "linkingNoteSlug": "zN7KLBKWMTmFqthmFPVSNbP",
+      "contextBlocks": [
+        "Meditation is a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]—indeed it, requires intentional participation"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Participatory environments support learning",
+      "linkingNoteSlug": "zU3Cw3dParuur9TFVNJMiqS",
+      "contextBlocks": [
+        "[[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]]. One way to support that effort is to create a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] whose activities naturally produce that kind of effortful engagement. For example, an art camp might involve lots of painting and drawing activities which would create effortful engagement with color theory."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamic mediums usually lack an authored time dimension",
+      "linkingNoteSlug": "z611NYK3NCXzSWMbdZmuqXK",
+      "contextBlocks": [
+        "Another challenge with prose interleavings is that the textual narrative completely ignores your interaction with the dynamic elements. The author suggests you try something; you do it; then the author’s text proceeds along its course, irrespective of whatever you just did. It’s emotionally alienating, much like talking to an automated phone tree. Sometimes the robot voice says things that sort of follow what you asked for, and just as often it serenely recites non sequitur. No one would expect prose narrative to naturally follow their thoughts and actions, but when the dynamic environment behaves and responds—when the author is *trying* to create a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]—the adjoining text’s interpersonal distance is magnified. Writers try to be incredibly empathic with their readers’ thoughts and feelings. These dynamic environments inadvertently make that job much harder—too hard, perhaps, for the medium."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Shirky, C. (2008, April 23). Gin, Television, and Social Surplus. Web 2.0 Conference.",
+      "linkingNoteSlug": "zUe2diWMEmBtJCR9XptoUtq",
+      "contextBlocks": [
+        "See also [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "The difference isn’t just emotional: you’re going to learn this material much more effectively in the context of YC because it’s a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]: [[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mass mediums are typically bad at helping people translate ideas to practice",
+      "linkingNoteSlug": "zHjz9JSan5WNzDR7MXxjLix",
+      "contextBlocks": [
+        "Books, videos, and other typical mass media are not themselves examples of a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], but they also usually don’t do a good job of facilitating external participation, outside the context of those media. This is another way of saying that they usually fail to create an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "zU3Cw3dParuur9TFVNJMiqS",
+    "zBJee5cbWYmSdVVwY1uKnFc",
+    "zADKqoutkmiqJDqtQv46o2v",
+    "zLNcy2JiH3AGNaZjYkHzK9P",
+    "zPLafkamDFQ13mYvxRcwdoV",
+    "zUe2diWMEmBtJCR9XptoUtq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

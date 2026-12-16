@@ -1,0 +1,36 @@
+{
+  "slug": "zEhhkJX9v4jSdcBx7X9Quxk",
+  "title": "Understanding by Design - Wiggins and McTighe",
+  "contentMarkdown": "# Understanding by Design - Wiggins and McTighe\n\nA very nice book on [[zRNAH1922g1yZ9Dj5ax9psq:::Instructional design]], focused on producing flexible understanding rather than just right answers. Still quite instructionalist, despite its emphasis on student “uncovering”.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Instructional design",
+      "linkingNoteSlug": "zRNAH1922g1yZ9Dj5ax9psq",
+      "contextBlocks": [
+        "[[zEhhkJX9v4jSdcBx7X9Quxk:::Understanding by Design - Wiggins and McTighe]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rich understanding is about connection",
+      "linkingNoteSlug": "zWuE8Qfbqzthu52QGwUb2NJ",
+      "contextBlocks": [
+        "See e.g. [[zBHPw9pNzXjh84EutqH25o1:::Kintsch - 1994 - Text comprehension, memory, and learning]]; [[zEhhkJX9v4jSdcBx7X9Quxk:::Understanding by Design - Wiggins and McTighe]]; [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Essential questions",
+      "linkingNoteSlug": "zGzRKLVUTbYwq6oRynBTmYU",
+      "contextBlocks": [
+        "In contrast to most questions asked of students, an essential question focuses a learner’s attention on big ideas, on inquiry, on “the heart of things”, on thinking like a practitioner. These questions are live in their fields; they don’t have right answers, though they might have better and worse answers. This concept comes from [[zEhhkJX9v4jSdcBx7X9Quxk:::Understanding by Design - Wiggins and McTighe]] (see ch 5 specifically). A few (adapted) examples they give: “What makes a mathematical argument convincing?”; “To what extent and in what circumstances should we listen to our ancestors?”; “What, exactly, does DNA determine about an organism’s future?”"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRNAH1922g1yZ9Dj5ax9psq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

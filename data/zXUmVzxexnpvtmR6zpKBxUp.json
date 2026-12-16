@@ -1,0 +1,38 @@
+{
+  "slug": "zXUmVzxexnpvtmR6zpKBxUp",
+  "title": "Hermann Ebbinghaus",
+  "contentMarkdown": "# Hermann Ebbinghaus\n\nDiscovered the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]], one of the founders of experimental psychology and the methodology which preceded [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]]; see [[zLzssGrAzNxttF37QcvbH2W:::Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)]] for more.\n\nEbbinghaus’s experiments were important to psychology because they demonstrated that {mental phenomena could be reliably quantified and studied}. [☉](orbit://task/zcxK3nNSXmK8TvCQ_qCalg)\n\n---\n\nQ. When was Ebbinghaus’s seminal book on memory published?\nA. 1885 [☉](orbit://task/F9o0JryfUnid84nmYXFcPg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive psychology",
+      "linkingNoteSlug": "z5h4qfsMg1t1vC9EnfiAdK1",
+      "contextBlocks": [
+        "Late 1800s: Yes we can! [[zY6r7EueP6gzc99xg7GJA2Q:::Wilhelm Wundt]], [[zXUmVzxexnpvtmR6zpKBxUp:::Hermann Ebbinghaus]], William James"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forgetting curve",
+      "linkingNoteSlug": "z26AXzY1oNUMSENevADMhGV",
+      "contextBlocks": [
+        "Initially characterized by [[zXUmVzxexnpvtmR6zpKBxUp:::Hermann Ebbinghaus]], the “forgetting curve” describes a class of related power-law phenomena around forgetting and memory: roughly speaking, memory “retrieval strength” (see [[zCgYSHF9xQSEe71x9ML1NLB:::Two-component model of memory]]) seems to decrease along a power-law curve after initial exposure."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retry outcomes may give extra retrievability signal",
+      "linkingNoteSlug": "zErv2pkPFBG8aVQMgBoJvMd",
+      "contextBlocks": [
+        "This kind of signal *sort of* appears in academic literature, where it’s common for the protocol to specify that subjects repeatedly practice items until they succeed. The number of attempts is sometimes analyzed as a variable. [[zXUmVzxexnpvtmR6zpKBxUp:::Hermann Ebbinghaus]] used the number of attempts as the almost exclusive signal (a coarse signal of retrievability) in [[zLzssGrAzNxttF37QcvbH2W:::Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). (Original work published 1885)]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4KScVkQCD2XmVwvSDUbZtn",
+    "z5h4qfsMg1t1vC9EnfiAdK1",
+    "zLzssGrAzNxttF37QcvbH2W"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

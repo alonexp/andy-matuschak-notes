@@ -1,0 +1,56 @@
+{
+  "slug": "z5Rvwe2Wo2UvxHxLujUWnsa",
+  "title": "Typical work and performance environments don’t constitute deliberate practice",
+  "contentMarkdown": "# Typical work and performance environments don’t constitute deliberate practice\n\nEffective [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] offers students opportunities for focused repetitions. During a baseball game, a batter may only swing a dozen times, but a batter working with an expert coach may attempt hundreds of pitches a day. Even better: those pitches may all be designed to exploit a specific weakness (Ericsson et al, 1993, p. 368).\n\nBecause [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]], failure must be common during deliberate practice. But typical work and performance environments rarely tolerate high rates of failure. A pianist can’t practice his fingerings by scheduling more recitals: he’ll quickly be kicked off the touring circuit.\n\nOne point of partial disagreement discussed in [[zTgkGMCSgQes6NL1kCFZpEC:::Deliberate practice doesn’t have to be unenjoyable]].\n\n---\n\n## References\n\nEricsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review*, *100*(3), 363. [[zEkCRJXM9NYCXxzFoDaNhL:::Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance]]\n\n[[zkjewjoFaCcm5VuFM1Enb9:::2022-03-31 Patreon update - Implicit practice - a sight reading parable]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deliberate practice",
+      "linkingNoteSlug": "zTkRoDEXnMQqwb6uDxyA8Us",
+      "contextBlocks": [
+        "[[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance",
+      "linkingNoteSlug": "zEkCRJXM9NYCXxzFoDaNhL",
+      "contextBlocks": [
+        "[[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deliberate practice doesn’t have to be unenjoyable",
+      "linkingNoteSlug": "zTgkGMCSgQes6NL1kCFZpEC",
+      "contextBlocks": [
+        "I practice sight reading every day by reading new music that’s roughly at the edge of my ability. It’s quite enjoyable—I’m playing music!—and it’s not repetitive at all. Can all DP activities be like this? For instance, if I’m trying to work on arpeggios of diminished chords, you could give me a sequence of different pieces which involve that move. You could even order them so that I’m first playing moody *largo* passages, and ultimately ending up with rapid *scherzo* snippets. Roughly: [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]. Notice that this contradicts [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "The same is true for my piano practice. I usually play for an hour a day. If I want to learn about blues forms, I’ll play twenty minutes of new blues tunes each night. If I want to work on something technical, like arpeggios, I don’t do decontextualized warm-up drills: I play music which includes those figures. Throughout all of this, I’m *doing music*. I’m immersing myself in the sounds and into expression—I’m not just preparing myself for some later time when I’ll do music “for real”. My hour of piano practice (“practice” in the sense of authentic participation in a discipline—my music practice) really does legitimately double as practice (“practice” in the sense of deliberate improvement—practice as in drilling scales). Probably it’s somewhat less efficient, but I’m happy with my progress. (n.b. this contradicts [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]], as discussed in [[zTgkGMCSgQes6NL1kCFZpEC:::Deliberate practice doesn’t have to be unenjoyable]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge work rarely involves deliberate practice",
+      "linkingNoteSlug": "zMbCwoVdjsqPNyTRRr3phPN",
+      "contextBlocks": [
+        "Sure, knowledge workers regularly take on “growth opportunities,” like a new job that will push them beyond their prior skill sets. But their day-to-day activities are focused on *doing the job,* not (usually) on building whatever skills are deficient. This is akin to a soccer player only playing games as a way to get in shape, rather than lifting weights and running drills. [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTkRoDEXnMQqwb6uDxyA8Us",
+    "zV6BU6otjQF7BPeJkskyoaT",
+    "zTgkGMCSgQes6NL1kCFZpEC",
+    "zEkCRJXM9NYCXxzFoDaNhL",
+    "zkjewjoFaCcm5VuFM1Enb9"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

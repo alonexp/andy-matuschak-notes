@@ -1,0 +1,56 @@
+{
+  "slug": "zHjCNQ5JvPCd1Htwo38ChLf",
+  "title": "Clemens Klokmose",
+  "contentMarkdown": "# Clemens Klokmose\n\n*   [[Human-computer interaction]] prof at [[zCQnbpZkL8n35tsmxJNZw4c:::Aarhus University]].\n*   Original first author on [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]], has been facilitating its subsequent development\n*   <https://cs.au.dk/~clemens/>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "“Sharable dynamic media” platform by [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]] and collaborators. [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]] exemplar!",
+        "Q. Who’s the original first author?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fox et al. - 2020 - Towards a dynamic multiscale personal information space",
+      "linkingNoteSlug": "zGyu1CBhDi36FyMiuKZ2Quj",
+      "contextBlocks": [
+        "A few favorites among the authors: [[Philip Guo]], [[zJa6rMP7uRwsVXGjrh8BR5S:::Peter Dalsgaard]], [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21",
+      "linkingNoteSlug": "zQP4Q532QGEqRJcTkwEYjxk",
+      "contextBlocks": [
+        "By [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]]. Review of [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] through [[zGPJnJ4K7T34LghdgBTPgxd:::Borowski et al. - 2022 - Varv]].",
+        "Q. Three qualities for compultational media which [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]] adds to his original three (malleable, shareable, distributable)?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?",
+      "linkingNoteSlug": "zH1bZwLyBbHHT7yDpahUgN5",
+      "contextBlocks": [
+        "[[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]] and [[zKqEP8Fr7pfC2zcHgxtZGxX:::Philip Tchernavskij]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose et al. - 2015 - Webstrates",
+      "linkingNoteSlug": "zR6q9f6Cf5rb5pTkKmx9WWE",
+      "contextBlocks": [
+        "This paper introduces [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]], a platform for malleable, sharable, distributable media. Via [[z9kzYUuqT3dmhyD5JTqxpyt:::Joel Chan]]. First author [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction",
+    "zCQnbpZkL8n35tsmxJNZw4c",
+    "z6dYBNwwiFPkvUXRzhWGyQm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

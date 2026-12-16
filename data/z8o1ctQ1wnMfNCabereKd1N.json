@@ -1,0 +1,11 @@
+{
+  "slug": "z8o1ctQ1wnMfNCabereKd1N",
+  "title": "Wellner - 1993 - Interacting with paper on the DigitalDesk",
+  "contentMarkdown": "# Wellner - 1993 - Interacting with paper on the DigitalDesk\n\n```yaml\nreferenceArchiveUUID: \"c58aad2f-e3cb-47d1-a5f2-31cc1d3f83cb\"\nfullTitle: \"Interacting with paper on the DigitalDesk\"\nauthors: [\"Pierre Wellner\"]\n```\n\nVery interesting paper augments a physical desk with cameras and a projector (a la [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]) and develops an interaction model which emphasizes using natural hand gestures and motions to augment physical media with dynamic properties.\n\nThe paper discusses implementation issues including finger recognition, gesture/“tap” recognition, projections and their interference, OCR and other image processing, etc.\n\n![](BearImages/3F1C90BA-5F95-4A80-BEB5-98326B592625/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zDpmsw9zxmk2eXsoHVUqidf"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

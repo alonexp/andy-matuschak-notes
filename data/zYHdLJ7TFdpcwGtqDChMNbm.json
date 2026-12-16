@@ -1,0 +1,64 @@
+{
+  "slug": "zYHdLJ7TFdpcwGtqDChMNbm",
+  "title": "Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra",
+  "contentMarkdown": "# Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra\n\n```yaml\nreferenceArchiveUUID: \"1b0dc41f-3dbf-4979-ae79-a2f4808a2fe9\"\nfullTitle: \"The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra\"\nauthors: [\"John Sweller\",\"Graham A. Cooper\"]\n```\n\nThe first paper to suggest [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] (AFAICT), by [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] and Graham Cooper. The paper predates [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] but its claims are clearly starting to point in that direction.\n\nTwo main inspirations:\n\n1.  [[zTAnXV84BytxpKMcrR4cdf8:::Thought and Choice in Chess - DeGroot]] and other early findings from the expertise literature which suggest that schema acquisition is central to expertise\n2.  Discovery learning findings which suggest that “search techniques retard knowledge acquisition rates” and “puzzle problem” findings which suggest that difficult problems seem to make it difficult for people to find solution schemas.\n\nThe authors suggest that students may be better off studying worked examples instead. They engage in five experiments to test this effect; controlling for study time, students who study worked examples take roughly half as long to solve similar problems on a post-test, and they make 1/5 as many errors. But the effect doesn’t seem to extend to problems which are varied on the post-test.\n\nQ. High-level findings of experiment 5?\nA. Algebra students who study worked examples take roughly half as long to solve similar problems on a post-test, and they make 1/5 as many errors. But the effect doesn’t seem to extend to problems which are varied on the post-test. [☉](orbit://task/pcXFzi8lSEq8SLbBlTWd4Q)\n\nQ. Key limitation of findings?\nA. The effect doesn’t seem to extend to post-test problems with even modest variations from the problems studied. [☉](orbit://task/D72HOhWgRDqXuJUfXlNYLQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "[[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive load theory",
+      "linkingNoteSlug": "zKPm7dRfoX7TPXR9KvBCAeM",
+      "contextBlocks": [
+        "[[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "[[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "Our understanding of expert skill acquisition (e.g. [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]) suggests that expertise can be largely or entirely explained in terms of differences in long-term memory. So, instructional recommendations should be keenly interested in how they’ll change LTM.",
+        "It’s true that in e.g. [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]], the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] applies only to identical test problems."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller - 1988 - Cognitive load during problem solving",
+      "linkingNoteSlug": "z9oJyCh2UgEHU1LrkqNGDxm",
+      "contextBlocks": [
+        "experimental support w.r.t. worked examples vs. problem solving is provided by [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klein et al. - 2007 - data-frame theory of sensemaking",
+      "linkingNoteSlug": "zYUYmp1aA5TQxpBuS5JsTri",
+      "contextBlocks": [
+        "My read of p119’s background suggests that frames (as Klein construes them) are very similar to [[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]] and the sort of “schema acquisition” discussed in [[zYHdLJ7TFdpcwGtqDChMNbm:::Sweller & Cooper - 1985 - Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zD8D8PPRBDEFk3JeM2vaWrn",
+    "zPgXrAJFwMCMLBTZiKaPtvD",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zTAnXV84BytxpKMcrR4cdf8"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

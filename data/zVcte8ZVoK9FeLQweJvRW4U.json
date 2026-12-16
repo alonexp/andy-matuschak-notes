@@ -1,0 +1,37 @@
+{
+  "slug": "zVcte8ZVoK9FeLQweJvRW4U",
+  "title": "Mark Weiser",
+  "contentMarkdown": "# Mark Weiser\n\n[[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]] researcher, best known for [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Weiser - 1999 - computer for the 21st century",
+      "linkingNoteSlug": "zC19qWHvd5Ln8mauXu5HDoP",
+      "contextBlocks": [
+        "Remarkably prescient article from [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]], originally published {1991} in Scientific American. [☉](orbit://task/c9wG_p-3RkuJOKMNgAnZ0g)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ambient computing",
+      "linkingNoteSlug": "z8GnHvaCgd77ZgMs3v5EZhX",
+      "contextBlocks": [
+        "This term, as used in [[Human-computer interaction]] circles, is an extension of [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]]’s vision of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] emphasizing continuous context-aware personalization and unobtrusiveness via ideas from [[zRjguCrsEK2Yh31J1vjXKMu:::Calm technology]]. It’s not as widely used as those two other phrases, and as far as I know there isn’t a canonical paper articulating this phrase as a distinct concept."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Calm technology",
+      "linkingNoteSlug": "zRjguCrsEK2Yh31J1vjXKMu",
+      "contextBlocks": [
+        "Originally coined by [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]] and [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], this [[Human-computer interaction]] vision emphasizes unobtrusive computers embedded in everyday objects, in [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDJ7GjZDcsc6d33FBWJPxyc",
+    "zWDpQbW6cuFcdPtuGGCWHd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

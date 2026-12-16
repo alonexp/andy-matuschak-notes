@@ -1,0 +1,38 @@
+{
+  "slug": "zBeBbzwU8LAyi2D5jqBJpS",
+  "title": "Parallel reading is mostly impossible in digital reading",
+  "contentMarkdown": "# Parallel reading is mostly impossible in digital reading\n\nAs far as I’m aware, no PDF or EPUB reader allows readers to view multiple non-contiguous pages at a time. If you want to look at the part of the bibliography which corresponds to the chapter you’re reading, you’ll need to flip back and forth. [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] is the only mass-market exception I know of.\n\nAmong other things, this exacerbates [[zCRXo3avHi3fNuw43BHM8ch:::Physical cut and paste is a parallel act involving informal intermediate states]].\n\nRelated: [[zJ4k4feCLspoCid7C4mzmvL:::Maintaining multiple reading positions is difficult when reading digitally]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Reading texts on computers is unpleasant",
+      "linkingNoteSlug": "z2bSwDuxY2Jbv1ntLKB3SL1",
+      "contextBlocks": [
+        "[[zBeBbzwU8LAyi2D5jqBJpS:::Parallel reading is mostly impossible in digital reading]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Maintaining multiple reading positions is difficult when reading digitally",
+      "linkingNoteSlug": "zJ4k4feCLspoCid7C4mzmvL",
+      "contextBlocks": [
+        "Because screens are often bigger than physical books, one might use multiple windows to manage this, but [[zBeBbzwU8LAyi2D5jqBJpS:::Parallel reading is mostly impossible in digital reading]]. Even on desktop operating systems, most digital reading applications won’t even let you open a second window viewing the same document. This limitation is exacerbated by the problems described in [[zVx3t4nDyk9tyuWQiBzsSDT:::Poor performance disrupts nonlinear reading in digital reading]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "All desktop EPUB readers are awful",
+      "linkingNoteSlug": "zX95uZHiGWNiNTDF3wETWtq",
+      "contextBlocks": [
+        "None of these editors supports multiple views on a single book. It’s not possible to look at multiple pages at once in any of them. Madness. [[zBeBbzwU8LAyi2D5jqBJpS:::Parallel reading is mostly impossible in digital reading]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zN9pG99Y6GY8f6YjUTiKi5Z",
+    "zCRXo3avHi3fNuw43BHM8ch",
+    "zJ4k4feCLspoCid7C4mzmvL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

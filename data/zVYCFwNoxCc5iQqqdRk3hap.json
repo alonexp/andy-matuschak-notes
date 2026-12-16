@@ -1,0 +1,28 @@
+{
+  "slug": "zVYCFwNoxCc5iQqqdRk3hap",
+  "title": "Visual speech recognition",
+  "contentMarkdown": "# Visual speech recognition\n\ni.e. machine-assisted lip-reading. One approach to [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]].\n\n*   A recent comprehensive review (also includes coverage of visual speech *generation*):\n    *   Sheng, C., Kuang, G., Bai, L., Hou, C., Guo, Y., Xu, X., Pietikäinen, M., & Liu, L. (2022). Deep Learning for Visual Speech Analysis: A Survey (arXiv:2205.10839). arXiv. <http://arxiv.org/abs/2205.10839>\n*   SotA (as of 2022-07-05):\n    *   K R Prajwal, Triantafyllos Afouras, Andrew Zisserman. Sub-word Level Lip Reading With Visual Attention. 2021.\n    *   word error rate of 22.6%\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Silent speech interface",
+      "linkingNoteSlug": "zFNrLkCqVyTK22wRfDKDsqy",
+      "contextBlocks": [
+        "[[zVYCFwNoxCc5iQqqdRk3hap:::Visual speech recognition]] (i.e. from video of the lips or face). Only cheap, widely-available equipment needed (some systems use RGB-D cameras)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Freitas et al. - 2017 - Introduction to Silent Speech Interfaces",
+      "linkingNoteSlug": "zAs9mqUkrLpirPjSejPFz3f",
+      "contextBlocks": [
+        "This book was a nice way to get an overview of the different modalities, but its portrayal of their relative progress seems already outdated / untrustworthy: the deep learning revolution was only just beginning to enter this research space when this book was published. For instance, this book doesn’t (and couldn’t) include [[z9qN9FXjeUS42C3a1DkbihC:::AlterEgo]] (2018, SEMG + DL) or Prajwal et al’s 2022 transformer-based [[zVYCFwNoxCc5iQqqdRk3hap:::Visual speech recognition]] work, which seem like an enormous leap over the rates presented."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFNrLkCqVyTK22wRfDKDsqy"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

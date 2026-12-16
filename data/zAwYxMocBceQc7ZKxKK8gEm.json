@@ -1,0 +1,9 @@
+{
+  "slug": "zAwYxMocBceQc7ZKxKK8gEm",
+  "title": "wget",
+  "contentMarkdown": "# wget\n\n{`-k` / `--convert-links`}: {Converts links to make them suitable for local viewing} [☉](orbit://task/zXz480vXQz-9m0EOjFtcaw)\n\n{`-K` / `--backup-converted`}: {when modifying files, back up the original} [☉](orbit://task/_mvslE0hQVyCYBfc6eVstA)\n\n{`-E` / `--adjust-extension`}: {Makes sure that pages with content type of HTML have an `.html` suffix} [☉](orbit://task/NOuasHYlQ9OTHc-1OIbrZA)\n\n{`-p` / `--page-requisites`}: {download all page requisites} [☉](orbit://task/LZFYiJgETu2tQTFhYCsl9g)\n\n{`-H` / `--span-hosts`}: {span hosts in recursion} [☉](orbit://task/gTayw_wLQtiuojcjc3_-pQ)\n\n{`-np` / `--no-parent`}: {don’t recurse into parent directories} [☉](orbit://task/QfwZHmpfQ9WTvxjvd1oJfA)\n\n{`-N` / `--timestamping`}: {don’t fetch files if a local one exists and isn’t outdated} [☉](orbit://task/1YKU0bFOQaSZ7HJrfvIHfw)\n\n{`-nH` / `--no-host-directories`}: {don’t create host-prefixed directory structure} [☉](orbit://task/ODNKTFk2TU6sGq3jIdbx5Q)\n\n{`-P` / `—prefix`}: {specifies a prefix for the downloaded content} [☉](orbit://task/EYKlgTT7T0qeIncgILHCjQ)\n\n## Archiving\n\nA recent invocation:\n\n    wget -np -p -r -l 1 -E -K -N -c -k -nH https://web.stanford.edu/class/cs197\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

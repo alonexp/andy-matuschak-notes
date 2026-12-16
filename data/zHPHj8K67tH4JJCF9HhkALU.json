@@ -1,0 +1,20 @@
+{
+  "slug": "zHPHj8K67tH4JJCF9HhkALU",
+  "title": "Paul Rothemund",
+  "contentMarkdown": "# Paul Rothemund\n\nPioneer of DNA origami and nano-scale biomolecular engineering techniques. \n\n*   Early career on DNA computers:\n    *   PhD in computer science, 2001 (USC), on self-assembling DNA computers: XOR gates, etc.\n    *   2002 paper solving 3-SAT (N=20) on a DNA computer\n*   Key 2006 paper on self-folding DNA for general patterns and shapes\n    *   [Folding DNA to create nanoscale shapes and patterns](https://www.nature.com/articles/nature04586)\n\nSee also [[zExJhXA1doKnxyQQ4ZjX4dV:::Shawn Douglas]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Shawn Douglas",
+      "linkingNoteSlug": "zExJhXA1doKnxyQQ4ZjX4dV",
+      "contextBlocks": [
+        "Built on [[zHPHj8K67tH4JJCF9HhkALU:::Paul Rothemund]]’s early work on DNA origami; translated this into 3D lattices."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zExJhXA1doKnxyQQ4ZjX4dV"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

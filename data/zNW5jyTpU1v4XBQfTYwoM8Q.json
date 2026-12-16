@@ -1,0 +1,34 @@
+{
+  "slug": "zNW5jyTpU1v4XBQfTYwoM8Q",
+  "title": "Some kinds of creative insight depend on long-term memory",
+  "contentMarkdown": "# Some kinds of creative insight depend on long-term memory\n\nIf a creative leap requires you to notice an unusual connection, coincidence, or contradiction in some stimulus, it’s often not good enough to be able to look up whatever you want. The critical creative insight is often equivalent to realizing that you *should* look a particular thing up. Often that’s only possible if you already have the constituents of the connection available in long-term memory, and flexibly encoded enough that you can make the leap from whatever stimulus is before you to that past idea.\n\n## References\n\n<https://twitter.com/sashachapin/status/1281417199568080896>\n\n> Rote memorization obviously increases creativity and it should be done more for more subject areas by more people more of the time\n> Given that creativity is largely collage, it really helps to have more material lying around\n> The idea that having people memorize large amounts of information will stop them from “thinking critically” is insultingly wrong in ten obvious ways\n\nNielsen, M. (2018). *Augmenting Long-term Memory*. <http://augmentingcognition.com/ltm.html>\n\n> Something I haven’t yet figured out is how to integrate Anki with note taking for my creative projects. I can’t replace note taking with Anki – it’s too slow, and for many things a poor use of my long-term memory. On the other hand, there are many benefits to using Anki for important items – fluid access to memory is at the foundation of so much creative thought.\n> *Speed of associative thought is, I believe, important in creative work. – John Littlewood*\n> In practice, I find myself instinctively and unsystematically doing some things as notes, others as Anki questions, and still other things as both. Overall, it works okay, but my sense is that it could be a lot better if I applied more systematic thought and experimentation. Part of the problem is that I don’t have a very good system for note taking, period! If I worked more on that, I suspect the whole thing would get a lot better. Still, it works okay.\n\nKlein - Seeing What Others Don’t (2013)\n![](BearImages/AE1F6723-9898-41BD-9C73-4683C609A7ED/7AB724D9-E132-461E-873C-AE90FB9A8684.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Many people view memory as unimportant to deep creative work",
+      "linkingNoteSlug": "z3R2EmEqQz6CVZifHWYMB7B",
+      "contextBlocks": [
+        "[[zNW5jyTpU1v4XBQfTYwoM8Q:::Some kinds of creative insight depend on long-term memory]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition and creativity",
+      "linkingNoteSlug": "z6YFBnYYve8d3ZyaBf3srk5",
+      "contextBlocks": [
+        "[[zNW5jyTpU1v4XBQfTYwoM8Q:::Some kinds of creative insight depend on long-term memory]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Where do ideas come from?",
+      "linkingNoteSlug": "zLg3XjSSrDofz6cW3F6DESx",
+      "contextBlocks": [
+        "[[zNW5jyTpU1v4XBQfTYwoM8Q:::Some kinds of creative insight depend on long-term memory]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

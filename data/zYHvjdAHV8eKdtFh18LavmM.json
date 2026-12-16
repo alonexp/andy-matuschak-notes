@@ -1,0 +1,37 @@
+{
+  "slug": "zYHvjdAHV8eKdtFh18LavmM",
+  "title": "Twitter is a kind of programmable attention",
+  "contentMarkdown": "# Twitter is a kind of programmable attention\n\nWhen you choose whom to follow on [[zNJqkMRE6arYvEtMEJN5kUo:::Twitter]], you’re choosing what types of mindsets and aesthetics to expose yourself to on a regular basis. You’re choosing what types of conversations to have. You’re choosing to be reminded regularly of certain things, and not of others. This is a kind of [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Programmable attention",
+      "linkingNoteSlug": "zPpaHZYKuBPyoDtgcsiZ9RV",
+      "contextBlocks": [
+        "More generally, environments can be designed to modify their occupants attention by e.g. lowering executive overhead, mitigating unhelpful habits or biases, orchestrating the attention of multiple people in concert, distributing known-good attentional strategies, etc. You use simpler forms of programmable attention all the time: inboxes with snooze and alarm features; bots which remind you of things; [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]. What is the core properties of such systems? What is their potential reach?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might we situate tools for thought within intrinsically meaningful contexts?",
+      "linkingNoteSlug": "zGD1FxbDZd7WnH7NrhRaVyC",
+      "contextBlocks": [
+        "What if “practice sessions” for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] could be excised completely, instead structuring one’s authentic environment so that “practice” naturally occurs through daily actions? e.g. [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]; [[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]. Related: [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought are individual-centric",
+      "linkingNoteSlug": "z5xneoJYjCJ7wJhbUXNCebj",
+      "contextBlocks": [
+        "Twitter is arguably a powerful tool for thought. See e.g. [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNJqkMRE6arYvEtMEJN5kUo",
+    "zPpaHZYKuBPyoDtgcsiZ9RV"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

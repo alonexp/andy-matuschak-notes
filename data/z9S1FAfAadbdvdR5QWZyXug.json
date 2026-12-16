@@ -1,0 +1,29 @@
+{
+  "slug": "z9S1FAfAadbdvdR5QWZyXug",
+  "title": "Cognitive science",
+  "contentMarkdown": "# Cognitive science\n\n“The study of the mind and intelligent behavior, whether in humans, animals, machines, or in the abstract.” –UCSD COGS1.\n\nThe first department of cognitive science was established at {UCSD} in {1988}. [☉](orbit://task/7ZwKd8stW4iloSj9gBMlFQ)\n\nIt aspires to multidisciplinary, across psychology, anthropology, linguistics, philosophy, neuroscience, and computer science.\n\nIt was born at the Symposium on Information Theory at MIT in 1956 with a theory of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] at its foundations, a reaction to [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive psychology",
+      "linkingNoteSlug": "z5h4qfsMg1t1vC9EnfiAdK1",
+      "contextBlocks": [
+        "A hazy subset of [[z9S1FAfAadbdvdR5QWZyXug:::Cognitive science]], cogpsy is focused particularly on humans and on mental phenomena, whereas cognitive science is more wide-ranging, including discussions of anthropology, linguistics, animal behavior, neurophysiology, artificial intelligence, etc."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tachistoscope",
+      "linkingNoteSlug": "zVMUXKoCtjqGZZ2FLLjpW95",
+      "contextBlocks": [
+        "A tachistoscope is {a device used historically in experimental [[z9S1FAfAadbdvdR5QWZyXug:::Cognitive science]] to present a stimulus for a brief period}. [☉](orbit://task/M4f_25L1QBiMF2ZPCR_KSg)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCyoCsqj8ZNUR7vfYKVCUu7",
+    "zKiPNZsc9Eqk7Hvxx7TavqM"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

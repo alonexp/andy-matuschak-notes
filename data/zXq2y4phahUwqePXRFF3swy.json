@@ -1,0 +1,9 @@
+{
+  "slug": "zXq2y4phahUwqePXRFF3swy",
+  "title": "It’s hard to make durable links",
+  "contentMarkdown": "# It’s hard to make durable links\n\nOne of the key challenges with developing a memex-like system is to create a system of making associations which will remain durable over time.\n\nURLs which reference files on disk will rapidly rot. You want a URI, not a URL. The difference is that a URL includes detailed information about a resource’s location, which we don’t really want to specify.\n\nA URN (Uniform Resource Name) is more appropriate for durable associations. That might look something like `urn:isbn:978-3-16-148410-0`.  Then you just need a resolver which can take that URN and turn it into something accessible.\n\n## Drawbacks of using opaque identifiers as URNs\n\nOne simple way to achieve this is to use UUIDs or timestamps as URNs, but that has a few drawbacks.\n\nISBNs are a useful way of referring to books because they’re universal: you and I can both refer to the same book by the same name. It’s harder to achieve that effect with an archived web page or a note on disk.\n\nIt would be nice, too, if the URN were human-readable. What book does that ISBN refer to? No idea! If we’re writing in Markdown or something, we can supply a title for the link, but that will rapidly get tedious, and it amounts to repeating ourselves. \n\n---\n\n## References\n\n[You Only Find What You Have Identified • Zettelkasten Method](https://zettelkasten.de/posts/add-identity/)\n\n> It is time-based, and a timestamp like “2014-02-26 9:39am” is concatenated and turns into “201402260939”, for example.\n>\n> Whenever I **reference** a note, I use the target’s ID and prefix my reference-glyph of choice, the section sign (§). This way, I end up with §201402260939. \n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

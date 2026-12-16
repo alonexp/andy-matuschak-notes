@@ -1,0 +1,51 @@
+{
+  "slug": "z2kL5dsbU6myECcr4Cn7ZGc",
+  "title": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+  "contentMarkdown": "# Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials\n\n```yaml\nreferenceArchiveUUID: \"d03e1941-179f-409b-90a3-bd85feef8156\"\nfullTitle: \"Undesirable difficulty effects in the learning of high-element interactivity materials\"\nauthors: [\"Ouhao Chen\",\"Juan C. Castro-Alonso\",\"Fred Paas\",\"John Sweller\"]\n```\n\nTheoretical summary integrating recent studies demonstrating a failure of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] in situations where [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] is high. They extrapolate to suggest that [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in general may be undesirable when element interactivity is high, by reasoning in terms of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and working memory availability. This logic may also explain the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]].\n\nSee e.g. [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]] for a review of the broader issue being explored here.\n\nSenior author: [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "[[z2kL5dsbU6myECcr4Cn7ZGc:::Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Element interactivity",
+      "linkingNoteSlug": "zBk3AaWYp4spoTbc1f5aYvC",
+      "contextBlocks": [
+        "[[z2kL5dsbU6myECcr4Cn7ZGc:::Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learning increasingly complex ideas may amount to forming larger effective chunk sizes",
+      "linkingNoteSlug": "zV7JyZE547zrC5Wkm1iymGg",
+      "contextBlocks": [
+        "[[z2kL5dsbU6myECcr4Cn7ZGc:::Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+      "linkingNoteSlug": "zS33ebqMsefTfnh8cwgHYFR",
+      "contextBlocks": [
+        "[[z2kL5dsbU6myECcr4Cn7ZGc:::Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z26C6ing3sqiZMHRVFuT6xn",
+    "zBk3AaWYp4spoTbc1f5aYvC",
+    "zYB7kwEFRu8QALcbzbcoy9T",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zD8D8PPRBDEFk3JeM2vaWrn",
+    "zMjGz9ddgwjxadBRxQCnnWY",
+    "zPgXrAJFwMCMLBTZiKaPtvD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

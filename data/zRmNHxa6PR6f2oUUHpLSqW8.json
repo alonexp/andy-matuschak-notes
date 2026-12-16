@@ -1,0 +1,18 @@
+{
+  "slug": "zRmNHxa6PR6f2oUUHpLSqW8",
+  "title": "Hawthorne effect",
+  "contentMarkdown": "# Hawthorne effect\n\nThe “{Hawthorne effect}” is a confounding effect in observational studies: an observed change in behavior caused by a subject’s awareness of being observed (and not by whatever intervention was supposedly being measured).  [☉](orbit://task/gQsKNPzKUVWTgvDpyPEBqg)\n\nIt’s named after a factory in which experimenters adjusted the light levels of the workshop and evaluated the changes’ effects on productivity—only to find that making any change at all (in either direction) improved their productivity.\n\nThe term’s sometimes used in a broader sense, to describe short-term changes in observed behavior caused by (any) change in environment—i.e. any novelty effect.\n\nThe empirical data around this effect is apparently controversial and not well-replicated.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Rothkopf - 1966 - Learning from Written Instructive Materials",
+      "linkingNoteSlug": "zFNGutyLW3Eh22nAF7GhA8C",
+      "contextBlocks": [
+        "**Direction reference group (DRG):** He’s also interested in comparing the influence of adjunct questions to that of “hortatory care-inducing directions”—i.e. reminding people to read slowly and carefully (sort of like controlling for a [[zRmNHxa6PR6f2oUUHpLSqW8:::Hawthorne effect]]). So one group (DRG) got those directions but no questions."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

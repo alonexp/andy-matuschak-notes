@@ -1,0 +1,20 @@
+{
+  "slug": "zPxJfgn1ayZfcYPMPgfNZxH",
+  "title": "It’s hard to maintain aligned plans spanning many time horizons",
+  "contentMarkdown": "# It’s hard to maintain aligned plans spanning many time horizons\n\nIt’s often fairly easy to make a concrete list of small next steps, reachable from your current position. It’s somewhat harder to write high-level aspirations which might meaningfully guide your life over years. Long-term planning requires that you adopt a very different posture: different emotions, different analysis, different risk tolerance, etc.\n\nUnsurprisingly, then, it’s much harder still to create and maintain plans which span many time horizons. The delusional ideal is to sit down and write your 5 year goal, then translate that into a 1 year goal, and so on, down to what you’re doing this afternoon. Unfortunately, all those levels are intertwined. You’ll need to draw on your best short-term ideas to create credible longer-term aspirations. As you get a sharper picture of that big-picture ideal, you’ll likely find a much better framing for the next quarter’s work, which in turn will generate better short-term ideas, and so on.\n\nCreating this kind of aligned plan is one thing; maintaining it and keeping line of sight day-to-day is even harder. The tools we use aren’t helping: each level has its own toolset, and they don’t mesh well. For instance, you might naturally use task lists for daily plans, a Kanban board for weekly-to-monthly plans, and various types of prose for longer-term plans. If you’re going to ensure that each level remains in line with the others, or that you reconsider the higher-level framings when things aren’t going so well, you’ll have to supply the triggers and behaviors yourself.\n\nElon Musk is a classic example of someone who does this well: he has ridiculous, consistent long-term visions; he creates companies to pursue them on a multi-year timeframe; those companies have well-defined near-term goals (well, Tesla and SpaceX at least); Elon seems to have pretty clear top priorities for his week; etc. Brian Nosek is another—less extreme—example.\n\nRelated: [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]]\n\n---\n\n## References\n\nConversation with Michael Nielsen, 2019-12-04\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Gingko",
+      "linkingNoteSlug": "zCG5nh9ZibpSGagZGGGqu9Y",
+      "contextBlocks": [
+        "This kind of hierarchical editor is interesting in all kinds of contexts. For instance, [the author suggests](https://www.youtube.com/watch?time_continue=4&v=sT_nlmlbhBE&feature=emb_logo) using it to create a multi-level journal so that you can get line-of-sight from years, months, weeks, to days. It’s also interesting to imagine using this as a tool to help with the problems described in [[zPxJfgn1ayZfcYPMPgfNZxH:::It’s hard to maintain aligned plans spanning many time horizons]]. [Here’s an example](https://gingkoapp.com/planning-template) of Gingko used as a project planner.\n![](BearImages/5B2FA1E4-989C-4FCB-8B6D-F3AA82F89FCF/44CBC041-4B11-4FB5-AE7C-9F2BE9F4A6B6.png)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zT2CnA38ERsCY2NKGw2thSL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

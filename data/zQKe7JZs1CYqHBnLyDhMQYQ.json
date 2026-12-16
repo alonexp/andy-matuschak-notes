@@ -1,0 +1,58 @@
+{
+  "slug": "zQKe7JZs1CYqHBnLyDhMQYQ",
+  "title": "Memory augmentation can accelerate the unpleasant early stages of learning a subject",
+  "contentMarkdown": "# Memory augmentation can accelerate the unpleasant early stages of learning a subject\n\nOne common negative reaction to working with a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] is: “I’d much rather get my hands dirty: then I’ll naturally end up remembering whatever’s important.” ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]) But when you’re first interacting with a new subject, it’s hard to take any meaningful steps at all: at least for a while, you often can’t hold enough of the new terms and ideas in your head simultaneously long enough to do anything meaningful (related: [[zPrYC99kH227c1otipAefyQ:::Novices in enabling environments often can’t do what’s enabled]]). In this context, a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] can help by accelerating you through this awkward, unpleasant stage to the point where you can actually have a meaningful experience with the material (related: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]).\n\nFor instance, a meaningful way to learn French might be to have conversations with French speakers. But if you’ve just started, you don’t know enough of the language to have a real conversation—or at least, the experience may be so uncomfortable that you won’t repeat it. Memory systems can help you rapidly skip ahead to the learning stage in which a meaningful conversation becomes possible.\n\nThis is one good retort to [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]].\n\nRelated: [[zP8MVDmomB7UrTddVY34E1B:::The mnemonic medium works well for linear primers in established fields]]\n\n---\n\nQ. Why are SRMs often particularly helpful in the early stages of learning a subject?\nA. In those stages, your grasp of the core terms and ideas is so wobbly that you can’t yet do anything meaningful. SRMs can accelerate you past that. [☉](orbit://task/-j1uJ1LcU36JvOw60z65Fw)\n\nQ. Why might an SRM help you have meaningful experiences more rapidly if you’ve just started learning French?\nA. It can help you more rapidly reach the point where you can have a conversation with someone in French. [☉](orbit://task/d1u2KbUpQYaolZzwiH7b6w)\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019, October 0). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft> (see <https://numinous.productions/ttft/#how-important-is-memory>)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]—does the MM’s costs outweigh its benefits outside these contexts?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many people view memory as unimportant to deep creative work",
+      "linkingNoteSlug": "z3R2EmEqQz6CVZifHWYMB7B",
+      "contextBlocks": [
+        "[[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+      "linkingNoteSlug": "zS33ebqMsefTfnh8cwgHYFR",
+      "contextBlocks": [
+        "The same notion, from a more emotional perspective: [[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium works well for linear primers in established fields",
+      "linkingNoteSlug": "zP8MVDmomB7UrTddVY34E1B",
+      "contextBlocks": [
+        "When people are initially learning about a topic, it’s a particularly valuable time to augment their learning, and in particular their memory: e.g. [[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "zPrYC99kH227c1otipAefyQ",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "z3PJFWDZ7gar2ttawQTmBek",
+    "z3R2EmEqQz6CVZifHWYMB7B",
+    "zP8MVDmomB7UrTddVY34E1B"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

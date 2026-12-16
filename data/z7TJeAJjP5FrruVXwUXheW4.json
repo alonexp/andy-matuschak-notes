@@ -1,0 +1,45 @@
+{
+  "slug": "z7TJeAJjP5FrruVXwUXheW4",
+  "title": "Constraints as cognitive scaffolding",
+  "contentMarkdown": "# Constraints as cognitive scaffolding\n\nIf you were new to Photoshop and I presented its entire interface immediately, you might have difficulty taking a first step. But you might feel more comfortable if you began in a “welcome” workspace with most of the panels and tools hidden. Then you could reveal each piece of the interface as you discovered that you needed, or in response to your curiosity about something.\n\nSimilarly, when explaining a new concept, it’s often helpful to begin with a constrained version of the problem. For example, when explaining how to make and balance vinaigrette, you might initially focus on a single oil/acid pair.\n\nIn video games, players often begin with a small set of abilities, or in an environment where some types of challenges never appear. This makes the game more tenable at first.\n\nConstraints are one way to construct fine-grained task progressions (see [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]), but they don’t have to be used this way. For example, an aspiring photographer might constructively spend an entire year shooting with a fixed aperture, focal length, and ISO, adjusting only the shutter speed.\n\nRelated: [[zDbtYWz1F7MzeihPJvnTuD3:::Constraints often breed creativity]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive scaffolding",
+      "linkingNoteSlug": "zWSH2QNUsrTGP4V15JBaaEv",
+      "contextBlocks": [
+        "Authored scaffolding may be static or dynamic. Books often include static scaffolds like narrative ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]) or constraints ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). A static [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] (like a workbook or Make Magazine) may also include carefully-authored sequences of activities ([[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fine-grained task progressions as cognitive scaffolding",
+      "linkingNoteSlug": "zLtDuZSmdcEoAMgWNcxho6Z",
+      "contextBlocks": [
+        "Constraints are one way to construct these progressions ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "[[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]: In [[zPf1LNEPcGriTJYips6UP7J:::The Witness]], it rapidly becomes clear that the only interactive elements are ones which look like a circle connected to a line, and the only possible interaction is tracing a line."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Incredible Machine",
+      "linkingNoteSlug": "zEYFLQ99qFwbSswAV6NaX9T",
+      "contextBlocks": [
+        "The limited toolbox is sometimes used to make the levels more challenging, but it’s mostly about reducing unbounded complexity and making the level solvable at all ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). The levels are sequenced to introduce each part over time, gradually involving them in increasingly elaborate combinations: [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLtDuZSmdcEoAMgWNcxho6Z",
+    "zDbtYWz1F7MzeihPJvnTuD3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

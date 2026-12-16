@@ -1,0 +1,133 @@
+{
+  "slug": "zDRdgSZguFsSj49gtbf1dJg",
+  "title": "Orbit",
+  "contentMarkdown": "# Orbit\n\nMy platform for experiments in [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]], etc. <https://withorbit.com>\n\n*   [[Orbit - Values]]\n\nAn unorganized set of working notes on challenges which feel particularly salient (see [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] for more):\n\n*   [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]]\n*   [[zCTE5aQmFCnq5mXsDfMpe6B:::Current conception of Orbit is overly memory-focused; where’s the poetry?]]\n*   [[The mnemonic medium should be developed in a context where people really need fluency]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "It was first used in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. I’m now working to expand its scope considerably in [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]. (see more [[z7tvoovbepeoM99XZCSntef:::Substantive examples of the mnemonic medium]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mental states of deep software development and deep research thinking are mutually exclusive",
+      "linkingNoteSlug": "z7RGGgVdDVHXkzJ6BVFKws8",
+      "contextBlocks": [
+        "In March 2020, I wrote a list of research questions for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], then embarked on building [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]. Writing now in October 2020, I’ve not made any meaningful progress on any of those research questions. At some point I’ll need to execute a “hard switch” back to thinking about those questions again, at which point it’ll be difficult for me to take on any significant new features for Orbit."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "SRS retry mechanism",
+      "linkingNoteSlug": "zHkEUb5tTkCJSYgmbDFqcMq",
+      "contextBlocks": [
+        "As of late 2019, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] implements the following behavior; [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] has always implemented this behavior. If you forget the answer to a question while reading an essay, the question will re-appear in the next review area in the essay (unless it’s the last review area, in which case it’ll reappear once you’ve answered all the questions in the current review area). If you forget the answer to a question while in a review session, it’ll reappear at the end of the review session.",
+        "A related analysis in my [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] data: [[zVdX3T4ZCsgeHa3nsd5sKZD:::Forgotten spaced repetition prompts should probably be reviewed the next day]] (even with a retry repetition, the subsequent repetition wants to be soon). A similar analysis in Quantum Country: [[Quantum Country users who forget in-essay exhibit sharp forgetting curves]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The initial mnemonic medium is implicitly authoritarian in premise",
+      "linkingNoteSlug": "zR5H2t4iYJECveXmu1DnYvS",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], as presented in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] (and in [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s initial versions), asks readers to bind themselves tightly to the author, memorizing all their key points in the form they’re presented. This is a significant request, and it’s one which only makes sense when readers are willing to fully defer to the author’s authority, not just on the details of the content, but also on the question of what deserves (recurring) attention."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forgotten spaced repetition prompts should probably be reviewed the next day",
+      "linkingNoteSlug": "zVdX3T4ZCsgeHa3nsd5sKZD",
+      "contextBlocks": [
+        "My intuition as an Anki user was that it was much too conservative about lapses, completely resetting the prompt interval. So for [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] and [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s schedulers, I just made the item “step back” in its progression instead."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Forgotten spaced repetition prompts should probably have smaller future spacing intervals",
+      "linkingNoteSlug": "zWCjuY1mFfjVkj5D58Mpte8",
+      "contextBlocks": [
+        "My naive implementation of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] scheduling algorithm in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] and [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] has a constant geometric expansion factor for intervals. I thought: well… maybe that’s fine for most conceptual material.",
+        "I’m not exactly sure what to do about this in the context of a) [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]], with its binary response feedback; and b) given [[zKmMYFJ7xhbddLaxTfLYgdB:::Simple spaced repetition algorithms mistreat expected failures]]. The simplest thing would be to contract the rate on failure, and to recover it slightly with each subsequent success, so that, say, 4 subsequent successes would “make up for” one early failure."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aggressively scaling the mnemonic medium in 2020 is premature",
+      "linkingNoteSlug": "zAMGD5ZWBpmzRD3tMgVqfg1",
+      "contextBlocks": [
+        "I’m building [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]], but not with the intent to rapidly and massively scale the medium. Instead, I’m laying the foundations, trying to emphasize abstractions which won’t impede experimentation. It’s important that we scale to a small number of additional authors: their experiences will teach us much about the writer’s side of the medium."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Substantive examples of the mnemonic medium",
+      "linkingNoteSlug": "z7tvoovbepeoM99XZCSntef",
+      "contextBlocks": [
+        "Written with [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "In 2022, I implemented several working [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] prototypes of this workflow; see [[Project - summer 2022 demo (inline marginalia and suggested prompts in the mnemonic medium)]] and [[Project - spring 2022 demo - a peritextual mnemonic medium]]. I also shipped a working version of this workflow for [[Project - collaboration with Delta Academy]].",
+        "[[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s `note-sync` imports those prompts"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Menu",
+      "linkingNoteSlug": "z7YL32DPACvqsSZrMpt88X5",
+      "contextBlocks": [
+        "[[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]: sketching and comping new UI; prompt writing for [[zMUsaW2CQpDd8QcsWs4iimz:::Introduction to Modern Statistics]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§What’s top of mind",
+      "linkingNoteSlug": "zPKTSiU725W9WQCqoVPBcxm",
+      "contextBlocks": [
+        "Expanding and understanding the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] via [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cookbooks may make good timeful texts",
+      "linkingNoteSlug": "zQnjf98LNYEQs9fxe58jRck",
+      "contextBlocks": [
+        "Cooking prompts like these could appear in general [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]] systems like [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]], but I’m not sure that seeing one at a time (flashcard-style) is the right interaction. Drawing a small “hand” of cards may be a more appropriate metaphor, like [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]] or [[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cross-site interactive embedded widgets",
+      "linkingNoteSlug": "z6WUkXzWFM1LqeM8jXcuqer",
+      "contextBlocks": [
+        "One challenge in developing [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]] has been designing a prompt interface which can be embedded into a wide variety of publications. The design must avoid conflicting radically with the host web page, but it also must clearly relate to this separate “Orbit” place you’ll go to do your reviews. Let’s examine some prior art."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Git",
+      "linkingNoteSlug": "z6PgAUAWTVKjv2JdkcNvnty",
+      "contextBlocks": [
+        "Git’s design inspired [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]’s data structures. Some notes on how Git thinks about data."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zPpaHZYKuBPyoDtgcsiZ9RV",
+    "Orbit - Values",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z8kPkXQZ3wVR5DfJ79uhnuz",
+    "zCTE5aQmFCnq5mXsDfMpe6B",
+    "The mnemonic medium should be developed in a context where people really need fluency"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

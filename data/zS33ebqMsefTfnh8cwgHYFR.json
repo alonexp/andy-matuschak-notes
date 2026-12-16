@@ -1,0 +1,53 @@
+{
+  "slug": "zS33ebqMsefTfnh8cwgHYFR",
+  "title": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+  "contentMarkdown": "# Memory augmentation may make it easier to learn complex topics by decreasing working memory load\n\n[[z7JRyqSwVbW2a8U44w2RkR6:::Complex ideas may be hard to learn in part because their components overflow working memory]]. Given that [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], memory augmentation may be one interesting solution.\n\nRelated:\n\n*   The same notion, from a more emotional perspective: [[zQKe7JZs1CYqHBnLyDhMQYQ:::Memory augmentation can accelerate the unpleasant early stages of learning a subject]]\n*   A related claim, specifically about deep expertise: [[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]]\n*   A possible part of an underlying mechanism here: [[zV7JyZE547zrC5Wkm1iymGg:::Learning increasingly complex ideas may amount to forming larger effective chunk sizes]]\n*   [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] makes more general predictions about learning being more difficult in these contexts, beyond memory limitations\n    *   And in particular it suggests problems for topics with high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]].\n*   Another possible mechanism: [[zEUB3Np7RmXsEuun75iXU3r:::Forward testing effect]]\n\n## References\n\n[[zRWFTbAvXoJTcRYxrhJoHBw:::Agarwal et al. - 2017 - Benefits from retrieval practice are greater for students with lower working memory capacity]]\n\n*   Students with low working memory produced a slightly larger retrieval practice effect (with feedback, two days later).\n\n[[z2kL5dsbU6myECcr4Cn7ZGc:::Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials]]\n\nMatuschak, A., & Nielsen, M. (2019). How can we develop transformative tools for thought? Retrieved December 2, 2019, from <https://numinous.productions/ttft>\n\n> What makes these subjects difficult? In fact, individually many of the underlying ideas are not too complicated for people with a technical background. But the ideas come in an overwhelming number, a tsunami of unfamiliar concepts and notation. People must learn in rapid succession of qubits, the bra-ket notation, Hadamard gates, controlled-not gates, and many, many other abstract, unfamiliar notions. They’re imbibing an entire new language. Even if they can follow at first, understanding later ideas requires fluency with all the earlier ideas. It’s overwhelming and eventually disheartening.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Complex ideas may be hard to learn in part because their components overflow working memory",
+      "linkingNoteSlug": "z7JRyqSwVbW2a8U44w2RkR6",
+      "contextBlocks": [
+        "But if you’ve just been introduced to a zoo of new terms, you probably won’t absorb much from a sentence which uses many of those terms at once. You can’t juggle all those terms in working memory at once, and you haven’t had time to encode any of them more durably. And so: [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many people view memory as unimportant to deep creative work",
+      "linkingNoteSlug": "z3R2EmEqQz6CVZifHWYMB7B",
+      "contextBlocks": [
+        "[[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deep understanding requires detailed knowledge of fundamentals",
+      "linkingNoteSlug": "zDxwRLcf5pn3crwNN2EqSYM",
+      "contextBlocks": [
+        "A related, simpler claim: [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hartman et al. - 2022 - Improving student success in chemistry through cognitive science",
+      "linkingNoteSlug": "zQaw87ErFw4uiJSWdRUbTYg",
+      "contextBlocks": [
+        "This is a nice review of the [[z5h4qfsMg1t1vC9EnfiAdK1:::Cognitive psychology]] literature around learning, as specifically applied to the challenges of learning chemistry. The central thesis is based on [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]; the recommendations are largely [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] oriented; the implication is that [[zS33ebqMsefTfnh8cwgHYFR:::Memory augmentation may make it easier to learn complex topics by decreasing working memory load]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z7JRyqSwVbW2a8U44w2RkR6",
+    "zSTqsQ4ATXB61k3Z43TforN",
+    "zQKe7JZs1CYqHBnLyDhMQYQ",
+    "zDxwRLcf5pn3crwNN2EqSYM",
+    "zV7JyZE547zrC5Wkm1iymGg",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zBk3AaWYp4spoTbc1f5aYvC",
+    "zEUB3Np7RmXsEuun75iXU3r",
+    "zRWFTbAvXoJTcRYxrhJoHBw",
+    "z2kL5dsbU6myECcr4Cn7ZGc"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

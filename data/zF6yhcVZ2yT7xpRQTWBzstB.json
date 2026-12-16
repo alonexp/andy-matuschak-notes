@@ -1,0 +1,72 @@
+{
+  "slug": "zF6yhcVZ2yT7xpRQTWBzstB",
+  "title": "Figma",
+  "contentMarkdown": "# Figma\n\n*   [[zCkrFxaFTaxma4qvnLtyZLr:::Figma is a surprisingly general-purpose infinite canvas]]\n    *   [[zRZtZFoSDMdP2DbAgjrY6Di:::Figma’s widget API creates an extensible, composable, sharable infinite canvas environment]]\n    *   [[zXo7vt8C47Wj8Wh2ZNfozZ:::We lack UI patterns for linked representations for arrangements on a 2D canvas]]\n    *   [[zSL87LuijMXkMput8dd1f61:::We lack UI patterns for non-destructive filtering and rearrangement on a 2D canvas]]\n*   [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]\n\n---\n\nQ. How to make an object fill its parent along some axis?\nA. Opt + double-click an edge [☉](orbit://task/IpVZQW9xTwCF1y0H9oo-Og)\n\nQ. How to make an autolayout frame hug its contents along some axis?\nA. Double-click an edge. [☉](orbit://task/LbaV1WfJTVCb3_9zRJ8Dfg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Novel user interface ideas are public goods",
+      "linkingNoteSlug": "zMikabAu6jHsU6MzpuEGXZ9",
+      "contextBlocks": [
+        "[[z48eS7SdFAGjDSA2jxopLac:::Conor White-Sullivan]] [makes](https://twitter.com/Conaw/status/1570614985814077443) a good counter-point: sure, [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] is making inroads against Adobe. But “they had to be 10x better in an underserved domain to get 1/4 stake—after 30 years!”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Figma’s copy and paste playground situates instructional media inside the context of use",
+      "linkingNoteSlug": "zQp36KQ3k8phqVba6ZMpNEm",
+      "contextBlocks": [
+        "Having made changes to the behavior of its copy/paste tool, [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] created a resource to teach designers how it worked. But they did this *by creating a Figma document* with embedded participatory exercises. It’s quite remarkable. Compared to the alternative—writing a blog post or something—it’s much more effective. It creates a real [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Figma is a surprisingly general-purpose infinite canvas",
+      "linkingNoteSlug": "zCkrFxaFTaxma4qvnLtyZLr",
+      "contextBlocks": [
+        "[[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] is an infinite, high-performance canvas with right-sized primitives for many kinds of visual thinking. Put more or less anything anywhere, copy stuff instantly, group and arrange hierarchically if you like. Duplicate a thousand elements to make an alternate. Create abstraction through components to avoid duplicative work. Collaboration built in. And so on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We lack UI patterns for linked representations for arrangements on a 2D canvas",
+      "linkingNoteSlug": "zXo7vt8C47Wj8Wh2ZNfozZ",
+      "contextBlocks": [
+        "[[zTTKcEY5M9mb8Gc1yovh6wM:::Linked representations]] are an essential design pattern of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]]. [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] often link representations between multiple figures; tools like Descript link audio and textual representations; [[zVLVGffrkZiYmahXqFPQtP4:::Transclusion]] links text when simultaneously presented in several contexts. Tools like these let us make sense of information by moving interactively between several ways of presenting the same content, or between several levels of abstraction (see e.g. [[zT6QcspwtJ55KAasV5jHwjJ:::Up and Down the Ladder of Abstraction - Bret Victor]]). But we lack good linking patterns when one of the representations is an arrangement on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "We lack UI patterns for non-destructive filtering and rearrangement on a 2D canvas",
+      "linkingNoteSlug": "zSL87LuijMXkMput8dd1f61",
+      "contextBlocks": [
+        "But on a 2D canvas, e.g. in [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]]? We’ve got very little! Imagine that you’ve just done a sticky note brainstorm. Everyone’s put little voting stickers on their favorite. You’d like to regroup around the votes, and perhaps leave the non-voted items off to the side. But if you took the time to arrange the stickies into clusters, this is a destructive operation! How to allow “sort by” or “arrange by” or “filter by” operations on a 2D canvas? Ideally in a way which permits comparisons across multiple arrangements? ([[zXo7vt8C47Wj8Wh2ZNfozZ:::We lack UI patterns for linked representations for arrangements on a 2D canvas]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Concept - linters and generative decks for design process",
+      "linkingNoteSlug": "zCZzdma17o1Yr527hT5wRZm",
+      "contextBlocks": [
+        "It would be even more valuable to have these linters and generative cards provided contextually, e.g. within a [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] canvas and dependent on what I’m looking at in the moment."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to maintain design artifacts across different levels of fidelity",
+      "linkingNoteSlug": "zQnC2TAkng7HtDYgqmpqKqQ",
+      "contextBlocks": [
+        "One trouble for both of these approaches is that we have good representations of high-fidelity comps (e.g. [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] documents); but we don’t really have good digital representations of conceptual models, or, to a lesser extent, context scenarios. What might a powerful, purpose-built editor for conceptual models look like? What is the ideal dynamic representation, one which lends itself to the sorts of approaches described above?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCkrFxaFTaxma4qvnLtyZLr",
+    "zRZtZFoSDMdP2DbAgjrY6Di",
+    "zXo7vt8C47Wj8Wh2ZNfozZ",
+    "zSL87LuijMXkMput8dd1f61",
+    "zQp36KQ3k8phqVba6ZMpNEm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

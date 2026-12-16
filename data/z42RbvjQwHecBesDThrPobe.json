@@ -1,0 +1,30 @@
+{
+  "slug": "z42RbvjQwHecBesDThrPobe",
+  "title": "Management science focuses on knowledge work at the level of the firm and the manager, not at the level of the individual",
+  "contentMarkdown": "# Management science focuses on knowledge work at the level of the firm and the manager, not at the level of the individual\n\n[Quite tentative—just my rough, fairly uninformed sense; haven’t done enough nearly reading to validate]\n\nPrior to the 20th century, management science focused on the challenges of the industrial economy. It tackled problems like getting more widgets manufactured by tracking the amount of time each worker spent on each task, then finding efficiencies. Workers were fungible and unspecialized, so it emphasized problem-solving at the level of the firm and of the manager. \n\nWhen economic output shifted to [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]], the field’s focus remained on the manager and the firm, since the individual workers had never mattered that much. This may be one reason why [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]] and [[zUJzDyeg71G9XRAXjgHQS6y:::We don’t know how to measure knowledge worker productivity]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[z42RbvjQwHecBesDThrPobe:::Management science focuses on knowledge work at the level of the firm and the manager, not at the level of the individual]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Knowledge work as serious discipline",
+      "linkingNoteSlug": "zAVF3mepMcuTWVUJaeHTL77",
+      "contextBlocks": [
+        "[[z42RbvjQwHecBesDThrPobe:::Management science focuses on knowledge work at the level of the firm and the manager, not at the level of the individual]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGFtGAjdHWAT5sHiGxCLCqK",
+    "zPFYKBrsvL88opKh28UYxWv",
+    "zUJzDyeg71G9XRAXjgHQS6y"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

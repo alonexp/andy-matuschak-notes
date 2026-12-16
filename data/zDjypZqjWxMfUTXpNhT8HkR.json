@@ -1,0 +1,29 @@
+{
+  "slug": "zDjypZqjWxMfUTXpNhT8HkR",
+  "title": "Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols",
+  "contentMarkdown": "# Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols\n\n```yaml\nreferenceArchiveUUID: \"5876a72b-6779-41f9-86eb-56af43fa0df4\"\nfullTitle: \"Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols\"\nauthors: [\"Andrew Head\",\"Kyle Lo\",\"Dongyeop Kang\",\"Raymond Fok\",\"Sam Skjonsberg\",\"Daniel S. Weld\",\"Marti A. Hearst\"]\n```\n\n<https://doi.org/10.1145/3411764.3445648>\n\nIntroduces ScholarPhi, an [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] which adds interactions for understanding the meaning of special symbols/terms (“nonce words”) and acronyms local to a specific paper. Some details:\n\n*   tooltips which provide definitions and links to their sources ![](BearImages/672DEB3C-B42C-49C5-B12F-C17E5216768E/image.png)\n*   a list of usages of a given symbol, to help infer its meaning from example\n*   when a nonce word is selected, fade everything but segments which reference it (“decluttering”)![](BearImages/672DEB3C-B42C-49C5-B12F-C17E5216768E/image%202.png)\n*   “exploded” equation diagrams, showing all the components ![](BearImages/672DEB3C-B42C-49C5-B12F-C17E5216768E/image%203.png)\n*   a generated glossary of important terms and symbols\n\nSee also [[zL8HjfUvGXNqaiNXopKDEC6:::Head et al. - 2022 - Math Augmentation]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zDjypZqjWxMfUTXpNhT8HkR:::Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Head et al. - 2022 - Math Augmentation",
+      "linkingNoteSlug": "zL8HjfUvGXNqaiNXopKDEC6",
+      "contextBlocks": [
+        "A survey of documents featuring augmented math notation (see also [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]]). Relates to prior work from Head and Hearst on ScholarPhi: [[zDjypZqjWxMfUTXpNhT8HkR:::Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3",
+    "zL8HjfUvGXNqaiNXopKDEC6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "zL8HjfUvGXNqaiNXopKDEC6",
+  "title": "Head et al. - 2022 - Math Augmentation",
+  "contentMarkdown": "# Head et al. - 2022 - Math Augmentation\n\n```yaml\nreferenceArchiveUUID: \"ddc764ac-4cef-4b69-b2bd-d1e9f5df4ea6\"\nfullTitle: \"Math Augmentation: How Authors Enhance the Readability of Formulas using Novel Visual Design Practices\"\nauthors: [\"Andrew Head\",\"Amber Xie\",\"Marti A. Hearst\"]\n```\n\n<https://doi.org/10.1145/3491102.3501932>\n\nA survey of documents featuring augmented math notation (see also [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]]). Relates to prior work from Head and Hearst on ScholarPhi: [[zDjypZqjWxMfUTXpNhT8HkR:::Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols]].\n\n![](BearImages/9AE22793-944A-400B-9955-F8C34B36F837/image.png)\n![](BearImages/9AE22793-944A-400B-9955-F8C34B36F837/image%202.png)\n![](BearImages/9AE22793-944A-400B-9955-F8C34B36F837/image%203.png)\n![](BearImages/9AE22793-944A-400B-9955-F8C34B36F837/image%204.png)\n![](BearImages/9AE22793-944A-400B-9955-F8C34B36F837/image%205.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Head et al. - 2021 - Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols",
+      "linkingNoteSlug": "zDjypZqjWxMfUTXpNhT8HkR",
+      "contextBlocks": [
+        "See also [[zL8HjfUvGXNqaiNXopKDEC6:::Head et al. - 2022 - Math Augmentation]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3",
+    "zDjypZqjWxMfUTXpNhT8HkR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

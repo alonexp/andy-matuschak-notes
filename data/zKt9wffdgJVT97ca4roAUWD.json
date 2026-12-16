@@ -1,0 +1,80 @@
+{
+  "slug": "zKt9wffdgJVT97ca4roAUWD",
+  "title": "Skill development in games is subservient to other intrinsically meaningful purposes",
+  "contentMarkdown": "# Skill development in games is subservient to other intrinsically meaningful purposes\n\n[[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but that’s not the point of the experience: the skills are incidental to intrinsically meaningful purposes—aesthetic, social, narrative, etc. The true purpose is aesthetic, not practical: [[z1oPWxPot5pYAfDu5Crtuh:::Games are an aesthetic medium of action]]. And that aesthetic is generally guided by [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]].\n\nSkill-building is a means for these ends: I want to learn how to fly because it is beautiful. Skill-building is also a natural by-product of those ends: I become better at flying because the environment contains tricky platforms I struggle to reach.\n\n[[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] designers ignore this observation and make skill-building itself the primary purpose. Sometimes the player’s presented with some other ostensible purpose (“beat the high score!”), but that’s a thin veneer; it’s obviously not the primary consideration for the designers. These games subvert their own aims: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]].\n\n## References\n\nEmail with Bret Victor, 2015/03/19. [Re: Toys with weight-bearing educative properties](message:%3CD03C8700-4B02-4578-95F6-5BDCB3FA934F@worrydream.com%3E)\n\n> I think you’ve definitely got the right idea, thinking about activities with “weight-bearing” concepts.  But I think that excessive focus on “are we *teaching* these concepts, are children *learning* these concepts” leads to condescending designs, which fail to be either interesting or educational. …\n>\n> Maybe instead, design activities where the concepts bear the weight, but focus on making the activity inherently interesting and joyful *for both designer and player.* Ask yourself: “*Do I love playing with this myself?*”  And trust that players, by spending hours with these concepts “in their hands”, will pick up a familiarity, then fluency, then understanding, that’s hard to design for explicitly.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "For example, Mathematica might contain [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], but its activities are primarily about doing math and science. [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Educational game developers usually fail to see that empirically, game design is all about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]. [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]] and [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]]. That’s not an accident: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]; learning objectives are usually not themselves intrinsically meaningful *or* fun. Particularly when they’re being foisted upon players. More generally speaking, for this reason and several others, [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "But beware, “educational game” designers: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games try to teach through enacted experiences",
+      "linkingNoteSlug": "zB3bu9n53v6UCnqUYKxdAtG",
+      "contextBlocks": [
+        "Most games deploy this mechanism ([[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]]), but outside the educational game genre, [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "“Find the fun”",
+      "linkingNoteSlug": "zHAGZzVW1jygpT2SoFXZwSA",
+      "contextBlocks": [
+        "This core fact immediately illuminates one core reason why [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]. See also [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most games aren’t enabling environments",
+      "linkingNoteSlug": "zS7EYYnBEDPVcYdqCRTCi5Q",
+      "contextBlocks": [
+        "[[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], so it’s tempting to think of a good game as an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]], but they rarely “unlock or significantly expands [players’] capacity to do things they find meaningful and important.” The primary purpose of most games is to create an aesthetic or emotional experience. That experience might be extremely powerful (which is why the skill-building works: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]), but it generally won’t expand the player’s capacity to *do things* they find meaningful and important. Related: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "but games are an aesthetic medium; they’re about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]; they’re not externally-oriented like non-fiction and YC: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "But, of course: [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], and they do it in a way  which often does feel motivating, so long as instruction doesn’t become the main point ([[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9VDvQzzC4JD4DBWMVaVGjk",
+    "z1oPWxPot5pYAfDu5Crtuh",
+    "zHAGZzVW1jygpT2SoFXZwSA",
+    "zPf3vk65fBYtn5iTWj3PTEE",
+    "zUVBJdPc4kBud5fsLmPFpbw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

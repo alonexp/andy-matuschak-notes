@@ -1,0 +1,29 @@
+{
+  "slug": "zSCSFuVtGdkDNdurgoUHJqc",
+  "title": "Mechanistic interpretability",
+  "contentMarkdown": "# Mechanistic interpretability\n\ni.e. understanding what complex ML models are doing\n\n*   [[Chris Olah]]\n*   [[Catherine Olsson]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "I notice that much of the progress in [[zSCSFuVtGdkDNdurgoUHJqc:::Mechanistic interpretability]] has been made with very small systems, and that’s often cited as one of the more promising paths."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anthropic - Core Views on AI Safety: When, Why, What, and How",
+      "linkingNoteSlug": "zF3g5FjEexJGhAGH1n3Vrxb",
+      "contextBlocks": [
+        "They’re really excited about [[zSCSFuVtGdkDNdurgoUHJqc:::Mechanistic interpretability]]. I find the results there super interesting personally, but I notice that I’m awfully pessimistic, given that direction’s pace to date, that it’s likely to help much “in time”, particularly for their second safety category of “massive disruption”. Maybe I’m being too pessimistic."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Chris Olah",
+    "Catherine Olsson"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

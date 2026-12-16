@@ -1,0 +1,29 @@
+{
+  "slug": "zEHsNy5BYuevCMSBdNzeuS1",
+  "title": "Vaughn Tan",
+  "contentMarkdown": "# Vaughn Tan\n\nAuthor of [[zRkrDujbY8q1nwb3YLc5nNw:::The Uncertainty Mindset - Tan]] and [[idk]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The Uncertainty Mindset - Tan",
+      "linkingNoteSlug": "zRkrDujbY8q1nwb3YLc5nNw",
+      "contextBlocks": [
+        "A book by [[zEHsNy5BYuevCMSBdNzeuS1:::Vaughn Tan]] on contemporary creative work in dynamic environments, informed by studying upper-echelon restaurant laboratory kitchens."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interlinked notes as a publishing platform",
+      "linkingNoteSlug": "z2zfLGo9RZJtFXj2uGx7tFr",
+      "contextBlocks": [
+        "[[zEHsNy5BYuevCMSBdNzeuS1:::Vaughn Tan]] published an annotated index of his book in a [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]]-based library: [index: The Uncertainty Mindset — 2019-2020](https://uncertaintymindset.org/UM1/) (needs more study)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRkrDujbY8q1nwb3YLc5nNw",
+    "idk"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

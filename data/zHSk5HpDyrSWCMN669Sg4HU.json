@@ -1,0 +1,64 @@
+{
+  "slug": "zHSk5HpDyrSWCMN669Sg4HU",
+  "title": "Great tool-makers are often not great tool-users, and vice-versa",
+  "contentMarkdown": "# Great tool-makers are often not great tool-users, and vice-versa\n\nPer Michael: you probably would rather have Stradivarius make your violin than Joshua Bell, but you’d probably rather hear Joshua Bell play. Each activity—violin-making and violin-playing—requires virtuosic skill and a lifetime of practice. It’s very unlikely to find both abilities in the same person!\n\nYet [[zGm1rhtS9vQytd8WNb9TV1:::Great creative work is usually the product of a single person]]. This observation creates tension with [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]: [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]. System designers often aren’t deep enough in an outside discipline to ground their work in their own serious use cases. Domain experts have the opposite problem: [[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]].\n\nSo: [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]].\n\n---\n\n## References\n\nConversation with Michael Nielsen, 2019-10-30\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Effective system design requires insights drawn from serious contexts of use",
+      "linkingNoteSlug": "z7EQ2nVGus5B1rS9CqT18g6",
+      "contextBlocks": [
+        "[[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deep collaborations between tool-makers and tool-users may support insight through making",
+      "linkingNoteSlug": "zG1S2XhBhJa7PWeSkKna2Y2",
+      "contextBlocks": [
+        "One of the key claims of [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] is that [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. But [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]], so it’s difficult to create powerful contexts for thinking thorough making. [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]. One approach is to closely pair a tool-maker with a tool-user. Ideally they’re deeply immersed in each other’s work, perhaps to the point that they can  produce (bad) original insight in their counterpart’s domain."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Groups researching tools for thought need enough capacity to build prototypes suitable for serious work",
+      "linkingNoteSlug": "zYUNgBzgTATxnnNbzLFnuLF",
+      "contextBlocks": [
+        "Exploring tools for thought in one of the tool-maker’s contexts of serious use (tricky because [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tool-makers usually lack connection to a serious context of use",
+      "linkingNoteSlug": "z7vdiuQK7HuFyi4V5EemF3e",
+      "contextBlocks": [
+        "It’s hard to resolve this issue: [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great creative work is usually the product of a single person",
+      "linkingNoteSlug": "zGm1rhtS9vQytd8WNb9TV1",
+      "contextBlocks": [
+        "This observation creates challenges for [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] because [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]; see [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "2020-06-15 Patreon update - Armories for tool-maker / tool-user collaborations",
+      "linkingNoteSlug": "zWV2yPQUJWNm6MfbbxT1Tur",
+      "contextBlocks": [
+        "[[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGm1rhtS9vQytd8WNb9TV1",
+    "z7EQ2nVGus5B1rS9CqT18g6",
+    "zYUNgBzgTATxnnNbzLFnuLF",
+    "zEiXiw8qdUzdsEMemnwXn25",
+    "zG1S2XhBhJa7PWeSkKna2Y2"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

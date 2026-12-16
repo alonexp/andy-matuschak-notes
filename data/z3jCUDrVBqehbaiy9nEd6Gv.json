@@ -1,0 +1,34 @@
+{
+  "slug": "z3jCUDrVBqehbaiy9nEd6Gv",
+  "title": "Quadratic voting",
+  "contentMarkdown": "# Quadratic voting\n\nOriginally developed by Vickrey, Clarke, and Groves, then more recently popularized by Glen Weyl, this market-based voting mechanism tries to address artifacts in voting systems by allowing voters to express the strength of their preferences by “spending” more for marginal votes.\n\nIf one unit of influence “costs” one vote, two units “cost” two votes, three “cost” three votes, and so on. “Buying” a given amount of influence, then, costs half the square of the total—hence “quadratic voting.”\n\nOn a theoretical basis, this creates equilibrium incentives such that each voter would end up “spending” a number of votes they wouldn’t care to increase or decrease. On a practical basis, vote-buying and trading present significant challenges. Vitalik Buterin has been investigating this latter issues in recent years.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Quadratic funding of public goods",
+      "linkingNoteSlug": "z4K9PDXjy4z5Sa9KkJdKY4f",
+      "contextBlocks": [
+        "Vitalik Buterin and [[zDBZFsgnPcSSJpiuMxWp4Nh:::Glen Weyl]] propose that [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] can be used to efficiently determine the value of a public good, which can then guide the disbursement of philanthropic or public funds. [[zR6iWHJheupeWUcix3oq4Ha:::Matt Clancy]] gave this notion a great name: “Optimal Kickstarter.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The crowd probably can’t reliably assess early-stage research",
+      "linkingNoteSlug": "zJaEbvaTLaC3ukapG8wYj1U",
+      "contextBlocks": [
+        "One way to solve this problem might be to use [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] to assess the *investigator* rather than the project, then to assign long-term, investigator-aligned funds, akin to HHMI’s Investigator: [[zKobwFKRQuYrbNmAnkDJQhB:::Fund people, not projects]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retroactive public goods funding",
+      "linkingNoteSlug": "zGxVf7sRgT7B4wRUcXhmJfJ",
+      "contextBlocks": [
+        "Of course, this model can be combined with a [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] model by e.g. initially issuing the project tokens using a [[z3jCUDrVBqehbaiy9nEd6Gv:::Quadratic voting]] scheme from experts."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

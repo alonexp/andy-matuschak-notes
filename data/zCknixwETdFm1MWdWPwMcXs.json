@@ -1,0 +1,118 @@
+{
+  "slug": "zCknixwETdFm1MWdWPwMcXs",
+  "title": "Executable strategy for writing",
+  "contentMarkdown": "# Executable strategy for writing\n\nA naive writing process begins with a rough inkling about what one wants to write and a blank page. Progress from this point requires an enormous amount of activation energy and cognitive effort: there’s nothing external, so you must juggle all of the piece-to-be in your head.\n\nBy contrast, if you’ve already written lots of concept-oriented [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] around the topic, your task is more like editing than composition. You can make an outline by shuffling the note titles, write notes on any missing material, and edit them together into a narrative. In fact, because you can [[z79rMNNuLrUj6R8q1CXSpDm:::Create speculative outlines while you write]], you might find that the first of these steps is already accomplished, too. And writing each note isn’t hard: [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]].\n\nInstead of having a task like “write an outline of the first chapter,” you have a task like “find notes which seem relevant.” Each step feels doable. This is an executable strategy (see [[zVyJffuisLSjaDVtBtxsmSS:::Executable strategy]]). But beware—don’t let this strategy “poison” the initial note-writing process: [[zXDPrYcxUSZbF5M8vM5Y1U9:::Write notes for yourself by default, disregarding audience]].\n\nI describe two approaches here: an **undirected** version, in which writing projects emerge organically from daily work; and a **directed** version, in which you’re trying to write about something specific.\n\n## Undirected version:\n\n1.  Write durable notes continuously while reading and thinking. ([[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]])\n2.  Each time you add a note, add a link to it to an outline, creating one if necessary ([[z79rMNNuLrUj6R8q1CXSpDm:::Create speculative outlines while you write]]).\n3.  Eventually, you’ll feel excited about fleshing out one of those outlines. ([[zR5J4ZucL8A9xTWBmDZpNJQ:::Let ideas and beliefs emerge organically]])\n4.  Write new notes to fill in missing pieces of the outline.\n5.  Concatenate all the note texts together to get an initial manuscript\n6.  Rewrite it.\n\n## Directed version:\n\n1.  Review notes related to your topic (and a step or two beyond those—[[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])\n2.  Write an outline\n3.  Attach existing notes to each point in the outline; write new notes as needed.\n4.  Concatenate all the note texts together to get an initial manuscript\n5.  Rewrite it.\n\nOne other nice benefit of this approach: [[zSKD44o2VTbQuQYqmjupo4B:::Evergreen notes lower the emotional stakes in editing manuscripts]].\n\n---\n\n## References\n\nAhrens, S. (2017). *How to Take Smart Notes: One Simple Technique to Boost Writing, Learning and Thinking – for Students, Academics and Nonfiction Book Writers*.\n\n[Preparing Fragments Helps You to Ease Into Writing • Zettelkasten Method](https://zettelkasten.de/posts/ease-into-writing/)\n\n> To see with clarity if your research backs up your text’s structure sufficiently, the next step is to assign notes from your *Zettelkasten* to the items of your outline. When an item of your outline seems to be neglected because you don’t have enough notes that fit, you can continue your research, focusing on the missing pieces. As soon as you’re confident you got enough coverage for a start, you string the notes’s contents together according to the outline. Thus you create the very first draft. That’s all it takes to move from a plan to outline to manuscript. Then you begin to re-write, organize the material and start to make the text coherent.\n\n> There’s no magic involved in writing texts with the help of a well-fed *Zettelkasten*. To compile a first draft you put the contents of selected notes at the appropriate places in the outline, putting meat on the bones of your text’s skeleton. That’s how a *Zettelkasten* helps you complete your first draft.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes",
+      "linkingNoteSlug": "z5E5QawiXCMbtNtupvxeoEX",
+      "contextBlocks": [
+        "[[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing as fundamental unit of knowledge work",
+      "linkingNoteSlug": "zR6RRbCfY5rFkiimFnaJZKB",
+      "contextBlocks": [
+        "Note-writing helps writing accumulate: these notes are the fuel for the [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]], particularly if you [[z79rMNNuLrUj6R8q1CXSpDm:::Create speculative outlines while you write]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps insight accumulate",
+      "linkingNoteSlug": "z4EXkuLjdBrBZe7PVAGXc5a",
+      "contextBlocks": [
+        "The notes you write will interact with materials you read ([[zKiPFE1KYieeAJs3cEaCtdf:::Evergreen note-writing helps reading efforts accumulate]]) and will produce the foundations of new manuscripts ([[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Executable strategy",
+      "linkingNoteSlug": "zVyJffuisLSjaDVtBtxsmSS",
+      "contextBlocks": [
+        "[[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps reading efforts accumulate",
+      "linkingNoteSlug": "zKiPFE1KYieeAJs3cEaCtdf",
+      "contextBlocks": [
+        "The notes you write will also produce the foundations of new manuscripts ([[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Write notes for yourself by default, disregarding audience",
+      "linkingNoteSlug": "zXDPrYcxUSZbF5M8vM5Y1U9",
+      "contextBlocks": [
+        "Because [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] can be used as part of a strategy for writing public work ([[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]), it’s tempting to “save time” by writing notes in publishable form. That might mean providing all the necessary background to understand some (boring to you) idea, or self-censoring, or adding lots of qualifiers, or spending lots of effort on clarity. Many of these practices can be somewhat useful as part of your own thinking process—for instance, clearer writing usually involves clearer thinking. But I find it substantially increases the overhead and effort in writing, often to the point of producing blockage."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Note-writing practices provide weak feedback",
+      "linkingNoteSlug": "zUhd6Hb5dk35PPpnCHvd6bV",
+      "contextBlocks": [
+        "[[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] offer tighter and higher-signal feedback loops because you’re constantly revising and consulting past notes. It’s somewhat easier to notice if a prior note is difficult to revise. The [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]] also creates stronger feedback on one’s note-taking practices."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Let ideas and beliefs emerge organically",
+      "linkingNoteSlug": "zR5J4ZucL8A9xTWBmDZpNJQ",
+      "contextBlocks": [
+        "[[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes lower the emotional stakes in editing manuscripts",
+      "linkingNoteSlug": "zSKD44o2VTbQuQYqmjupo4B",
+      "contextBlocks": [
+        "But if one uses the note-based [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]], then much of the work goes into writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. Material which isn’t essential for a particular piece can become a durable note, seeding a network of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) and contributing to future insight (see [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]). Or if it needs more development, it can be added to one’s writing inbox ([[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to Take Smart Notes - Ahrens",
+      "linkingNoteSlug": "zH7AVUkqYYK7xmoAn8PTpAV",
+      "contextBlocks": [
+        "Note-taking practices can turn writing into a predictable, actionable process (“start from abundance”). [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]",
+        "Notes are a way to focus on “inputs, not outputs” that isn’t just about time. [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]] [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Knowledge work as serious discipline",
+      "linkingNoteSlug": "zAVF3mepMcuTWVUJaeHTL77",
+      "contextBlocks": [
+        "[[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "z79rMNNuLrUj6R8q1CXSpDm",
+    "zNqLdKMiTo9EHA9EWYGXs7b",
+    "zVyJffuisLSjaDVtBtxsmSS",
+    "zXDPrYcxUSZbF5M8vM5Y1U9",
+    "zR6RRbCfY5rFkiimFnaJZKB",
+    "z79rMNNuLrUj6R8q1CXSpDm",
+    "zR5J4ZucL8A9xTWBmDZpNJQ",
+    "zYaWNLqGvd3uLPDXkhRoWoq",
+    "zSKD44o2VTbQuQYqmjupo4B"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

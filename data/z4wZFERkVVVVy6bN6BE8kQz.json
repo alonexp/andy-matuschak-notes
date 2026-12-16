@@ -1,0 +1,93 @@
+{
+  "slug": "z4wZFERkVVVVy6bN6BE8kQz",
+  "title": "Authored environments are significantly colored by authors’ motivations",
+  "contentMarkdown": "# Authored environments are significantly colored by authors’ motivations\n\nActivities in an authored environment might have their own ostensible goals, but authors’ own motivations will infect and color those purposes. When authors’, participants’, and activities’ objectives are aligned, authors can create powerful environments; when they’re misaligned, the environments won’t cohere.\n\nIn non-fiction, for instance, there might be some examples intended to motivate a topic and build readers’ excitement for its implications. If the book’s author is writing because he’s brimming over with enthusiasm for a subject and feels compelled to share it, that’ll elevate the examples’ prose. By contrast, a disinterested textbook author, writing out of obligation, will subvert the purpose of prose meant to convey enthusiasm.\n\nHaskell claims to be a production-ready, enterprise-strength programming language, just like Python. It’s not missing any obvious features for “real world” programming. But the language’s developers are primarily motivated by its theoretical properties, and that purpose shows through subtly in all the seams. Despite efforts to the contrary, Haskell is primarily an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]] for researchers to think more effectively about that branch of programming language theory; it’s not an especially effective enabling environment for people to build software. Smalltalk is a similar story.\n\n*Spore* markets itself as an action/adventure game in which you can create your own lifeforms then conquer the galaxy. But as far as I can tell, its creators were primarily motivated by mechanisms of simulation and procedural generation. Those pieces of the game are fleshed out and are fascinating, but the “main” gameplay feels like an afterthought.\n\nMichael Nielsen points out that the Apollo program was about *getting to space* above anything else (see also [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]). It was also an authored environment: its managers designed processes and an atmosphere to bring about that aspiration. Surely there was also bureaucracy: was it made less obstructive through the goal of getting to space?\n\n---\n\n## References\n\nEmail with Michael Nielsen, 2019/08/23. [Re: Transcending the Primer](message:%3CFE203BA7-18E7-4561-B96D-43409E588C53@michaelnielsen.org%3E)\nEmail with Michael Nielsen, 2019/09/02. [Re: ❲FYI❳ Some notes on enabling environments / anti-educationalism](message:%3C4E74D7B1-8BDA-46F8-B460-089C0BCFEE5C@michaelnielsen.org%3E)\nMaxis Emeryville. (2008). *Spore*.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "Enabling environments are generally authored, but [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]. [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]; that often means [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "It’s not enough for the *authors* to have some intrinsically meaningful motive for creating the activities, and it’s not enough for the participants alone to find the activities intrinsically meaningful. Authored activities must have intrinsically meaningful purpose for both author and participant. Ideally, those purposes align: [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "Practically speaking, such contexts provide deeply meaningful feedback: [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. They also avoid the issues described in [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]. But perhaps most importantly, these projects also provide the intense personal connection which makes great work possible."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Effective system design requires insights drawn from serious contexts of use",
+      "linkingNoteSlug": "z7EQ2nVGus5B1rS9CqT18g6",
+      "contextBlocks": [
+        "[[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational objectives often subvert themselves",
+      "linkingNoteSlug": "z2pjEUvJy7Ge6yDaBo66zEu",
+      "contextBlocks": [
+        "[[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]. Condescension and external dependence are unlikely to produce such a connection. Often, the teacher/author themselves doesn’t have such a connection to the material, which makes the condescension worse (see [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]). Per Bret:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Educational game developers often think: *my* motivation will be “helping children succeed,” but the *kids’* motivation will be “playing a fun game.” That doesn’t work either: [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer isn’t a viable enabling environment",
+      "linkingNoteSlug": "z9R3ho4NmDFScAohj3J8J3Y",
+      "contextBlocks": [
+        "[[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]; the Primer’s authors are motivated by improving society, not puzzles and adventures. The Primer also fails the heuristic described in [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "The narration is poorly executed, with low emotional affect. It’s hampered by an automated text-to-speech voice and prose which often reads as condescending (to me, anyway). The author makes only an offhand attempt to create intellectual need for the material being taught. Once the material is learned, no attempt is made to explain its significance or to connect it to subsequent learning objectives. I don’t believe that the narrator/author is actually interested in talking about this subject ([[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most dynamic representations developed for communication aren’t very enabling",
+      "linkingNoteSlug": "zU6upTVz687icnQegpMhLY8",
+      "contextBlocks": [
+        "Authors will often pay lip service to open-ended exploration and problem-solving. One common trope is giving the reader a sandbox at the end of an article. This rarely leads to anything interesting. That’s because such environments are primarily designed to help the author get their point across—rather than as a generally-useful environment to help the reader (or the author) think about problems in that domain. (See [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]] and [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Minecraft vs. the Primer",
+      "linkingNoteSlug": "zWuZgwauG22b2cWuB7YQ2EN",
+      "contextBlocks": [
+        "Minecraft has no hidden agenda; its authors are interested in play and world-building. There’s nothing cynical or patronizing about it. The Primer’s indoctrinary agenda sometimes makes its activities feel condescending. [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "z2huUCj3ko99HdzFcmEDfZD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

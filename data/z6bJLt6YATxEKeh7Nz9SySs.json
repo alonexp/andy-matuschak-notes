@@ -1,0 +1,34 @@
+{
+  "slug": "z6bJLt6YATxEKeh7Nz9SySs",
+  "title": "Apple Human Interface Guidelines (aka HIG, 1987)",
+  "contentMarkdown": "# Apple Human Interface Guidelines (aka HIG, 1987)\n\nThe first edition of Apple’s book on human interface design, meant both to explain the rationale behind the design of the Lisa and Macintosh interfaces, and also to guide developers in implementing applications. It’s remarkably detailed in its rationale, and it’s written with careful clarity.\n\nThe high-level principles capture much of what designers do intuitively today, but the explanations—which were novel at the time—help explain why these have become such standard behaviors.\n\nThe extended discussion of the controls and elements of the Macintosh interface are mostly of historical and background interest.\n\nAlso contains a surprisingly thorough bibliography.\n\n![](BearImages/2D47AB5A-2F19-4B3D-A905-32F1DC9F9904/FBY6NJSVQAAwXRA.jpg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Bruce Tognazzini",
+      "linkingNoteSlug": "zW4Y9SUA7frcVzw7cKn8KKL",
+      "contextBlocks": [
+        "Early designer of the [[z3oUefKUsG8bzW9pWZ8pUqF:::Macintosh]]; Apple design evangelist; one of the primary authors of the initial [[z6bJLt6YATxEKeh7Nz9SySs:::Apple Human Interface Guidelines (aka HIG, 1987)]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "There’s no “standard text” on user interface design",
+      "linkingNoteSlug": "zBUktBLEGNFkSQW9PfUm6Ct",
+      "contextBlocks": [
+        "[[z6bJLt6YATxEKeh7Nz9SySs:::Apple Human Interface Guidelines (aka HIG, 1987)]]: a great treatment of a few key ideas and some of their instantiations, but really not intended to be a systematic primer"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Books on user interface design",
+      "linkingNoteSlug": "zLRLMS1F877u3yfLGWGUcgS",
+      "contextBlocks": [
+        "[[z6bJLt6YATxEKeh7Nz9SySs:::Apple Human Interface Guidelines (aka HIG, 1987)]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

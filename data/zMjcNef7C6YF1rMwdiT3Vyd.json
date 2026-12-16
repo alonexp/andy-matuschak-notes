@@ -1,0 +1,38 @@
+{
+  "slug": "zMjcNef7C6YF1rMwdiT3Vyd",
+  "title": "The joy of being the cause",
+  "contentMarkdown": "# The joy of being the cause\n\nKarl Groos wonders: why might a child find it annoying or scary when someone drops a heavy pot and makes a loud noise—but fun when doing it themselves? The joy of being the cause. He observes that this authorial joy, as motivation, explains much play behavior of humans and animals.\n\nAnd likewise Piaget, referencing Groos (via Daro, unknown original source): What motivates children’s progress in their intellectual development? The joy of being the cause.\n\nThis is part of why video games are so effective ([[z1oPWxPot5pYAfDu5Crtuh:::Games are an aesthetic medium of action]], [[zJxSaJaCeXZsY7pH2Q6t89t:::Enacted experiences can create intense personal connection to authored targets]]).\n\n(compare to Koster, who emphasizes mastery as the source of fun in games)\n\n## References\n\nGroos, K. (1901). *The Play of Man*. Appleton.\n\n[[zBpEx9YRNeGS6hSuE1ajWMd:::Dan Meyer]] - [Learning the Wrong Lessons from Video Games](https://blog.mrmeyer.com/2018/learning-the-wrong-lessons-from-video-games/?utm_source=substack&utm_medium=email) (2018)\n\nKoster, R. (2013). *Theory of Fun for Game Design*. O’Reilly Media, Inc.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enacted experience",
+      "linkingNoteSlug": "z92TGMiBsnraf5KXxSTNkBJ",
+      "contextBlocks": [
+        "[[zMjcNef7C6YF1rMwdiT3Vyd:::The joy of being the cause]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games are an aesthetic medium of action",
+      "linkingNoteSlug": "z1oPWxPot5pYAfDu5Crtuh",
+      "contextBlocks": [
+        "Related: [[zMjcNef7C6YF1rMwdiT3Vyd:::The joy of being the cause]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences require participant-situated cause and effect",
+      "linkingNoteSlug": "zXEtC5KNkZ3kERSyyuJ9sy1",
+      "contextBlocks": [
+        "To create an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]], there must be a visceral connection between participants’ actions and the subsequent experience. This connection doesn’t require true agency. It’s only important that participants intuitively feel that their actions bring about some significant part of the experience ([[zMjcNef7C6YF1rMwdiT3Vyd:::The joy of being the cause]])—at least so long as they don’t think about it too carefully."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z1oPWxPot5pYAfDu5Crtuh",
+    "zJxSaJaCeXZsY7pH2Q6t89t",
+    "zBpEx9YRNeGS6hSuE1ajWMd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

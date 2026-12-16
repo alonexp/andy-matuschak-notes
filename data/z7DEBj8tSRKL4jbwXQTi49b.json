@@ -1,0 +1,55 @@
+{
+  "slug": "z7DEBj8tSRKL4jbwXQTi49b",
+  "title": "Classical conditioning",
+  "contentMarkdown": "# Classical conditioning\n\nA primary idea in [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], pioneered by [[z9KJ4qdLM6dqHvXt17g349F:::Ivan Pavlov]]. The key idea: pairing a neutral conditioned stimulus with an unconditioned stimulus that elicits a response eventually causes the conditioned stimulus to elicit a response. It’s a kind of learning by association.\n\nConditioned behaviors can be weakened through “{extinction}”: i.e. repeatedly presenting the conditioned stimulus without the unconditioned stimulus. [☉](orbit://task/q02OafizVj27_bp07H2yHA)\n\nThis theory, which relies on the simple association of stimuli, fails to explain how people learn more complex behaviors, which led [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]] to develop [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]], which describes how behaviors develop in response to their consequences.\n\n## Constraints on classical conditioning\n\nThe conditioned stimulus must be *informative* for learning to take place. It’s not just co-occurrence: there has to be contingency (i.e. the food *doesn’t* come when the tone *doesn’t* sound). This also means timing is important: presenting the neutral stimulus after the unconditioned stimulus doesn’t work very well. The best arrangement is “delayed conditioning,” in which the neutral stimulus is presented slightly before the unconditioned stimulus.\n\nThe contingency requirement also means that classical conditioning can fail when another stimulus is present which already predicts an outcome (*blocking*). e.g. Kamin 1969: If you condition the association between tone and food, then you pair a light and tone with food, the light won’t become a conditioned stimulus for salivation.\n\nA related effect is *latent inhibition*: a familiar stimulus is harder to condition than a novel stimulus. If you expose a dog to a bell many times, that makes it much harder to condition the bell to produce salivation with food.\n\n## Respondent behaviors\n\nSometimes the conditioned response isn’t the same as the unconditioned response. For instance, when rats are shocked, they jump, but when a tone is conditioned with shock, their conditioned response to the tone is to freeze. Preparatory-response theory suggests that the elicited conditioned response is meant to prepare the organism for the unconditioned stimulus.\n\nSometimes there’s a compensatory response in a direction *opposite* to the effect of the expected stimulus. Heroine decreases blood pressure, so the conditioned response when a neutral stimulus is conditioned with heroine is to produce increased blood pressure (to compensate). Overdoses are more common in unfamiliar environments (many celebrities in hotel rooms!) because your body may be compensating in an environment filled with familiar cues.\n\n---\n\nQ. What’s the response elicited by classical condition called?\nA. A respondent behavior. [☉](orbit://task/wo0DNH81Xg6isi421xPKFA)\n\nQ. How do the requirements of classical conditioning differ from simple co-occurrence?\nA. Association between neutral stimulus and the unconditioned stimulus must be contingent: not just if-then but if-and-only-if. [☉](orbit://task/BMyLkwLzW6aDOv_8QPGEuw)\n\nQ. What is “blocking” in classical conditioning?\nA. Conditioning is less effective when another conditioned stimulus is already present [☉](orbit://task/K5j0Bz1_VjqPgVnK-8la3A)\n\nQ. What’s an example of “blocking” in classical conditioning?\nA. If you condition the association between tone and food, then you pair a light and tone with food, the light won’t become a conditioned stimulus for salivation. [☉](orbit://task/9TlYmDsBXoehSxbBKJ_nfQ)\n\nQ. What is “latent inhibition” in classical conditioning?\nA. A familiar stimulus is harder to condition than a novel stimulus. [☉](orbit://task/OJH5mrQjXtegMPRjd7vK5w)\n\nQ. What’s an example of “latent inhibition” in classical conditioning?\nA. If you expose a dog to a bell many times, that makes it much harder to condition the bell to produce salivation with food. [☉](orbit://task/F_gUuJ9pXbSAbUy76KaVzQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Behaviorism",
+      "linkingNoteSlug": "zKiPNZsc9Eqk7Hvxx7TavqM",
+      "contextBlocks": [
+        "[[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "B. F. Skinner",
+      "linkingNoteSlug": "zTSp2CfdD1wQWDW8jjiXqWr",
+      "contextBlocks": [
+        "Pioneer of radical [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], which extends [[zUeeyt9uUoq1DrcfTRZ3d8B:::John Watson]]’s conception of behaviorism to include covert behaviors like emotion and cognition, without accepting mental phenomena as *causes* of physical behaviors. He extended the theory of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] to [[zJsAFwrLCXymvs33Lsm95ub:::Operant conditioning]], which tries to account for a broader range of human behavior."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Operant conditioning",
+      "linkingNoteSlug": "zJsAFwrLCXymvs33Lsm95ub",
+      "contextBlocks": [
+        "Key explanatory framework of [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]], pioneered by [[zTSp2CfdD1wQWDW8jjiXqWr:::B. F. Skinner]]. Unlike the behaviors in [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] (“respondent behaviors”), operant conditioning involves “operant behaviors” which are voluntary and affected by their consequences (the provision/withdrawal of rewards/punishments), possibly in the presence of some discriminative stimulus (like a light being on)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ivan Pavlov",
+      "linkingNoteSlug": "z9KJ4qdLM6dqHvXt17g349F",
+      "contextBlocks": [
+        "Pioneer of [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]] and [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Log: improve background domain knowledge",
+      "linkingNoteSlug": "z4aHDptpw3omTUsaMq1wRpj",
+      "contextBlocks": [
+        "See [[z7DEBj8tSRKL4jbwXQTi49b:::Classical conditioning]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKiPNZsc9Eqk7Hvxx7TavqM",
+    "z9KJ4qdLM6dqHvXt17g349F",
+    "zTSp2CfdD1wQWDW8jjiXqWr",
+    "zJsAFwrLCXymvs33Lsm95ub"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

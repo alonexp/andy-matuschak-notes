@@ -1,0 +1,20 @@
+{
+  "slug": "zMjVwTZCK3vJmfxqexQVYYQ",
+  "title": "Cantor",
+  "contentMarkdown": "# Cantor\n\nA project of [[zVhgjqotszSB9ye4xuJMokQ:::Khan Academy Long-term Research]] exploring dynamic representations of quantity.\n\n![](BearImages/A7E5D885-90E9-4281-BBD8-B5A2DDE2A6E9/D2E093EE-EB9A-480C-9ABE-E2936188A303.png)\n\nFarrar, S., Khoe, M.-L., & Matuschak, A. (2017, August 31). Numbers at play: Dynamic toys make the invisible visible. Retrieved December 31, 2019, from <https://early.khanacademy.org/cantor/>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Most dynamic representations developed for communication aren’t very enabling",
+      "linkingNoteSlug": "zU6upTVz687icnQegpMhLY8",
+      "contextBlocks": [
+        "[[zMjVwTZCK3vJmfxqexQVYYQ:::Cantor]] is another counter-example. Those number blocks were designed “sandbox-first,” to facilitate open-ended exploration about quantity. So when they’re embedded as interactive figures in an article, they need extra features layered on top (recorded interactions, voice-overs, etc) to be usable for communication."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVhgjqotszSB9ye4xuJMokQ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

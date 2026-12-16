@@ -1,0 +1,54 @@
+{
+  "slug": "zNFT9pJgVXDAFinFrynrBv7",
+  "title": "AI misuse",
+  "contentMarkdown": "# AI misuse\n\nOne category of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]].\n\n## References\n\n*   [[zBWK6xRfQgkafVqRL48ciLh:::Boiko et al. - 2023 - Emergent autonomous scientific research capabilities of large language models]]\n*   Palantir’s already developed a chatbot-driven “battlefield assistant” ([source](https://twitter.com/8teAPi/status/1651135662886879232))\n*   [2303.06135 Rewarding Chatbots for Real-World Engagement with Millions of Users](https://arxiv.org/abs/2303.06135) (a paper proudly showing how they’ve trained a chatbot to produce longer sessions, deliberately forming more dependent emotional relationships)\n*   <https://www.anthropic.com/index/frontier-threats-red-teaming-for-ai-safety> ([[2023-07-26]])\n    *   we think that unmitigated LLMs could accelerate a bad actor’s efforts to misuse biology relative to solely having internet access, and enable them to accomplish tasks they could not without an LLM. These two effects are likely small today, but growing relatively fast. If unmitigated, we worry that these kinds of risks are near-term, meaning that they may be actualized in the next two to three years, rather than five or more.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "[[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Boiko et al. - 2023 - Emergent autonomous scientific research capabilities of large language models",
+      "linkingNoteSlug": "zBWK6xRfQgkafVqRL48ciLh",
+      "contextBlocks": [
+        "They were also able to get it to synthesize several dangerous/restricted substances; see [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aligned AI still poses terrible risk",
+      "linkingNoteSlug": "zKq6HTNzSFCPucsDhP8SQtk",
+      "contextBlocks": [
+        "For example, there’s [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]]: an AI which is perfectly aligned with a terrorist’s values can still create a horrific bioweapon. To avoid this problem with alignment alone, we must ensure that AI remains aligned to, and absolutely and perfectly controlled by, some entity with desirable values. But [[z9jGtMYQjAiLqf6v9JiViBA:::Preventing AI proliferation seems hard]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI misinformation risk",
+      "linkingNoteSlug": "zGiBnSUWMvw7HPH1dLddWu4",
+      "contextBlocks": [
+        "“herobot- a chatbot RLHF’d to provide the most persuasive personalized arguments for suicide and then finds teen girls to talk to online” (sort of [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]], I guess)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Weidinger et al. - 2021 - Ethical and social risks of harm from Language Models",
+      "linkingNoteSlug": "zCiaVt5aUKXeJdVJavESWRU",
+      "contextBlocks": [
+        "Discussion of [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]] and [[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]] seem fairly light, but introduced me to some harms I hadn’t considered before (e.g. creating avenues for exploiting user trust; correctly inferring sensitive information)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zBWK6xRfQgkafVqRL48ciLh",
+    "2023-07-26"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

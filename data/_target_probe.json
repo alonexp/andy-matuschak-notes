@@ -1,0 +1,3172 @@
+{
+  "#^6e066e": {
+    "raw_target": "#^6e066e",
+    "probe_url": "https://notes.andymatuschak.org/%23%5E6e066e",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:27Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "/Sketchnotes": {
+    "raw_target": "/Sketchnotes",
+    "probe_url": "https://notes.andymatuschak.org/%2FSketchnotes",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2019 Q2: reflections": {
+    "raw_target": "2019 Q2: reflections",
+    "probe_url": "https://notes.andymatuschak.org/2019_Q2%3A_reflections",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2019 Q3": {
+    "raw_target": "2019 Q3",
+    "probe_url": "https://notes.andymatuschak.org/2019_Q3",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2019 Q4": {
+    "raw_target": "2019 Q4",
+    "probe_url": "https://notes.andymatuschak.org/2019_Q4",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2020 Q1 (for sharing)": {
+    "raw_target": "2020 Q1 (for sharing)",
+    "probe_url": "https://notes.andymatuschak.org/2020_Q1_%28for_sharing%29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2020-01-22": {
+    "raw_target": "2020-01-22",
+    "probe_url": "https://notes.andymatuschak.org/2020-01-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:02Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-03-12": {
+    "raw_target": "2020-03-12",
+    "probe_url": "https://notes.andymatuschak.org/2020-03-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:02Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-03-28": {
+    "raw_target": "2020-03-28",
+    "probe_url": "https://notes.andymatuschak.org/2020-03-28",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:03Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-05-26": {
+    "raw_target": "2020-05-26",
+    "probe_url": "https://notes.andymatuschak.org/2020-05-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:03Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-09-01": {
+    "raw_target": "2020-09-01",
+    "probe_url": "https://notes.andymatuschak.org/2020-09-01",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:03Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-09-02": {
+    "raw_target": "2020-09-02",
+    "probe_url": "https://notes.andymatuschak.org/2020-09-02",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-11-05": {
+    "raw_target": "2020-11-05",
+    "probe_url": "https://notes.andymatuschak.org/2020-11-05",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2020-12-14": {
+    "raw_target": "2020-12-14",
+    "probe_url": "https://notes.andymatuschak.org/2020-12-14",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-01-22": {
+    "raw_target": "2021-01-22",
+    "probe_url": "https://notes.andymatuschak.org/2021-01-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-01-29": {
+    "raw_target": "2021-01-29",
+    "probe_url": "https://notes.andymatuschak.org/2021-01-29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:05Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-02-05": {
+    "raw_target": "2021-02-05",
+    "probe_url": "https://notes.andymatuschak.org/2021-02-05",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:05Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-02-12": {
+    "raw_target": "2021-02-12",
+    "probe_url": "https://notes.andymatuschak.org/2021-02-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:05Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-02-26": {
+    "raw_target": "2021-02-26",
+    "probe_url": "https://notes.andymatuschak.org/2021-02-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:06Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-03-05": {
+    "raw_target": "2021-03-05",
+    "probe_url": "https://notes.andymatuschak.org/2021-03-05",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:06Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-03-12": {
+    "raw_target": "2021-03-12",
+    "probe_url": "https://notes.andymatuschak.org/2021-03-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:06Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-03-17": {
+    "raw_target": "2021-03-17",
+    "probe_url": "https://notes.andymatuschak.org/2021-03-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:06Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-03-19": {
+    "raw_target": "2021-03-19",
+    "probe_url": "https://notes.andymatuschak.org/2021-03-19",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-03-24": {
+    "raw_target": "2021-03-24",
+    "probe_url": "https://notes.andymatuschak.org/2021-03-24",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-03-26": {
+    "raw_target": "2021-03-26",
+    "probe_url": "https://notes.andymatuschak.org/2021-03-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-04-02": {
+    "raw_target": "2021-04-02",
+    "probe_url": "https://notes.andymatuschak.org/2021-04-02",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-04-14": {
+    "raw_target": "2021-04-14",
+    "probe_url": "https://notes.andymatuschak.org/2021-04-14",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:08Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-05-06": {
+    "raw_target": "2021-05-06",
+    "probe_url": "https://notes.andymatuschak.org/2021-05-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:08Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-05-12": {
+    "raw_target": "2021-05-12",
+    "probe_url": "https://notes.andymatuschak.org/2021-05-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-05-28": {
+    "raw_target": "2021-05-28",
+    "probe_url": "https://notes.andymatuschak.org/2021-05-28",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-06-06": {
+    "raw_target": "2021-06-06",
+    "probe_url": "https://notes.andymatuschak.org/2021-06-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-06-10": {
+    "raw_target": "2021-06-10",
+    "probe_url": "https://notes.andymatuschak.org/2021-06-10",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-06-11": {
+    "raw_target": "2021-06-11",
+    "probe_url": "https://notes.andymatuschak.org/2021-06-11",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:10Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-07-12": {
+    "raw_target": "2021-07-12",
+    "probe_url": "https://notes.andymatuschak.org/2021-07-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:10Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-08-03": {
+    "raw_target": "2021-08-03",
+    "probe_url": "https://notes.andymatuschak.org/2021-08-03",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:10Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-08-22": {
+    "raw_target": "2021-08-22",
+    "probe_url": "https://notes.andymatuschak.org/2021-08-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-09-02": {
+    "raw_target": "2021-09-02",
+    "probe_url": "https://notes.andymatuschak.org/2021-09-02",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-09-06": {
+    "raw_target": "2021-09-06",
+    "probe_url": "https://notes.andymatuschak.org/2021-09-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-11-03": {
+    "raw_target": "2021-11-03",
+    "probe_url": "https://notes.andymatuschak.org/2021-11-03",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-12-17": {
+    "raw_target": "2021-12-17",
+    "probe_url": "https://notes.andymatuschak.org/2021-12-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:12Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-12-22": {
+    "raw_target": "2021-12-22",
+    "probe_url": "https://notes.andymatuschak.org/2021-12-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:12Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-12-27": {
+    "raw_target": "2021-12-27",
+    "probe_url": "https://notes.andymatuschak.org/2021-12-27",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:12Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2021-12-30": {
+    "raw_target": "2021-12-30",
+    "probe_url": "https://notes.andymatuschak.org/2021-12-30",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:12Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022 Maui retreat": {
+    "raw_target": "2022 Maui retreat",
+    "probe_url": "https://notes.andymatuschak.org/2022_Maui_retreat",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2022-01-08": {
+    "raw_target": "2022-01-08",
+    "probe_url": "https://notes.andymatuschak.org/2022-01-08",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-01-12": {
+    "raw_target": "2022-01-12",
+    "probe_url": "https://notes.andymatuschak.org/2022-01-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-01-31": {
+    "raw_target": "2022-01-31",
+    "probe_url": "https://notes.andymatuschak.org/2022-01-31",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-02-15": {
+    "raw_target": "2022-02-15",
+    "probe_url": "https://notes.andymatuschak.org/2022-02-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-02-16": {
+    "raw_target": "2022-02-16",
+    "probe_url": "https://notes.andymatuschak.org/2022-02-16",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:14Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-02-22": {
+    "raw_target": "2022-02-22",
+    "probe_url": "https://notes.andymatuschak.org/2022-02-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:14Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-02-23": {
+    "raw_target": "2022-02-23",
+    "probe_url": "https://notes.andymatuschak.org/2022-02-23",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:14Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-03-03": {
+    "raw_target": "2022-03-03",
+    "probe_url": "https://notes.andymatuschak.org/2022-03-03",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:15Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-03-04": {
+    "raw_target": "2022-03-04",
+    "probe_url": "https://notes.andymatuschak.org/2022-03-04",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:15Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-04-17": {
+    "raw_target": "2022-04-17",
+    "probe_url": "https://notes.andymatuschak.org/2022-04-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:15Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-05 Cotswolds walk": {
+    "raw_target": "2022-05 Cotswolds walk",
+    "probe_url": "https://notes.andymatuschak.org/2022-05_Cotswolds_walk",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2022-05-09": {
+    "raw_target": "2022-05-09",
+    "probe_url": "https://notes.andymatuschak.org/2022-05-09",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:16Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-06-06": {
+    "raw_target": "2022-06-06",
+    "probe_url": "https://notes.andymatuschak.org/2022-06-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:16Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-06-07": {
+    "raw_target": "2022-06-07",
+    "probe_url": "https://notes.andymatuschak.org/2022-06-07",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:16Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-07 Foresight Workshop - Designing Molecular Machines": {
+    "raw_target": "2022-07 Foresight Workshop - Designing Molecular Machines",
+    "probe_url": "https://notes.andymatuschak.org/2022-07_Foresight_Workshop_-_Designing_Molecular_Machines",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2022-07-06": {
+    "raw_target": "2022-07-06",
+    "probe_url": "https://notes.andymatuschak.org/2022-07-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-07-07": {
+    "raw_target": "2022-07-07",
+    "probe_url": "https://notes.andymatuschak.org/2022-07-07",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-08-17": {
+    "raw_target": "2022-08-17",
+    "probe_url": "https://notes.andymatuschak.org/2022-08-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-08-21": {
+    "raw_target": "2022-08-21",
+    "probe_url": "https://notes.andymatuschak.org/2022-08-21",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-08-23": {
+    "raw_target": "2022-08-23",
+    "probe_url": "https://notes.andymatuschak.org/2022-08-23",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-09 Fey Computer Festival": {
+    "raw_target": "2022-09 Fey Computer Festival",
+    "probe_url": "https://notes.andymatuschak.org/2022-09_Fey_Computer_Festival",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2022-09-15": {
+    "raw_target": "2022-09-15",
+    "probe_url": "https://notes.andymatuschak.org/2022-09-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-09-28": {
+    "raw_target": "2022-09-28",
+    "probe_url": "https://notes.andymatuschak.org/2022-09-28",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-10-17": {
+    "raw_target": "2022-10-17",
+    "probe_url": "https://notes.andymatuschak.org/2022-10-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-10-18": {
+    "raw_target": "2022-10-18",
+    "probe_url": "https://notes.andymatuschak.org/2022-10-18",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:19Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-10-26": {
+    "raw_target": "2022-10-26",
+    "probe_url": "https://notes.andymatuschak.org/2022-10-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:19Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-11 November": {
+    "raw_target": "2022-11 November",
+    "probe_url": "https://notes.andymatuschak.org/2022-11_November",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2022-11-15": {
+    "raw_target": "2022-11-15",
+    "probe_url": "https://notes.andymatuschak.org/2022-11-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:19Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-11-16": {
+    "raw_target": "2022-11-16",
+    "probe_url": "https://notes.andymatuschak.org/2022-11-16",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:20Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-11-22": {
+    "raw_target": "2022-11-22",
+    "probe_url": "https://notes.andymatuschak.org/2022-11-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:20Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-11-29": {
+    "raw_target": "2022-11-29",
+    "probe_url": "https://notes.andymatuschak.org/2022-11-29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:20Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-12-06": {
+    "raw_target": "2022-12-06",
+    "probe_url": "https://notes.andymatuschak.org/2022-12-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:21Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2022-12-11": {
+    "raw_target": "2022-12-11",
+    "probe_url": "https://notes.andymatuschak.org/2022-12-11",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:21Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "20220127110634": {
+    "raw_target": "20220127110634",
+    "probe_url": "https://notes.andymatuschak.org/20220127110634",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:21Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "20220127111101": {
+    "raw_target": "20220127111101",
+    "probe_url": "https://notes.andymatuschak.org/20220127111101",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:21Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-01-24": {
+    "raw_target": "2023-01-24",
+    "probe_url": "https://notes.andymatuschak.org/2023-01-24",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:22Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-02 February": {
+    "raw_target": "2023-02 February",
+    "probe_url": "https://notes.andymatuschak.org/2023-02_February",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2023-03-06": {
+    "raw_target": "2023-03-06",
+    "probe_url": "https://notes.andymatuschak.org/2023-03-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:22Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-03-31": {
+    "raw_target": "2023-03-31",
+    "probe_url": "https://notes.andymatuschak.org/2023-03-31",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:22Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-04-02 – 2023-04-08": {
+    "raw_target": "2023-04-02 – 2023-04-08",
+    "probe_url": "https://notes.andymatuschak.org/2023-04-02_%E2%80%93_2023-04-08",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:41Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2023-04-04": {
+    "raw_target": "2023-04-04",
+    "probe_url": "https://notes.andymatuschak.org/2023-04-04",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-04-07": {
+    "raw_target": "2023-04-07",
+    "probe_url": "https://notes.andymatuschak.org/2023-04-07",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-04-21": {
+    "raw_target": "2023-04-21",
+    "probe_url": "https://notes.andymatuschak.org/2023-04-21",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-06-05": {
+    "raw_target": "2023-06-05",
+    "probe_url": "https://notes.andymatuschak.org/2023-06-05",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-06-14": {
+    "raw_target": "2023-06-14",
+    "probe_url": "https://notes.andymatuschak.org/2023-06-14",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-06-15": {
+    "raw_target": "2023-06-15",
+    "probe_url": "https://notes.andymatuschak.org/2023-06-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-07-18": {
+    "raw_target": "2023-07-18",
+    "probe_url": "https://notes.andymatuschak.org/2023-07-18",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-07-26": {
+    "raw_target": "2023-07-26",
+    "probe_url": "https://notes.andymatuschak.org/2023-07-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-08-13": {
+    "raw_target": "2023-08-13",
+    "probe_url": "https://notes.andymatuschak.org/2023-08-13",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:25Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-09-11": {
+    "raw_target": "2023-09-11",
+    "probe_url": "https://notes.andymatuschak.org/2023-09-11",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:25Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-11-09": {
+    "raw_target": "2023-11-09",
+    "probe_url": "https://notes.andymatuschak.org/2023-11-09",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:25Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-11-10": {
+    "raw_target": "2023-11-10",
+    "probe_url": "https://notes.andymatuschak.org/2023-11-10",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-11-22": {
+    "raw_target": "2023-11-22",
+    "probe_url": "https://notes.andymatuschak.org/2023-11-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2023-11-30": {
+    "raw_target": "2023-11-30",
+    "probe_url": "https://notes.andymatuschak.org/2023-11-30",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02 February": {
+    "raw_target": "2024-02 February",
+    "probe_url": "https://notes.andymatuschak.org/2024-02_February",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:42Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2024-02-05": {
+    "raw_target": "2024-02-05",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-05",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-06": {
+    "raw_target": "2024-02-06",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:27Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-07": {
+    "raw_target": "2024-02-07",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-07",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:27Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-08": {
+    "raw_target": "2024-02-08",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-08",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:27Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-09": {
+    "raw_target": "2024-02-09",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-09",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:27Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-10": {
+    "raw_target": "2024-02-10",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-10",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-12": {
+    "raw_target": "2024-02-12",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-12",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-13": {
+    "raw_target": "2024-02-13",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-13",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-14": {
+    "raw_target": "2024-02-14",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-14",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-15": {
+    "raw_target": "2024-02-15",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-16": {
+    "raw_target": "2024-02-16",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-16",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-19": {
+    "raw_target": "2024-02-19",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-19",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-25": {
+    "raw_target": "2024-02-25",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-25",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-02-26": {
+    "raw_target": "2024-02-26",
+    "probe_url": "https://notes.andymatuschak.org/2024-02-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-03-06": {
+    "raw_target": "2024-03-06",
+    "probe_url": "https://notes.andymatuschak.org/2024-03-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-04 April": {
+    "raw_target": "2024-04 April",
+    "probe_url": "https://notes.andymatuschak.org/2024-04_April",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:43Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2024-05 Talk at UCSD (How Might We Learn)": {
+    "raw_target": "2024-05 Talk at UCSD (How Might We Learn)",
+    "probe_url": "https://notes.andymatuschak.org/2024-05_Talk_at_UCSD_%28How_Might_We_Learn%29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:45Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2024-05 Talk at UCSD - Strategies for synthesizing situated learning and cognitivism": {
+    "raw_target": "2024-05 Talk at UCSD - Strategies for synthesizing situated learning and cognitivism",
+    "probe_url": "https://notes.andymatuschak.org/2024-05_Talk_at_UCSD_-_Strategies_for_synthesizing_situated_learning_and_cognitivism",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:46Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2024-06-27": {
+    "raw_target": "2024-06-27",
+    "probe_url": "https://notes.andymatuschak.org/2024-06-27",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-07-04": {
+    "raw_target": "2024-07-04",
+    "probe_url": "https://notes.andymatuschak.org/2024-07-04",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-07-05": {
+    "raw_target": "2024-07-05",
+    "probe_url": "https://notes.andymatuschak.org/2024-07-05",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-07-10": {
+    "raw_target": "2024-07-10",
+    "probe_url": "https://notes.andymatuschak.org/2024-07-10",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-07-24": {
+    "raw_target": "2024-07-24",
+    "probe_url": "https://notes.andymatuschak.org/2024-07-24",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-07-25": {
+    "raw_target": "2024-07-25",
+    "probe_url": "https://notes.andymatuschak.org/2024-07-25",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-08-31": {
+    "raw_target": "2024-08-31",
+    "probe_url": "https://notes.andymatuschak.org/2024-08-31",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2024-12-17": {
+    "raw_target": "2024-12-17",
+    "probe_url": "https://notes.andymatuschak.org/2024-12-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2025-02-25": {
+    "raw_target": "2025-02-25",
+    "probe_url": "https://notes.andymatuschak.org/2025-02-25",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2025-05-22": {
+    "raw_target": "2025-05-22",
+    "probe_url": "https://notes.andymatuschak.org/2025-05-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-09 September": {
+    "raw_target": "2026-09 September",
+    "probe_url": "https://notes.andymatuschak.org/2026-09_September",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:47Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2026-09-04": {
+    "raw_target": "2026-09-04",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-04",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-09-07": {
+    "raw_target": "2026-09-07",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-07",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-09-14": {
+    "raw_target": "2026-09-14",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-14",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-09-15": {
+    "raw_target": "2026-09-15",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-09-15 - Making a poster for Creative Reading with LiquidText": {
+    "raw_target": "2026-09-15 - Making a poster for Creative Reading with LiquidText",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-15_-_Making_a_poster_for_Creative_Reading_with_LiquidText",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:48Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2026-09-17": {
+    "raw_target": "2026-09-17",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-17",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-09-17 Voice Memo - Active reading and its discontents - LiquidText poster": {
+    "raw_target": "2026-09-17 Voice Memo - Active reading and its discontents - LiquidText poster",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-17_Voice_Memo_-_Active_reading_and_its_discontents_-_LiquidText_poster",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:50Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "2026-09-18": {
+    "raw_target": "2026-09-18",
+    "probe_url": "https://notes.andymatuschak.org/2026-09-18",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-04": {
+    "raw_target": "2026-10-04",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-04",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-06": {
+    "raw_target": "2026-10-06",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-06",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-09": {
+    "raw_target": "2026-10-09",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-09",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-10": {
+    "raw_target": "2026-10-10",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-10",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-15": {
+    "raw_target": "2026-10-15",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-15",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-21": {
+    "raw_target": "2026-10-21",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-21",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "2026-10-26": {
+    "raw_target": "2026-10-26",
+    "probe_url": "https://notes.andymatuschak.org/2026-10-26",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Adam Mostroianni": {
+    "raw_target": "Adam Mostroianni",
+    "probe_url": "https://notes.andymatuschak.org/Adam_Mostroianni",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:51Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Adi Melamed": {
+    "raw_target": "Adi Melamed",
+    "probe_url": "https://notes.andymatuschak.org/Adi_Melamed",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:52Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "After five repetitions, most Quantum Country readers reach at least 1 month of demonstrated retention for at least 95% of questions": {
+    "raw_target": "After five repetitions, most Quantum Country readers reach at least 1 month of demonstrated retention for at least 95% of questions",
+    "probe_url": "https://notes.andymatuschak.org/After_five_repetitions%2C_most_Quantum_Country_readers_reach_at_least_1_month_of_demonstrated_retention_for_at_least_95%25_of_questions",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:53Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Agnes Callard": {
+    "raw_target": "Agnes Callard",
+    "probe_url": "https://notes.andymatuschak.org/Agnes_Callard",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:54Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Alec Resnick": {
+    "raw_target": "Alec Resnick",
+    "probe_url": "https://notes.andymatuschak.org/Alec_Resnick",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:56Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "All my inboxes": {
+    "raw_target": "All my inboxes",
+    "probe_url": "https://notes.andymatuschak.org/All_my_inboxes",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:57Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Amy Pavel": {
+    "raw_target": "Amy Pavel",
+    "probe_url": "https://notes.andymatuschak.org/Amy_Pavel",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:58Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "An invitation to a secret society - Experimental History": {
+    "raw_target": "An invitation to a secret society - Experimental History",
+    "probe_url": "https://notes.andymatuschak.org/An_invitation_to_a_secret_society_-_Experimental_History",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:09:59Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Andrew Sutherland": {
+    "raw_target": "Andrew Sutherland",
+    "probe_url": "https://notes.andymatuschak.org/Andrew_Sutherland",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:00Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Annotation extraction and fusion": {
+    "raw_target": "Annotation extraction and fusion",
+    "probe_url": "https://notes.andymatuschak.org/Annotation_extraction_and_fusion",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:01Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Anthropic": {
+    "raw_target": "Anthropic",
+    "probe_url": "https://notes.andymatuschak.org/Anthropic",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Anurupa Ganguly": {
+    "raw_target": "Anurupa Ganguly",
+    "probe_url": "https://notes.andymatuschak.org/Anurupa_Ganguly",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:02Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Astera residency": {
+    "raw_target": "Astera residency",
+    "probe_url": "https://notes.andymatuschak.org/Astera_residency",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:03Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Ava (bookbear)": {
+    "raw_target": "Ava (bookbear)",
+    "probe_url": "https://notes.andymatuschak.org/Ava_%28bookbear%29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Beet": {
+    "raw_target": "Beet",
+    "probe_url": "https://notes.andymatuschak.org/Beet",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Beyond programmable attention": {
+    "raw_target": "Beyond programmable attention",
+    "probe_url": "https://notes.andymatuschak.org/Beyond_programmable_attention",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:05Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "BookBridge": {
+    "raw_target": "BookBridge",
+    "probe_url": "https://notes.andymatuschak.org/BookBridge",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "BookGrid": {
+    "raw_target": "BookGrid",
+    "probe_url": "https://notes.andymatuschak.org/BookGrid",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "BookLeap": {
+    "raw_target": "BookLeap",
+    "probe_url": "https://notes.andymatuschak.org/BookLeap",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Braid": {
+    "raw_target": "Braid",
+    "probe_url": "https://notes.andymatuschak.org/Braid",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Bret Victor": {
+    "raw_target": "Bret Victor",
+    "probe_url": "https://notes.andymatuschak.org/Bret_Victor",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:06Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Bret Victor’s 2021-06-14 reply to my email about research-context fit": {
+    "raw_target": "Bret Victor’s 2021-06-14 reply to my email about research-context fit",
+    "probe_url": "https://notes.andymatuschak.org/Bret_Victor%E2%80%99s_2021-06-14_reply_to_my_email_about_research-context_fit",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "CEOs might make good part-time collaborators": {
+    "raw_target": "CEOs might make good part-time collaborators",
+    "probe_url": "https://notes.andymatuschak.org/CEOs_might_make_good_part-time_collaborators",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:08Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Catherine Olsson": {
+    "raw_target": "Catherine Olsson",
+    "probe_url": "https://notes.andymatuschak.org/Catherine_Olsson",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Cedric Chin": {
+    "raw_target": "Cedric Chin",
+    "probe_url": "https://notes.andymatuschak.org/Cedric_Chin",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:10Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Chris Beiser": {
+    "raw_target": "Chris Beiser",
+    "probe_url": "https://notes.andymatuschak.org/Chris_Beiser",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Chris Necker": {
+    "raw_target": "Chris Necker",
+    "probe_url": "https://notes.andymatuschak.org/Chris_Necker",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Chris Olah": {
+    "raw_target": "Chris Olah",
+    "probe_url": "https://notes.andymatuschak.org/Chris_Olah",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:14Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Cloud software encourages data to be siloed in the application": {
+    "raw_target": "Cloud software encourages data to be siloed in the application",
+    "probe_url": "https://notes.andymatuschak.org/Cloud_software_encourages_data_to_be_siloed_in_the_application",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:15Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Cloze deletion prompts seem to produce less understanding than question/answer pairs in spaced repetition memory systems": {
+    "raw_target": "Cloze deletion prompts seem to produce less understanding than question/answer pairs in spaced repetition memory systems",
+    "probe_url": "https://notes.andymatuschak.org/Cloze_deletion_prompts_seem_to_produce_less_understanding_than_question%2Fanswer_pairs_in_spaced_repetition_memory_systems",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:16Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Craig Mod": {
+    "raw_target": "Craig Mod",
+    "probe_url": "https://notes.andymatuschak.org/Craig_Mod",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Creating hyperlinks to my reference archive": {
+    "raw_target": "Creating hyperlinks to my reference archive",
+    "probe_url": "https://notes.andymatuschak.org/Creating_hyperlinks_to_my_reference_archive",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Deliberate practice, after Ericsson": {
+    "raw_target": "Deliberate practice, after Ericsson",
+    "probe_url": "https://notes.andymatuschak.org/Deliberate_practice%2C_after_Ericsson",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:19Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Derrek Chow": {
+    "raw_target": "Derrek Chow",
+    "probe_url": "https://notes.andymatuschak.org/Derrek_Chow",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:20Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Devon Zuegel": {
+    "raw_target": "Devon Zuegel",
+    "probe_url": "https://notes.andymatuschak.org/Devon_Zuegel",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:21Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Does studying QCVC help readers understand the subsequent Search essay?": {
+    "raw_target": "Does studying QCVC help readers understand the subsequent Search essay?",
+    "probe_url": "https://notes.andymatuschak.org/Does_studying_QCVC_help_readers_understand_the_subsequent_Search_essay%3F",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:22Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Duck": {
+    "raw_target": "Duck",
+    "probe_url": "https://notes.andymatuschak.org/Duck",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Dwarkesh Patel": {
+    "raw_target": "Dwarkesh Patel",
+    "probe_url": "https://notes.andymatuschak.org/Dwarkesh_Patel",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Elliot Hershberg": {
+    "raw_target": "Elliot Hershberg",
+    "probe_url": "https://notes.andymatuschak.org/Elliot_Hershberg",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Elliott Jin": {
+    "raw_target": "Elliott Jin",
+    "probe_url": "https://notes.andymatuschak.org/Elliott_Jin",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:25Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Email about logistics to spatial computing workshop attendees": {
+    "raw_target": "Email about logistics to spatial computing workshop attendees",
+    "probe_url": "https://notes.andymatuschak.org/Email_about_logistics_to_spatial_computing_workshop_attendees",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Enabling enviroment": {
+    "raw_target": "Enabling enviroment",
+    "probe_url": "https://notes.andymatuschak.org/Enabling_enviroment",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance": {
+    "raw_target": "Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance",
+    "probe_url": "https://notes.andymatuschak.org/Ericsson_et_al_-_The_Role_of_Deliberate_Practice_in_the_Acquisition_of_Expert_Performance",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Feedback and scrap for Navigating the moral landscape of AI-based invention": {
+    "raw_target": "Feedback and scrap for Navigating the moral landscape of AI-based invention",
+    "probe_url": "https://notes.andymatuschak.org/Feedback_and_scrap_for_Navigating_the_moral_landscape_of_AI-based_invention",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Feedback on “Towards impact through intimacy in my memory system research”": {
+    "raw_target": "Feedback on “Towards impact through intimacy in my memory system research”",
+    "probe_url": "https://notes.andymatuschak.org/Feedback_on_%E2%80%9CTowards_impact_through_intimacy_in_my_memory_system_research%E2%80%9D",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Florent Crivello": {
+    "raw_target": "Florent Crivello",
+    "probe_url": "https://notes.andymatuschak.org/Florent_Crivello",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Gary Bernhardt": {
+    "raw_target": "Gary Bernhardt",
+    "probe_url": "https://notes.andymatuschak.org/Gary_Bernhardt",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Gary Wolf’s 2021-07-10 email to me on serious contexts of use": {
+    "raw_target": "Gary Wolf’s 2021-07-10 email to me on serious contexts of use",
+    "probe_url": "https://notes.andymatuschak.org/Gary_Wolf%E2%80%99s_2021-07-10_email_to_me_on_serious_contexts_of_use",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Geoffrey Litt": {
+    "raw_target": "Geoffrey Litt",
+    "probe_url": "https://notes.andymatuschak.org/Geoffrey_Litt",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Giacomo Randazzo on Quantum Country’s influence": {
+    "raw_target": "Giacomo Randazzo on Quantum Country’s influence",
+    "probe_url": "https://notes.andymatuschak.org/Giacomo_Randazzo_on_Quantum_Country%E2%80%99s_influence",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Gray Crawford": {
+    "raw_target": "Gray Crawford",
+    "probe_url": "https://notes.andymatuschak.org/Gray_Crawford",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Gwern": {
+    "raw_target": "Gwern",
+    "probe_url": "https://notes.andymatuschak.org/Gwern",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Haijun Xia": {
+    "raw_target": "Haijun Xia",
+    "probe_url": "https://notes.andymatuschak.org/Haijun_Xia",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Half of all long-term Quantum Country lapses come from just 12% of its questions": {
+    "raw_target": "Half of all long-term Quantum Country lapses come from just 12% of its questions",
+    "probe_url": "https://notes.andymatuschak.org/Half_of_all_long-term_Quantum_Country_lapses_come_from_just_12%25_of_its_questions",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "How should mnemonic medium review sets be spaced in the text?": {
+    "raw_target": "How should mnemonic medium review sets be spaced in the text?",
+    "probe_url": "https://notes.andymatuschak.org/How_should_mnemonic_medium_review_sets_be_spaced_in_the_text%3F",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Human-computer interaction": {
+    "raw_target": "Human-computer interaction",
+    "probe_url": "https://notes.andymatuschak.org/Human-computer_interaction",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:41Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "In 2019H1, 29% of QCVC readers who finished the in-text level finished the 1 month level": {
+    "raw_target": "In 2019H1, 29% of QCVC readers who finished the in-text level finished the 1 month level",
+    "probe_url": "https://notes.andymatuschak.org/In_2019H1%2C_29%25_of_QCVC_readers_who_finished_the_in-text_level_finished_the_1_month_level",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:43Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Ink and Switch": {
+    "raw_target": "Ink and Switch",
+    "probe_url": "https://notes.andymatuschak.org/Ink_and_Switch",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:43Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Integrating my note system into a spaced repetition system": {
+    "raw_target": "Integrating my note system into a spaced repetition system",
+    "probe_url": "https://notes.andymatuschak.org/Integrating_my_note_system_into_a_spaced_repetition_system",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:45Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Intern Name": {
+    "raw_target": "Intern Name",
+    "probe_url": "https://notes.andymatuschak.org/Intern_Name",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:46Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Intern Research": {
+    "raw_target": "Intern Research",
+    "probe_url": "https://notes.andymatuschak.org/Intern_Research",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:47Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Invisible College": {
+    "raw_target": "Invisible College",
+    "probe_url": "https://notes.andymatuschak.org/Invisible_College",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:48Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Ivan Vendrov’s comments on my note-writing session": {
+    "raw_target": "Ivan Vendrov’s comments on my note-writing session",
+    "probe_url": "https://notes.andymatuschak.org/Ivan_Vendrov%E2%80%99s_comments_on_my_note-writing_session",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:49Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "I’m trying to invent powerful new systems": {
+    "raw_target": "I’m trying to invent powerful new systems",
+    "probe_url": "https://notes.andymatuschak.org/I%E2%80%99m_trying_to_invent_powerful_new_systems",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:50Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "James (“Brad”) DeLong - Quantum Country interview - 2019-11-22": {
+    "raw_target": "James (“Brad”) DeLong - Quantum Country interview - 2019-11-22",
+    "probe_url": "https://notes.andymatuschak.org/James_%28%E2%80%9CBrad%E2%80%9D%29_DeLong_-_Quantum_Country_interview_-_2019-11-22",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:51Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "James Scholz": {
+    "raw_target": "James Scholz",
+    "probe_url": "https://notes.andymatuschak.org/James_Scholz",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:52Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Jason Benn": {
+    "raw_target": "Jason Benn",
+    "probe_url": "https://notes.andymatuschak.org/Jason_Benn",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:53Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Jess Miller": {
+    "raw_target": "Jess Miller",
+    "probe_url": "https://notes.andymatuschak.org/Jess_Miller",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:54Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Jose Luis Ricon Fernandez de la Puente": {
+    "raw_target": "Jose Luis Ricon Fernandez de la Puente",
+    "probe_url": "https://notes.andymatuschak.org/Jose_Luis_Ricon_Fernandez_de_la_Puente",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:55Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Juan Benet": {
+    "raw_target": "Juan Benet",
+    "probe_url": "https://notes.andymatuschak.org/Juan_Benet",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:56Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Kanjun Qiu": {
+    "raw_target": "Kanjun Qiu",
+    "probe_url": "https://notes.andymatuschak.org/Kanjun_Qiu",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:57Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Kevin Fischer": {
+    "raw_target": "Kevin Fischer",
+    "probe_url": "https://notes.andymatuschak.org/Kevin_Fischer",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:10:58Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Kevin Lynagh": {
+    "raw_target": "Kevin Lynagh",
+    "probe_url": "https://notes.andymatuschak.org/Kevin_Lynagh",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:00Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Kumar Garg": {
+    "raw_target": "Kumar Garg",
+    "probe_url": "https://notes.andymatuschak.org/Kumar_Garg",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:01Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Ladder": {
+    "raw_target": "Ladder",
+    "probe_url": "https://notes.andymatuschak.org/Ladder",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Latticework": {
+    "raw_target": "Latticework",
+    "probe_url": "https://notes.andymatuschak.org/Latticework",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Laura Deming": {
+    "raw_target": "Laura Deming",
+    "probe_url": "https://notes.andymatuschak.org/Laura_Deming",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:02Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Linear Algebra - Hefferon": {
+    "raw_target": "Linear Algebra - Hefferon",
+    "probe_url": "https://notes.andymatuschak.org/Linear_Algebra_-_Hefferon",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:03Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Log - IFS": {
+    "raw_target": "Log - IFS",
+    "probe_url": "https://notes.andymatuschak.org/Log_-_IFS",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Log: experimenting with GPT-3 to generate spaced repetition prompts": {
+    "raw_target": "Log: experimenting with GPT-3 to generate spaced repetition prompts",
+    "probe_url": "https://notes.andymatuschak.org/Log%3A_experimenting_with_GPT-3_to_generate_spaced_repetition_prompts",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:06Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Log: personal mnemonic medium": {
+    "raw_target": "Log: personal mnemonic medium",
+    "probe_url": "https://notes.andymatuschak.org/Log%3A_personal_mnemonic_medium",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Log: writing in the mnemonic medium": {
+    "raw_target": "Log: writing in the mnemonic medium",
+    "probe_url": "https://notes.andymatuschak.org/Log%3A_writing_in_the_mnemonic_medium",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:08Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Log: writing notes about books": {
+    "raw_target": "Log: writing notes about books",
+    "probe_url": "https://notes.andymatuschak.org/Log%3A_writing_notes_about_books",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Lu Wilson": {
+    "raw_target": "Lu Wilson",
+    "probe_url": "https://notes.andymatuschak.org/Lu_Wilson",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:10Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Luka Dover - Quantum Country interview - 2019-11-19": {
+    "raw_target": "Luka Dover - Quantum Country interview - 2019-11-19",
+    "probe_url": "https://notes.andymatuschak.org/Luka_Dover_-_Quantum_Country_interview_-_2019-11-19",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Mackenzie Dion": {
+    "raw_target": "Mackenzie Dion",
+    "probe_url": "https://notes.andymatuschak.org/Mackenzie_Dion",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:12Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Maggie Appleton": {
+    "raw_target": "Maggie Appleton",
+    "probe_url": "https://notes.andymatuschak.org/Maggie_Appleton",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Many people find difficult creative work mostly unpleasant in the moment": {
+    "raw_target": "Many people find difficult creative work mostly unpleasant in the moment",
+    "probe_url": "https://notes.andymatuschak.org/Many_people_find_difficult_creative_work_mostly_unpleasant_in_the_moment",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:15Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Maran Nelson": {
+    "raw_target": "Maran Nelson",
+    "probe_url": "https://notes.andymatuschak.org/Maran_Nelson",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:16Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "MarginNote": {
+    "raw_target": "MarginNote",
+    "probe_url": "https://notes.andymatuschak.org/MarginNote",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Maryanna Saenko": {
+    "raw_target": "Maryanna Saenko",
+    "probe_url": "https://notes.andymatuschak.org/Maryanna_Saenko",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Matt Siu": {
+    "raw_target": "Matt Siu",
+    "probe_url": "https://notes.andymatuschak.org/Matt_Siu",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Matthew Siu": {
+    "raw_target": "Matthew Siu",
+    "probe_url": "https://notes.andymatuschak.org/Matthew_Siu",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:19Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Max Krieger": {
+    "raw_target": "Max Krieger",
+    "probe_url": "https://notes.andymatuschak.org/Max_Krieger",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:20Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "May-Li Khoe": {
+    "raw_target": "May-Li Khoe",
+    "probe_url": "https://notes.andymatuschak.org/May-Li_Khoe",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:22Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Media for Thinking the Unthinkable - Bret Victor": {
+    "raw_target": "Media for Thinking the Unthinkable - Bret Victor",
+    "probe_url": "https://notes.andymatuschak.org/Media_for_Thinking_the_Unthinkable_-_Bret_Victor",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Michael Nielsen": {
+    "raw_target": "Michael Nielsen",
+    "probe_url": "https://notes.andymatuschak.org/Michael_Nielsen",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Molly Mielke": {
+    "raw_target": "Molly Mielke",
+    "probe_url": "https://notes.andymatuschak.org/Molly_Mielke",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:25Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "My work has no model for turning marginal capital into marginal insight": {
+    "raw_target": "My work has no model for turning marginal capital into marginal insight",
+    "probe_url": "https://notes.andymatuschak.org/My_work_has_no_model_for_turning_marginal_capital_into_marginal_insight",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Nadia Asparouhova": {
+    "raw_target": "Nadia Asparouhova",
+    "probe_url": "https://notes.andymatuschak.org/Nadia_Asparouhova",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:27Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Niko Klein": {
+    "raw_target": "Niko Klein",
+    "probe_url": "https://notes.andymatuschak.org/Niko_Klein",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Nio Ono": {
+    "raw_target": "Nio Ono",
+    "probe_url": "https://notes.andymatuschak.org/Nio_Ono",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Notes on creative context - Michael Nielsen": {
+    "raw_target": "Notes on creative context - Michael Nielsen",
+    "probe_url": "https://notes.andymatuschak.org/Notes_on_creative_context_-_Michael_Nielsen",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Omar Rizwan": {
+    "raw_target": "Omar Rizwan",
+    "probe_url": "https://notes.andymatuschak.org/Omar_Rizwan",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Orbit - Values": {
+    "raw_target": "Orbit - Values",
+    "probe_url": "https://notes.andymatuschak.org/Orbit_-_Values",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Otis Chandler": {
+    "raw_target": "Otis Chandler",
+    "probe_url": "https://notes.andymatuschak.org/Otis_Chandler",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \\[Unpublished master’s thesis, Purdue University\\": {
+    "raw_target": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \\[Unpublished master’s thesis, Purdue University\\",
+    "probe_url": "https://notes.andymatuschak.org/O%E2%80%99Day%2C_G._M._%282019%29._Improving_Problem_Solving_with_Retrieval-Based_Learning_%5BUnpublished_master%E2%80%99s_thesis%2C_Purdue_University%5C",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \\[Unpublished master’s thesis, Purdue University\\]\\": {
+    "raw_target": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning \\[Unpublished master’s thesis, Purdue University\\]\\",
+    "probe_url": "https://notes.andymatuschak.org/O%E2%80%99Day%2C_G._M._%282019%29._Improving_Problem_Solving_with_Retrieval-Based_Learning_%5BUnpublished_master%E2%80%99s_thesis%2C_Purdue_University%5D%5C",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:36Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval \\[Unpublished doctoral thesis, Purdue University\\]\\": {
+    "raw_target": "O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval \\[Unpublished doctoral thesis, Purdue University\\]\\",
+    "probe_url": "https://notes.andymatuschak.org/O%E2%80%99Day%2C_G._M._%282022%29._Ending_on_a_high_note%3A_A_simple_technique_for_encouraging_students_to_practice_retrieval_%5BUnpublished_doctoral_thesis%2C_Purdue_University%5D%5C",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Patrick Collison": {
+    "raw_target": "Patrick Collison",
+    "probe_url": "https://notes.andymatuschak.org/Patrick_Collison",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Patrick Collison on project plans - 2019-12-24": {
+    "raw_target": "Patrick Collison on project plans - 2019-12-24",
+    "probe_url": "https://notes.andymatuschak.org/Patrick_Collison_on_project_plans_-_2019-12-24",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Paul Graham": {
+    "raw_target": "Paul Graham",
+    "probe_url": "https://notes.andymatuschak.org/Paul_Graham",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Paul Rony": {
+    "raw_target": "Paul Rony",
+    "probe_url": "https://notes.andymatuschak.org/Paul_Rony",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:41Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "PeekQuotes": {
+    "raw_target": "PeekQuotes",
+    "probe_url": "https://notes.andymatuschak.org/PeekQuotes",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Philip Guo": {
+    "raw_target": "Philip Guo",
+    "probe_url": "https://notes.andymatuschak.org/Philip_Guo",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:42Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Physical computing projects": {
+    "raw_target": "Physical computing projects",
+    "probe_url": "https://notes.andymatuschak.org/Physical_computing_projects",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:43Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Pico": {
+    "raw_target": "Pico",
+    "probe_url": "https://notes.andymatuschak.org/Pico",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Plots of demonstrated retention exaggerate exponential benefit of practice": {
+    "raw_target": "Plots of demonstrated retention exaggerate exponential benefit of practice",
+    "probe_url": "https://notes.andymatuschak.org/Plots_of_demonstrated_retention_exaggerate_exponential_benefit_of_practice",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:44Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Prefer linear work products but non-linear working enviro\u0005nments": {
+    "raw_target": "Prefer linear work products but non-linear working enviro\u0005nments",
+    "probe_url": "https://notes.andymatuschak.org/Prefer_linear_work_products_but_non-linear_working_enviro%05nments",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:45Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Project - collaboration with Delta Academy": {
+    "raw_target": "Project - collaboration with Delta Academy",
+    "probe_url": "https://notes.andymatuschak.org/Project_-_collaboration_with_Delta_Academy",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:46Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Project - pomodoro experiment": {
+    "raw_target": "Project - pomodoro experiment",
+    "probe_url": "https://notes.andymatuschak.org/Project_-_pomodoro_experiment",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:47Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Project - spring 2022 demo - a peritextual mnemonic medium": {
+    "raw_target": "Project - spring 2022 demo - a peritextual mnemonic medium",
+    "probe_url": "https://notes.andymatuschak.org/Project_-_spring_2022_demo_-_a_peritextual_mnemonic_medium",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:48Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Project - summer 2022 demo (inline marginalia and suggested prompts in the mnemonic medium)": {
+    "raw_target": "Project - summer 2022 demo (inline marginalia and suggested prompts in the mnemonic medium)",
+    "probe_url": "https://notes.andymatuschak.org/Project_-_summer_2022_demo_%28inline_marginalia_and_suggested_prompts_in_the_mnemonic_medium%29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:49Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "QCVC questions are initially forgotten at very different rates": {
+    "raw_target": "QCVC questions are initially forgotten at very different rates",
+    "probe_url": "https://notes.andymatuschak.org/QCVC_questions_are_initially_forgotten_at_very_different_rates",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:50Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country data analyses": {
+    "raw_target": "Quantum Country data analyses",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_data_analyses",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:52Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country efficacy RCTs": {
+    "raw_target": "Quantum Country efficacy RCTs",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_efficacy_RCTs",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:53Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country readers get faster with each repetition": {
+    "raw_target": "Quantum Country readers get faster with each repetition",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_readers_get_faster_with_each_repetition",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:54Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country user interviews": {
+    "raw_target": "Quantum Country user interviews",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_user_interviews",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:55Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country users rarely forget after demonstrating five-day retention": {
+    "raw_target": "Quantum Country users rarely forget after demonstrating five-day retention",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_users_rarely_forget_after_demonstrating_five-day_retention",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:56Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country users seem to forget most prompts quite slowly": {
+    "raw_target": "Quantum Country users seem to forget most prompts quite slowly",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_users_seem_to_forget_most_prompts_quite_slowly",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:57Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country users who forget in-essay exhibit sharp forgetting curves": {
+    "raw_target": "Quantum Country users who forget in-essay exhibit sharp forgetting curves",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country_users_who_forget_in-essay_exhibit_sharp_forgetting_curves",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:58Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Quantum Country’s high recall accuracy rates may mask forgetting because of cuing": {
+    "raw_target": "Quantum Country’s high recall accuracy rates may mask forgetting because of cuing",
+    "probe_url": "https://notes.andymatuschak.org/Quantum_Country%E2%80%99s_high_recall_accuracy_rates_may_mask_forgetting_because_of_cuing",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:11:59Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "QuoteLeap": {
+    "raw_target": "QuoteLeap",
+    "probe_url": "https://notes.andymatuschak.org/QuoteLeap",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Ransdell, S. E., & Gilroy, L. (2001). The effects of background music on word processed writing. *Computers in Human Behavior*, 8.": {
+    "raw_target": "Ransdell, S. E., & Gilroy, L. (2001). The effects of background music on word processed writing. *Computers in Human Behavior*, 8.",
+    "probe_url": "https://notes.andymatuschak.org/Ransdell%2C_S._E.%2C_%26_Gilroy%2C_L._%282001%29._The_e%C2%80ffects_of_background_music_on_word_processed_writing._%2AComputers_in_Human_Behavior%2A%2C_8.",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:00Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Remember I still love you": {
+    "raw_target": "Remember I still love you",
+    "probe_url": "https://notes.andymatuschak.org/Remember_I_still_love_you",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:01Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Restful retreat \\\\/ vacation \\\\/ getaway places": {
+    "raw_target": "Restful retreat \\\\/ vacation \\\\/ getaway places",
+    "probe_url": "https://notes.andymatuschak.org/Restful_retreat_%5C%2F_vacation_%5C%2F_getaway_places",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:02Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Retry intervention produces substantial increases in early accuracy on Quantum Country": {
+    "raw_target": "Retry intervention produces substantial increases in early accuracy on Quantum Country",
+    "probe_url": "https://notes.andymatuschak.org/Retry_intervention_produces_substantial_increases_in_early_accuracy_on_Quantum_Country",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:03Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Rob Ochshorn": {
+    "raw_target": "Rob Ochshorn",
+    "probe_url": "https://notes.andymatuschak.org/Rob_Ochshorn",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:04Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Sana Labs": {
+    "raw_target": "Sana Labs",
+    "probe_url": "https://notes.andymatuschak.org/Sana_Labs",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:05Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Sara": {
+    "raw_target": "Sara",
+    "probe_url": "https://notes.andymatuschak.org/Sara",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Sasha Chapin": {
+    "raw_target": "Sasha Chapin",
+    "probe_url": "https://notes.andymatuschak.org/Sasha_Chapin",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:07Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Setting up my reading inbox": {
+    "raw_target": "Setting up my reading inbox",
+    "probe_url": "https://notes.andymatuschak.org/Setting_up_my_reading_inbox",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:08Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Shan Carter": {
+    "raw_target": "Shan Carter",
+    "probe_url": "https://notes.andymatuschak.org/Shan_Carter",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:09Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Stewart Brand": {
+    "raw_target": "Stewart Brand",
+    "probe_url": "https://notes.andymatuschak.org/Stewart_Brand",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:10Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Synthesis Tutor (private)": {
+    "raw_target": "Synthesis Tutor (private)",
+    "probe_url": "https://notes.andymatuschak.org/Synthesis_Tutor_%28private%29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:11Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Taylor Rogalski": {
+    "raw_target": "Taylor Rogalski",
+    "probe_url": "https://notes.andymatuschak.org/Taylor_Rogalski",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:12Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Test 1": {
+    "raw_target": "Test 1",
+    "probe_url": "https://notes.andymatuschak.org/Test_1",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:13Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Test 1#^bc181c": {
+    "raw_target": "Test 1#^bc181c",
+    "probe_url": "https://notes.andymatuschak.org/Test_1%23%5Ebc181c",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:14Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Test 11#^1aa6ee": {
+    "raw_target": "Test 11#^1aa6ee",
+    "probe_url": "https://notes.andymatuschak.org/Test_11%23%5E1aa6ee",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:15Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "The Artist’s Way - Julia Cameron": {
+    "raw_target": "The Artist’s Way - Julia Cameron",
+    "probe_url": "https://notes.andymatuschak.org/The_Artist%E2%80%99s_Way_-_Julia_Cameron",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:16Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "The Feynman Lectures on Physics": {
+    "raw_target": "The Feynman Lectures on Physics",
+    "probe_url": "https://notes.andymatuschak.org/The_Feynman_Lectures_on_Physics",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:17Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "The Humane Representation of Thought - Bret Victor": {
+    "raw_target": "The Humane Representation of Thought - Bret Victor",
+    "probe_url": "https://notes.andymatuschak.org/The_Humane_Representation_of_Thought_-_Bret_Victor",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:18Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "The Primer to me was a moving example of a child’s curiosities being taken seriously at all times. I can’t help but believe this would change civilization. It is the stark opposite of my and probably most peoples experience with education": {
+    "raw_target": "The Primer to me was a moving example of a child’s curiosities being taken seriously at all times. I can’t help but believe this would change civilization. It is the stark opposite of my and probably most peoples experience with education",
+    "probe_url": "https://notes.andymatuschak.org/The_Primer_to_me_was_a_moving_example_of_a_child%E2%80%99s_curiosities_being_taken_seriously_at_all_times._I_can%E2%80%99t_help_but_believe_this_would_change_civilization._It_is_the_stark_opposite_of_my_and_probably_most_peoples_experience_with_education",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:19Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts/Interleaved practice may help anchor the prompts in the narrative": {
+    "raw_target": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts/Interleaved practice may help anchor the prompts in the narrative",
+    "probe_url": "https://notes.andymatuschak.org/The_mnemonic_medium_gives_structure_to_normally-atomized_spaced_repetition_memory_prompts%2FInterleaved_practice_may_help_anchor_the_prompts_in_the_narrative",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:20Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "The mnemonic medium should be developed in a context where people really need fluency": {
+    "raw_target": "The mnemonic medium should be developed in a context where people really need fluency",
+    "probe_url": "https://notes.andymatuschak.org/The_mnemonic_medium_should_be_developed_in_a_context_where_people_really_need_fluency",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:21Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "There are many experiences": {
+    "raw_target": "There are many experiences",
+    "probe_url": "https://notes.andymatuschak.org/There_are_many_experiences",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:22Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Timekeeper": {
+    "raw_target": "Timekeeper",
+    "probe_url": "https://notes.andymatuschak.org/Timekeeper",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:41Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "Tobias van Schnieder": {
+    "raw_target": "Tobias van Schnieder",
+    "probe_url": "https://notes.andymatuschak.org/Tobias_van_Schnieder",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:23Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Today is not a dress rehearsal": {
+    "raw_target": "Today is not a dress rehearsal",
+    "probe_url": "https://notes.andymatuschak.org/Today_is_not_a_dress_rehearsal",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:24Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Toph Tucker": {
+    "raw_target": "Toph Tucker",
+    "probe_url": "https://notes.andymatuschak.org/Toph_Tucker",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:25Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Traditional design practices can’t produce systems which require profound subject matter insight": {
+    "raw_target": "Traditional design practices can’t produce systems which require profound subject matter insight",
+    "probe_url": "https://notes.andymatuschak.org/Traditional_design_practices_can%E2%80%99t_produce_systems_which_require_profound_subject_matter_insight",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:26Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "University Physics - Young and Freedman": {
+    "raw_target": "University Physics - Young and Freedman",
+    "probe_url": "https://notes.andymatuschak.org/University_Physics_-_Young_and_Freedman",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:28Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "User research on application prompts": {
+    "raw_target": "User research on application prompts",
+    "probe_url": "https://notes.andymatuschak.org/User_research_on_application_prompts",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:29Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Using memory systems to memorize text passages - Michael Nielsen": {
+    "raw_target": "Using memory systems to memorize text passages - Michael Nielsen",
+    "probe_url": "https://notes.andymatuschak.org/Using_memory_systems_to_memorize_text_passages_-_Michael_Nielsen",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:30Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "What’s the big-picture impact of the mnemonic medium on readers?": {
+    "raw_target": "What’s the big-picture impact of the mnemonic medium on readers?",
+    "probe_url": "https://notes.andymatuschak.org/What%E2%80%99s_the_big-picture_impact_of_the_mnemonic_medium_on_readers%3F",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:31Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Why books don’t work": {
+    "raw_target": "Why books don’t work",
+    "probe_url": "https://notes.andymatuschak.org/Why_books_don%E2%80%99t_work",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:32Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Will Crichton": {
+    "raw_target": "Will Crichton",
+    "probe_url": "https://notes.andymatuschak.org/Will_Crichton",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:33Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Without review, most Quantum Country readers forget at least a third of the material after a month (2020 efficacy study)": {
+    "raw_target": "Without review, most Quantum Country readers forget at least a third of the material after a month (2020 efficacy study)",
+    "probe_url": "https://notes.andymatuschak.org/Without_review%2C_most_Quantum_Country_readers_forget_at_least_a_third_of_the_material_after_a_month_%282020_efficacy_study%29",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:34Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "Yiliu Shen-Burke": {
+    "raw_target": "Yiliu Shen-Burke",
+    "probe_url": "https://notes.andymatuschak.org/Yiliu_Shen-Burke",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:35Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "[Timeful text": {
+    "raw_target": "[Timeful text",
+    "probe_url": "https://notes.andymatuschak.org/%5BTimeful_text",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:37Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "\\[GPT-4": {
+    "raw_target": "\\[GPT-4",
+    "probe_url": "https://notes.andymatuschak.org/%5BGPT-4",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:38Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "\\[OpenAI": {
+    "raw_target": "\\[OpenAI",
+    "probe_url": "https://notes.andymatuschak.org/%5BOpenAI",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:39Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  },
+  "idk": {
+    "raw_target": "idk",
+    "probe_url": "https://notes.andymatuschak.org/idk",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:01:41Z",
+    "error": "HTTP 404 Not Found",
+    "via": "slug_fetch_log",
+    "note_slug": null
+  },
+  "ness.ooo": {
+    "raw_target": "ness.ooo",
+    "probe_url": "https://notes.andymatuschak.org/ness.ooo",
+    "status": 404,
+    "attempts": 1,
+    "fetched_at": "2026-12-16T11:12:40Z",
+    "error": "HTTP 404 Not Found",
+    "via": "title_probe",
+    "note_slug": null
+  }
+}

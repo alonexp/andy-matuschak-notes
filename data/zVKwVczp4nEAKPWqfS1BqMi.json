@@ -1,0 +1,67 @@
+{
+  "slug": "zVKwVczp4nEAKPWqfS1BqMi",
+  "title": "Reading comprehension questions are unpleasant",
+  "contentMarkdown": "# Reading comprehension questions are unpleasant\n\n[[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]] is a big issue: [[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]]. [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] are one proposed solution (see [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]). But I notice that when texts include basic reading comprehension questions, I find them terribly aversive.\n\nThey’re usually banal, rarely connected with what’s interesting about the material. They often feel condescending; I often feel I’m trying to “guess the teacher’s password”, contra e.g. [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]. In sum, they feel like homework.\n\nUnfortunately, this is *especially* true when the question pertains to material which I failed to process. The question just won’t seem to make much sense. I can tell that it’s asking me to produce some particular answer, but I can’t tell what kind of thing it’s looking for (because I never encoded the requisite information). So the question sends me on a wild goose chase of sorts, in which I flip back through the chapter looking for some passage which pattern-matches to terms in the question. Then I realize that I hadn’t really read the passage at all, and I may see what the questions asking… but it’s an ungraceful way to get there.\n\nHere’s a representative example from [[z978NSCu3SfmCRvFrfzxcqH:::Cognition - Reisberg]], ch 2:\n\n> TEST YOURSELF\n>\n> *   What is the difference between structural imaging of the brain and functional imaging? What techniques are used for each?\n> *   What do we gain from combining different methods in studying the brain?\n> *   What is meant by the phrase “localization of function”?\n\nThat second question, in particular, really reeks of failing [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]. Which could be OK… except that I think the book wants “the right” answer. The others just feel banal.\n\n[[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] review sessions often feel boring, too, but my stance towards these questions is slightly different: I’m looking at them in the context of “I’m doing memory review”—i.e. “I’m trying to make sure I remember this stuff.” I guess my emotional stance is roughly that it’s not *supposed* to feel interesting; it’s supposed to feel like retrieval (most of the time).\n\nSee also some very interesting comments in [[zG29usta2L9LLjkVbnvCzcV:::Lessons learned from applying the mnemonic medium to non-technical texts]]; e.g. “reminds me of school homework”; “answering prompts is a very cold, grey thing to do.” My instinct is that these impressions are especially tied to [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]].\n\n## Some adjacent forms *aren’t* unpleasant\n\nOne thing I’m very confused about is that I *don’t* mind responding to the REPL prompts in [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]], at all. In fact, it’s engaging, interesting, fun. If I hadn’t understood something, I re-read the adjoining text. I don’t mind that [[zWeMGj1huQaESSBTmRWSvD5:::Execute Program’s lessons unfurl their prose in response to reader interaction]]. I find this behavior somewhat more obnoxious with Mathigon and Brilliant, I think because their “chunk” sizes are larger.\n\nLikewise, I don’t mind doing problem set questions in textbooks. In fact, I enjoy them (when they’re well written). I appreciate what they do for my understanding. And I don’t mind doing this *sort* of thing in video games, except in the most sluggish and unimaginative tutorials.\n\nIn my [[zT1cv1jAhsb6rZSfe5NGjB7:::U Chicago Basic Program]] courses, I don’t mind being asked what roughly amount to comprehension questions in the course of our discussions. Quoting from [[zLButXjJvGCpWKHzqhXEhhm:::2023-06-30 Patreon letter - Reading comprehension and memory systems]]:\n\n> I think the difference is mostly about social context. A real person I respect is asking the question; they’re going to genuinely engage with my answer; other students might build on my answer or have interestingly different answers; the facilitator will connect our answers to subsequent questions; etc. It’s also partially about the framing of my activity. I’ve shown up to have a discussion about the book, so that’s what I’m going to do. I’m “discussing”, not “answering boring comprehension questions.”\n\n## Mathigon\n\nLooking at the graphs course.\n\nA condescending question: “Every day we are surrounded by countless connections and networks: roads and rail tracks, phone lines, the internet, electronic circuits and even molecular bonds. There are even social networks between friends and families. Can you think of any other examples?”\n\nI’m asked (before being taught) for the terminology “vertex” and “edge”. I’m not allowed to continue until I give the right answer. This is obnoxious because I know the answer. Being asked to find the order and degree of a graph or vertex feels more reasonable—closer to “real” exercises, closer to Execute Program’s REPL.\n\nReally feels like [[zJnwHfze71uA7T6pUwfe36f:::Programmed instruction]], particularly when I’m told that “Graphs that consist of a single loop of vertices are called cycles. Then asked: All cycles have…??” (the same number of edges and vertices) I don’t like it. I’m not convinced of this yet. It seems to be true… but no proof is given or asked for. Feels like guessing the teacher’s answer.\n\nIn “Bridges of Königsberg,” there’s a nice interactive exercise with bridges.\n\nI hate the reactions of the fox bot thing.\n\nThis just feels like guess and check:\n\n> First, we need to convert the city maps into graphs with edges and vertices. Every island or region of land is represented by ??? and every bridge connecting two regions is represented by a corresponding ???.\n\nI notice that I only half understood the final conclusion of the Bridges section, but the questions didn’t reveal that.\n\nThis is a really nice interaction:\n[Screen Recording 2023-07-04 at 11.41.37 AM.mov](BearImages/E564DA66-8A65-4D7B-B64D-F907CB8AFC21/Screen%20Recording%202023-07-04%20at%2011.41.37%20AM.mov)\n\nThis question feels fine: The bipartite graph with two sets of size x and y is often written as Kx,y. It has ??? edges.\n\nLikewise, these interactive widgets which let me play with a graph and figure out if I think it’s planar:\n![](BearImages/E564DA66-8A65-4D7B-B64D-F907CB8AFC21/971BDE75-4460-4464-A4F1-C5F39FB160B5.png)\n\nColoring in the US is awfully tedious.\n\nIt appears that you have to try changing numbers whenever they appear in paragraphs, in order to move on. This is also obnoxious.\n\nMy broad summary: questions which ask me to *apply* what the prose has explained, or to make an interesting inference, generally feel pretty good. Particularly when there are associated manipulatives. Questions which ask me to repeat what a paragraph said, or to try to guess where the prose is going ([[zJnwHfze71uA7T6pUwfe36f:::Programmed instruction]]-style), feel obnoxious.\n\n## Brilliant\n\nLooking at [Practice Scientific Thinking | Brilliant](https://brilliant.org/courses/puzzle-science/introduction-64/nature-is-a-puzzle-diagrammar/1/)\n\nGears: why am I answering this question? \n![](BearImages/E564DA66-8A65-4D7B-B64D-F907CB8AFC21/1404B651-037A-4D81-ADBB-C7009ED4089F.png)\n\nI like that Brilliant has explanations available for if you find a question confusing.\n\nThese questions seem on the whole less successful than Mathigon’s. But they’re also less formal, less precise.\n\nFeels like guessing the teacher’s password:\n![](BearImages/E564DA66-8A65-4D7B-B64D-F907CB8AFC21/E0B7BB13-00B9-428B-A782-D7002AFAE1FC.png)\n\nThe “review and reflect” material rarely seems to involve either.\n\nI find the scrolling behavior unpleasant: my eye doesn’t quite know where to go.\n\nA problem in [Practice Hypothesis Testing | Brilliant](https://brilliant.org/courses/hypothesis-testing/intro-to-hypothesis-testing/z-statistic/2/) required that I use pen and paper, but I didn’t feel like doing it. It felt like it was “in my way.”\n\nMy broad impression is that Brilliant’s questions often aren’t sufficient to ensure comprehension and understanding. They’re less demanding than Mathigon’s, so when they’re bad, they’re less obnoxious.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Reading comprehension",
+      "linkingNoteSlug": "zMybAxZcdkJHKSATuSZbEhz",
+      "contextBlocks": [
+        "[[zVKwVczp4nEAKPWqfS1BqMi:::Reading comprehension questions are unpleasant]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Lessons learned from applying the mnemonic medium to non-technical texts",
+      "linkingNoteSlug": "zG29usta2L9LLjkVbnvCzcV",
+      "contextBlocks": [
+        "“Feels like homework” / “stressful” (see also [[zVKwVczp4nEAKPWqfS1BqMi:::Reading comprehension questions are unpleasant]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension questions can uncover textbase holes",
+      "linkingNoteSlug": "zLZUS7KTrG4ABm3tRLGxMMj",
+      "contextBlocks": [
+        "[[zVKwVczp4nEAKPWqfS1BqMi:::Reading comprehension questions are unpleasant]], and these were no exception. I added some notes there about the trouble I noticed this time:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "See also [[zVKwVczp4nEAKPWqfS1BqMi:::Reading comprehension questions are unpleasant]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Nand2Tetris",
+      "linkingNoteSlug": "zVikRBeZpBNse9VSgFUMga7",
+      "contextBlocks": [
+        "Flipping through this book on [[2023-07-18]] in the context of thinking about [[zVKwVczp4nEAKPWqfS1BqMi:::Reading comprehension questions are unpleasant]]. Do Nand2Tetris’s point to a better way?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMybAxZcdkJHKSATuSZbEhz",
+    "z59PYkSdPeznr95fco4GRQx",
+    "zSoTbuyrXFnDHibaSeEzPRx",
+    "z4m9Gat7zi9YUmZzQRR7pwt",
+    "z2pzGHXwct867CYxcBwUABg",
+    "z978NSCu3SfmCRvFrfzxcqH",
+    "z2pzGHXwct867CYxcBwUABg",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zG29usta2L9LLjkVbnvCzcV",
+    "zTzb8spnoqzxs3mkvPKprmn",
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "zWeMGj1huQaESSBTmRWSvD5",
+    "zT1cv1jAhsb6rZSfe5NGjB7",
+    "zLButXjJvGCpWKHzqhXEhhm",
+    "zJnwHfze71uA7T6pUwfe36f",
+    "zJnwHfze71uA7T6pUwfe36f"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

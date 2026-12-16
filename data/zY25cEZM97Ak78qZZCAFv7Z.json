@@ -1,0 +1,21 @@
+{
+  "slug": "zY25cEZM97Ak78qZZCAFv7Z",
+  "title": "California Psychological Inventory",
+  "contentMarkdown": "# California Psychological Inventory\n\nA self-reporting personality inventory with 20 scales, meant to represent vernacular and recognizable traits. Unlike the [[zRgWr67tKQYxtPoxWgRvKV6:::Five-factor model]], these traits aren’t meant to be orthogonal; some correlate highly with others.\n\n## Traits\n\n*   Dominance\n*   Capacity for Status\n*   Sociability\n*   Social Presence\n*   Self-Acceptance\n*   Independence\n*   Empathy\n*   Responsibility\n*   Socialization\n*   Self-Control\n*   Good Impression\n*   Communality\n*   Sense of Well-Being\n*   Tolerance\n*   Achievement via Conformance\n*   Achievement via Independence\n*   Intellectual Efficiency\n*   Psychological-Mindedness\n*   Flexibility\n*   Femininity-Masculinity\n\n## Heritability\n\n*   {Bouchard} et al ({1998}) report substantial genetic influence (averaging 46% across scales). [☉](orbit://task/eg3da5YyVhqW0TrhtS-Ljw)\n\n---\n\n## References\n\nBouchard, T. J., Mcgue, M., Hur, Y.-M., & Horn, J. M. (1998). *A genetic and environmental analysis of the California Psychological Inventory using adult twins reared apart and together*. 14.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Exceptional ability may correlate with personality traits",
+      "linkingNoteSlug": "zDFvsuQWQXXyThDj8ToCkWQ",
+      "contextBlocks": [
+        "[[zY25cEZM97Ak78qZZCAFv7Z:::California Psychological Inventory]]: creative scientists have higher scores in tolerance (d = 0.77), self-acceptance (d = 0.69), flexibility (d = 0.55), dominance (d = 0.53), intellectual efficiency (d = 0.52), achievement via independence (d = 0.50), psychological mindedness (d = 0.50).",
+        "Hall and MacKinnon (1969) report correlates between the “creativity ratings” of professional architects (as assessed by a survey of professors) and [[zY25cEZM97Ak78qZZCAFv7Z:::California Psychological Inventory]] scales. Their best fit found correlations between creativity ratings and of achievement via independence (r=1.015), femininity (r=0.990), and social presence (0.547)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRgWr67tKQYxtPoxWgRvKV6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

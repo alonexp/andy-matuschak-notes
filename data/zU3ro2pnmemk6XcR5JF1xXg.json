@@ -1,0 +1,28 @@
+{
+  "slug": "zU3ro2pnmemk6XcR5JF1xXg",
+  "title": "Synthesis (startup)",
+  "contentMarkdown": "# Synthesis (startup)\n\n[Synthesis](https://www.synthesis.com/)\n\nA venture-backed educational technology startup which has shipped [collaborative strategy games](https://www.synthesis.com/teams) emphasizing planning and leadership; now appears mostly focused on [[zN24T3P8FH7F73F6gBy4XCM:::Synthesis Tutor]].\n\nTrades heavily on its cofounder, Joshua Dahn, who started an unusual project-based learning school called Ad Astra at the behest of Elon Musk. From what I can tell, this isn’t Josh’s full-time focus, and the other cofounder, Chrisman Frank (formerly a generalist product person at Classdojo), is driving in practice. Very marketing/buzz-heavy.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "DARPA Digital Tutor",
+      "linkingNoteSlug": "zWAqJu2TEbirNZznpyn8ijJ",
+      "contextBlocks": [
+        "[[zU3ro2pnmemk6XcR5JF1xXg:::Synthesis (startup)]] claims to have “partnered with the team that created the original DARPA program. We expanded upon their research, tailor-made a platform for kids ages 7-10, and extended what they achieved with modern AI tools.” It’s hard for me to see the concrete connection in their [[zN24T3P8FH7F73F6gBy4XCM:::Synthesis Tutor]]. It doesn’t seem to be doing the kind of deep knowledge modeling described in the DARPA report. I’d guess it’s more an advisory-vibes thing, along the lines of Khan Academy’s relationship with Carol Dweck."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "Some notes on the preview [demo](https://tutor.synthesis.is/) of the tutor produced by [[zU3ro2pnmemk6XcR5JF1xXg:::Synthesis (startup)]]; I haven’t seen the full system (insofar as more exists as of [[2023-06-14]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zN24T3P8FH7F73F6gBy4XCM"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

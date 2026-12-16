@@ -1,0 +1,11 @@
+{
+  "slug": "zBLcbJaYRJ2WfvGY1LCNhLg",
+  "title": "Semantic Web",
+  "contentMarkdown": "# Semantic Web\n\nAn extension to the traditional architecture of the WWW to represent data in a more machine-readable fashion. For instance, Wikipedia articles use semantic web markup to describe their position in the larger concept ontology. Google uses this data for breadcrumbs and to represent “entities” in its search system.\n\n## Resources\n\n*   MOOC about the Semantic Web: [YouTube](https://www.youtube.com/watch?v=Q5DrZV5wWzo&list=PLoOmvuyo5UAeihlKcWpzVzB51rr014TwD) (recommended by [[zRqqh6XjupLv6RqJpCZNQCL:::Riccardo Tommasini]])\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zRqqh6XjupLv6RqJpCZNQCL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

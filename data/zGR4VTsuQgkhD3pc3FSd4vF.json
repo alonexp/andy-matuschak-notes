@@ -1,0 +1,9 @@
+{
+  "slug": "zGR4VTsuQgkhD3pc3FSd4vF",
+  "title": "An Interactive Guide to Flexbox",
+  "contentMarkdown": "# An Interactive Guide to Flexbox\n\n---\n\ndoc_type: hypothesis-highlights\nurl: '<https://www.joshwcomeau.com/css/interactive-guide-to-flexbox/>'\n\n---\n\n\n\n## Highlights\n\nQ. 2021 Flexbox property for adding space between children?\nA. `gap` [↗](https://hyp.is/uImDnmwTEe22MZNU1xuQuw/www.joshwcomeau.com/css/interactive-guide-to-flexbox/) [☉](orbit://task/e_YZH6AETjafwl6rlFO7sQ)\n\nQ. How to use Flexbox to create a heading with several left-aligned and right-aligned items, and space in-between (without wrapper divs)?\nA. e.g. Set `margin-right: auto` on the rightmost element of the left-aligned group; its margin will gobble all the extra space. [↗](https://hyp.is/_cUB1mwTEe2UJ5O7BX0m6Q/www.joshwcomeau.com/css/interactive-guide-to-flexbox/) [☉](orbit://task/djmAwFzCRT2EdnSZ9oBfbQ)\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "z2cxZs6zaxTaBjNvCbmiipV",
+  "title": "Headless CMS",
+  "contentMarkdown": "# Headless CMS\n\nTraditional content management tools are responsible for authoring tools, storage and infrastructure, and also the frontend used by visitors. Headless CMSs consciously separate the administrative “back of house” from the web app which renders that content via an API layer. Some headless CMSs include frontend web apps which you can use or not (e.g. [[zTHByoPVkdDQTEFCFDyLiHX:::Ghost]]); others do include only the administrative interface (e.g. Contentful).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Ghost",
+      "linkingNoteSlug": "zTHByoPVkdDQTEFCFDyLiHX",
+      "contextBlocks": [
+        "Ghost is a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] platform for publishers. It’s a [[z2cxZs6zaxTaBjNvCbmiipV:::Headless CMS]] which sustains itself by offering hosted cloud instances of the service. It’s fairly blog-centric; “posts” are central data types, and they’re assumed to be displayed reverse chronologically."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTHByoPVkdDQTEFCFDyLiHX"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

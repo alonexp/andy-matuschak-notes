@@ -1,0 +1,50 @@
+{
+  "slug": "zRHGYaDyQDBypztBaFYZgtR",
+  "title": "Focus on power over scale for transformative system design",
+  "contentMarkdown": "# Focus on power over scale for transformative system design\n\nThere’s an analogue to [[z4GDrXLY7RaUDcvZLim3mfA:::Gall’s law]] in system design: if you want a transformatively powerful system (e.g. [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]) that applies in many contexts for many people, you probably need to evolve it from a system which had truly transformative power in some narrow context.\n\nA system which seems only modestly powerful—no matter how broadly applicable—probably can’t be evolved in-place into something transformative. The primitive abstraction will need to change. It’ll be easier to figure out how to do that with a highly focused context of use ([[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]), and much harder if you’ve prematurely scaled ([[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]]).\n\nPervasive norms in the tech industry seem to oppose this principle ([[z9u6vyghiV3M1QaGhbYoWtR:::Tech industry culture rarely produces transformative tools for thought]]). If you’ve got something that shows promise in some narrow context, the strong cultural impulse is to scale that to as many people/contexts as possible. The opposing impulse would be: no, linger in that space; keep pushing on the primitives; make the system as utterly transformative as possible for some small group of people. Once it’s life-changing, figure out how it might apply to more people or contexts.\n\n## References\n\nInitially inspired by some pointed nudges from [[Michael Nielsen]], [[2022-11-16]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Insight through making",
+      "linkingNoteSlug": "z6JLcoBBGh7uKrgTiKLcPv2",
+      "contextBlocks": [
+        "Most practitioners focus either on developing theoretical insight or on making systems, paying only lip service to the other half of this cycle. Academics often build toy systems which don’t create meaningful contexts for their ideas ([[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]]). Designers and engineers often focus on building systems without deep understanding of the theory which underlies that system, or they focus on scale before power (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Powerful enabling environments focus on expert use",
+      "linkingNoteSlug": "zY3aLuvtsYS54QnymGKFGwg",
+      "contextBlocks": [
+        "Representation design is one of the most important parts of designing enabling environments ==TODO write note==. Representations designed specifically for simplified versions of an activity usually won’t also enable expert practice. That means these representations have limited power. (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]]) Worse: they’ll often be *discontiguous* with representations used by experts. But representations designed for experts often can service novices. When apprentices are building their skills in environments of authentic practice, they may use simplified representations. But because those representations were conceived in the context of expert practice, they’re often contiguous with expert representations so they can evolve smoothly. (See also [[zU6upTVz687icnQegpMhLY8:::Most dynamic representations developed for communication aren’t very enabling]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Premature scaling can stunt system iteration",
+      "linkingNoteSlug": "zKKB5ENRahwftH96H7mijiu",
+      "contextBlocks": [
+        "Once this playbook becomes the primary goal, your incentives change: your goal will naturally become making the graphs go up, rather than answering fundamental questions about your system (contra [[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tech industry culture rarely produces transformative tools for thought",
+      "linkingNoteSlug": "z9u6vyghiV3M1QaGhbYoWtR",
+      "contextBlocks": [
+        "[[zRHGYaDyQDBypztBaFYZgtR:::Focus on power over scale for transformative system design]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4GDrXLY7RaUDcvZLim3mfA",
+    "z88M2wwQ8FggV7p8Wu1b8LG",
+    "z7EQ2nVGus5B1rS9CqT18g6",
+    "zKKB5ENRahwftH96H7mijiu",
+    "z9u6vyghiV3M1QaGhbYoWtR",
+    "Michael Nielsen",
+    "2022-11-16"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "zYB7kwEFRu8QALcbzbcoy9T",
+  "title": "Desirable difficulties, after Bjork",
+  "contentMarkdown": "# Desirable difficulties, after Bjork\n\nTraining activities can often be made more effective by introducing difficulties. \n\nSome examples which [[zYPeHVeq311Jh4whSstyeFX:::Robert A. Bjork]] (1994) cites as improving long-term performance in experiments:\n\n*   Shuffling heterogenous tasks rather than grouping repetitions by task type\n*   Varying the parameters of a task\n*   Varying the environmental context of learning sessions\n*   Creating “contextual interference” which requires more attention: e.g. by providing resources which differ in structural organization\n*   Reducing the frequency of feedback (e.g. by providing aggregate feedback every N trials or by reducing the frequency of feedback over time)\n\nOne consistent theme with all of these manipulations is that they reduce performance during the training activity itself, but they yield better longer-term outcomes. This reversal probably makes it difficult to adopt some of these manipulations in learning activities, since they’ll make learners feel like they aren’t learning as well. e.g. (Bjork, 1994 again):\n\n> Such a conditioning process, over time, can act to shift the trainer toward manipulations that increase the rate of correct responding — that make the trainee’s life easier, so to speak. Doing that, of course, will move the trainer away from introducing the types of desirable difficulties summarized in the preceding section.\n\nWorse, there may be difficult institutional barriers: trainers may be evaluated by immediate (not long-term) performance; or they may not have a chance to observe long-term performance.\n\nBesides this short-term reversal, students may avoid “desirable difficulties” because they believe their memory/understanding to be stronger than it really is. Bjork suggests that “training is frequently non-optimal because it fails to incorporate the variability, delays, uncertainties, and other challenges the learner can be expected to face in a real-world job setting of some kind” (see also [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]).\n\n---\n\nQ. What counter-intuitive effect does increased difficulty have on  performance in training tasks?\nA. It typically harms performance during training but improves it in long-term measures. [☉](orbit://task/BGTTN1_LUmO3cCHdhc_jWA)\n\nQ. Why might learners believe that introducing difficulties into practice sessions makes them learn less well?\nA. Added difficulties will often harm performance during practice (while increasing long-term performance). [☉](orbit://task/jQddgJ56WVWw9WMT_CX16A)\n\nQ. Why might coaches be institutionally disincentivized from adding desirable difficulties to practice activities?\nA. They might be evaluated by students’ short-term performance. [☉](orbit://task/3srMcglyVkmIWe7dk-n6hQ)\n\nQ. Why might trainers be unable to see the long-term impact of difficulties added to training exercises?\nA. The training timeline may be too short to see improvements which may come from more difficult training activities. Alternately, they may never get to see real-world performance of their pupils. [☉](orbit://task/KBpaCrneV5aj0ZRWTd_gxw)\n\n---\n\n## References\n\nBjork, R. A. (1994). Memory and Metamemory Considerations in the Training of Human Beings. In J. Metcalfe & A. Shimamura (Eds.), Metacognition: Knowing about Knowing (pp. 185–205). MIT Press.\n\n[[z5zckzyAM1DwEQqt94qMpsd:::Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Testing effect",
+      "linkingNoteSlug": "zTpJdbe6ub7uhBFLuHkFsrT",
+      "contextBlocks": [
+        "Retrieval practice leads to more durable long-term memory than simply studying material by e.g. re-reading, despite the fact that students will be less successful during practice itself (Roediger, 2006). Related: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Transfer learning",
+      "linkingNoteSlug": "z7ffiDfqTR9pPcEEUUbCL7C",
+      "contextBlocks": [
+        "See also [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Agarwal - 2019 - Retrieval Practice & Bloom's Taxonomy",
+      "linkingNoteSlug": "zCAASkbEEbYcDdG49n1HKVi",
+      "contextBlocks": [
+        "The authors hoped to find evidence which can distinguish between three possible frameworks which might apply: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]], [[z6TYDg3hS2xeHNjpQdNHxss:::Transfer-appropriate processing]], and “foundation of factual knowledge” (i.e. sequentialist [[zFFTdRczpgGBy1P5QgeP635:::Bloom’s taxonomy]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Two-component model of memory",
+      "linkingNoteSlug": "zCgYSHF9xQSEe71x9ML1NLB",
+      "contextBlocks": [
+        "Stability increases with each review, so that retrievability falls more slowly with each repetition (see [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]). Retrieval appears to increase stability more when retrievability is low: that is, [[zCyRxeMEg53C6mMfXYH2gxn:::Less accessible memories are more reinforced by retrieval]] (see also [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]). [[z2oUypiCEtPaDqNjbUsawCj:::Supermemo]] [tries to characterize this relationship with an exponential curve](https://supermemo.guru/wiki/Spacing_effect_gain), but the model complexity is high enough that I’m skeptical."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pyc & Rawson - 2009 - Testing the retrieval effort hypothesis",
+      "linkingNoteSlug": "z5zckzyAM1DwEQqt94qMpsd",
+      "contextBlocks": [
+        "Experimental study demonstrating [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in the context of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kang et al. - 2007 - Test format and corrective feedback modify the effect of testing on long-term retention",
+      "linkingNoteSlug": "zTxLkeaWCdBHQYW73o5n6Ka",
+      "contextBlocks": [
+        "Or is the best study format about retrieval effort ([[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]])? Is the additional effort involved in the short answer questions the cause of increased memory performance? The data seem to suggest this interpretation, since studying via short answer produced the most reliable retention in any kind of post-test."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roediger & Karpicke - 2006 - The Power of Testing Memory",
+      "linkingNoteSlug": "zGfjkW1ociSmSUCLcpbhKjf",
+      "contextBlocks": [
+        "Various experiments suggest that increased retrieval effort enhances later retention; this suggests that the retrieval process itself is at play in the testing effect. See also [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Slamecka & Graf - 1978 - The generation effect",
+      "linkingNoteSlug": "zWvCEwYz4Uv1dMHXynq3H5w",
+      "contextBlocks": [
+        "In the discussion, the authors note that the benefit can’t be attributed solely to a depth of processing argument (e.g. [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]), since the rhyme rule doesn’t exhibit the effect less strongly than other much more complex rules."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "Theoretical summary integrating recent studies demonstrating a failure of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] in situations where [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] is high. They extrapolate to suggest that [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in general may be undesirable when element interactivity is high, by reasoning in terms of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and working memory availability. This logic may also explain the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems make you feel like your memory is worse than it really is",
+      "linkingNoteSlug": "z7eDbmw9aUV7FCYYVstUQz4",
+      "contextBlocks": [
+        "See [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should ensure reviewers must retrieve answers from memory",
+      "linkingNoteSlug": "zENFxxXLVZqyJz2qaXxuy2p",
+      "contextBlocks": [
+        "Related: [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Desirable difficulty",
+      "linkingNoteSlug": "z5Qh1FtsmyfHooH4cCw5GKm",
+      "contextBlocks": [
+        "[[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] TODO merge"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zYPeHVeq311Jh4whSstyeFX",
+    "z7ffiDfqTR9pPcEEUUbCL7C",
+    "z5zckzyAM1DwEQqt94qMpsd"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "z91LGyZrzQLmANq92jrcxL5",
+  "title": "PaperCraft",
+  "contentMarkdown": "# PaperCraft\n\n[PaperCraft - Semantic Reader Open Research Platform](https://openreader.semanticscholar.org/PaperCraft)\n\nA React library for adding content-directed decorations, overlays, popovers, and other interactions to PDFs. Part of the [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] platform.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Fok et al. - 2023 - Scim",
+      "linkingNoteSlug": "z7PvB1dwdm48sLP3Q3YKhAD",
+      "contextBlocks": [
+        "Implemented into [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] (maybe using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]?)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "August et al. - 2023 - Paper Plain",
+      "linkingNoteSlug": "zUbz83wq7djxG9xaFhceZE4",
+      "contextBlocks": [
+        "Implemented using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kim et al. - 2023 - Papeos",
+      "linkingNoteSlug": "zDEG215yevAzznYMZCvBEA",
+      "contextBlocks": [
+        "The design is implemented in the [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] via [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rachatasumrit, N., Bragg, J., Zhang, A. X., & Weld, D. S. (2022). CiteRead: Integrating Localized Citation Contexts into Scientific Paper Reading. Proceedings of the 27th International Conference on Intelligent User Interfaces, 707–719",
+      "linkingNoteSlug": "z4kayGbfikK87vCDdevq5a5",
+      "contextBlocks": [
+        "Implemented into [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] (using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]? not sure)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z67ymwJHKF1vpnH5QYELvhc"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "zLtDuZSmdcEoAMgWNcxho6Z",
+  "title": "Fine-grained task progressions as cognitive scaffolding",
+  "contentMarkdown": "# Fine-grained task progressions as cognitive scaffolding\n\nWhen engaging with a new skill or concept for the first time, it’s important to break it down into so that you can take a tractable first step. Unfortunately, that factoring process is itself quite taxing, which may interfere with the object-level material. If the concepts are sufficiently foreign, you may not be able to break it down at all.\n\nFine-grained task progressions, provided by an expert, can help create [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]. For example, if you wanted to learn to program, an expert might suggest you first copy a Processing program which says “Hello, Bob!,” then that you might alter the program to print your name instead of “Bob.” Then they might present three different next programs for you to copy and remix: e.g. animating the text across the screen, printing a message multiple times, using color. And so on…\n\nGame designers are particularly good at this (Cook, 2007). [[zPf1LNEPcGriTJYips6UP7J:::The Witness]] is a great example: each puzzle unfurls one tiny new element of an unfamiliar skill. Later puzzles introduce combinations of those skills incrementally, until finally you’ll find yourself intricately weaving a dozen different new mechanics in creative ways.\n\nConstraints are one way to construct these progressions ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]).\n\n---\n\n## References\n\nCook, D. (2007, July 19). The Chemistry of Game Design. *Gamasutra*. Retrieved from  [https://www.gamasutra.com/view/feature/129948/the*chemistry*of*game*design.php](https://www.gamasutra.com/view/feature/129948/the_chemistry_of_game_design.php) \n\nThekla, Inc. (2016). *The Witness*. Berkeley, CA.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive scaffolding",
+      "linkingNoteSlug": "zWSH2QNUsrTGP4V15JBaaEv",
+      "contextBlocks": [
+        "Authored scaffolding may be static or dynamic. Books often include static scaffolds like narrative ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]) or constraints ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). A static [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]] (like a workbook or Make Magazine) may also include carefully-authored sequences of activities ([[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Executable books emphasize understanding pre-existing code, not writing new code",
+      "linkingNoteSlug": "z97uezJ67HAt9YG1NUCuP4g",
+      "contextBlocks": [
+        "Such a book would be more like [[zEYFLQ99qFwbSswAV6NaX9T:::The Incredible Machine]] than a Rube Goldberg picture book: it might present [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]] and relevant information along the way. The reader’s doing the execution, but that execution is highly structured by the author: an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. Related: [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]. A concrete example, in design: [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Constraints as cognitive scaffolding",
+      "linkingNoteSlug": "z7TJeAJjP5FrruVXwUXheW4",
+      "contextBlocks": [
+        "Constraints are one way to construct fine-grained task progressions (see [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]), but they don’t have to be used this way. For example, an aspiring photographer might constructively spend an entire year shooting with a fixed aperture, focal length, and ISO, adjusting only the shutter speed."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "[[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]: In [[Braid]], levels are carefully sequenced and structured to (wordlessly) introduce concepts incrementally. Completing a level often requires a player to demonstrate that he understands something, so making progress in the game *is the same as* coming to understand new things."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games help players make and adapt plans",
+      "linkingNoteSlug": "z8cCUawpidfMcH7bYE67CEf",
+      "contextBlocks": [
+        "Sometimes, there’s a strict sequence of levels which must be solved in order. Making a plan is trivial; see [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deliberate practice doesn’t have to be unenjoyable",
+      "linkingNoteSlug": "zTgkGMCSgQes6NL1kCFZpEC",
+      "contextBlocks": [
+        "I practice sight reading every day by reading new music that’s roughly at the edge of my ability. It’s quite enjoyable—I’m playing music!—and it’s not repetitive at all. Can all DP activities be like this? For instance, if I’m trying to work on arpeggios of diminished chords, you could give me a sequence of different pieces which involve that move. You could even order them so that I’m first playing moody *largo* passages, and ultimately ending up with rapid *scherzo* snippets. Roughly: [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]. Notice that this contradicts [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Incredible Machine",
+      "linkingNoteSlug": "zEYFLQ99qFwbSswAV6NaX9T",
+      "contextBlocks": [
+        "The limited toolbox is sometimes used to make the levels more challenging, but it’s mostly about reducing unbounded complexity and making the level solvable at all ([[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]). The levels are sequenced to introduce each part over time, gradually involving them in increasingly elaborate combinations: [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWSH2QNUsrTGP4V15JBaaEv",
+    "zPf1LNEPcGriTJYips6UP7J",
+    "z7TJeAJjP5FrruVXwUXheW4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

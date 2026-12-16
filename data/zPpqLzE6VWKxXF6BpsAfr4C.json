@@ -1,0 +1,32 @@
+{
+  "slug": "zPpqLzE6VWKxXF6BpsAfr4C",
+  "title": "It’s hard to navigate to unlinked “neighbors” in associative note systems",
+  "contentMarkdown": "# It’s hard to navigate to unlinked “neighbors” in associative note systems\n\n[[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]], and if you follow the advice in [[z8SU3r8xyZyvwRhyDdJasJ2:::Prefer associative ontologies to hierarchical taxonomies]], you’ll find it’s easy to navigate along trails of related ideas. But if several notes are related topically, or related *through* another note, it’s difficult to navigate between them by the in-note links.\n\nOne example: if you have many small notes about techniques for solving problems in cloud systems, it may be helpful to see those “neighbor” notes when viewing a particular note. They’re not directly related, so it doesn’t make sense for them all to link to each other. You could make a “hub” note called “Solving problems in cloud systems” which contains links to all those notes, but you still wouldn’t be able to see those neighbors *from* a given note. You lose the [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]] of the backlinks section—you’d have to navigate to the “hub” note first.\n\nTwo solutions:\n\n*   “Outline notes” can create pseudo-hierarchies with order and structure by linking to many child notes. Then we need the UI to support navigating between neighbors “through” these outline notes.\n*   Tags (especially hierarchical tags) can help, but they lack authored order and structure: [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]].\n\n---\n\n## References\n\n*   [[Luka Dover - Quantum Country interview - 2019-11-19]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Prefer associative ontologies to hierarchical taxonomies",
+      "linkingNoteSlug": "z8SU3r8xyZyvwRhyDdJasJ2",
+      "contextBlocks": [
+        "One consequence of following this advice: [[zPpqLzE6VWKxXF6BpsAfr4C:::It’s hard to navigate to unlinked “neighbors” in associative note systems]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Digital note-writing systems fixate on the presentation and manipulation of individual notes, mostly ignoring inter-note sense-making",
+      "linkingNoteSlug": "zsRuFxYgckGS81tr2eiBAP",
+      "contextBlocks": [
+        "Backlinks are a weak peripheral vision, and they help, but they’re generally a way of changing the one note you have open, not an effective means of sense-making across many notes. [[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]] help: in such a listing, you can at least see snippets of many notes at once. But if you navigate among those backlinks as you make sense of the structure, you lose object permanence. Related: [[zPpqLzE6VWKxXF6BpsAfr4C:::It’s hard to navigate to unlinked “neighbors” in associative note systems]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zF8xCU4BwXwbmSyp7tmff9i",
+    "z8SU3r8xyZyvwRhyDdJasJ2",
+    "z4geAr5cERWdJPrdhU5gy3N",
+    "zojJRcfGstU2Ss6JRMzd15",
+    "Luka Dover - Quantum Country interview - 2019-11-19"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "z2Pg1CbUyvjV4jEoqmr8Xua",
+  "title": "Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle",
+  "contentMarkdown": "# Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle\n\n[[zGKqPvetpYbvbXmPmuuvfx8:::Inboxes only work if you trust how they’re drained]], and [Inbox Zero](http://www.43folders.com/izero) is one approach to ensure that they do. It lowers items’ wait times (theoretically to one day) by aggressively increasing the departure rate.\n\nIn *Getting Things Done*, David Allen suggests that you can increase your queue's departure rate by strategically deferring, delegating, or dropping tasks. “Inbox Zero” is an elaboration by Merlin Mann. It ensures that you're increasing the departure rate *enough* by processing your entire inbox down to zero items each day. This is a blunt approach, but it does ensure that the departure rate always exceeds the arrival rate.\n\n## Challenges\n\nYou have to make a decision about every item in your inbox. This is a significant cost, and it’ll only make sense to pay when inboxes are relatively small.\n\nExplicitly deferring a task imposes an emotional cost, possibly unnecessarily: “inbox zero” is only necessary if the arrival rate *always* exceeds the departure rate. If the arrival rate is variable and sometimes sits below the departure rate, you can still handle everything in a reasonable timeframe.\n\nExplicitly dropping a task is hard because [[z4xE8FBHhDo5pTvJuCBPRYC:::Software interfaces often harmfully frame destructive operations as final decisions, not contingent preferences]].\n\nMore practically speaking, Inbox Zero usually leads to deferral numbness: it’s too easy to punt a task over and over again. Allen suggests that one should periodically perform a reflective review to reconsider tasks which are repeatedly deferred, but these reviews require yet more decisions. Adherence seems to be low.\n\nWhen processing the inbox in this way, there’s also a lot of pressure to simply *do* more of these tasks, which may not be what you actually want.\n\n## Opportunities\n\nA more ideal mechanism would ensure that wait times remain tolerable, but the cycle time doesn’t necessarily have to be one day. We must also consider the number of decisions to be made. I’d rather make fewer decisions but tolerate a longer average wait time.\n\nOne possible instantiation: [[zJ5Yzvba2729XKXivBBZ91J:::Spaced repetition can lower the stakes around destructive inbox-maintenance operations]].\n\n---\n\n## References\n\nAllen, D. (2015). Getting Things Done: The Art of Stress-Free Productivity.\n[43 Folders Series: Inbox Zero | 43 Folders](http://www.43folders.com/izero)\n\nMatuschak, A. (2019, December). Taking knowledge work seriously. Presented at the Stripe Convergence, San Francisco.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "[[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]], vs. using spaced-repetition to “approximate” inbox grooming."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Inboxes only work if you trust how they’re drained",
+      "linkingNoteSlug": "zGKqPvetpYbvbXmPmuuvfx8",
+      "contextBlocks": [
+        "Sometimes we can decrease the arrival rate; see e.g. [[zL2SPWGitsD4TruNYBzSZ7s:::Beware automatic import into the reading inbox]]. Usually we must also increase the departure rate, which is hard; see e.g. [[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition can lower the stakes around destructive inbox-maintenance operations",
+      "linkingNoteSlug": "zJ5Yzvba2729XKXivBBZ91J",
+      "contextBlocks": [
+        "[[zGKqPvetpYbvbXmPmuuvfx8:::Inboxes only work if you trust how they’re drained]], but [[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]]. In large part that’s because [[z4xE8FBHhDo5pTvJuCBPRYC:::Software interfaces often harmfully frame destructive operations as final decisions, not contingent preferences]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A writing inbox for transient and incomplete notes",
+      "linkingNoteSlug": "zUP4GuzPF33dWkZPiu9N6V5",
+      "contextBlocks": [
+        "Many notes in my writing inbox end up as evergreen notes, but that’s not appropriate (or possible) for all of them. If a note doesn’t seem sufficiently interesting after a few looks, it’s best to archive or delete it. (A challenge here: [[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Executable strategy",
+      "linkingNoteSlug": "zVyJffuisLSjaDVtBtxsmSS",
+      "contextBlocks": [
+        "Cleaning the kitchen isn’t like that. Even clearing out one’s inbox isn’t like that ([[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]]). For many prosaic goals, you have **executable strategies**, which reliably achieve the goal with a predictable, manageable amount of effort. They’re a kind of metacognitive support ([[zL2zRTTRhWf1Lx4x9p2uCDt:::Metacognitive supports as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition mechanics create a sense of effortlessness",
+      "linkingNoteSlug": "zM2KVgUySDFDqAZ7MoD3oZd",
+      "contextBlocks": [
+        "This is very unlike the feeling one has when, say, maintaining an inbox, which is full of weighty decisions: [[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)",
+      "linkingNoteSlug": "zBmSSpM1WfFDehxNCBcqSZp",
+      "contextBlocks": [
+        "[[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Inboxes and attention management",
+      "linkingNoteSlug": "zShQzFXDGrA1bTMCnbM9Qud",
+      "contextBlocks": [
+        "[[z2Pg1CbUyvjV4jEoqmr8Xua:::Triage strategies for maintaining inboxes (e.g. Inbox Zero) are often too brittle]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGKqPvetpYbvbXmPmuuvfx8",
+    "z4xE8FBHhDo5pTvJuCBPRYC",
+    "zJ5Yzvba2729XKXivBBZ91J"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

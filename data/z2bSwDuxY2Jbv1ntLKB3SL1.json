@@ -1,0 +1,85 @@
+{
+  "slug": "z2bSwDuxY2Jbv1ntLKB3SL1",
+  "title": "Reading texts on computers is unpleasant",
+  "contentMarkdown": "# Reading texts on computers is unpleasant\n\n> The real growth in the adoption of e-books will happen when the traditional book is deconstructed and reconstructed (textually, behaviorally and commercially) in order to create new paradigms for storing and delivering content in electronic forms. [Carden, 2008]\n\n*   [[z9uM3R9kKGKfGowdMFWaSfH:::Continuous-scroll digital reading uncomfortably disrupts object permanence]]\n*   [[zVx3t4nDyk9tyuWQiBzsSDT:::Poor performance disrupts nonlinear reading in digital reading]]\n*   [[zJ4k4feCLspoCid7C4mzmvL:::Maintaining multiple reading positions is difficult when reading digitally]]\n*   [[zBeBbzwU8LAyi2D5jqBJpS:::Parallel reading is mostly impossible in digital reading]]\n*   [[zGsRWkonFv1KGAsWwiYA3he:::Few digital reading environments support marginal notes]]\n*   [[zMHusNNzg8DveY5HJFbh1RU:::Digital annotation is too formal]]\n*   [[zDN6nH4MHc78Tq6opuSaRmw:::Backlit displays limit computers to interiors]]\n\nThis is an important problem because [[zVBFE2LDCotxGFucwap8rRt:::Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers]] (or else we need [[z2vMujPz4bgD3BwtwbU9U9B:::Methods for bringing dynamic mediums to physical reading contexts]]).\n\nRelated but separate:\n\n*   [[z9BbAQGiGNhty2SPHSwUzKM:::Deep focus comes more easily for me when developing ideas in a paper notebook, rather than with a computer]]\n\n## References\n\nCarden, M. T. J. (2008). E-Books are not books. Proceeding of the 2008 ACM Workshop on Research Advances in Large Digital Book Repositories - BooksOnline ’08, 9. <https://doi.org/10.1145/1458412.1458416>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Silent speech interface",
+      "linkingNoteSlug": "zFNrLkCqVyTK22wRfDKDsqy",
+      "contextBlocks": [
+        "I’m excited about these systems as a possible poor man’s [[z7dxuJewoUHQZyoDMLodTGc:::Brain-computer interface]]. In the ideal case, they’d allow pervasive, unobtrusive command and textual input, and even a slow form of synthetic telepathy. More practically, they’re perhaps a way to resolve [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]] by bringing elements of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] to physical books."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "notes abstracting over many other notes, e.g. [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]], [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "E-reading popularity sharply trails all book-reading",
+      "linkingNoteSlug": "zAn6GLgoqoEtTpNQzVBK4jU",
+      "contextBlocks": [
+        "Possible cause: [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mass adoption of written media with novel cognitive supports requires mass adoption of reading on computers",
+      "linkingNoteSlug": "zVBFE2LDCotxGFucwap8rRt",
+      "contextBlocks": [
+        "Unfortunately, [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]. Maybe that’s part of why [[zAn6GLgoqoEtTpNQzVBK4jU:::E-reading popularity sharply trails all book-reading]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Methods for bringing dynamic mediums to physical reading contexts",
+      "linkingNoteSlug": "z2vMujPz4bgD3BwtwbU9U9B",
+      "contextBlocks": [
+        "One response to [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]] is to give up, to invert the problem: how to bring the properties of dynamic mediums to physical books?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Backlit displays limit computers to interiors",
+      "linkingNoteSlug": "zDN6nH4MHc78Tq6opuSaRmw",
+      "contextBlocks": [
+        "E-ink displays are an exciting alternative, but they haven’t yet been used to seriously solve this problem. Even if considered only as a reading device, the Kindle fares terribly; see: [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]. [[zY3ztn1J5d9EJ1zDD9UZC36:::reMarkable]] is one promising (but unfortunately quite handicapped) attempt."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Augmented reality and spaced repetition",
+      "linkingNoteSlug": "zJYErb52gGGzB417JYfSd7Q",
+      "contextBlocks": [
+        "Might also help with [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]—i.e. by bringing the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] into the physical world."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9uM3R9kKGKfGowdMFWaSfH",
+    "zVx3t4nDyk9tyuWQiBzsSDT",
+    "zJ4k4feCLspoCid7C4mzmvL",
+    "zBeBbzwU8LAyi2D5jqBJpS",
+    "zGsRWkonFv1KGAsWwiYA3he",
+    "zMHusNNzg8DveY5HJFbh1RU",
+    "zDN6nH4MHc78Tq6opuSaRmw",
+    "zVBFE2LDCotxGFucwap8rRt",
+    "z2vMujPz4bgD3BwtwbU9U9B",
+    "z9BbAQGiGNhty2SPHSwUzKM"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

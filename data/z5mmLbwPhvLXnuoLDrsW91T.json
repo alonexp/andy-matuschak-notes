@@ -1,0 +1,50 @@
+{
+  "slug": "z5mmLbwPhvLXnuoLDrsW91T",
+  "title": "Rationalist",
+  "contentMarkdown": "# Rationalist\n\nCommunity centered on “thinking more rationally,” often with a highly analytical, bullet-biting perspective. Key people include:\n\n*   [[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] ([[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]])\n*   [[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander]] ([[zGrsoj2hnvmB8oa8Lmv8bM1:::Slate Star Codex]])\n*   [[zNEiKePnaRxDnxBAKYP2vzt:::Robin Hanson]]\n*   [[zJSzBdrShLMXLvQ8cfHoL3k:::Julia Galef]]\n*   [[z4U4Gf7qpeMHxSMfjVRBXDG:::Nate Soares]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Slate Star Codex",
+      "linkingNoteSlug": "zGrsoj2hnvmB8oa8Lmv8bM1",
+      "contextBlocks": [
+        "Key [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] blog written by [[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander]]; now called [[z4tAmpzQbJwhQYwF8ZRGuM5:::Astral Codex Ten]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Eliezer Yudkowsky",
+      "linkingNoteSlug": "zRUxLPjCEZvWYEQCdjgxGRe",
+      "contextBlocks": [
+        "Created [[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]] and a primary instigator of the modern [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] scene. Focused on catastrophic [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Robin Hanson",
+      "linkingNoteSlug": "zNEiKePnaRxDnxBAKYP2vzt",
+      "contextBlocks": [
+        "Economist at George Mason University, colleague of [[zWcfQEgmKi495oFJbgC5hiF:::Tyler Cowen]]. His blog, Overcoming Bias, is a key locus of the [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] community."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Replacing Guilt - Soares",
+      "linkingNoteSlug": "z2EeBFS91iTHhSkdmXqhTns",
+      "contextBlocks": [
+        "Series of [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] blog posts by [[z4U4Gf7qpeMHxSMfjVRBXDG:::Nate Soares]] about [[zKAXykV6vxcnSNEpT2LfyWG:::Non-coercive productivity]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRUxLPjCEZvWYEQCdjgxGRe",
+    "zLRiYzByxCoaND1X1X9gqvM",
+    "z9hfoSKuG9186kjhyQVZYdf",
+    "zGrsoj2hnvmB8oa8Lmv8bM1",
+    "zNEiKePnaRxDnxBAKYP2vzt",
+    "zJSzBdrShLMXLvQ8cfHoL3k",
+    "z4U4Gf7qpeMHxSMfjVRBXDG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "z48eS7SdFAGjDSA2jxopLac",
+  "title": "Conor White-Sullivan",
+  "contentMarkdown": "# Conor White-Sullivan\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Backlinks can be used to implicitly define nodes in knowledge management systems",
+      "linkingNoteSlug": "zL9q21MA7ygsKVfvn6FwBMq",
+      "contextBlocks": [
+        "I first noticed this in [[z48eS7SdFAGjDSA2jxopLac:::Conor White-Sullivan]]’s behavior with [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]. He wrote about our conversations in several notes throughout his system (ephemeral daily logs, feature lists, etc). As he was doing that, he wrote certain noun phrases (e.g. my name) as links. Those nodes had no content of their own, but as he did this across several days, they began to develop an implicit definition within his system, expressed through the backlinks."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Novel user interface ideas are public goods",
+      "linkingNoteSlug": "zMikabAu6jHsU6MzpuEGXZ9",
+      "contextBlocks": [
+        "[[z48eS7SdFAGjDSA2jxopLac:::Conor White-Sullivan]] [makes](https://twitter.com/Conaw/status/1570614985814077443) a good counter-point: sure, [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] is making inroads against Adobe. But “they had to be 10x better in an underserved domain to get 1/4 stake—after 30 years!”"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

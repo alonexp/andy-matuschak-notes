@@ -1,0 +1,36 @@
+{
+  "slug": "zLRiYzByxCoaND1X1X9gqvM",
+  "title": "LessWrong",
+  "contentMarkdown": "# LessWrong\n\nIn its original incarnation, [LessWrong](https://lesswrong.com) was a group blog mostly authored by [[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] about thinking more clearly, with emphasis on topics like the AI alignment problem, life extension, and Bayesian reasoning.\n\nIn its current incarnation, it’s more like a community forum.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Rationalist",
+      "linkingNoteSlug": "z5mmLbwPhvLXnuoLDrsW91T",
+      "contextBlocks": [
+        "[[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] ([[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Eliezer Yudkowsky",
+      "linkingNoteSlug": "zRUxLPjCEZvWYEQCdjgxGRe",
+      "contextBlocks": [
+        "Created [[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]] and a primary instigator of the modern [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] scene. Focused on catastrophic [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Scout Mindset - Galef",
+      "linkingNoteSlug": "zSPWEHSL8MgsVsBEm69QJZv",
+      "contextBlocks": [
+        "I expected this to mostly be a distillation of CFAR/[[zLRiYzByxCoaND1X1X9gqvM:::LessWrong]]-style ideas for a pop audience—which it does do, and which is great. But what really interests me about Julia’s approach is that she focuses on the root causes of motivated reasoning as emotional/attitudinal, rather than cognitive. Writing about rationality often imagines that if only we could just *explain* people’s biases to them and show them some Bayesian reasoning, they’d start thinking clearly. Instead, Julia recognizes that motivated reasoning fulfills important emotional and social functions. By default, a truth-seeking mindset generally doesn’t fill those functions, so if we’d like to get people to adopt the “scout mindset,” we’ve got to address those needs head-on."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRUxLPjCEZvWYEQCdjgxGRe"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

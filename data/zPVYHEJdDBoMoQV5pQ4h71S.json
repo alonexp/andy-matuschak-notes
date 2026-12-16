@@ -1,0 +1,26 @@
+{
+  "slug": "zPVYHEJdDBoMoQV5pQ4h71S",
+  "title": "Tyranny of formality in interfaces",
+  "contentMarkdown": "# Tyranny of formality in interfaces\n\nTODO\n\n---\n\n## References\n\nShipman, F. M., & Marshall, C. C. (1999). Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems. Computer Supported Cooperative Work (CSCW), 8(4), 333–352. <https://doi.org/10.1023/A:1008716330212>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Release valves for non-linear thought may support improved linear output",
+      "linkingNoteSlug": "zDGk8tvVDD1mbTgpMMB5UGh",
+      "contextBlocks": [
+        "Linear authoring environments like word processors force the author to create bubbles of non-linearity inside their linear work, e.g. by making appendices or colored “stray notes” sections or using Google Comments. These approaches all feel strained and unnatural: [[zPVYHEJdDBoMoQV5pQ4h71S:::Tyranny of formality in interfaces]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Digital annotation is too formal",
+      "linkingNoteSlug": "zMHusNNzg8DveY5HJFbh1RU",
+      "contextBlocks": [
+        "All this is very natural in the physical world. I’ll write in a general area and use arrows to point to various phrases. I can add stickies and make scratch marks and dog-ear pages. But digitally, we have the [[zPVYHEJdDBoMoQV5pQ4h71S:::Tyranny of formality in interfaces]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

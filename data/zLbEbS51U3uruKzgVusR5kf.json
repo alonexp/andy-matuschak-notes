@@ -1,0 +1,20 @@
+{
+  "slug": "zLbEbS51U3uruKzgVusR5kf",
+  "title": "Seymour Papert - 2005 - You Can’t Think About Thinking Without Thinking About Thinking About Something",
+  "contentMarkdown": "# Seymour Papert - 2005 - You Can’t Think About Thinking Without Thinking About Thinking About Something\n\n```yaml\nreferenceArchiveUUID: \"74b3de09-8298-4b1c-b51b-c8376f7fc48e\"\nfullTitle: \"You Can’t Think About Thinking Without Thinking About Thinking About Something\"\nauthors: [\"Seymour Papert\"]\n```\n\nAt the very end of his career, [[zHZZjAusPHXwY3T3Gidiwda:::Seymour Papert]] briefly discusses the challenges of LOGO’s adoption in secondary schools. The central point is reflected in the title: people are confused about exactly what LOGO is for, and what it’s supposed to do. He claims, e.g. in another article “Teaching Children Thinking,” that the purpose of these materials is to develop general critical thinking skills. People don’t understand the relationship of the programming and the robotics to these claims. The central notion is that those topics are a medium through which analytical thinking can be explored.\n\nQ. Papert’s title “You Can’t Think About Thinking Without Thinking About Thinking About Something” is meant to address what confusion about his work?\nA. The role of robotics and programming. [☉](orbit://task/A9usE7klQqC_seVqEWGrpw)\n\nQ. Papert’s uncomfortable with others’ fixation on the robotics or programming elements of his work; what is their true role relative to his purpose?\nA. They’re a medium through which the child can explore analytical and logical thinking practices. [☉](orbit://task/KJv2vS5eTeqMv63rXSJ1SQ)\n\nYou can’t teach children “logical thinking” in a vacuum, in an abstract sense; in the same way, you can’t make “tools for thought” in an abstract sense. You have to make a tool for thinking about something in particular; likewise, you have to understand logical thinking *about* something in particular.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "Building on [[zLbEbS51U3uruKzgVusR5kf:::Seymour Papert - 2005 - You Can’t Think About Thinking Without Thinking About Thinking About Something]]: you can’t teach children “logical thinking” in a vacuum, in an abstract sense; in the same way, you can’t make “tools for thought” in an abstract sense. You have to make a tool for thinking about something in particular; likewise, you have to understand logical thinking *about* something in particular."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zHZZjAusPHXwY3T3Gidiwda"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

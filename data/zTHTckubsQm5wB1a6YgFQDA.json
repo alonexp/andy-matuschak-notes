@@ -1,0 +1,18 @@
+{
+  "slug": "zTHTckubsQm5wB1a6YgFQDA",
+  "title": "Emacs org-mode",
+  "contentMarkdown": "# Emacs org-mode\n\n# Emacs org-mode\n\n# Emacs org-mode\n\n# Emacs org-mode\n\n# Emacs org-mode\n\n# Emacs org-mode\n\nEmacs org-mode \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Decorated plaintext",
+      "linkingNoteSlug": "z2ibKZrbqX6TyxBri7t4rEp",
+      "contextBlocks": [
+        "[[zTHTckubsQm5wB1a6YgFQDA:::Emacs org-mode]] is perhaps the original, treating plaintext documents like outlines and adding (simplistic) UI affordances for task lists, timers, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

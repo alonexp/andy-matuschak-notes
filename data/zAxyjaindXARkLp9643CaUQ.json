@@ -1,0 +1,11 @@
+{
+  "slug": "zAxyjaindXARkLp9643CaUQ",
+  "title": "Software design as \"dual\" of siloed app approach",
+  "contentMarkdown": "# Software design as \"dual\" of siloed app approach\n\nSoftware design as \"dual\" of siloed app approach\n\n*   [[z8SJfaDYKU4mtqkzdfDtM8V:::Cloud software architectures encourage user data siloing]]\n*   Contemporary applications must add features to enable functionality (contra Cathedral and the Bazaar)\n    *   Unix pipes allow small programs to be composed in unexpected ways\n*   Cloud software traps users (meh)\n*   To solve a marginal problem with cloud software, you must also solve all of the prerequisites, because you can’t have dependencies\n*   Dual of graphs; nouns to verbs; etc\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z8SJfaDYKU4mtqkzdfDtM8V"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "zTDjZQbKAT9pALtsk2HfePx",
+  "title": "Taxonomy of note types",
+  "contentMarkdown": "# Taxonomy of note types\n\n==TODO: flesh this out; write a note for each note type; etc==\n\nFor me, the practice of writing and revising notes is, at its core, about trying to move up the following rough ladder:\n\n*   Ephemeral scratchings in [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]]\n*   Prompts and incomplete notes in writing inbox ([[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]), which are meant to possibly become [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. These prompts may accumulate writing over time via spaced repetition (see [[zSK4LyrCbG9zDrdCWmcovUW:::Spaced repetition may be a helpful tool to incrementally develop inklings]])\n*   [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], in increasingly complex stages of development:\n    *   stubs implicitly defined through backlinks ([[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]); e.g. [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]], [[zG91aqpyGEiy8McMHAW7juq:::Audiobooks]]\n    *   simple definitions for terms of art, little of my own added; e.g. [[zMQK1sFXWbVMbSQAsjSTUvm:::Span of absolute judgment]], [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]]\n    *   [[zRxv4aMPUXowy5bPAiKPJEy:::Bridge notes narrowly relate two adjacent terms]]\n    *   precise, narrow declarative notes ([[zLhoRUyjKU665EY16u4XXJy:::Prefer note titles with complete phrases to sharpen claims]]); e.g. [[z86ZRZ5s5ykUzGD8v8d33ro:::Human channel capacity increases with stimulus dimensionality]]\n    *   sometimes these are framed as questions, when evidence is too inconclusive to frame sharply; e.g. [[z3CX38AdFzNGcujEwctVj5X:::To what extent is exceptional ability heritable?]], [[zMPNEnSC5ihp5MNMdxNJNdJ:::To what extent can application prompts supplant recall prompts in the mnemonic medium?]]\n    *   higher-level APIs ([[zDh1yhNFQNxDEre12B4zd8k:::Evergreen note titles are like APIs]])\n    *   notes abstracting over many other notes, e.g. [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]], [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]]\n    *   personal terms of art, e.g. [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]\n*   “Outline notes”, e.g. [[zGSGS1UHDogPKtvZB5hdT2A:::§Enabling environments, games, and the Primer]]\n\nNote types outside this ladder:\n\n*   Proper noun notes\n    *   “Literature notes”, titled after a single work and meant primarily as linkages to other more durable notes, and as targets for backlinks. I write these roughly as “outline notes,” except for someone else’s ideas. For example: [[zNCrrN6aGXeuiVXgnoiT7ND:::Miller - The magical number seven, plus or minus two]]\n    *   Likewise, but less commonly, I also have “person notes” (e.g. [[zLXY8Ru3EzeKyjhqoYgCJD7:::Anand Agarawala]]) and “business notes” (e.g. [[zQ2vjssuHu3869yDHpTmYbm:::Confluent]])\n    *   These note types are weakly evergreen. I may add to them over time, but because they aren’t concept-oriented ([[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]), they’re not as useful to build on as an evergreen note. Non-trivial writing about proper nouns typically gets factored into separate evergreen notes which can be used in multiple places.\n    *   “Log” notes, which accumulate ephemeral observations about a specific practice, system, or project over time. They’re akin to a [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], but sliced by some topic of interest rather than by date. e.g. [[Log: personal mnemonic medium]]\n    *   With better transclusion or support for [[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]], such notes could be written directly in one’s [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], and “log” notes could be defined as a query over such notes.\n\nTactically speaking, I usually denote a note’s “type” with a tag.\n\nDon’t over-obsess or over-formalize this stuff. Remember: [[zAf4oNSV9qB38ncSvYEZGAb:::“Better note-taking” misses the point; what matters is “better thinking”]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes",
+      "linkingNoteSlug": "z5E5QawiXCMbtNtupvxeoEX",
+      "contextBlocks": [
+        "[[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "More generally, my approach uses a broader [[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]] which describes a hierarchy and methodology for capturing ideas very early and incrementally developing clusters of notes into increasingly higher-level representations. By contrast, Zettels are mostly meant to represent a few “middle” levels of this hierarchy."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer note titles with complete phrases to sharpen claims",
+      "linkingNoteSlug": "zLhoRUyjKU665EY16u4XXJy",
+      "contextBlocks": [
+        "For more, see [[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Daily working log",
+      "linkingNoteSlug": "zXRs9fj5BuX5FmrQzPxqWUs",
+      "contextBlocks": [
+        "In the [[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]], this is the lowest-fidelity layer, ephemeral by design. But as scratch thoughts look like they might have legs, they get extracted into a note in my writing inbox ([[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]). Sometimes I’ll use the daily working log as a drafting space, and I can extract sections roughly-as-is into [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]].",
+        "I feel a natural pressure to extract anything which wants to “outlive the day”—to move up the [[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXRs9fj5BuX5FmrQzPxqWUs",
+    "zUP4GuzPF33dWkZPiu9N6V5",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zSK4LyrCbG9zDrdCWmcovUW",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zL9q21MA7ygsKVfvn6FwBMq",
+    "zGKtrhpZ3hS8bw8UGL8hMTP",
+    "zG91aqpyGEiy8McMHAW7juq",
+    "zMQK1sFXWbVMbSQAsjSTUvm",
+    "z4KScVkQCD2XmVwvSDUbZtn",
+    "zRxv4aMPUXowy5bPAiKPJEy",
+    "zLhoRUyjKU665EY16u4XXJy",
+    "z86ZRZ5s5ykUzGD8v8d33ro",
+    "z3CX38AdFzNGcujEwctVj5X",
+    "zMPNEnSC5ihp5MNMdxNJNdJ",
+    "zDh1yhNFQNxDEre12B4zd8k",
+    "zUVBJdPc4kBud5fsLmPFpbw",
+    "z2bSwDuxY2Jbv1ntLKB3SL1",
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "zGSGS1UHDogPKtvZB5hdT2A",
+    "zNCrrN6aGXeuiVXgnoiT7ND",
+    "zLXY8Ru3EzeKyjhqoYgCJD7",
+    "zQ2vjssuHu3869yDHpTmYbm",
+    "z2hQEhqWkdRLL9JUwfawZZx",
+    "zXRs9fj5BuX5FmrQzPxqWUs",
+    "Log: personal mnemonic medium",
+    "zQtMfVrh8x4paaZv7MTp1Em",
+    "zXRs9fj5BuX5FmrQzPxqWUs",
+    "zAf4oNSV9qB38ncSvYEZGAb"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

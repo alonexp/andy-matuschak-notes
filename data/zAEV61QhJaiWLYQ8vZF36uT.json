@@ -1,0 +1,22 @@
+{
+  "slug": "zAEV61QhJaiWLYQ8vZF36uT",
+  "title": "To what extent does spaced repetition memory system practice constitute deliberate practice?",
+  "contentMarkdown": "# To what extent does spaced repetition memory system practice constitute deliberate practice?\n\nDo the review sessions of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] constitute [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]]?\n\n*   Ways in which it is:\n    *   It’s explicitly about improving performance; it’s not inherently enjoyable\n    *   The exponential backoffs approximate focusing on your weaknesses\n*   Ways in which it’s not:\n    *   Monitoring only approximates what an expert coach would do\n    *   It’s typically not all that effortful, per-se—feels more automatic. You know it or you don’t. Doesn’t really feel like challenging homeostasis: [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zAEV61QhJaiWLYQ8vZF36uT:::To what extent does spaced repetition memory system practice constitute deliberate practice?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zTkRoDEXnMQqwb6uDxyA8Us",
+    "zV6BU6otjQF7BPeJkskyoaT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

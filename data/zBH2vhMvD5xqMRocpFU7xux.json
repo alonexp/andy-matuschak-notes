@@ -1,0 +1,31 @@
+{
+  "slug": "zBH2vhMvD5xqMRocpFU7xux",
+  "title": "People underrate the importance of memory because of bad experiences with rote memorization in school",
+  "contentMarkdown": "# People underrate the importance of memory because of bad experiences with rote memorization in school\n\n[[zDxwRLcf5pn3crwNN2EqSYM:::Deep understanding requires detailed knowledge of fundamentals]], but [[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]. In many cases, this seems to be an unfortunate casualty of meaningless rote memorization in school: those experiences felt unpleasant and useless, so memory in general must be unpleasant and useless. But when pursued in support of authentic curiosity or meaningful pursuit, memorization can be both rewarding and enabling. \n\nRelatedly, these experiences leave people thinking of memorization as something burdensome, so their sense of where it’s useful to apply is quite narrow. But [[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]].\n\nSee also [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]] for more on the anti-educationalist angle of this note.\n\n---\n\nQ. What false generalization do many people make from their negative experiences with rote memorization in school?\nA. Memory must be unpleasant and unimportant to things that matter. [☉](orbit://task/XSSUZRwmUMS73pE1jbI7yA)\n\nQ. How do school-age experiences often lead to a general aversion to memorization?\nA. Rote memorization in school is often both unpleasant and meaningless. [☉](orbit://task/gH3WGc5qSOyYiA83iuFKVQ)\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019, October 0). *How can we develop transformative tools for thought?* <https://numinous.productions/ttft>\n\n> So, does all this mean we’re fans of rote memory, the kind of forced memorization common schools? Of course not. What we do believe is that many people’s dislike of rote memorization has led them to a generalized dislike of memory, and consequently to underrate the role it plays in cognition. Memory is, in fact, a central part of cognition. But the right response to this is not immense amounts of dreary rote memorization. Rather, it’s to use good tools and good judgment to memorize what truly matters.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zBH2vhMvD5xqMRocpFU7xux:::People underrate the importance of memory because of bad experiences with rote memorization in school]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many people view memory as unimportant to deep creative work",
+      "linkingNoteSlug": "z3R2EmEqQz6CVZifHWYMB7B",
+      "contextBlocks": [
+        "[[zBH2vhMvD5xqMRocpFU7xux:::People underrate the importance of memory because of bad experiences with rote memorization in school]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDxwRLcf5pn3crwNN2EqSYM",
+    "z3R2EmEqQz6CVZifHWYMB7B",
+    "z4ipbCkPaf5wwDkpgqUFgTg",
+    "z2pjEUvJy7Ge6yDaBo66zEu"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

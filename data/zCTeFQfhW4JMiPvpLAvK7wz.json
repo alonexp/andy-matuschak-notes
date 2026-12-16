@@ -1,0 +1,26 @@
+{
+  "slug": "zCTeFQfhW4JMiPvpLAvK7wz",
+  "title": "Ethereum",
+  "contentMarkdown": "# Ethereum\n\n1 {Wei} = {10^-18} ETH [☉](orbit://task/unfJFfGnSvu8B3K9O65Gmw)\n\n1 {Gwei} = {10^-9} ETH [☉](orbit://task/8IyboPY3QzyhqHoOGOiwDg)\n\nWei are named after {Wei Dai}, who invented {B-money}, a precursor to Bitcoin. [☉](orbit://task/Khb7lwwIRRKvjFtg45y6vw)\n\nQ. How are tokens transferred?\nA. The token contract itself has a table mapping addresses to balances. [☉](orbit://task/dsRgyL1uQ5KF1_J5oRSjhw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Vitalik Buterin",
+      "linkingNoteSlug": "zDiSJ3LS2ESqC9L9o3a2XbD",
+      "contextBlocks": [
+        "Inventor of [[zCTeFQfhW4JMiPvpLAvK7wz:::Ethereum]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Retroactive public goods funding",
+      "linkingNoteSlug": "zGxVf7sRgT7B4wRUcXhmJfJ",
+      "contextBlocks": [
+        "Programs like [[z4K9PDXjy4z5Sa9KkJdKY4f:::Quadratic funding of public goods]] attempt to distribute funds for [[zHwa2Zz9K8Bmq57xnCdZ2Gn:::Public good]] projects according to people’s estimates of how valuable the project will be. But people are often much more sure in hindsight how valuable a project was. So Optimism (an [[zCTeFQfhW4JMiPvpLAvK7wz:::Ethereum]]-centric company) and [[zDiSJ3LS2ESqC9L9o3a2XbD:::Vitalik Buterin]] propose that retroactive public goods funding, in which a “Results Oracle” commits to rewarding projects recognized to have delivered value."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

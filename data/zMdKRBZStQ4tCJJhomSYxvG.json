@@ -1,0 +1,70 @@
+{
+  "slug": "zMdKRBZStQ4tCJJhomSYxvG",
+  "title": "Tacit knowledge",
+  "contentMarkdown": "# Tacit knowledge\n\nTerm originated by Michael Polanyi.\n\nSee e.g. [[z5wZoGy72FafNGd1AHgtghs:::The Reflective Practitioner - Donald Schön]].\n\nOften discussed together with [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]].\n\n## To read\n\n*   ShadowBox\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deschooling Society - Ivan Illich",
+      "linkingNoteSlug": "z3M21hHKkoGYbU3S8bcYBH3",
+      "contextBlocks": [
+        "Related: Illich writes, “For most widely shared skills, a person who demonstrates the skill is the only human resource we ever need or get.” This seems to work for [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]], albeit slowly and imperfectly. When and in what ways is more necessary?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive apprenticeship",
+      "linkingNoteSlug": "zQgeXp15RWkzyiUv9WQsLtA",
+      "contextBlocks": [
+        "Concept proposed by Allan Collins, [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], and Susan Newman in the late 80’s. Heavily influenced by [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], the authors propose to solve [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] and to help students acquire the [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]] involved in real practice by using techniques of [[z8aBPhjq7R6o8cwVNjzfDdr:::Apprenticeship]] in cognitive domains (math, reading, writing)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Reflective Practitioner - Donald Schön",
+      "linkingNoteSlug": "z5wZoGy72FafNGd1AHgtghs",
+      "contextBlocks": [
+        "Q. How does Schön’s understanding of professional expertise differ from the idea of [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]] introduced by Polanyi?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Could streaming help convey tacit knowledge?",
+      "linkingNoteSlug": "z3kjeq9MUehXyKwhZn7EshT",
+      "contextBlocks": [
+        "Are the troubles of [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]] exacerbated in the streaming format, relative to real apprenticeship? One obvious difference is hi-fi interactivity. When I worked with more experienced designers, I’d pepper them with questions. Sometimes that’d make their instincts explicit."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Gary Klein",
+      "linkingNoteSlug": "zPYJQYKJ38X8VTLFmWFSpjf",
+      "contextBlocks": [
+        "Seeing What Others Don’t, naturalistic decision making, [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]]…"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Domains involving tacit knowledge often rely on apprenticeship",
+      "linkingNoteSlug": "z8rFWKYKJHryb89TGGG7V4F",
+      "contextBlocks": [
+        "You can learn lots of skills by watching YouTube explainer videos, or by reading a book. But it’s hard to learn how to be a good researcher or a good designer. And so on. One key reason seems to be that these domains involve a lot of [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]]. Such domains tend to have a strong tradition of apprenticeship or mentorship. And it’s often very difficult to learn the skills of the trade without that avenue."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Drosos & Guo - 2021 - Streamers Teaching Programming, Art, and Gaming",
+      "linkingNoteSlug": "zAPeEKEdVqv6QoZdC2W189k",
+      "contextBlocks": [
+        "And a few barriers of [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]]:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5wZoGy72FafNGd1AHgtghs",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zWceTLNTjH3DQ7iVpy38ocq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

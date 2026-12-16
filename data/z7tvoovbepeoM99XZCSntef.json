@@ -1,0 +1,26 @@
+{
+  "slug": "z7tvoovbepeoM99XZCSntef",
+  "title": "Substantive examples of the mnemonic medium",
+  "contentMarkdown": "# Substantive examples of the mnemonic medium\n\n*   [Quantum Country](https://quantum.country)\n*   Written with [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]:\n    *   [How to write good prompts](https://andymatuschak.org/prompts/) by me\n    *   [Maps, the territory, and meta-rationality](https://metarationality.com/maps-and-territory) by [[z83F29TWgrsqBb531bdQRFS:::David Chapman]]\n    *   [Was Planck right? The effects of aging on the productivity of scientists](https://nintil.com/age-and-science/) by [[Jose Luis Ricon Fernandez de la Puente]]\n    *   (XXX’s undergrad microeconomics course, private)\n    *   (XXX’s undergrad linear circuit theory course, private)\n*   Using systems created by other people:\n    *   [Dawnguide](https://dawnguide.com/home) by Mispy (purpose-built implementation)\n    *   [[zB2cf1tzHqvLRg5Px4rBNbq:::Soren Bjornstad]]’s upcoming TiddlyWiki book (new TiddlyWiki-centric implementation)\n    *   [[zMEdfuUnanJcbi5TKxybiPs:::Thought Saver]]\n    *   <https://www.lesswrong.com/posts/JgBBuDf5uZHmpEMDs/how-you-can-gain-self-control-without-self-control>\n\n## Further afield\n\n[[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] is related, in that it’s an example of a communications medium with embedded spaced repetition functions, but it’s much more different from the rest of these than any are from each other.\n\n[[zDr94hP6bG3jJYrdYy8B5hx:::Chessable MoveTrainer]] is likewise an integrated instructional medium and spaced repetition system, adapted from chess training texts.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "It was first used in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. I’m now working to expand its scope considerably in [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]. (see more [[z7tvoovbepeoM99XZCSntef:::Substantive examples of the mnemonic medium]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDRdgSZguFsSj49gtbf1dJg",
+    "z83F29TWgrsqBb531bdQRFS",
+    "Jose Luis Ricon Fernandez de la Puente",
+    "zB2cf1tzHqvLRg5Px4rBNbq",
+    "zMEdfuUnanJcbi5TKxybiPs",
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "zDr94hP6bG3jJYrdYy8B5hx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

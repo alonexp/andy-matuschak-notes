@@ -1,0 +1,26 @@
+{
+  "slug": "zTPaMDGyScBfMwivhhBxnfA",
+  "title": "Christopher Alexander",
+  "contentMarkdown": "# Christopher Alexander\n\nArchitect and author, often cited in engineering and design.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Brooks - 1977 - computer \"scientist\" as toolsmith",
+      "linkingNoteSlug": "z435zhcckw5vv4gfxyURGBA",
+      "contextBlocks": [
+        "One very interesting claim, via [[zTPaMDGyScBfMwivhhBxnfA:::Christopher Alexander]]: “the only way to achieve good fit between any design and its requirements is {to find misfits and remove them}; there is no {direct way to derive form from requirement}. Good fit is {the absence of all possible misfits}.” [☉](orbit://task/f9Vw_g7xQLOFiniYL8SlZg)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pattern language",
+      "linkingNoteSlug": "zPNnZCb1vC2dKQHYFBFjGJM",
+      "contextBlocks": [
+        "after [[zTPaMDGyScBfMwivhhBxnfA:::Christopher Alexander]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

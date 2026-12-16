@@ -1,0 +1,20 @@
+{
+  "slug": "zDRCscv31zg2GBcWc8FDPuT",
+  "title": "Can humanity live with a misaligned ASI?",
+  "contentMarkdown": "# Can humanity live with a misaligned ASI?\n\nSay that we get lucky and get a slow take-off, but we don’t figure out alignment very quickly, either. Can we learn how to live with the [[z9paiurgKkNxYEXXH8PU8E4:::AI misalignment risk]] posed by this nascent super intelligence?\n\nKevin Lacker [argues](https://lacker.io/ai/2023/04/03/on-the-impossibility-of-ai-alignment.html) that we can, because:\n\n*   corporations and governments are already smarter and more powerful than individuals\n    *   Sort of? This doesn’t really match the sort of concerns I have about ASI\n*   we can incentivize them to compete\n    *   I don’t see any particular reason why the balance of power this will create should necessarily benefit us or avoid our destruction.\n*   we can define some rules, like “no violence”\n    *   This seems very difficult in practice; that was the whole point of the stories in “I, Robot”.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI misalignment risk",
+      "linkingNoteSlug": "z9paiurgKkNxYEXXH8PU8E4",
+      "contextBlocks": [
+        "[[zDRCscv31zg2GBcWc8FDPuT:::Can humanity live with a misaligned ASI?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9paiurgKkNxYEXXH8PU8E4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

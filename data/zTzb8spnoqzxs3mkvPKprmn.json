@@ -1,0 +1,120 @@
+{
+  "slug": "zTzb8spnoqzxs3mkvPKprmn",
+  "title": "Mnemonic medium prompts are interleaved into the reading experience",
+  "contentMarkdown": "# Mnemonic medium prompts are interleaved into the reading experience\n\nA [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]]-style implementation of the idea described in [[zPkuLaEFFPqkcWpLcPzbW6i:::The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing]] would deliver the prompts separately from the text itself. For instance, perhaps you read a text, and then some days later you’re quizzed on its contents. Or perhaps the prompts are supplied at the end of an article, after you’ve read it at all. Our design for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] differs from these approaches by interleaving the prompts into the reading experience at a finer granularity.\n\nSome consequences (potential, intended, observed):\n\n*   More broadly, [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]. We didn’t do anything to test this in QC.\n*   [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]\n*   [[z58xEZ2ojjRjm1sMcih4bfQ:::Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly]]\n*   [[The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts/Interleaved practice may help anchor the prompts in the narrative]]\n*   [[zLZ3jitQiJenfFnnb33vNKo:::Mnemonic medium prompts signal what the author finds important]]\n*   [[zWDbxJ2Ffc2EtFqvXMZEkte:::Interleaved mnemonic medium prompts promote a feeling of safety]]\n*   [[zK3NFrSoD22JaVYdBe5CbmE:::Mnemonic medium review sets create natural breaks in the reading experience]]\n*   Offers a more natural opportunity for [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]]\n\nA dependency of this design decision: [[zCfJ4TfWWa24aKoRS7dpNc5:::The mnemonic medium’s design relies on light-weight prompts]].\n\nSome questions:\n\n*   [[How should mnemonic medium review sets be spaced in the text?]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adjunct questions",
+      "linkingNoteSlug": "zSoTbuyrXFnDHibaSeEzPRx",
+      "contextBlocks": [
+        "[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may push readers to read more slowly and attentively",
+      "linkingNoteSlug": "z5aepnaCuu6XiPqB4LgBDkH",
+      "contextBlocks": [
+        "In interviews, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers have variously told us that the embedded [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]) push them to read more carefully, or that the questions help them notice when their focus isn’t sharp (see also [[z58xEZ2ojjRjm1sMcih4bfQ:::Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly]]). Leaving aside the direct effect of the prompts on memory, the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s questions may simply help readers slow down and pay attention when they read. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], so this effect may produce deeper understanding. Or more simply, it may promote basic reading comprehension ([[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts",
+      "linkingNoteSlug": "z8e98xn7t5QNHr5cf8oqjbJ",
+      "contextBlocks": [
+        "But these designs also de-emphasize interleaved review ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]), focusing on the task of helping readers save prompts they find interesting to review later. I worry that the interleaved review may actually be quite important to the effect described in this note. Without it, the prompts saved while reading may feel atomized, similar to those in downloadable SRS decks: [[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium supplies expert-authored prompts to remove the burden of prompt-writing",
+      "linkingNoteSlug": "zPkuLaEFFPqkcWpLcPzbW6i",
+      "contextBlocks": [
+        "Note also that these prompts don’t appear in isolation: [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer “memory system” to “spaced repetition system”",
+      "linkingNoteSlug": "zKa9YkyLmK8ynFKCWZBDBpk",
+      "contextBlocks": [
+        "[[Michael Nielsen]] points out (e.g. in [[z6yDMhNY6M7tp6UtnRBhe6G:::How to make memory systems widespread? - Michael Nielsen]]) that [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] inappropriately emphasizes one specific mechanism. The exciting prospect is for memory systems (and, indeed, *practice* systems—[[zUdBBp4QwMGcUujgfbyBZcC:::Perhaps “practice systems”, not “memory systems”]]) in general. Spaced repetition is one idea (well—really—several) of many which will be important in creating powerful such systems. For example, different methods of encoding of ideas into [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] prompts likely have more impact than details of spacing. The feeling of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is substantially defined by initial review—[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]] (i.e. no spacing, no repetition!)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension questions are unpleasant",
+      "linkingNoteSlug": "zVKwVczp4nEAKPWqfS1BqMi",
+      "contextBlocks": [
+        "See also some very interesting comments in [[zG29usta2L9LLjkVbnvCzcV:::Lessons learned from applying the mnemonic medium to non-technical texts]]; e.g. “reminds me of school homework”; “answering prompts is a very cold, grey thing to do.” My instinct is that these impressions are especially tied to [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts signal what the author finds important",
+      "linkingNoteSlug": "zLZ3jitQiJenfFnnb33vNKo",
+      "contextBlocks": [
+        "[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]], not just supplied afterwards. One way this changes the reading experience is that it gives the author an opportunity to emphasize the details they find most important. This subtly pushes me to pay more attention to certain details, and gives me permission to pay less attention to others. It may also cause me to re-read if I felt I didn’t grasp the angle emphasized in the prompts. (See also: [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly",
+      "linkingNoteSlug": "z58xEZ2ojjRjm1sMcih4bfQ",
+      "contextBlocks": [
+        "The [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] embedded into the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] do double duty. They’re primarily written as [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts, meant to be practiced repeatedly to reinforce long-term memory. But because [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]], they also function as reading comprehension checks. Many readers told us that they finished reading a section, started the embedded review, and then discovered that they had no idea what some of the questions or answers were talking about. This feedback caused them to re-read the relevant section."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons are quite short",
+      "linkingNoteSlug": "zLnMMGiCT6xDjMfMurTzKjs",
+      "contextBlocks": [
+        "Some of the impacts described in [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium’s design relies on light-weight prompts",
+      "linkingNoteSlug": "zCfJ4TfWWa24aKoRS7dpNc5",
+      "contextBlocks": [
+        "But because the mnemonic medium’s questions are lightweight, we can interleave them every few hundred words in [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. We were concerned about the disruption this might cause to the reading experience, so we interviewed readers extensively about prompt timing. No readers reported finding the review sets disruptive or annoying. Instead, we’ve found a number of positive effects; see [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]] for more discussion."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium review sets create natural breaks in the reading experience",
+      "linkingNoteSlug": "zK3NFrSoD22JaVYdBe5CbmE",
+      "contextBlocks": [
+        "[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]; one thing I notice as a reader is that the review sets feel like a welcome exhalation. This is partially because I know they’ll help me make sure I’m understanding the piece ([[zWDbxJ2Ffc2EtFqvXMZEkte:::Interleaved mnemonic medium prompts promote a feeling of safety]]), but it’s also in part because it creates a change in the texture of the experience. It breaks up a long block of text, lets me switch from “trying to understand new stuff” to “reviewing old stuff.”"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNeYdw8ag4qijewtZ3BEc9J",
+    "zPkuLaEFFPqkcWpLcPzbW6i",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z4m9Gat7zi9YUmZzQRR7pwt",
+    "z5aepnaCuu6XiPqB4LgBDkH",
+    "z58xEZ2ojjRjm1sMcih4bfQ",
+    "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts/Interleaved practice may help anchor the prompts in the narrative",
+    "zLZ3jitQiJenfFnnb33vNKo",
+    "zWDbxJ2Ffc2EtFqvXMZEkte",
+    "zK3NFrSoD22JaVYdBe5CbmE",
+    "z8kPkXQZ3wVR5DfJ79uhnuz",
+    "zCfJ4TfWWa24aKoRS7dpNc5",
+    "How should mnemonic medium review sets be spaced in the text?"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

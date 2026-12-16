@@ -1,0 +1,20 @@
+{
+  "slug": "zDFYqgNK4VArEm2sXBPitGR",
+  "title": "Argdown",
+  "contentMarkdown": "# Argdown\n\nMarkdown syntax which can produce [[zBLuc3gMaM6VqcxRkqrjoUw:::Argument maps]].\n\ne.g. for input ([snippet](https://github.com/christianvoigt/argdown/blob/master/examples/state-censorship.argdown)):\n\n    /*\n    Arguments of the debate\n    */\n\n    <Argument from Freedom of Speech>: Censorship is wrong in \n    principle. In a free and civilized society, everyone must \n    be free to express herself. #con {source: \"C1a\"}\n\n    (1) [Absolute Freedom of Speech]\n    (2) Censorship violates freedom of speech.\n    (3) Whatever violates an absolute right, is itself wrong in \n    principle.\n    --\n    Specification, Modus ponens {uses: [1,2,3]}\n    --\n    (4) Censorship is wrong in principle.\n        -> [Censorship]\n\n\n    <No-Harm trumps Freedom-of-Speech>: Freedom of speech \n    ceases to be a right when it causes harm to others. \n    Therefore freedom of speech is never an absolute right but \n    an aspiration. #pro {source: \"P1a\"}\n\n    (1) Sometimes, free speech causes serious harms to others.\n    (2) Whatever causes serious harms to others is not \n    permissible.\n    (3) If freedom of speech is sometimes not permissible, then \n    freedom of speech is not an absolute right.\n    ----\n    (4) Freedom of speech is not an absolute right.\n        -> [Absolute Freedom of Speech]\n\n… renders …\n\n![](BearImages/6335B2C7-A386-4A45-B500-D6246FA2D732/FBF6C9D5-E2FE-4800-BB64-ED82F51FB7FB.png)\n\nPart of what I find interesting about it is that it permits a non-linear format of writing through references.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Argument maps",
+      "linkingNoteSlug": "zBLuc3gMaM6VqcxRkqrjoUw",
+      "contextBlocks": [
+        "[[zDFYqgNK4VArEm2sXBPitGR:::Argdown]] is a modified Markdown syntax which can render argument maps"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBLuc3gMaM6VqcxRkqrjoUw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

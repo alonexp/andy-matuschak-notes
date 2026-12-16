@@ -1,0 +1,47 @@
+{
+  "slug": "zLgARWxc2xbGQP7LC3s1CSe",
+  "title": "The mnemonic medium is particularly valuable for platform knowledge",
+  "contentMarkdown": "# The mnemonic medium is particularly valuable for platform knowledge\n\nWe don’t yet understand how different types of content fare in the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]. But one genre which seems to particularly benefit from this medium is “platform knowledge.” That is, foundational material which you can use for lots of subsequent activity, like [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]]. The overhead of the memory system is more likely to be worth paying in such contexts.\n\nIn some domains, it may actually not be possible to learn more complex  ideas without significant fluency with some platform knowledge: [[z7JRyqSwVbW2a8U44w2RkR6:::Complex ideas may be hard to learn in part because their components overflow working memory]].\n\nIn other domains, like in climate science, a small amount of platform knowledge allows people to think with models instead of intuition.\n\nWhat’s more: [[zC8h6icPbRD6EEw7iTAiAz6:::Platform knowledge helps non-practitioners amplify good ideas]]\n\n---\n\nQ. Why is Quantum Country an example of high-leverage material to learn with the mnemonic medium?\nA. It’s “platform knowledge”: lots of other material depends on it. [☉](orbit://task/SDjGJMv7Wk6gnC63xSHSfg)\n\nQ. Why is platform knowledge a particularly valuable use for the mnemonic medium?\nA. The added “cost” of studying is more amply repaid. [☉](orbit://task/Xqsc2Lg9UXO8KBUAug5N0g)\n\nQ. Why might a typical blog post offer a poor cost/benefit trade when written in the mnemonic medium?\nA. Most blog posts aren’t “platform knowledge”: the reader doesn’t meaningfully build on that knowledge. [☉](orbit://task/qSiMy6qCRbqHaGxyriEDRw)\n\n---\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "How might the mnemonic medium enable readers in genres outside platform knowledge?",
+      "linkingNoteSlug": "z6eSdsLVZLGWuR7m3WQGgAY",
+      "contextBlocks": [
+        "[[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]], but we suspect it can help readers connect more deeply to material in other genres, like:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What if the mnemonic medium were reframed as a means to engage more deeply with a text?",
+      "linkingNoteSlug": "zSKTbk3MzrCU4Dv9nFUrqS7",
+      "contextBlocks": [
+        "The [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] encodes—in its name, even—its focus on helping readers build detailed memory of what they read. This is clearly quite helpful for platform knowledge ([[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]]), but detailed memory usually isn’t the primary goal for other genres of writing."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might the mnemonic medium adapt to readers’ differing backgrounds and goals?",
+      "linkingNoteSlug": "z3BAzmUnG7hvAmfhKytuCWF",
+      "contextBlocks": [
+        "[[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] assumes that you’ll answer every question. This is a reasonable assumption for an introductory text focusing on platform knowledge: the vast majority of readers will either already know all the material or will need to know basically all of it ([[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]]). But this assumption won’t work in many other contexts. Future iterations of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] will need to become more flexible: [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What might constitute canonical uses of the mnemonic medium?",
+      "linkingNoteSlug": "zGi5kDHJWeKAi2QdPQpNasj",
+      "contextBlocks": [
+        "One important category is concentrated sources of platform knowledge which many people struggle to acquire ([[zLgARWxc2xbGQP7LC3s1CSe:::The mnemonic medium is particularly valuable for platform knowledge]]). For example:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "z7JRyqSwVbW2a8U44w2RkR6",
+    "zC8h6icPbRD6EEw7iTAiAz6"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

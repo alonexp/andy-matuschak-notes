@@ -1,0 +1,28 @@
+{
+  "slug": "zDqGVfpruc2PHU1ffPG3epp",
+  "title": "Hypertext books",
+  "contentMarkdown": "# Hypertext books\n\nCollecting a list of books which are “written in” [[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]]:\n\n*   [Lean Logic](https://leanlogic.online) by David Fleming\n    *   n.b. written as a (strange) physical book, then translated into hypertext form\n*   A list from James Yu:  [Hyperliterature](https://jamesyu.org/hyperliterature/)\n*   “GrayMatters” by Noah Wardrup-Fruin (via Pad++)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Hypertext",
+      "linkingNoteSlug": "zSzTnYqKsHgyS8ExW92gUpU",
+      "contextBlocks": [
+        "[[zDqGVfpruc2PHU1ffPG3epp:::Hypertext books]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Stretchtext",
+      "linkingNoteSlug": "zPLUdgxrXo5z24ccuyz8YQ4",
+      "contextBlocks": [
+        "[[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]’s suggestion that perhaps we could create an environment in which readers can control the depth or level-of-detail of a written work. Typically implemented as part of [[zDqGVfpruc2PHU1ffPG3epp:::Hypertext books]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSzTnYqKsHgyS8ExW92gUpU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

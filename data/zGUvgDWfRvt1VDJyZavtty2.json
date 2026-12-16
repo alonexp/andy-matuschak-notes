@@ -1,0 +1,47 @@
+{
+  "slug": "zGUvgDWfRvt1VDJyZavtty2",
+  "title": "How can I reconcile my views on inquiry learning and memory systems?",
+  "contentMarkdown": "# How can I reconcile my views on inquiry learning and memory systems?\n\nI seem to have contradictory instincts. I’m enormously sympathetic to [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] and [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], yet I also find myself quite persuaded by the undeniable effects of more instructionalist methods: I like textbooks; I use a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]; I’m excited about the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]; I believe in problem-solving practice. But I find [[zJnwHfze71uA7T6pUwfe36f:::Programmed instruction]] and [[zEmvW6adwLsMn6G3fDRL9VQ:::Direct Instruction]] repulsive. These preferences seem, on their surface, to be at odds.\n\nHow can I square all this? Why is it that I sometimes find myself really believing in highly linear, structured learning methods, and other times I just want a playground? My highest fidelity attempt so far is [[2024-05 Talk at UCSD (How Might We Learn)]].\n\nSee some relevant notes in [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]], and also in the [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] flame war references.\n\nRelated: [[zM1anD1xFyk5aMFM6VXUjUE:::Some activities (piano, cooking) offer a situated venue for targeted practice activities]]\n\nMore recently: [[2024-05 Talk at UCSD - Strategies for synthesizing situated learning and cognitivism]]\n\n---\n\n<https://x.com/mbateman/status/1683487946131795970?s=20>\n\n> Many of the components of education thought to be low agency are actually perfectly suited for high agency education.\n>\n> Practice. Repetition. Memorization. These are good methods by which to intentionally shape your own soul.\n> ([[zWYtAUkGpTQKCJ6GgyQkAth:::Matt Bateman on agency]])\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Constructivism",
+      "linkingNoteSlug": "zWceTLNTjH3DQ7iVpy38ocq",
+      "contextBlocks": [
+        "Also: [[zGUvgDWfRvt1VDJyZavtty2:::How can I reconcile my views on inquiry learning and memory systems?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "I’m quite sympathetic to constructivist framings ([[zGUvgDWfRvt1VDJyZavtty2:::How can I reconcile my views on inquiry learning and memory systems?]]), but I think the authors are correct in their central criticism that advocates systematically underrate the role of memory ([[z3R2EmEqQz6CVZifHWYMB7B:::Many people view memory as unimportant to deep creative work]]) and the mechanisms of cognition. On the other hand, I accuse the authors of systematically ignoring the role of motivation and meaning ([[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "Related: [[zGUvgDWfRvt1VDJyZavtty2:::How can I reconcile my views on inquiry learning and memory systems?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLCdZ9xcHzjks8vgoGkycSr",
+    "zWceTLNTjH3DQ7iVpy38ocq",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zJnwHfze71uA7T6pUwfe36f",
+    "zEmvW6adwLsMn6G3fDRL9VQ",
+    "2024-05 Talk at UCSD (How Might We Learn)",
+    "zUiDqjKiS3udc3wcvcFbcpc",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zM1anD1xFyk5aMFM6VXUjUE",
+    "2024-05 Talk at UCSD - Strategies for synthesizing situated learning and cognitivism",
+    "zWYtAUkGpTQKCJ6GgyQkAth"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

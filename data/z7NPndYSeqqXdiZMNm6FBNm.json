@@ -1,0 +1,46 @@
+{
+  "slug": "z7NPndYSeqqXdiZMNm6FBNm",
+  "title": "Will generative AI cause catastrophic economic dislocation?",
+  "contentMarkdown": "# Will generative AI cause catastrophic economic dislocation?\n\nOne facet of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]].\n\n*   <https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf￼>\n    *   Acemoglu finds much more modest impacts over the next 10 years than Briggs or Felten, predicts slight wage growth for low-income workers.\n\n*   [[zWUnC7pPvtjvoA6QcCFeqx6:::Briggs et al. - 2023 - Large Effects of Artificial Intelligence on Economic Growth]]\n    *   Perhaps 7% of US jobs will be mostly replaced by generative AI. Historic comparisons suggest that many (but not all) of these people will be re-employed elsewhere. Estimated 7% GDP increase over ten years.\n\n*   [[z7fs7wB9yk5JE9vucPvQd1U:::Felten et al. Occupational Heterogeneity in Exposure to Generative AI (2023)]]\n    *   O\\*NET-based modeling; finds AI will disproportionately impact highly educated, highly paid, highly creative occupations\n\n*   Manning, S., Mishkin, P., Hadfield, G., & Eisner, E. (2023). *A Research Agenda for Assessing the Economic Impacts of Code Generation Models*.\n    *   OpenAI is looking to evaluate the economic impacts of Codex as a possible input to deployment criteria.\n\n## Queue\n\n*   Acemoglu, Daron and Pascual Restrepo. “Automation and new tasks: How technology displaces and reinstates labor.” Journal of Economic Perspectives 33, no. 2 (2019): 3-30\n*   Autor, David, Caroline Chin, Anna M. Salomons, and Bryan Seegmiller. New Frontiers: The Origins and Content of New Work, 1940–2018. No. w30389. National Bureau of Economic Research, 2022.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "[[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Briggs et al. - 2023 - Large Effects of Artificial Intelligence on Economic Growth",
+      "linkingNoteSlug": "zWUnC7pPvtjvoA6QcCFeqx6",
+      "contextBlocks": [
+        "[[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Weidinger et al. - 2021 - Ethical and social risks of harm from Language Models",
+      "linkingNoteSlug": "zCiaVt5aUKXeJdVJavESWRU",
+      "contextBlocks": [
+        "Discussion of [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]] and [[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]] seem fairly light, but introduced me to some harms I hadn’t considered before (e.g. creating avenues for exploiting user trust; correctly inferring sensitive information)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "List of personal stories of AI impact",
+      "linkingNoteSlug": "zXYYzE7125B4MmcDosrcNgD",
+      "contextBlocks": [
+        "The softer side of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]. We can think about societal-scale impact ([[z7NPndYSeqqXdiZMNm6FBNm:::Will generative AI cause catastrophic economic dislocation?]]), but it’s important to stay grounded in the individual."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zWUnC7pPvtjvoA6QcCFeqx6",
+    "z7fs7wB9yk5JE9vucPvQd1U"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

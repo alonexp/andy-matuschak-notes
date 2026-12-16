@@ -1,0 +1,18 @@
+{
+  "slug": "zJNAXa6GNc9LadRYBSoyQRo",
+  "title": "Unity",
+  "contentMarkdown": "# Unity\n\nQ. How to zoom the Scene view?\nA. Opt+Ctrl+Drag / Opt+RightClick+Drag; Scroll [☉](orbit://task/mfK3BusFRuyJsZbvNy30sA)\n\nQ. How to orbit/rotate the Scene view?\nA. Opt+Drag  [☉](orbit://task/HUiiKZ-pSqKi06CjswtKrA)\n\nQ. How to focus the Scene view on the selected object?\nA. F (with cursor over the Scene view) [☉](orbit://task/HC6T5cg0RtW6HjqH-q08mA)\n\nQ. How to use Flythrough mode to navigate in Scene view?\nA. With right-click held, WASD / mouse-look [☉](orbit://task/fAr5PbdrTQittvuBjXEmHA)\n\nQ. How to move up/down in Flythrough mode?\nA. E/Q [☉](orbit://task/6bm23a3tS42Acol6Uiy2uA)\n\nQ. What keys switch between the six main tools?\nA. QWERTY [☉](orbit://task/OaGU_MQSQ_2sUFXKrIaIWA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Unity Microgames",
+      "linkingNoteSlug": "zJedAWTfuuZ1M99y2us61LV",
+      "contextBlocks": [
+        "Tutorial projects included with [[zJNAXa6GNc9LadRYBSoyQRo:::Unity]], with built-in editor instructional affordances. Sort of an answer to [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

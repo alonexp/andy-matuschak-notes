@@ -1,0 +1,23 @@
+{
+  "slug": "zHTLU2rAxAo8i1xBGVQPPcr",
+  "title": "Construction-integration model",
+  "contentMarkdown": "# Construction-integration model\n\n==TODO==\n\n([[z4iLYNrW4FT34UpFsPZtR9h:::Walter Kintsch]]’s model of [[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]] (and comprehension somewhat more broadly).\n\nSee [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Reading comprehension questions can uncover textbase holes",
+      "linkingNoteSlug": "zLZUS7KTrG4ABm3tRLGxMMj",
+      "contextBlocks": [
+        "I was embarrassed to find ([[2023-09-11]]) that when I asked [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] to generate reading comprehension questions to help me assess the textbase (see [[zHTLU2rAxAo8i1xBGVQPPcr:::Construction-integration model]]) I’d constructed for a section in [[Linear Algebra - Hefferon]], several of the questions revealed sections of the text that I hadn’t processed at all. Even though I was trying to read somewhat carefully.",
+        "Presumably reading comprehension questions can also uncover holes in my situation model (see [[zHTLU2rAxAo8i1xBGVQPPcr:::Construction-integration model]]), but I have less immediate experience of that. It’s more common for me to notice those holes through more elaborate tasks which require inference (i.e. [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]). When failures arise in those tasks, while the textbase appears to be solid, it seems difficult to determine where the situation model has broken down."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4iLYNrW4FT34UpFsPZtR9h",
+    "zMybAxZcdkJHKSATuSZbEhz",
+    "zES5WRczfGgXptmM9tSCwvy"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

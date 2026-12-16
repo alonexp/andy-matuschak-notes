@@ -1,0 +1,53 @@
+{
+  "slug": "zYTQAxxkL5G3i5QmUGFDK9y",
+  "title": "Quantified self",
+  "contentMarkdown": "# Quantified self\n\n## References\n\n[[zGFcFXrNhHCY4shevE9LboE:::Personal Science - Gary Wolf]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Personal Science - Gary Wolf",
+      "linkingNoteSlug": "zGFcFXrNhHCY4shevE9LboE",
+      "contextBlocks": [
+        "By [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]], a guide to effective [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]]-research."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Gary Wolf",
+      "linkingNoteSlug": "zHdZxnBmCLdrvFrP2E5VZFM",
+      "contextBlocks": [
+        "Has been focused on the [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]] movement since late 2000’s. Ex-WIRED writer and contributing editor; wrote key articles on [Ted Nelson (and Xanadu)](http://antephase.com/archives/the_curse_of_xanadu.html), [Piotr Wozniak (and SuperMemo)](http://antephase.com/archives/supermemo-piotr-wozniak-and-spaced-repetition.html), [McLuhan](http://antephase.com/archives/marshall_mcluhan.html), and [Kurzweil](http://antephase.com/archives/ray-kurzweil-more-human.html)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The early mnemonic medium’s structures are too rigid for others to help define the medium",
+      "linkingNoteSlug": "zMYvLZwa3oW9oUYrz5B5et4",
+      "contextBlocks": [
+        "One very powerful attribute of the World Wide Web is that it launched with enough primitives that people could make things, but without a strict perspective on exactly how the medium should be used. And so early adopters helped figure it out, through experimentation which ultimately led to modifications to the medium (either by its creators or in some cases via patches from the early users). Ditto Twitter (replies, hashtags, threads). Ditto [[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]]’s account of [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]].",
+        "This limitation is partly technological—but more importantly, it’s conceptual. I haven’t made primitives which support experimentation; I’ve made primitives which make it very easy to make something like Quantum Country, and only like that. By contrast, while the [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]] community is developing tools to help with self-research, people *can* do self-research without such tools, and they help the community understand the genre by doing so."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual tools can only disseminate widely when their abstractions map clearly to the activities of practitioners",
+      "linkingNoteSlug": "zA3GebpsHbZsASQtBkpNGyj",
+      "contextBlocks": [
+        "[[zHdZxnBmCLdrvFrP2E5VZFM:::Gary Wolf]] describes this as an acute problem for the [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]] movement ([[Gary Wolf’s 2021-07-10 email to me on serious contexts of use]]): they had created tools, but not in a shape or under a banner which made sense of practitioners’ interests and problems."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Qualified Self",
+      "linkingNoteSlug": "z512m2QWfiiPFfQ1SsbGj5U",
+      "contextBlocks": [
+        "A goofy phrase… but a fun possible relative concept to the [[zYTQAxxkL5G3i5QmUGFDK9y:::Quantified self]] movement. Tools like Fitbits, the Apple Watch, and other commodity sensors made it easier than ever to collect lots of data about ourselves and to analyze it quantitatively. Well, LLMs now make it easy to work with large amounts of *qualitative* data. I’ve got a trove of thousands of Markdown notes stretching back almost a decade, and daily scanned journal entries. It’s amazing how rich that is as a source of context for reflection, coaching, discussion, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGFcFXrNhHCY4shevE9LboE"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "zHV9RymMTYzjYv8ioA3xaAs",
+  "title": "Spaced repetition memory prompts alone are a poor communications medium",
+  "contentMarkdown": "# Spaced repetition memory prompts alone are a poor communications medium\n\n[[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]. Each little prompt must stand on its own, presentable in any order at any time. But that makes it difficult to use the prompts to effectively communicate an idea which is itself highly structured and ordered. In practice, ideas generally depend on other ideas, and emotional salience requires relating those ideas to a meaningful larger whole (contra [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]). Narrative excels in these regards ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]]).\n\nOne important implication: [[zAPNwLWboaoymgEAPyUwjnT:::Studying another person’s spaced repetition memory prompts is usually ineffective]].\n\nThis observation is one of the primary motivations for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]: [[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Studying another person’s spaced repetition memory prompts is usually ineffective",
+      "linkingNoteSlug": "zAPNwLWboaoymgEAPyUwjnT",
+      "contextBlocks": [
+        "Once one understands that [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]] and that [[zV7JyZE547zrC5Wkm1iymGg:::Learning increasingly complex ideas may amount to forming larger effective chunk sizes]], it’s awfully tempting to gobble up new knowledge by downloading others’ decks of [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts. But assuming you’ve never studied it before, you’re much better off reading a textbook chapter on cell biology than you would be memorizing someone else’s deck: you must [[z7nmQ12agpmDmFoonENsQQN:::Learn before you memorize]]. Separately, [[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]]; you still need the textbook’s narrative to ground the material."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts",
+      "linkingNoteSlug": "z8e98xn7t5QNHr5cf8oqjbJ",
+      "contextBlocks": [
+        "[[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]], but the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] gives the prompts order and embeds them in a larger whole by embedding them in a prose narrative. This context allows readers to build understanding in an authored, structured manner. When readers return to the prompts, the review is anchored in that narrative experience: [[zAwYPQGGGv2rPXVWRuHNgij:::Mnemonic medium prompts rely on invoking external experiences (from narrative, from real-world experience)]]. When you answer those questions, you’re recalling the details in the context of the larger narrative."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Learn before you memorize",
+      "linkingNoteSlug": "z7nmQ12agpmDmFoonENsQQN",
+      "contextBlocks": [
+        "Generally speaking, memory prompts don’t communicate well on their own, anyway: [[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Differences in my approach to spaced repetition systems",
+      "linkingNoteSlug": "zHfGyWHe5JaMW3874CHqf69",
+      "contextBlocks": [
+        "[[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]], but those problems may be solvable by embedding the mechanics in a richer context ([[z8e98xn7t5QNHr5cf8oqjbJ:::The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Traditional spaced repetition memory prompts are atomized",
+      "linkingNoteSlug": "zCjyEsQTBSY7MJf6KxXKXb9",
+      "contextBlocks": [
+        "This atomization is the primary reason that [[zHV9RymMTYzjYv8ioA3xaAs:::Spaced repetition memory prompts alone are a poor communications medium]]. It also limits their suitability for long-term personal notes: [[zMXZQANJPzCDUFPrUAYAFrn:::Existing spaced repetition systems discourage evergreen notes]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCjyEsQTBSY7MJf6KxXKXb9",
+    "zPMRGaKwPXyo4qaPdcXQA5Z",
+    "zEhGSbBPbgmh7Ce1VQS2RPk",
+    "zAPNwLWboaoymgEAPyUwjnT",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z8e98xn7t5QNHr5cf8oqjbJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

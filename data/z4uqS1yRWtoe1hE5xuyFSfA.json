@@ -1,0 +1,37 @@
+{
+  "slug": "z4uqS1yRWtoe1hE5xuyFSfA",
+  "title": "Judgment of learning",
+  "contentMarkdown": "# Judgment of learning\n\nStudents guide their studies by making judgments of learning, which predict how likely they are to remember details on a future test.\n\nPeople make much fairly accurate predictions of this kind if they form them after a delay (relative to learning the original material). This is called the “delayed JOL effect.”\n\nPossibly related: [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Implicit retrieval practice",
+      "linkingNoteSlug": "zQGck6tJtxXKa79HWtsV9LT",
+      "contextBlocks": [
+        "[[zTdKd8YdaLP9XWmRUWcCfBN:::Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention]] find that [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] produces a smaller effect on memory than explicit retrieval practice. This could be evidence either that [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] doesn’t involve covert retrieval, or that covert retrieval has a smaller effect than overt retrieval.",
+        "[[zTdKd8YdaLP9XWmRUWcCfBN:::Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention]] find that [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] produces a smaller effect on memory than explicit retrieval practice. This could be evidence either that [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] doesn’t involve covert retrieval, or that covert retrieval has a smaller effect than overt retrieval."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tekin & Roediger - 2021 - effect of delayed judgments of learning on retention",
+      "linkingNoteSlug": "zTdKd8YdaLP9XWmRUWcCfBN",
+      "contextBlocks": [
+        "These experiments compare the effects of delayed [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]] and [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] on recall, both to evaluate the impact of the former and to evaluate potential mechanisms."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Glenberg & Epstein - 1985 - Calibration of comprehension",
+      "linkingNoteSlug": "z9SPby6qXe5YKQd9EhQciZw",
+      "contextBlocks": [
+        "This figure depicts the calibration curves from the first experiment. “Delayed” here refers to the [[z4uqS1yRWtoe1hE5xuyFSfA:::Judgment of learning]]—their estimate of comprehension—rather than to the testing. Students read 15 passages and were tested after all readings were complete in both groups. The “immediate” group judged their comprehension of the passage immediately after reading, and the “delayed” group judged all passages en masse after reading the last one."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQGck6tJtxXKa79HWtsV9LT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

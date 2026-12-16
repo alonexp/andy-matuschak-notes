@@ -1,0 +1,34 @@
+{
+  "slug": "zHKy5xhvTYvKNrmQ1CyS1oQ",
+  "title": "Nicky Case",
+  "contentMarkdown": "# Nicky Case\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "This is roughly a [[zHoGHbBLzkpLBH7jWNkr4dq:::Narrated explorable]]: there’s a [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] representing the mathematical concept, shared by author and by reader, presented within an authored narrative. Unlike most [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]], the script behaves and responds (very minimally) to reader action, roughly on the level of most of [[zHKy5xhvTYvKNrmQ1CyS1oQ:::Nicky Case]]’s projects."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Explorable explanations",
+      "linkingNoteSlug": "zRXEyTA5YxgqiBP3UE3C6si",
+      "contextBlocks": [
+        "[[zHKy5xhvTYvKNrmQ1CyS1oQ:::Nicky Case]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anti-marketing, after Michael Nielsen",
+      "linkingNoteSlug": "zF9ywLHqHfN5rFuPApiyqmP",
+      "contextBlocks": [
+        "Related is [[Bret Victor]]’s term “anti-rhetoric”, as used [here](https://dynamicland.org/archive/2016/Transactional_interpretations) in an excerpted email to [[zHKy5xhvTYvKNrmQ1CyS1oQ:::Nicky Case]] about [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

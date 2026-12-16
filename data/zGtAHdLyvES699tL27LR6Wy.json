@@ -1,0 +1,11 @@
+{
+  "slug": "zGtAHdLyvES699tL27LR6Wy",
+  "title": "2024-05-09 UCSD Thinking With Computers",
+  "contentMarkdown": "# 2024-05-09 UCSD Thinking With Computers\n\n*   Memory systems\n    *   slides 42-53\n    *   show my daily practice\n    *   show mochi.cards\n    *   nand2tetris\n    *   interrogate “do things that don’t scale” live\n    *   [[2024-02-25]] (show getting there via backlinks?)\n*   What happened with Quantum Country\n    *   problems of scaling\n    *   show orbit\n    *   reader control\n    *   problems of comprehension\n    *   SERT\n    *   silly prototype\n    *   show highlighter prototype\n*   Some problems with memory systems\n    *   it’s really quite hard to write good prompts\n    *   slides 54-67\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "2024-02-25"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

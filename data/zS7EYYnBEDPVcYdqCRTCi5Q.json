@@ -1,0 +1,40 @@
+{
+  "slug": "zS7EYYnBEDPVcYdqCRTCi5Q",
+  "title": "Most games aren’t enabling environments",
+  "contentMarkdown": "# Most games aren’t enabling environments\n\n[[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], so it’s tempting to think of a good game as an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]], but they rarely “unlock or significantly expands [players’] capacity to do things they find meaningful and important.” The primary purpose of most games is to create an aesthetic or emotional experience. That experience might be extremely powerful (which is why the skill-building works: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]), but it generally won’t expand the player’s capacity to *do things* they find meaningful and important. Related: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]].\n\n## Counter-examples\n\nMinecraft is an interesting counter-example: the single-player experience contains extensive [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] which later enables endless meaningful action in the “creative” mode. Lots of people use that mode for serious creative expression. If all those people had was Blender or Maya, many of them never would have made anything.\n\nMassively-multiplayer online games’ structured social environments can enable people to connect interpersonally and form communities. Many games can do this even for otherwise isolated or introverted people.\n\n---\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "Great software environments are enabling environments. Photoshop expands experts’ range of artistic expression and unlocks previously-rarefied photo enhancement techniques for novices. Software development tools enable teenagers to make games and distribute them to millions at zero marginal cost. By contrast, [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]], and [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Educational game developers usually fail to see that empirically, game design is all about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]. [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]] and [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]]. That’s not an accident: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]; learning objectives are usually not themselves intrinsically meaningful *or* fun. Particularly when they’re being foisted upon players. More generally speaking, for this reason and several others, [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Minecraft vs. the Primer",
+      "linkingNoteSlug": "zWuZgwauG22b2cWuB7YQ2EN",
+      "contextBlocks": [
+        "Minecraft is an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]]: lots of people can make enormous 3D structures in it, and they wouldn’t be able to do that otherwise. [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]], so it’s instructive to compare Minecraft to *The Diamond Age’s* Primer, which also aspires to enable through a game-like environment. Can we learn anything from one which could improve the other?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9VDvQzzC4JD4DBWMVaVGjk",
+    "z492hGrHvRvJiEY9UfB4Mby",
+    "zKt9wffdgJVT97ca4roAUWD",
+    "zUVBJdPc4kBud5fsLmPFpbw",
+    "zWSH2QNUsrTGP4V15JBaaEv"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

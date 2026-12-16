@@ -1,0 +1,38 @@
+{
+  "slug": "zMbCwoVdjsqPNyTRRr3phPN",
+  "title": "Knowledge work rarely involves deliberate practice",
+  "contentMarkdown": "# Knowledge work rarely involves deliberate practice\n\n[[zMX9Lfuz8sGfDUivWZcyWT:::Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do]]. One likely reason is that athletes/musicians engage in [[Deliberate practice, after Ericsson]]—that is, activities focused specifically on improving skills.\n\nSure, knowledge workers regularly take on “growth opportunities,” like a new job that will push them beyond their prior skill sets. But their day-to-day activities are focused on *doing the job,* not (usually) on building whatever skills are deficient. This is akin to a soccer player only playing games as a way to get in shape, rather than lifting weights and running drills. [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]].\n\nEricsson claims (2016, p. 98) that there is no deliberate practice possible for knowledge work because there are no objective criteria (so, poor feedback), because the skills aren’t clearly defined, and because techniques for focused skill improvement in these domains aren’t known. I’m skeptical of the finality of these claims, in the face of e.g. [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]], [[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], etc. But it’s true that at least for the moment, there’s nothing as straightforward as weightlifting that you can do to improve yout communication skills.\n\nThere’s significant tension between this line of reasoning and [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]] / [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]. Those articles would seem to claim that top-notch tennis / piano academies are not enabling environments… which is almost certainly false. There’s potential tension also with [[zGD1FxbDZd7WnH7NrhRaVyC:::How might we situate tools for thought within intrinsically meaningful contexts?]]\n\nSee also [[zBmSSpM1WfFDehxNCBcqSZp:::§Taking knowledge work seriously (Stripe convergence talk, 2019-12-12)]].\n\n---\n\n## References\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n[[zKfPfesQJTAsZw5CATEpPzr:::Nielsen, M. A. (2004). Principles of effective research (Technical Note No. 0404). The University of Queensland.]]\n\n> Many people don’t spend enough time on self-development. If you stop your development at the level which resulted in your first paper, it’s unlikely you’ll solve any major problems. More realistically, for many people self-development is an incidental thing, something that happens while they’re on the treadmill of trying to solve problems, generate papers, and so on, or while teaching. While such people will develop, it’s unlikely that doing so in such an ad hoc way will let them address the most important problems.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do",
+      "linkingNoteSlug": "zMX9Lfuz8sGfDUivWZcyWT",
+      "contextBlocks": [
+        "By comparison, [[zMbCwoVdjsqPNyTRRr3phPN:::Knowledge work rarely involves deliberate practice]]. Knowledge workers seem surprisingly unserious about honing fundamental skills like reading ([[zL33c5cHy4bH7HvMcv2py9H:::People seem to forget most of what they read, and they mostly don’t notice]]), note-taking ([[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]), developing ideas over time ([[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]]). [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]], and knowledge workers generally don’t seem to pursue a serious program of improving in those core skills. I suspect that this is in large part because the possibility of improvement isn’t salient: [[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§What’s top of mind",
+      "linkingNoteSlug": "zPKTSiU725W9WQCqoVPBcxm",
+      "contextBlocks": [
+        "[[zMbCwoVdjsqPNyTRRr3phPN:::Knowledge work rarely involves deliberate practice]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMX9Lfuz8sGfDUivWZcyWT",
+    "Deliberate practice, after Ericsson",
+    "z5Rvwe2Wo2UvxHxLujUWnsa",
+    "zR6RRbCfY5rFkiimFnaJZKB",
+    "zSTqsQ4ATXB61k3Z43TforN",
+    "z2etsLyP1LJUwNDPCwvRdUG",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "zGD1FxbDZd7WnH7NrhRaVyC",
+    "zBmSSpM1WfFDehxNCBcqSZp",
+    "zEwJDpZiu1YQoXYznxioznL",
+    "zKfPfesQJTAsZw5CATEpPzr"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

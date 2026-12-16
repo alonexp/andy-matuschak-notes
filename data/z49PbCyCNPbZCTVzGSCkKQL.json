@@ -1,0 +1,18 @@
+{
+  "slug": "z49PbCyCNPbZCTVzGSCkKQL",
+  "title": "Memory palace",
+  "contentMarkdown": "# Memory palace\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Librarium",
+      "linkingNoteSlug": "zDU6jm9EER37caKTQvM3xra",
+      "contextBlocks": [
+        "VR-based study environment with flashcard-based [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]; environmental [[z49PbCyCNPbZCTVzGSCkKQL:::Memory palace]] scaffold; crowdsourced decks; Kaplan-provided learning content. Focus on SAT, LSAT, MCAT. Product workflow seems a bit diffuse, but haven’t tried it myself yet. Seems focused on method of loci rather than spaced repetition. Web site is very… non-product-company-y."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

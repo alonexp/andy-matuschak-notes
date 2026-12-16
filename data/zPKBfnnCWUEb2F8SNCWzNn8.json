@@ -1,0 +1,30 @@
+{
+  "slug": "zPKBfnnCWUEb2F8SNCWzNn8",
+  "title": "Prompts must make clear what “shape” of answer they expect",
+  "contentMarkdown": "# Prompts must make clear what “shape” of answer they expect\n\nA subtle challenge of prompt-writing is that a prompt must make clear “what it’s looking for.” For instance, this prompt has a missing segment… what’s supposed to go there?\nQuestion: In the short run […] inputs are variable.\nAnswer: some\nCloze deletions tend to exacerbate this problem, since they have to use syntax structure to suggest the form of the answer. (see also [[zPJt42JTcoAPTTTa2vdDonV:::Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems]])\n\n[Orion J Anderson](https://metarationality.com/now-with-orbit/comments#c6864):\n\n> An experience I had with a lot of the questions was that I would read your prompt and be uncertain what answer you were expecting. I would have a concept or quote from that segment in my mind, though. When I clicked to reveal the answer, I would see that the phrase that I had recalled was indeed the answer you had in mind, I simply hadn’t understood how or why it was the answer.\n\n[[zB2cf1tzHqvLRg5Px4rBNbq:::Soren Bjornstad]] [points out](https://controlaltbackspace.org/memory/designing-precise-cards/#questions-should-be-context-free) that poorly written prompts require that you also memorize “what the prompt is asking.”\n\nRelated: [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[zPKBfnnCWUEb2F8SNCWzNn8:::Prompts must make clear what “shape” of answer they expect]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletion prompts seem to produce less understanding than question-answer pairs in spaced repetition memory systems",
+      "linkingNoteSlug": "zPJt42JTcoAPTTTa2vdDonV",
+      "contextBlocks": [
+        "Cloze deletions often have problems with ambiguity, since they use syntactical structure to suggest what they’re asking; see [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]] and [[zPKBfnnCWUEb2F8SNCWzNn8:::Prompts must make clear what “shape” of answer they expect]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPJt42JTcoAPTTTa2vdDonV",
+    "zB2cf1tzHqvLRg5Px4rBNbq",
+    "zTYDjcneyTby8DhVGMU3zvc"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

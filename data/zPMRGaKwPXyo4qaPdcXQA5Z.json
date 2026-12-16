@@ -1,0 +1,86 @@
+{
+  "slug": "zPMRGaKwPXyo4qaPdcXQA5Z",
+  "title": "Deep understanding requires (and is a result of) intense personal connection",
+  "contentMarkdown": "# Deep understanding requires (and is a result of) intense personal connection\n\nLearning matters insofar as it influences our future thoughts and actions. In fact, because [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], learning is only a *consequence* of a rich tapestry of thoughts and actions woven with those concepts.\n\nSeen through this lens, perfunctory learning activities (“fine, I guess I’ll attend that workshop”) often subvert their own goal. Without personal connection to the ideas, participants’ intellectual participation will be relatively shallow. The tapestry will be woven too loosely; it will soon unravel. Little will be deeply understood.\n\nWhen an activity’s real purpose is something intrinsically meaningful to the participant, their earnest intellectual participation will naturally produce effortful engagement with the ideas involved. Deeper understanding was not the goal, but it will likely occur anyway. [[zEhPH8mqAePWHMSz88xhfAJ:::Gumption transcends willpower and confidence]].\n\nFor curiosity-driven activities in particular, personal connection is the literal precursor; the activities continue only as long as that connection does. The connection between the activity and the intellectual participation is particularly pure in these cases.\n\nJohn Littlewood (the English mathematician) wrote:\n\n> I have tried to learn mathematics outside my fields of interest; after any interval I had to begin all over again.\n\n[[zJXLfxsJJ7VnXYvaJWQZzyL:::Jonathan Blow]] on [a HN comment](https://news.ycombinator.com/item?id=7789438):\n\n> *   More broadly, the best and most creative work comes from a root of joy and excitement. If you lose your ability to feel joy and excitement about programming-related things, you’ll be unable to do the best work. That this issue is separate from and parallel to burnout! If you are burned out, you might still be able to feel the joy and excitement briefly at the start of a project/idea, but they will fade quickly as the reality of day-to-day work sets in. Alternatively, if you are not burned out but also do not have a sense of wonder, it is likely you will never get yourself started on the good work.\n\n## References\n\nLittlewood, J. E. (n.d.). *Littlewood’s Miscellany* (B. Bollobás, Ed.), via Nielsen, M. (2018). Augmenting Long-term Memory. <http://augmentingcognition.com/ltm.html>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "[[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]. Without an intrinsically meaningful purpose, that connection is unlikely."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments focus on doing what’s enabled",
+      "linkingNoteSlug": "z2etsLyP1LJUwNDPCwvRdUG",
+      "contextBlocks": [
+        "Activities *doing* what’s being enabled will generally create more personal connection than activities *about* what’s being enabled. That connection’s important: [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational objectives often subvert themselves",
+      "linkingNoteSlug": "z2pjEUvJy7Ge6yDaBo66zEu",
+      "contextBlocks": [
+        "[[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]. Condescension and external dependence are unlikely to produce such a connection. Often, the teacher/author themselves doesn’t have such a connection to the material, which makes the condescension worse (see [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]). Per Bret:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Talks and classes provide pressure and emotional fuel for understanding",
+      "linkingNoteSlug": "z9Ks9E6UseNapjj9scwpFjo",
+      "contextBlocks": [
+        "It’s a commitment device, putting an actual timeline on an otherwise-nebulous process. It’s also a way of creating a stronger emotional connection to the material, which in turn can help you understand it more deeply: [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?",
+      "linkingNoteSlug": "zFS2bUsK1vzv1M7cYcMFdCV",
+      "contextBlocks": [
+        "Would the intrinsically meaningful purpose for the interactions remain puzzle-based? Or would this be an opportunity to motivate those interactions by the user’s actual problems, more akin to [[z9MxCsvv8DcHndqRECbxrRi:::Y Combinator]]? If so, would this become a more powerful opportunity because of [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium gives structure to normally-atomized spaced repetition memory prompts",
+      "linkingNoteSlug": "z8e98xn7t5QNHr5cf8oqjbJ",
+      "contextBlocks": [
+        "The narrative also gives the prompts a more salient purpose, which is important because [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts alone are a poor communications medium",
+      "linkingNoteSlug": "zHV9RymMTYzjYv8ioA3xaAs",
+      "contextBlocks": [
+        "[[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]. Each little prompt must stand on its own, presentable in any order at any time. But that makes it difficult to use the prompts to effectively communicate an idea which is itself highly structured and ordered. In practice, ideas generally depend on other ideas, and emotional salience requires relating those ideas to a meaningful larger whole (contra [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]). Narrative excels in these regards ([[zEhGSbBPbgmh7Ce1VQS2RPk:::Narrative as cognitive scaffolding]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Capturing interest, responding just in time",
+      "linkingNoteSlug": "zDDNuD9jcta76QyAabXF3Qi",
+      "contextBlocks": [
+        "Related to [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How does understanding happen?",
+      "linkingNoteSlug": "zLHGHDeu8NbfRM9vo9HUZPm",
+      "contextBlocks": [
+        "[[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8ccRLda8BqJafNxjQBpzis",
+    "zEhPH8mqAePWHMSz88xhfAJ",
+    "zJXLfxsJJ7VnXYvaJWQZzyL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

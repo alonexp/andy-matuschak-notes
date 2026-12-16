@@ -1,0 +1,26 @@
+{
+  "slug": "zTFkdL4jzcxs7sfSrwrQ8VR",
+  "title": "10 GUI",
+  "contentMarkdown": "# 10 GUI\n\n[10/GUI](http://10gui.com) by R. Clayton Miller\n\nA future OS concept\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Future OS concepts",
+      "linkingNoteSlug": "zDBKUyXprMYCSaSdeXn3kJf",
+      "contextBlocks": [
+        "[[zTFkdL4jzcxs7sfSrwrQ8VR:::10 GUI]] by R. Clayton Miller"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Desktop Neo",
+      "linkingNoteSlug": "zWroUe3yqkHnFngBCmuZ55e",
+      "contextBlocks": [
+        "Sliding full-height panel interface, with collapsable and pinnacle panels, somewhat akin to [[zTFkdL4jzcxs7sfSrwrQ8VR:::10 GUI]]. Apps are dragged in from a panel which slides down from the top of the screen, a refinement of the iPadOS app selection paradigm."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

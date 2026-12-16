@@ -1,0 +1,38 @@
+{
+  "slug": "zCtk2teEZ9Rcu25hx6TEJuh",
+  "title": "Interleaved practice",
+  "contentMarkdown": "# Interleaved practice\n\nNaive (“blocked” or “massed”) curricular design has students doing several practice problems on each topic learned in succession. By contrast, interleaved practice would have them alternate topics as they practice, so that each task is adjacent to dissimilar tasks.\n\nThis seems to provide substantial benefits in classroom environments; this is likely in part due to incidental activation of the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]].\n\n## Some relevant papers\n\n*   [[zHvJf88XUgLPMhdTigkoiUR:::Rohrer et al. - 2020 - randomized controlled trial of interleaved mathematics practice.]]\n*   [[zTBR5JQDn9BFfUaPn4G58wn:::Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "[[zCtk2teEZ9Rcu25hx6TEJuh:::Interleaved practice]], which in this instance would involve both [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] and the [[z4KScVkQCD2XmVwvSDUbZtn:::Spacing effect]], produces markedly improved results on a delayed transfer test."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rohrer et al. - 2020 - randomized controlled trial of interleaved mathematics practice.",
+      "linkingNoteSlug": "zHvJf88XUgLPMhdTigkoiUR",
+      "contextBlocks": [
+        "A rigorous study comparing blocked and [[zCtk2teEZ9Rcu25hx6TEJuh:::Interleaved practice]] of math problems in real classrooms. It’s a large study: 787 students in 54 classes in 5 schools in a single school district. They found a large positive result:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Samani & Pan - 2021 - Interleaved Practice Enhances Memory and Problem-Solving Ability in Undergraduate Physics",
+      "linkingNoteSlug": "zTBR5JQDn9BFfUaPn4G58wn",
+      "contextBlocks": [
+        "Experimental study compares [[zCtk2teEZ9Rcu25hx6TEJuh:::Interleaved practice]] to blocked practice in an authentic physics classroom environment using tests which require transfer ([[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]). Students perform markedly better on these tests with interleaved practice (125% median improvement on a delayed test)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4KScVkQCD2XmVwvSDUbZtn",
+    "zHvJf88XUgLPMhdTigkoiUR",
+    "zTBR5JQDn9BFfUaPn4G58wn"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

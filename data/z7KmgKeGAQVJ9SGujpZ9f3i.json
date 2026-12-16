@@ -1,0 +1,45 @@
+{
+  "slug": "z7KmgKeGAQVJ9SGujpZ9f3i",
+  "title": "Syntopic reading",
+  "contentMarkdown": "# Syntopic reading\n\nThis style of reading emphasizes broad reading across a literature, focused on synthesis rather than analysis. Rather than merely trying to “come to terms” with the author—that is, to deeply understand their conceptual framework—the reader tries to “bring the author to terms”—that is, to recontextualize the author’s work relative to the reader’s own theories and developing ideas.\n\nOne common context for this style of reading is in academic literature review.\n\nSee also [[zYByzuo67JDjo2v8B9EVo7H:::Syntopicon]], [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]\n\n---\n\n## References\n\nAdler, M., & van Doren, C. (1972). *How to Read a Book*. Simon & Schuster, Inc.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Syntopicon",
+      "linkingNoteSlug": "zYByzuo67JDjo2v8B9EVo7H",
+      "contextBlocks": [
+        "The Syntopicon, by Mortimer Adler, attempted to create something like an encyclopedia or dictionary, for universal terms appropriate for [[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]]. It featured 102 ideas like “family”, “pain”, and “time”. Each is explicated in an essay by Adler, with dense references to places in the other Great Books which treat the idea."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Graham - 1999 - The reader's helper",
+      "linkingNoteSlug": "zCLKyGcDyU3MR2qt6GrSb1C",
+      "contextBlocks": [
+        "An [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] intended to help people read “horizontally”, rather than “vertically”—i.e. skimming across many documents to find relevant information (see [[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]], [[zGyuqjqaSGWzT9ndJJVxiaw:::Skillful reading is often non-linear]]). Key design elements include:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Qian et al - Beyond iTunes for Papers - Redefining the Unit of Interaction in Literature Review Tools",
+      "linkingNoteSlug": "zMbjDnwkjqY1UKeUA73wMfZ",
+      "contextBlocks": [
+        "[[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]] requires that the reader juggle and synthesize claims across many papers; because the software makes papers the primary unit, it misses the opportunity to support making connections between claims *within* the papers. It’s costly to manipulate grounded claims when papers are the primary unit, because readers must {predict in advance which claims will be useful} and deliberately extract them (along with relevant context) to some other shared space (e.g. a text editor). [☉](orbit://task/0lSEJjkUWYiWr_QNUGc7iw)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The “reflected essay” metaphor for the goal for the mnemonic medium",
+      "linkingNoteSlug": "zVx1Fxg5nRVskwLA3q7Wwfa",
+      "contextBlocks": [
+        "c.f. analytical vs. [[z7KmgKeGAQVJ9SGujpZ9f3i:::Syntopic reading]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zYByzuo67JDjo2v8B9EVo7H",
+    "zGyuqjqaSGWzT9ndJJVxiaw"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z9c75cvgfEWqALgvWQRHywC",
+  "title": "Introduction to data",
+  "contentMarkdown": "# Introduction to data\n\n---\n\ndoc*type: hypothesis-highlights\nurl: '<http://openintrostat.github.io/oilabs-tidy/02>*intro*to*data/intro*to*data.html'\n\n---\n\n\n\n## Highlights\n\nQ. R expression to view the names of the variables (columns) in a data frame `d`?\nA. names(d) [↗](https://hyp.is/vJObHmjgEeyvS68gcBXduw/openintrostat.github.io/oilabs-tidy/02_intro_to_data/intro_to_data.html) [☉](orbit://task/sgCaBKDFSECb9F36Yi3jfQ)\n\nQ. Logical OR operator in R?\nA. `|` [↗](https://hyp.is/TxlsemjhEeydwjMZbP-Crw/openintrostat.github.io/oilabs-tidy/02_intro_to_data/intro_to_data.html) [☉](orbit://task/lTutvShJQm-_oOh3zSUosw)\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

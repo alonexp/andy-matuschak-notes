@@ -1,0 +1,86 @@
+{
+  "slug": "z9hscgkG2TeqgUtu3vAEW3U",
+  "title": "Spaced everything",
+  "contentMarkdown": "# Spaced everything\n\nAlternative term for [[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]] as implemented via spaced-repetition-style systems; see [[zB92WZZ5baBHKZPPbWMbYEv:::Spaced repetition systems can be used to program attention]] for main article.\n\nRelated: [[zNLoqjEVe5dheMKmTTyB9E3:::OS-level spaced repetition system]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]]: [[zWWh96dE6YZYmDCoo37977X:::The mnemonic medium can be extended to one’s personal notes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems can be used to program attention",
+      "linkingNoteSlug": "zB92WZZ5baBHKZPPbWMbYEv",
+      "contextBlocks": [
+        "But the core *concept*—automatically arranging and presenting tasks according to some expanding schedule—can be instantiated in many interfaces and domains. I call this notion [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition systems as catechism",
+      "linkingNoteSlug": "zPtcwHaKGoLEZRzSoScYXha",
+      "contextBlocks": [
+        "You can imagine creating cards about new habits (“Think of a new concrete situation in which I’ll have trouble leaving space for others to speak.”) or values (“What’s an unusual recent situation in which you thought on the century scale?”); see [[z9AH3dD42uGiJzR1WH1eo7n:::Spaced repetition may be a helpful tool to develop or change habits]]. More exotic [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]] systems can be used to schedule arbitrary fine-grained tasks associated with some new identity, like iteratively reaching out to interesting people in a new field."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dot",
+      "linkingNoteSlug": "zBmgU9c2rjvApZvTa68YfAr",
+      "contextBlocks": [
+        "The system is designed to overtly use these memories to help you make connections. “Dot can recall moments from the past in surprising & serendipitous ways, tying it with the present to give old memories renewed life.” (see also [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kawara",
+      "linkingNoteSlug": "zMbLoCcRACLn2Enfuo5KjyK",
+      "contextBlocks": [
+        "[Kawara](https://www.kawara.app) is an iOS app created in early 2020 which collects and presents content periodically over time in daily viewing sessions. This is a type of [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]], without any specific engagement actions with the items—you just view a thing and continue to the next thing."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition mechanics create a sense of effortlessness",
+      "linkingNoteSlug": "zM2KVgUySDFDqAZ7MoD3oZd",
+      "contextBlocks": [
+        "This feeling of effortless is one reason why I’m interested in [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]]: I’d like to bring it to more than just memory prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Guided meditation apps are naturally spread over time",
+      "linkingNoteSlug": "zSNDTj75ULnYMo7pGm2Frg7",
+      "contextBlocks": [
+        "Some connections here to [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]]; e.g. [[z9AH3dD42uGiJzR1WH1eo7n:::Spaced repetition may be a helpful tool to develop or change habits]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§What’s top of mind",
+      "linkingNoteSlug": "zPKTSiU725W9WQCqoVPBcxm",
+      "contextBlocks": [
+        "[[zPpaHZYKuBPyoDtgcsiZ9RV:::Programmable attention]] / [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cookbooks may make good timeful texts",
+      "linkingNoteSlug": "zQnjf98LNYEQs9fxe58jRck",
+      "contextBlocks": [
+        "Cooking prompts like these could appear in general [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]] systems like [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]], but I’m not sure that seeing one at a time (flashcard-style) is the right interaction. Drawing a small “hand” of cards may be a more appropriate metaphor, like [[zDXBGEWk7msyonQ2Ngnrf8h:::A reading inbox to capture possibly-useful references]] or [[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPpaHZYKuBPyoDtgcsiZ9RV",
+    "zB92WZZ5baBHKZPPbWMbYEv",
+    "zNLoqjEVe5dheMKmTTyB9E3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

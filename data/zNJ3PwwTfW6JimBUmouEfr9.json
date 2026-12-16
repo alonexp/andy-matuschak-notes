@@ -1,0 +1,26 @@
+{
+  "slug": "zNJ3PwwTfW6JimBUmouEfr9",
+  "title": "Arthur C. Clarke",
+  "contentMarkdown": "# Arthur C. Clarke\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Clarke’s three laws",
+      "linkingNoteSlug": "zPrWcKG4baWjaacunLuK1UK",
+      "contextBlocks": [
+        "Amusing laws from [[zNJ3PwwTfW6JimBUmouEfr9:::Arthur C. Clarke]]: "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mike Caulfield - Federated Education: New Directions in Digital Collaboration",
+      "linkingNoteSlug": "zVBbkz7rJAS8P69L2PmxTPZ",
+      "contextBlocks": [
+        "Q. What’s Mike Caulfield’s example of broken communication w.r.t. GPS?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "z3X7hMWZcQnyMdgNevS5BBq",
+  "title": "Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards",
+  "contentMarkdown": "# Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards\n\n```yaml\nreferenceArchiveUUID: \"2266b35c-3ec9-4267-abd7-b465e02530ed\"\nfullTitle: \"User-generated digital flashcards yield better learning than pre-made flashcards\"\nauthors: [\"S. C. Pan\",\"I. Zung\",\"M. N. Imundo\",\"X. Zhang\",\"Y. Qiu\"]\n```\n\n“Across experiments, user-generated flashcards yielded significantly better delayed criterial test performance than pre-made flashcards. The user-generated advantages of ds = 0.45 and 0.29 for definition and application questions, respectively, are educationally meaningful” … “generating content prior to retrieval practice enhanced learning over retrieval practice alone”\n\n“most participants did not exhibit a strong metacognitive awareness of the benefits of generating flashcard content”\n\n“it is possible that generating content increases the rate of successful recall during retrieval practice, which in turn improves learning. In that scenario, retrieval practice in the pre-made condition is less effective, at least initially, due to a low rate of retrieval success”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Writing one’s own spaced repetition prompts seems to promote understanding",
+      "linkingNoteSlug": "zL3dp2Zri9y1wHKC5NZNA53",
+      "contextBlocks": [
+        "Part of what’s going on here is likely the [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]]. See e.g. [[z3X7hMWZcQnyMdgNevS5BBq:::Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards]], which finds benefits of d=0.45 and d=0.29 for self-authored definition and application questions.",
+        "[[z3X7hMWZcQnyMdgNevS5BBq:::Pan et al. - 2022 - User-generated digital flashcards yield better learning than pre-made flashcards]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

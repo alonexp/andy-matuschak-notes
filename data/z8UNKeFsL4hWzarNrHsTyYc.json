@@ -1,0 +1,22 @@
+{
+  "slug": "z8UNKeFsL4hWzarNrHsTyYc",
+  "title": "Peritext",
+  "contentMarkdown": "# Peritext\n\nA broader term for “marginalia”, encompassing all sorts of elements which might appear alongside or surrounding a primary column of text.\n\n## Interesting examples\n\n*   Knuth’s books, of course\n*   Talmudic analysis\n*   *Concrete Mathematics* (2nd ed) by Graham, Knuth, and Patashnik includes “graffiti” from past students of the book (and TAs, and quotes from famous mathematicians). Mostly they’re funny comments, but sometimes they’re earnestly helpful. (via [[zSzBjEejDYTcfFs1KSJXbLY:::Ari Bader-Natal]])\n\n![](BearImages/3C823134-2276-47A7-94EB-8C5FA4837BF9/3190E390-8005-4DA7-97A7-6E0A9988C3CF.png)\n\n*   Sort of: [[zUg3g9RojVJYJ8MkDafq6A5:::Charles Gute - Revisions and Queries]]\n\n## Related\n\n*   [[zGsRWkonFv1KGAsWwiYA3he:::Few digital reading environments support marginal notes]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Revisions and Queries - Charles Gute",
+      "linkingNoteSlug": "zH8JxRa4Ybu8qRgPeRMTDFq",
+      "contextBlocks": [
+        "Related: [[z8UNKeFsL4hWzarNrHsTyYc:::Peritext]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSzBjEejDYTcfFs1KSJXbLY",
+    "zUg3g9RojVJYJ8MkDafq6A5",
+    "zGsRWkonFv1KGAsWwiYA3he"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

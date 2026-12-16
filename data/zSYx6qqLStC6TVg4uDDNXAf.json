@@ -1,0 +1,50 @@
+{
+  "slug": "zSYx6qqLStC6TVg4uDDNXAf",
+  "title": "Ted Nelson",
+  "contentMarkdown": "# Ted Nelson\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Hypertext",
+      "linkingNoteSlug": "zSzTnYqKsHgyS8ExW92gUpU",
+      "contextBlocks": [
+        "Text interconnected with other text by links. Term coined by [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]. The documents may themselves be interactive apart from the links. See also [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Stretchtext",
+      "linkingNoteSlug": "zPLUdgxrXo5z24ccuyz8YQ4",
+      "contextBlocks": [
+        "[[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]’s suggestion that perhaps we could create an environment in which readers can control the depth or level-of-detail of a written work. Typically implemented as part of [[zDqGVfpruc2PHU1ffPG3epp:::Hypertext books]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Few digital reading environments support marginal notes",
+      "linkingNoteSlug": "zGsRWkonFv1KGAsWwiYA3he",
+      "contextBlocks": [
+        "[[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] offers a halfway solution, providing some spatialized indexes by way of edge marks in the gutter of its sidebar. But the annotations themselves are presented in a flat list; the edge marks just apply a filter. You still can’t scroll through a document and read the annotations alongside it, as [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]] had depicted in 1972 (!)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hypermedia",
+      "linkingNoteSlug": "z8YSXfqKSx8KmFsJ1wCc7oo",
+      "contextBlocks": [
+        "[[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]], generalized to all media forms (imagery, sound, video, etc). Coined by [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Xanadu",
+      "linkingNoteSlug": "z2gtkYuFiKaWMw7g4oHHUx5",
+      "contextBlocks": [
+        "i.e. from [[zSYx6qqLStC6TVg4uDDNXAf:::Ted Nelson]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

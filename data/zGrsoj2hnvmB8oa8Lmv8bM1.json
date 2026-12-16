@@ -1,0 +1,46 @@
+{
+  "slug": "zGrsoj2hnvmB8oa8Lmv8bM1",
+  "title": "Slate Star Codex",
+  "contentMarkdown": "# Slate Star Codex\n\nKey [[z5mmLbwPhvLXnuoLDrsW91T:::Rationalist]] blog written by [[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander]]; now called [[z4tAmpzQbJwhQYwF8ZRGuM5:::Astral Codex Ten]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Scott Alexander",
+      "linkingNoteSlug": "z9hfoSKuG9186kjhyQVZYdf",
+      "contextBlocks": [
+        "Author of [[zGrsoj2hnvmB8oa8Lmv8bM1:::Slate Star Codex]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rationalist",
+      "linkingNoteSlug": "z5mmLbwPhvLXnuoLDrsW91T",
+      "contextBlocks": [
+        "[[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander]] ([[zGrsoj2hnvmB8oa8Lmv8bM1:::Slate Star Codex]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Astral Codex Ten",
+      "linkingNoteSlug": "z4tAmpzQbJwhQYwF8ZRGuM5",
+      "contextBlocks": [
+        "Blog written by [[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander]], formerly called [[zGrsoj2hnvmB8oa8Lmv8bM1:::Slate Star Codex]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Alexander - Reactionary Philosophy In An Enormous, Planet-Sized Nutshell",
+      "linkingNoteSlug": "z79ZUeU8cM3tmL9vrqMtE8c",
+      "contextBlocks": [
+        "[[z9hfoSKuG9186kjhyQVZYdf:::Scott Alexander]]’s attempt to pass an [[z6FhMFzUNhgN2ppb5saPphN:::Ideological Turing test]] on the views of [[zL25gAHhFHMNyvehSj4jySK:::Reactionism]]. See also [The Anti-Reactionary FAQ](https://slatestarcodex.com/2013/10/20/the-anti-reactionary-faq/), also on [[zGrsoj2hnvmB8oa8Lmv8bM1:::Slate Star Codex]]. My summary of this summary (n.b. generally not my views):"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z5mmLbwPhvLXnuoLDrsW91T",
+    "z9hfoSKuG9186kjhyQVZYdf",
+    "z4tAmpzQbJwhQYwF8ZRGuM5"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

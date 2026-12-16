@@ -1,0 +1,43 @@
+{
+  "slug": "zUoZHzEPeQFKaUTYctg9fqq",
+  "title": "Execute Program’s prompts act both as application prompts and recall prompts",
+  "contentMarkdown": "# Execute Program’s prompts act both as application prompts and recall prompts\n\nThe [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s basic prompt type is an atomic recall prompt in the typical [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] style: highly atomic, strictly testing your memory. By contrast, [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]]’s basic prompt type is—or at least looks like—an application prompt (see [[zJoWJEpRvrjnm2zL3gdxBjg:::The mnemonic medium can help readers apply what they’ve learned through simple application prompts]]).\n\nStudents are asked to apply what they’ve learned to an example, either by predicting its result or by modifying the example to achieve some goal. For example:\n\n> Q. What’s the output of `/a..b/.test(“a\\ncb”)`?\n> A. `false`\n\nThis is like an application prompt in the sense that the reader is being asked to apply what they’ve learned (this prompt tests several notions, principally that `.` doesn’t match `\\n`). In the context of the lesson introducing that concept, this is very much an application prompt. But this is *unlike* an application prompt because it reappears verbatim the next day, and several days after that, and so on, contra [[zSisETSpZBCgZH4rFNHRcnC:::Application prompts should vary when repeated]]. [[zXAYq9zGTGq99CqwBtLwyGq:::Answers to application prompts shouldn’t be drawn from memory]], so the prompt *becomes* a recall prompt after the first presentation or two.\n\nIn this way, Execute Program’s procedural-knowledge prompts become declarative-knowledge prompts over time. Conversely, because [[zYCRKm7HujiD6CNtcC9gnmk:::Execute Program doesn’t have non-executable prompts]], its declarative-knowledge prompts are all phrased in terms of procedural-knowledge prompts.\n\nFor more on the implications of this distinction: [[zMPNEnSC5ihp5MNMdxNJNdJ:::To what extent can application prompts supplant recall prompts in the mnemonic medium?]]\n\n---\n\nQ. Execute Program’s prompts initially behave like ??? prompts but over time behave more like ??? prompts.\nA. application, recall [☉](orbit://task/6RUSC2z8RSSzVseuLByuzQ)\n\n---\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Execute Program",
+      "linkingNoteSlug": "zSsjk5UvNPGrYp8B6DEFCMS",
+      "contextBlocks": [
+        "[[zUoZHzEPeQFKaUTYctg9fqq:::Execute Program’s prompts act both as application prompts and recall prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program doesn’t have non-executable prompts",
+      "linkingNoteSlug": "zYCRKm7HujiD6CNtcC9gnmk",
+      "contextBlocks": [
+        "Because Execute Program has just one prompt type: [[zUoZHzEPeQFKaUTYctg9fqq:::Execute Program’s prompts act both as application prompts and recall prompts]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "To what extent can application prompts supplant recall prompts in the mnemonic medium?",
+      "linkingNoteSlug": "zMPNEnSC5ihp5MNMdxNJNdJ",
+      "contextBlocks": [
+        "One interesting empirical example is [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]]: [[zUoZHzEPeQFKaUTYctg9fqq:::Execute Program’s prompts act both as application prompts and recall prompts]]. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "zJoWJEpRvrjnm2zL3gdxBjg",
+    "zSisETSpZBCgZH4rFNHRcnC",
+    "zXAYq9zGTGq99CqwBtLwyGq",
+    "zYCRKm7HujiD6CNtcC9gnmk",
+    "zMPNEnSC5ihp5MNMdxNJNdJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

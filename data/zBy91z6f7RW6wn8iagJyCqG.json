@@ -1,0 +1,132 @@
+{
+  "slug": "zBy91z6f7RW6wn8iagJyCqG",
+  "title": "Intelligent tutoring system",
+  "contentMarkdown": "# Intelligent tutoring system\n\n*   Origin: [[zJVYdtDqVvFbBDaF1fbW5ZT:::Anderson et al. - 1985 - Intelligent Tutoring Systems]]\n*   Exemplary systems:\n    *   [[zQVrSw6FWAKUCee81YaaZjY:::Cognitive Tutor]] systems (LISP Tutor, Geometry Tutor, MathIA, etc)—[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s branch of the tree\n    *   [[z3iR6PS6S8PMjJ9i2Xj9on5:::AutoTutor]] and descendants\n    *   [[zWAqJu2TEbirNZznpyn8ijJ:::DARPA Digital Tutor]]\n*   Live-usable examples:\n    *   CTAT ([[zQVrSw6FWAKUCee81YaaZjY:::Cognitive Tutor]] authoring tool):\n    *   [ORCCA](https://orcca.ctat.cs.cmu.edu), tutors for chemistry\n    *   Fraction example included with [CTAT](https://github.com/CMUCTAT/CTAT/tree/master)\n    *   OSS implementation of a simplistic ITS: [[z6baPVwxrEvANeZytRiLTXE:::Pardos et al. - 2023 - OATutor]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "John Anderson",
+      "linkingNoteSlug": "zFNsXgqNKRmNCM1J9FBeGFP",
+      "contextBlocks": [
+        "Pioneer of [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Herb Simon",
+      "linkingNoteSlug": "z2khQEBddUwRBv2hXGqNzBq",
+      "contextBlocks": [
+        "theories of human problem solving in early AI, leading to [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive Tutor",
+      "linkingNoteSlug": "zQVrSw6FWAKUCee81YaaZjY",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s approach to [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], which involve [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]]-inspired modeling of the student’s live production rules. See [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] for more.",
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s approach to [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], which involve [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]]-inspired modeling of the student’s live production rules. See [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "DARPA Digital Tutor",
+      "linkingNoteSlug": "zWAqJu2TEbirNZznpyn8ijJ",
+      "contextBlocks": [
+        "The DARPA Digital Tutor was an [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] developed to train new Navy sailors to become IT technicians. Deployed in a program which included a human expert available on-demand (when the system detects the need), it achieved dramatic learning gains over a six-week program, producing students who outperformed experienced Fleet technicians in a variety of authentic tasks. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AutoTutor",
+      "linkingNoteSlug": "z3iR6PS6S8PMjJ9i2Xj9on5",
+      "contextBlocks": [
+        "A family of natural dialogue-based [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] initially developed by Arthur Graessler but later expanded into many variations by other researchers. These systems frame their ambition as attempting to simulate a human tutor; the initial designs were created to imitate conversational forms and moves observed in a pool of human tutors. Unlike [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s systems, which emphasize problem-solving, these dialogues mostly focus on explanation, implication, inference, and so on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1985 - Intelligent Tutoring Systems",
+      "linkingNoteSlug": "zJVYdtDqVvFbBDaF1fbW5ZT",
+      "contextBlocks": [
+        "By [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] and colleagues, summarizing early work on [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] in Science."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pardos et al. - 2023 - OATutor",
+      "linkingNoteSlug": "z6baPVwxrEvANeZytRiLTXE",
+      "contextBlocks": [
+        "Documents the first open-source implementation of a general-purpose [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]. As part of the project, they created a framework for adapting several [[zC67NCLihjvFdmX773Q95DV:::OpenStax]] textbooks to the platform, and deployed it [here](https://cahlr.github.io/OATutor/#/)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive apprenticeship",
+      "linkingNoteSlug": "zQgeXp15RWkzyiUv9WQsLtA",
+      "contextBlocks": [
+        "The phrase seems to have been mostly fallen out of the literature by the end of the 90’s, though I notice that many of these ideas are roughly absorbed into NCTM’s mathematical discussion practices. The authors aspired to absorb these ideas in [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], but it seems like quite a gulf to me."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Synthesis Tutor",
+      "linkingNoteSlug": "zN24T3P8FH7F73F6gBy4XCM",
+      "contextBlocks": [
+        "It *seems* like incorrect answers may also provoke an additional scripted activity intended to help explain the error earlier (as an [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] would do), but in my experiments, the extra activities are assigned in any case—just with different text justifications.",
+        "Still, compared to a worksheet or a Khan Academy video/exercise combo, this is a clear improvement in many respects. It’s nice to see more dynamic representations with linked narration in action. The conversational transcript is a good solution to the problem of presenting instruction simultaneous with a dynamic representation, and it offers a natural way to solicit multimodal responses from the student which can’t be expressed directly in the dynamic representation. And while PLATO and classic [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] implementations like [GeometryTutor](https://www.youtube.com/watch?v=boDH_pW14B0) include dynamic representations, modern interface design patterns certainly afford opportunities for improvement."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "A goofy observation: [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s ACT-R models condition in terms of production rules. “If I see two intersecting lines where I know the angle here and I’m trying to find the angle there, I can do X.” They’re quite rote. I’ve been thinking recently that they’re probably the wrong level of abstraction, at least for the instructional designer. It seems unrealistic to imagine that we’re going to model hundreds of production rules for every subject. And possibly quite rigid too. Better, perhaps, to develop some way to infer them from a higher-level definition. FORTRAN for production rules. I’m sure there’s been a lot of work done like that in the [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] space; I’m not well-read in the research there."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "The core of their arguments against constructivism are similar to those in [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]], but given their interest in [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], these authors understandably underscore their insistence that knowledge *can* be decomposed and decontextualized. Most things *don’t* have irreducibly high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Huang et al. - 2021 - AdapTutAR",
+      "linkingNoteSlug": "zF38TT4wN2NSpY5utwYiEun",
+      "contextBlocks": [
+        "Nice paper demonstrating an [[z7vwT25ymfiJN9N4Dzp4uFd:::Augmented reality environment for situated learning]] which includes auto-adaptive [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] with a lightweight [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] model."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Programmed instruction",
+      "linkingNoteSlug": "zJnwHfze71uA7T6pUwfe36f",
+      "contextBlocks": [
+        "In some sense, it was absorbed into more complex (no longer linear) computer-based models, like [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Huang et al. - 2020 - General Multi-method Approach to Design-Loop Adaptivity in Intelligent Tutoring Systems",
+      "linkingNoteSlug": "zY5QQ2SnYAGdggktuMZEGw3",
+      "contextBlocks": [
+        "A brief account of an experiment using a data-driven approach to iteratively improve an [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]]. Experimental results are not terribly impressive, but the idea is interesting, and the citations may be useful."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJVYdtDqVvFbBDaF1fbW5ZT",
+    "zQVrSw6FWAKUCee81YaaZjY",
+    "zFNsXgqNKRmNCM1J9FBeGFP",
+    "z3iR6PS6S8PMjJ9i2Xj9on5",
+    "zWAqJu2TEbirNZznpyn8ijJ",
+    "zQVrSw6FWAKUCee81YaaZjY",
+    "z6baPVwxrEvANeZytRiLTXE"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

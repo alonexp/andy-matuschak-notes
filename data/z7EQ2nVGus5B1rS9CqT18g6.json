@@ -1,0 +1,148 @@
+{
+  "slug": "z7EQ2nVGus5B1rS9CqT18g6",
+  "title": "Effective system design requires insights drawn from serious contexts of use",
+  "contentMarkdown": "# Effective system design requires insights drawn from serious contexts of use\n\nScrappy prototypes are great: they allow scrappy iteration and quick evaluation. But many critical insights will only emerge in the context of a serious creative problem that’s not about the system itself. This is a key claim of [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]].\n\nThat sounds like standard practice: of course systems have to be evaluated! But most system designers don’t take “serious” seriously: [[z7vdiuQK7HuFyi4V5EemF3e:::Tool-makers usually lack connection to a serious context of use]]. \nObserving how your theories (represented in systems) interact with reality can yield insights which help improve your theories. The character of those insights will depend on the context in which the system was used. If the system isn’t used seriously, the insights will be more like those which a pure theorist could have seen. Those were possible without actually building a system.\n\nPixar’s a good example of an organization which creates serious contexts of use, which in turn drive system design: [[zB7bdhotesiTDgSjHwGr9i4:::Pixar’s movies and technology development act as coupled flywheels]].\n\nCommon challenges:\n\n*   [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]]\n*   [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]\n\nRelated theory:\n\n*   [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]\n*   [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]\n*   [[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]]\n\n---\n\n## References\n\nI first heard the phrase “serious context of use” from Michael Nielsen.\n\nMatuschak, A., & Nielsen, M. (2019). How can we develop transformative tools for thought? Retrieved December 2, 2019, from <https://numinous.productions/ttft>\n\n> Concretely: suppose you want to build tools for subject X (say X = differential geometry). Unless you are deeply involved in practicing that subject, it’s going to be extremely difficult to build good tools. It’ll be much like trying to build new tools for carpentry without actually doing any carpentry yourself. This is perhaps part of why tools like *Mathematica* work quite well – the principal designer, Stephen Wolfram, has genuine research interests in mathematics and physics. Of course, not all parts of *Mathematica* work equally well; some parts feel like toys, and it seems likely those are the ones *not* being used seriously internal to the company.\n\nBrooks, F. P., Jr. (1994). The Computer Scientist as Toolsmith II [ACM Allen Newell Award Lecture]. SIGGRAPH.\n\n> It aims us at relevant problems, not just exercises or toy-scale problems. \n> It keeps us honest about success and failure, so that we don’t fool ourselves so easily. \n> It makes us face the *whole*problem, not just the easy or mathematical parts. In computational geometry, for example, we can’t avoid the cases of collinear point triples or coplanar point quadru- ples. We can’t assume away ill-conditioned cases. \n> Facing the whole problem in turn forces us to learn or develop new computer science, often in areas we otherwise never would have addressed. \n> Besides all of that, it is just plain fun to look over the shoulders of those discovering how proteins work, or designing submarines, or fabricating on the nanometer scale. \n\n[[zVxPT5mYfnUZBWxMYSaTf7H:::Guo - 2021 - Ten Million Users and Ten Years Later]]\n\n> Software-based researchers often strive to build systems containing high-level ideas that are likely to generalize, since those make for more compelling academic papers. However, we believe that trying to be too general actually hinders scale and sustainability. To build long-lasting software that can organically grow a large userbase, one must instead start specific.\n>\n> In 2009 we created Python Tutor with a very specific goal in mind: to provide a convenient way for students and instructors (such as ourselves) to walk through Python code step-by-step and see the values of variables.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "Practically speaking, such contexts provide deeply meaningful feedback: [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. They also avoid the issues described in [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]. But perhaps most importantly, these projects also provide the intense personal connection which makes great work possible."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Insight through making",
+      "linkingNoteSlug": "z6JLcoBBGh7uKrgTiKLcPv2",
+      "contextBlocks": [
+        "Both types of practitioners often develop systems for the sake of developing a system—not to address some personally meaningful problem they’re very motivated to solve: [[z7vdiuQK7HuFyi4V5EemF3e:::Tool-makers usually lack connection to a serious context of use]]. The insights drawn from such systems are generally quite weak: [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Deep collaborations between tool-makers and tool-users may support insight through making",
+      "linkingNoteSlug": "zG1S2XhBhJa7PWeSkKna2Y2",
+      "contextBlocks": [
+        "One of the key claims of [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] is that [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. But [[zHSk5HpDyrSWCMN669Sg4HU:::Great tool-makers are often not great tool-users, and vice-versa]], so it’s difficult to create powerful contexts for thinking thorough making. [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]. One approach is to closely pair a tool-maker with a tool-user. Ideally they’re deeply immersed in each other’s work, perhaps to the point that they can  produce (bad) original insight in their counterpart’s domain."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Insight through making prefers bricolage to big design up front",
+      "linkingNoteSlug": "zT2CnA38ERsCY2NKGw2thSL",
+      "contextBlocks": [
+        "When developing systems which push the frontiers of their own foundational theory, [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] suggests that you’ll need to make simultaneous progress in theory-space and system-space to spot the new implications in their conjoined space. [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]: you must constantly instantiate new theoretical ideas in new systems, then observe their impact in some serious context of use."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Great tool-makers are often not great tool-users, and vice-versa",
+      "linkingNoteSlug": "zHSk5HpDyrSWCMN669Sg4HU",
+      "contextBlocks": [
+        "Yet [[zGm1rhtS9vQytd8WNb9TV1:::Great creative work is usually the product of a single person]]. This observation creates tension with [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]: [[zYUNgBzgTATxnnNbzLFnuLF:::Groups researching tools for thought need enough capacity to build prototypes suitable for serious work]]. System designers often aren’t deep enough in an outside discipline to ground their work in their own serious use cases. Domain experts have the opposite problem: [[zEiXiw8qdUzdsEMemnwXn25:::Academic software interfaces generally aren’t suitable for serious use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Groups researching tools for thought need enough capacity to build prototypes suitable for serious work",
+      "linkingNoteSlug": "zYUNgBzgTATxnnNbzLFnuLF",
+      "contextBlocks": [
+        "[[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]. This raises the bar for any group hoping to explore ideas around [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]]: you must have not only the capacity to develop the idea conceptually, but also the design and technical capacity to develop prototypes to the point that they can be used as serious tools for serious work. Only at that point can you clearly see your ideas refracted through the system’s use—i.e. [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Focus on power over scale for transformative system design",
+      "linkingNoteSlug": "zRHGYaDyQDBypztBaFYZgtR",
+      "contextBlocks": [
+        "A system which seems only modestly powerful—no matter how broadly applicable—probably can’t be evolved in-place into something transformative. The primitive abstraction will need to change. It’ll be easier to figure out how to do that with a highly focused context of use ([[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]), and much harder if you’ve prematurely scaled ([[zKKB5ENRahwftH96H7mijiu:::Premature scaling can stunt system iteration]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Academic software interfaces generally aren’t suitable for serious use",
+      "linkingNoteSlug": "zEiXiw8qdUzdsEMemnwXn25",
+      "contextBlocks": [
+        "Particularly in the field of [[Human-computer interaction]] and [[zDpsCF3Z9r2FJ5KLG7fKtKN:::Educational technology]], academic work often involves creating software systems which instantiate the researchers’ ideas. This can work well for computational ideas, but when the ideas are about interfaces, these systems are typically executed at too low a fidelity to deeply understand their impact in authentic environments (contra [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tool-makers usually lack connection to a serious context of use",
+      "linkingNoteSlug": "z7vdiuQK7HuFyi4V5EemF3e",
+      "contextBlocks": [
+        "Such tools might look mathematical (or whatever) on their surface, but they’re not seriously trying to answer hard problems in those domains—often because the creators don’t actually know what those problems are or understand how to solve them. [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People who write extensively about note-writing rarely have a serious context of use",
+      "linkingNoteSlug": "z51q8prEJzs5Jqa5WPThYoV",
+      "contextBlocks": [
+        "But most people who write about note-taking don’t seem particularly accomplished in their own fields, whatever those may be. In fact, most such writers aren’t applying their notes to some exogenous creative problem: their primary creative work *is* writing about productivity. These writers offer advice on note-taking to help scientists and executives with the challenges of their work, but the advice was developed in a context disconnected from those external realities. There are two related problems here: [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]], and [[z2huUCj3ko99HdzFcmEDfZD:::Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collaborations between tool-makers and tool-users can best iterate via a sequence of different projects",
+      "linkingNoteSlug": "z2MeZGv57tNcz5rh64ebSNz",
+      "contextBlocks": [
+        "There’s a tension around the size of the projects in the sequence. Smaller projects will support more dramatic iteration in the tools—a higher “learning rate,” if you will. But small projects may not be sufficiently serious to develop the tool ideas ([[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]). Ideally, I suppose, the pair pursues the smallest sufficiently-serious projects they can."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Premature scaling can stunt system iteration",
+      "linkingNoteSlug": "zKKB5ENRahwftH96H7mijiu",
+      "contextBlocks": [
+        "One huge advantage to scaling up is that you’ll get far more feedback for your [[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] process. It’s true that [[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]], but it’s possible to create small-scale serious contexts of use which will allow you to answer many core questions about your system. Indeed: technologists often instinctively scale their systems to increase the chances that they’ll get powerful feedback from serious users, but that’s quite a stochastic approach. You can accomplish that goal by carefully structuring your prototyping process. This may be better in the end because [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Where do ideas come from?",
+      "linkingNoteSlug": "zLg3XjSSrDofz6cW3F6DESx",
+      "contextBlocks": [
+        "[[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tech industry culture rarely produces transformative tools for thought",
+      "linkingNoteSlug": "z9u6vyghiV3M1QaGhbYoWtR",
+      "contextBlocks": [
+        "[[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]], but [[z7vdiuQK7HuFyi4V5EemF3e:::Tool-makers usually lack connection to a serious context of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ryan Singer screened workshop participants for Shape Up to find hungry, motivated people",
+      "linkingNoteSlug": "zC4dA1sBimraEiNARLziMuA",
+      "contextBlocks": [
+        "[[z7EQ2nVGus5B1rS9CqT18g6:::Effective system design requires insights drawn from serious contexts of use]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z6JLcoBBGh7uKrgTiKLcPv2",
+    "z7vdiuQK7HuFyi4V5EemF3e",
+    "zB7bdhotesiTDgSjHwGr9i4",
+    "zHSk5HpDyrSWCMN669Sg4HU",
+    "zYUNgBzgTATxnnNbzLFnuLF",
+    "z2huUCj3ko99HdzFcmEDfZD",
+    "z4wZFERkVVVVy6bN6BE8kQz",
+    "zY3aLuvtsYS54QnymGKFGwg",
+    "zVxPT5mYfnUZBWxMYSaTf7H"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "zLEjDywcZxWX1dibAHXi357",
+  "title": "Some “educational” activities have intrinsically meaningful purposes",
+  "contentMarkdown": "# Some “educational” activities have intrinsically meaningful purposes\n\nMost educational activities are primarily focused on learning outcomes, which subverts their own purpose ([[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]], contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]).\n\nBut not all nominally-educational environments have this problem.  For instance, medical students on rounds with their attending are paying tuition, and they’re learning plenty, but *that interaction’s primary purpose is patient care*. Even when their attending are doing things which they call “teaching”—asking questions and giving background theory—the interaction’s primary purpose is producing excellent patient care, both in that moment and in the coming months as the medical student takes on increasing responsibility.\n\nIt’s usually difficult to reorient a preexisting “educational” activity around an intrinsically meaningful purpose. The cultural values and frameworks are weighty anchors.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "Educational environments may ultimately aspire to intrinsically meaningful purposes like supporting your family or joining a professional community. Those high-level purposes often don’t translate to practical experiences in the environments. [[zLEjDywcZxWX1dibAHXi357:::Some “educational” activities have intrinsically meaningful purposes]], but in most cases, their activities are primarily about skill development, which is rarely intrinsically meaningful ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]). For more: [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational objectives often subvert themselves",
+      "linkingNoteSlug": "z2pjEUvJy7Ge6yDaBo66zEu",
+      "contextBlocks": [
+        "[[zLEjDywcZxWX1dibAHXi357:::Some “educational” activities have intrinsically meaningful purposes]], but in most educational environments, the primary concern is *cause others/oneself to know something*, which is generally not an intrinsically meaningful purpose (contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2pjEUvJy7Ge6yDaBo66zEu",
+    "z3PJFWDZ7gar2ttawQTmBek"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

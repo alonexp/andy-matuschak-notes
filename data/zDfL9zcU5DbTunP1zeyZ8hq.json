@@ -1,0 +1,21 @@
+{
+  "slug": "zDfL9zcU5DbTunP1zeyZ8hq",
+  "title": "Systems work is disincentivized in academic HCI",
+  "contentMarkdown": "# Systems work is disincentivized in academic HCI\n\nOne key disincentive here is that building systems takes a lot more work. Academic [[Human-computer interaction]] has found itself in a cultural equilibrium in which the “least publishable unit” is quite small. This means that most profs have their names on quite a few papers each year. If you spend 18-24 months focused on a system, your CV may “fall behind” your peers.\n\nAnother key issue, which appears to be getting somewhat better, is that [[zT2S1f13Tg6Rmd3AMesGXox:::Academic HCI over-emphasizes evaluation]]. Reviewers would often inappropriately insist systems be grounded in quantitative empiricism.\n\n## References\n\nLanday, J. (2009, November 7). DUB For the Future: I give up on CHI/UIST. DUB For the Future. <http://dubfuture.blogspot.com/2009/11/i-give-up-on-chiuist.html>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Borowski et al. - 2021 - Codestrates v2",
+      "linkingNoteSlug": "zHNVRcWGFTjwNsVESMYBD2B",
+      "contextBlocks": [
+        "I notice that this is published as a technical report rather than an archival paper. Makes me wonder if this is a demonstration of [[zDfL9zcU5DbTunP1zeyZ8hq:::Systems work is disincentivized in academic HCI]]. Was it not publishable, just because it’s mostly implementation detail? Clearly it was a lot of work, and clearly it’s essential to subsequent research. And as an interested “systems person”, this info is certainly novel to me!"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Human-computer interaction",
+    "zT2S1f13Tg6Rmd3AMesGXox"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

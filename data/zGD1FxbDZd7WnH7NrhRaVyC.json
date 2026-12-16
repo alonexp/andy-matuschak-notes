@@ -1,0 +1,53 @@
+{
+  "slug": "zGD1FxbDZd7WnH7NrhRaVyC",
+  "title": "How might we situate tools for thought within intrinsically meaningful contexts?",
+  "contentMarkdown": "# How might we situate tools for thought within intrinsically meaningful contexts?\n\n[[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]] and the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] are cool, but interactive articles and spaced repetition practice are miles away from where the actual meaning is. [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]. How might we adapt these types of powerful tools so that they can be situated within deeply meaningful interactions?\n\nWhat if “practice sessions” for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] could be excised completely, instead structuring one’s authentic environment so that “practice” naturally occurs through daily actions? e.g. [[zYHvjdAHV8eKdtFh18LavmM:::Twitter is a kind of programmable attention]]; [[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]. Related: [[z4ULp2KUgq3hBCJMWTUnLDX:::The dominant culture around spaced repetition memory systems is fixated on meaningless goals]].\n\nWhat if abstract articles about topics could be brought into the social environment which gives them meaning? [[zVYmgUqqnJD1hduFhHYTkKj:::Connecting prose and its surrounding Twitter conversation]]\n\nWhat if “learning environments” were intrinsically embedded in their context of use? e.g. [[zP7xzHHLs9rLZudGvGjmD9k:::The Primer++ is embedded in a field, bootstrapping participation through enacted experience]]; [[zaEHQwE8PM2yxLppv8XrTj:::2021-10-31 Patreon post - Doing-centric explanatory mediums: board game instruction manuals, and an unusual Figma document]];\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Human Systems",
+      "linkingNoteSlug": "zXBmXEnJQu525anRDko2SrF",
+      "contextBlocks": [
+        "So the course includes “guides” who interview students to understand their projects and their values. The guides sequence the textbook’s chapters accordingly. And they choose (or write) “missions” which can put those chapters’ ideas into practice in the context of the student’s real-world design projects. This sounds like an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]] to me, but one that’s customized to an intrinsically meaningful context ([[zGD1FxbDZd7WnH7NrhRaVyC:::How might we situate tools for thought within intrinsically meaningful contexts?]]). Their job is to “weave the curriculum into your life.” And to “weave the community into your life”, but I’m not sure what that means. Joe says: “guides make the course feel like a surprise birthday party: someone has thought about what’s perfect for you.” Quite a metaphor."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "\u0004Obsession as high-order bit",
+      "linkingNoteSlug": "zTYb9ysCATFYCnvay3V5sF2",
+      "contextBlocks": [
+        "[[zGD1FxbDZd7WnH7NrhRaVyC:::How might we situate tools for thought within intrinsically meaningful contexts?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Knowledge work rarely involves deliberate practice",
+      "linkingNoteSlug": "zMbCwoVdjsqPNyTRRr3phPN",
+      "contextBlocks": [
+        "There’s significant tension between this line of reasoning and [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]] / [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]. Those articles would seem to claim that top-notch tennis / piano academies are not enabling environments… which is almost certainly false. There’s potential tension also with [[zGD1FxbDZd7WnH7NrhRaVyC:::How might we situate tools for thought within intrinsically meaningful contexts?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§What’s top of mind",
+      "linkingNoteSlug": "zPKTSiU725W9WQCqoVPBcxm",
+      "contextBlocks": [
+        "[[zGD1FxbDZd7WnH7NrhRaVyC:::How might we situate tools for thought within intrinsically meaningful contexts?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zRXEyTA5YxgqiBP3UE3C6si",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zYHvjdAHV8eKdtFh18LavmM",
+    "zWbMsEFW9LD4vsoVhaDcF4u",
+    "z4ULp2KUgq3hBCJMWTUnLDX",
+    "zVYmgUqqnJD1hduFhHYTkKj",
+    "zP7xzHHLs9rLZudGvGjmD9k",
+    "zaEHQwE8PM2yxLppv8XrTj"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

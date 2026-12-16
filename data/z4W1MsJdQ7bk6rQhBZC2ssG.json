@@ -1,0 +1,9 @@
+{
+  "slug": "z4W1MsJdQ7bk6rQhBZC2ssG",
+  "title": "Arc (browser)",
+  "contentMarkdown": "# Arc (browser)\n\nFirst browser from The Browser Company.\n\n~Novel bits:\n\n*   tabs can be *pinned*; those which aren’t are **automatically archived**\n    *   pinned tabs remain in the sidebar even when they’re closed—they have to be seprately *archived* to be removed\n*   content-aware capture helps clip web content\n    *   content can also be saved to “easels”, FigJam-like workspaces. captures in this context can be made live—i.e. the original web page runs in an iframe, clipped to the appropriate region\n    *   a camera roll-like library displays a history of these screenshots\n*   tab groups (“spaces”) can be given distinctive color themes to help easily distinguish them\n    *   “favorite” tabs stick across spaces\n*   scaffolds for Greasemonkey-like site modifications\n*   sidebar can display relevant widget-like info from popular webapps (e.g. upcoming meetings in GCal, etc) \n\n![](BearImages/1C583500-1D56-4032-9530-7182847239C3/69638592-3D41-4859-85A1-4C394A35B716.png)\n\nNice details:\n\n*   command palette\n*   very careful craft\n\n??\n\n*   contains a… note editor? no serious consideration of PKM workflow there AFAICT\n*   split views… I don’t think I understand why Arc wants to reinvent the window manager. I guess so that the adjunct content can remain associated with the relevant tab?\n*   I feel likewise about a built-in picture-in-picture player… doesn’t the OS handle this?\n\n---\n\nUltimately, this is high polish work, and I can see it being a nice replacement for my web browser. But I don’t think it brings much deep conceptual insight to the table. I learned more from many of Mozilla’s historical experiments (vaporware though they usually were).\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

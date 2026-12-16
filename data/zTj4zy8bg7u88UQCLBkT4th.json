@@ -1,0 +1,20 @@
+{
+  "slug": "zTj4zy8bg7u88UQCLBkT4th",
+  "title": "Bayesian inference",
+  "contentMarkdown": "# Bayesian inference\n\nBayesian inference is a framework for improving the estimate of a hypothesis based on observations, via [[zCn7vCE9jqGs63asqbtQAUV:::Bayes’ theorem]].\n\nIt’s often used to make predictions, by estimating the probabilities of several models using available observations, then choosing the model with the highest posterior probability.\n\nQ. When performing Bayesian inference with Bayes’ theorem, what term represents the *posterior probability*?\nA. $P(H | E)$, the left side of the theorem [☉](orbit://task/F0r1lWGRVZOI-WsAQgReLg)\n\nQ. When performing Bayesian inference with Bayes’ theorem, what term represents the *prior probability*?\nA. $P(H)$ [☉](orbit://task/0FPZSmdNU1-aVgMVvpF0LA)\n\nQ. When performing Bayesian inference with Bayes’ theorem, what term represents the *likelihood*?\nA. $P(E | H)$ [☉](orbit://task/8PKpSa7zXj2QoF9vo9OEzA)\n\nQ. When performing Bayesian inference with Bayes’ theorem, what term represents the *marginal likelihood*?\nA. $P(E)$ [☉](orbit://task/RwkwfAVIV0iYJ0H6Sexdgw)\n\nQ. When performing Bayesian inference with Bayes’ theorem, what term represents the *evidence*?\nA. $P(E)$ [☉](orbit://task/IfqIT5ukX1a_aEJN5xhA9Q)\n\nQ. Why is $P(E)$ called the marginal likelihood in Bayesian inference?\nA. It’s the likelihood ($P(E | H)$) with the hypotheses *marginalized* out. [☉](orbit://task/bX0egWecU8SJE0GFHcgehA)\n\nQ. When $P(E)$ is not directly measurable in Bayesian inference, how can you express it in terms of the other terms?\nA. $P(E | H)P(H) + P(E | \\\\not H)P(\\\\not H)$ [☉](orbit://task/f-lGWRb0QC6cXk1yDoji8A)\n\nQ. What does $L(\\\\theta | X)$ mean in Bayesian inference?\nA. The likelihood: $p(X | \\\\theta)$ [☉](orbit://task/_c6zdsuyR1ys-vuI5vszFw)\n\nIn Bayesian inference, the {marginal likelihood} is often also called the {evidence}. [☉](orbit://task/QWtQSjOsUharkOC_lkQjDQ)\n\nIn Bayesian inference, the {posterior} is equal to the {likelihood times the prior, divided by the evidence}. [☉](orbit://task/2wMeO_G5UoCK-17aeDQCPw)\n\nQ. Why is the posterior sometimes expressed proportionately in Bayesian inference?\nA. You may not know the distribution of the evidence, but if you’re just trying to choose the likeliest model, you can ignore it since it’ll be the same constant for all models. [☉](orbit://task/6_bYIfleU_OHpzhiwkn8wA)\n\nQ. What is meant by the unnormalized posterior distribution in Bayesian inference?\nA. The likelihood times the prior, i.e. without being divided by the evidence, which is constant across competing models. [☉](orbit://task/evQryE2cWuKDzglYdaoOhQ)\n\nQ. How is Bayesian inference used to make predictions?\nA. Infer the posterior probabilities of the models and choose the highest. [☉](orbit://task/_0h_hsE2V4GdQpPqnhEUiw)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Bayesian hierarchical modeling",
+      "linkingNoteSlug": "zHV7km5ibfCFa88S1gnc76K",
+      "contextBlocks": [
+        "A Bayesian hierarchical model uses [[zTj4zy8bg7u88UQCLBkT4th:::Bayesian inference]] to estimate the parameters of a statistical model which are themselves drawn from some prior distribution. The prior distribution may itself have parameters (hyperparameters) drawn from their own prior distributions (a hyperprior)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCn7vCE9jqGs63asqbtQAUV"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

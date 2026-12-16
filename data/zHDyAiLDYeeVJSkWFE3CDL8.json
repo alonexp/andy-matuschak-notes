@@ -1,0 +1,9 @@
+{
+  "slug": "zHDyAiLDYeeVJSkWFE3CDL8",
+  "title": "RSA cryptography",
+  "contentMarkdown": "# RSA cryptography\n\np, q: two random secret primes\nn := p q\nd: random number such that 1 &lt; d &lt; n - 1\ne: a number such that d e ≡ 1 (mod (p-1)(q-1)).\n\nQ. What does $n$ represent in the RSA formulation?\nA. $p \\\\cdot q$ [☉](orbit://task/i2TNmp1YQ66t3CFRNEcZ6A)\n\nQ. How is $d$ defined in the RSA formulation?\nA. A random number s.t. $1 &lt; d &lt; n - 1$ [☉](orbit://task/GBzQIZOkT2KVd-KTE5M8oA)\n\nQ. How is $e$ defined in the RSA formulation?\nA. A number such that $d \\\\cdot e (\\\\mod (p - 1)(q - 1)) = 1$ [☉](orbit://task/_6DeER5iSHWLT_7IgOjfIg)\n\nQ. How is the public key defined in RSA?\nA. $(e, n)$ [☉](orbit://task/LuyGQxouSN6tKHyxTcnpGw)\n\nQ. How is the private key defined in RSA?\nA. $d$ (i.e. a random number between 1 and $pq - 1$) [☉](orbit://task/llcdDiDgT2q5sXC51QWt7g)\n\nQ. How to encrypt a message $m$ using RSA?\nA. $m^e \\\\mod n$ [☉](orbit://task/xncCGoA0S6SS5r8hwdgHTg)\n\nQ. How to decrypt a message $c$ using RSA?\nA. $c^d \\\\mod n$ [☉](orbit://task/eRFhilQOS2qMuF1M-aULeA)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

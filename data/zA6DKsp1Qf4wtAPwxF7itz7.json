@@ -1,0 +1,26 @@
+{
+  "slug": "zA6DKsp1Qf4wtAPwxF7itz7",
+  "title": "Live concept testing demands less polish than async concept testing",
+  "contentMarkdown": "# Live concept testing demands less polish than async concept testing\n\nAfter finishing my demo video for [[Project - spring 2022 demo - a peritextual mnemonic medium]], I felt a bit deflated. I didn’t have enough confidence in the concept to build out a full, real version of it—but I didn’t see a good way to cheaply build a higher-fidelity prototype to build that confidence. [[Rob Ochshorn]] made a crucial observation: consider the difference between how it feels to *email* someone a prototype for feedback, versus how it feels to sit down with them and talk and point at things and laugh about its rough edges while they use it. The former feels like delivering a durable artifact; the latter feels like letting someone peek into your scrappy creative process.\n\nAnd of course when you’re there in person, you can point at things; you can reach over and hit Cmd+R to fix some bad state; you can open the debug inspector and investigate some issue; etc.\n\nAnother helpful aspect of this practice is that \u0017the scheduled event then becomes a forcing function. You’ve got a meeting or class or whatever with your testers next week… better be ready! This can help make scrappiness happen in situations where you expect no meaningful creative work involved in making a smoke-and-mirrors prototype really-kinda-work (though n.b. if you do anticipate real creative work, beware [[z9TuEpnqEtLdy2TWWVicLsU:::Inappropriate time pressures often harm creative work]]).\n\nThis is a particularly helpful lesson for me because I have an aversion to scheduling synchronous time with people, and because my goal of monthly Patreon deliverables motivates me to share things with everyone.\n\nSee also:\n\n*   [[zBqEGy91nsLsf4ysGz2dXCa:::Live concept testing is very energizing]]\n*   [[zKEj4ek9pYukS2sj5jZ1cGo:::2022-06-30 Patreon letter - The joyful surprises of user observation]]\n\n## References\n\n*   Conversation with [[Rob Ochshorn]], [[2022-06-06]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Live concept testing is very energizing",
+      "linkingNoteSlug": "zBqEGy91nsLsf4ysGz2dXCa",
+      "contextBlocks": [
+        "Of course, the potential downside here is that it becomes tempting to polish and fix bugs, rather than focus on central concepts. But still: [[zA6DKsp1Qf4wtAPwxF7itz7:::Live concept testing demands less polish than async concept testing]]. So if I’m going to do concept testing, doing it live seems like it’s better from multiple angles."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "Project - spring 2022 demo - a peritextual mnemonic medium",
+    "Rob Ochshorn",
+    "z9TuEpnqEtLdy2TWWVicLsU",
+    "zBqEGy91nsLsf4ysGz2dXCa",
+    "zKEj4ek9pYukS2sj5jZ1cGo",
+    "Rob Ochshorn",
+    "2022-06-06"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "z8Acd5zbstpRqjoHPgRKJW6",
+  "title": "I should consider asymmetric part-time collaborators",
+  "contentMarkdown": "# I should consider asymmetric part-time collaborators\n\nI’ve struggled to find collaborators for my work in part because I’ve implicitly assumed the requirement that they be available full-time—and [[zWfTX3cjB1mFZhCJkFGu8aH:::It’s hard for independent researchers to find full-time collaborators]]. I’ve ignored the possibility of collaborating with people who have a full-time job, e.g. meeting once or twice a week in evenings. But a collaboration like that could be quite promising!\n\nObviously, this wouldn’t be a totally equal partnership. That’s partly why I’ve overlooked this configuration. But an asymmetric partnership could still offer:\n\n*   a regular high-context sounding board and source of feedback\n*   fun; a sense of momentum and energy\n*   social obligation\n*   a usefully different perspective\n*   complementary knowledge / skills\n\nFor example, [[Michael Nielsen]] and I started working on the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] on these terms. He was working full time on writing the text of [[zWAH46Pd3DWGrfdiU8bV25A:::QCVC]], and I was just thinking about it on a couple evenings per week. We made a ton of creative progress. Though this is not an ideal example: I was in the critical path for actual execution work.\n\nA better example, perhaps, can be found in [[Michael Nielsen]]’s collaborations with [[Patrick Collison]] and [[Kanjun Qiu]], on their two co-authored essays. In these, Michael drove the project and the writing, while his collaborators offered regular deep high-context conversation. They also did independent research and development on subtopics of interest to bring to those conversations. But they mostly avoided the critical path, and they could scale up or down their involvement somewhat flexibly.\n\nRelated: [[CEOs might make good part-time collaborators]]\n\n---\n\nQ. What sort of role might a part-time collaborator fill?\nA. e.g. discussion / idea partner, morale boost, selected non-critical-path tasks [☉](orbit://task/_BxvaIINTO2Yd6eDoHXXcQ)\n\n---\n\n## References\n\nConversation with [[Michael Nielsen]], [[2022-07-07]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "It’s hard for independent researchers to find full-time collaborators",
+      "linkingNoteSlug": "zWfTX3cjB1mFZhCJkFGu8aH",
+      "contextBlocks": [
+        "One consequence: [[z8Acd5zbstpRqjoHPgRKJW6:::I should consider asymmetric part-time collaborators]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWfTX3cjB1mFZhCJkFGu8aH",
+    "Michael Nielsen",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zWAH46Pd3DWGrfdiU8bV25A",
+    "Michael Nielsen",
+    "Patrick Collison",
+    "Kanjun Qiu",
+    "CEOs might make good part-time collaborators",
+    "Michael Nielsen",
+    "2022-07-07"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

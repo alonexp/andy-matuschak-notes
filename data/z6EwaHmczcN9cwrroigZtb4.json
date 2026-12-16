@@ -1,0 +1,35 @@
+{
+  "slug": "z6EwaHmczcN9cwrroigZtb4",
+  "title": "Virtual reality",
+  "contentMarkdown": "# Virtual reality\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reality",
+      "linkingNoteSlug": "zCTbQSbvZcetaunR2MEgKLW",
+      "contextBlocks": [
+        "Glasses which produce [[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]]-like hallucinations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Weiser - 1999 - computer for the 21st century",
+      "linkingNoteSlug": "zC19qWHvd5Ln8mauXu5HDoP",
+      "contextBlocks": [
+        "The authors oppose [[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]].",
+        "Q. How does Weiser claim that [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] would “reverse the unhealthy forces” that [[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]] would introduce?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Vision Pro",
+      "linkingNoteSlug": "z5C2p9LqYPSjhK5eoZ6Z28i",
+      "contextBlocks": [
+        "[[z6EwaHmczcN9cwrroigZtb4:::Virtual reality]] and [[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

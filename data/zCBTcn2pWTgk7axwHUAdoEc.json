@@ -1,0 +1,22 @@
+{
+  "slug": "zCBTcn2pWTgk7axwHUAdoEc",
+  "title": "Direct manipulation",
+  "contentMarkdown": "# Direct manipulation\n\nA user interface design pattern in which representations of objects are manipulated by interacting with the representation directly, rather than e.g. issuing commands with the object as the “direct object.” For example: in Sketchpad ([[zCeqtikYXVsi4x2VtpLB2TF:::Sutherland - 1963 - Sketchpad]]), you can move the vertices of a polygon by pointing at them and dragging—rather than issuing a “move vertex” command, then indicating a vertex. The latter model was dominant in early interfaces.\n\nDirect manipulation was a hallmark of [[zD61GYmrENSR97x72P1tfEh:::Smalltalk]].\n\nThe term was coined by {[[z6DtbPrtXusexrHwnhuzQBF:::Ben Shneiderman]]} in 1983. [☉](orbit://task/Nm3Rr5-8QPaq0rjwC4l9dA)\n\n## References\n\nShneiderman, B. (1983). Direct Manipulation: A Step Beyond Programming Languages. Computer, 16(8), 57–69. <https://doi.org/10.1109/MC.1983.1654471>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Myers - 1998 - brief history of human-computer interaction technology",
+      "linkingNoteSlug": "zHoVxjLuTL6EqdePWkqo55k",
+      "contextBlocks": [
+        "Review article summarizing how academic research in [[Human-computer interaction]] led to many of the paradigms we take for granted in personal computing: [[zCBTcn2pWTgk7axwHUAdoEc:::Direct manipulation]], the mouse, windows, interactive text editing, hypertext, CSCW, etc."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCeqtikYXVsi4x2VtpLB2TF",
+    "zD61GYmrENSR97x72P1tfEh",
+    "z6DtbPrtXusexrHwnhuzQBF"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

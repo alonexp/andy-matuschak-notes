@@ -1,0 +1,38 @@
+{
+  "slug": "z3QWwvfYS5exfZE53dKwt7r",
+  "title": "Good practice encodes more effective chunk recoding schemes",
+  "contentMarkdown": "# Good practice encodes more effective chunk recoding schemes\n\n[[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]], which can be achieved through effective practice (e.g. [[z9uHnUB5sQeGcEmmmqEGqBV:::Purposeful practice, after Ericsson and Pool]]).\n\nThe process appears somewhat automatic, insofar as experts aren’t usually thinking “I need to develop better chunks.” Rather, to study at the limits of your capacity means making progress *by way of* encoding larger chunks—at least in some part.\n\nEricsson and Pool (2016) discuss this claim at length, but little evidence or explanation is provided for the mechanism.\n\n> The ability to recognize and remember meaningful patterns arises from the way chess players develop their abilities … by spending countless hours studying games played by the masters. You analyze a position in depth, predicting the next move, and if you get it wrong, you go back and figure out what you missed. Research has shown that the amount of time spent in this sort of analysis—not the amount of time spent playing chess with others—is the single most important predictor of a chess player’s ability. (p. 56)\n\n> Much of deliberate practice involves developing ever more efficient mental representations (p. 59)\n\n> … the most successful quarterbacks are generally the ones who spend the most time in the film room, watching and analyzing …” (p. 64)\n\n---\n\n## References\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "It’s all about practice: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Expertise requires building sophisticated chunk recoding schemes",
+      "linkingNoteSlug": "zK3Qi3FKpVtNp5Ss47d8136",
+      "contextBlocks": [
+        "In many fields, experts become experts mostly by developing more sophisticated mental representations ([[zSQhVMNeFNGfggB9Pg6MMDX:::Mental representations, after Ericsson and Pool]]), which amounts to increasing the size of their mental chunks ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]]). This increases their information processing capacity ([[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], [[z3p78NbwsU2Pi1t3Q24psfB:::Recoding can increase chunk size]]). This happens through practice: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Purposeful practice, after Ericsson and Pool",
+      "linkingNoteSlug": "z9uHnUB5sQeGcEmmmqEGqBV",
+      "contextBlocks": [
+        "One possibly mechanism of action: [[z3QWwvfYS5exfZE53dKwt7r:::Good practice encodes more effective chunk recoding schemes]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zK3Qi3FKpVtNp5Ss47d8136",
+    "z9uHnUB5sQeGcEmmmqEGqBV",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

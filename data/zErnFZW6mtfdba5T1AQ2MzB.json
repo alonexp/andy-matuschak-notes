@@ -1,0 +1,18 @@
+{
+  "slug": "zErnFZW6mtfdba5T1AQ2MzB",
+  "title": "Elgharib et al. - 2020 - Egocentric videoconferencing",
+  "contentMarkdown": "# Elgharib et al. - 2020 - Egocentric videoconferencing\n\n```yaml\nreferenceArchiveUUID: \"c3e4635b-41c6-464f-b9b9-3b525c5887dd\"\nfullTitle: \"Egocentric videoconferencing\"\nauthors: [\"Mohamed Elgharib\",\"Mohit Mendiratta\",\"Justus Thies\",\"Matthias Niessner\",\"Hans-Peter Seidel\",\"Ayush Tewari\",\"Vladislav Golyanik\",\"Christian Theobalt\"]\n```\n\nGiven a camera mounted in one’s glasses, pointed at one’s face, this system can synthesize the view of a camera in *front* of you, pointed at you. You could video chat while walking around without holding anything in front of you.\n\nn.b. the system does require per-subject conditioning.\n\n<https://www.youtube.com/watch?v=atzPvW95ahQ>\n\n![](BearImages/703A225E-839B-4D69-9834-68EC52ED33FC/EnJj1iWVgAIo9uO.jpg)\n\nProject web site: [Egocentric Videoconferencing](https://vcai.mpi-inf.mpg.de/projects/EgoChat/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Silent speech interface",
+      "linkingNoteSlug": "zFNrLkCqVyTK22wRfDKDsqy",
+      "contextBlocks": [
+        "This limitation could perhaps be improved by methods like those in [[zErnFZW6mtfdba5T1AQ2MzB:::Elgharib et al. - 2020 - Egocentric videoconferencing]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

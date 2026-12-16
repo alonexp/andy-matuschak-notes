@@ -1,0 +1,38 @@
+{
+  "slug": "zpV3kntVjEmJ3PLC2ufDJU",
+  "title": "Human physical and cognitive capacity can be expanded surprisingly far with practice",
+  "contentMarkdown": "# Human physical and cognitive capacity can be expanded surprisingly far with practice\n\nOur muscles and nervous system are surprisingly plastic in the face of focused practice (e.g. [[z9uHnUB5sQeGcEmmmqEGqBV:::Purposeful practice, after Ericsson and Pool]]).\n\n*   (Ericsson and Pool, 2016, p. 29, 34, 42).\n    *   The world record for non-stop pushups is {10,507}. [☉](orbit://task/0zV_WwCrWq6RVRNCdO1uNg)\n    *   The world record for pull-ups is {4,654} in a period of {12 hours}. [☉](orbit://task/ONq3h-mzXVS6hEPEyCReDA)\n    *   London cabbies learn {25k} streets. [☉](orbit://task/Ck3qdW_4UpCRifLzkTqUAw)\n    *   Professional violinists can move their hands with sub-millimeter precision at incredible speed.\n\nRelated: [[zYNUt6G8oBJBzzUQkM6n35N:::The bar for virtuosity has risen precipitously in many fields]].\n\n---\n\n## References\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "[[zpV3kntVjEmJ3PLC2ufDJU:::Human physical and cognitive capacity can be expanded surprisingly far with practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The bar for virtuosity has risen precipitously in many fields",
+      "linkingNoteSlug": "zYNUt6G8oBJBzzUQkM6n35N",
+      "contextBlocks": [
+        "Related: [[zpV3kntVjEmJ3PLC2ufDJU:::Human physical and cognitive capacity can be expanded surprisingly far with practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Practicing cognitive skills can expand associated neurological capacity",
+      "linkingNoteSlug": "zHFAuRFmdS8FduJYBZSt7bP",
+      "contextBlocks": [
+        "If you practice playing a musical piece or solving hard math problems, you might imagine that improvement corresponds to more deeply encoding relevant knowledge—motor, conceptual, etc. But at least in some fields, it appears that practice doesn’t just help you learn a cognitive skill: it may also {expand your capacity for that skill} by {*physically enlarging associated brain regions*}. This may be part of why [[zpV3kntVjEmJ3PLC2ufDJU:::Human physical and cognitive capacity can be expanded surprisingly far with practice]]. [☉](orbit://task/hIEIxJ3ZWoOLl3_2ZR7kOw)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9uHnUB5sQeGcEmmmqEGqBV",
+    "zYNUt6G8oBJBzzUQkM6n35N",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

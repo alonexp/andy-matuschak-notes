@@ -1,0 +1,12 @@
+{
+  "slug": "zSyZRPKD7ay2KPpHkLFYdDo",
+  "title": "AIQuizzes",
+  "contentMarkdown": "# AIQuizzes\n\n<https://aiquizzes.com> offers a set of spaced repetition prompts aligned with Fast.ai video lectures. It’s a distant an implementation of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], although not really integrated with the source material (and the source material was not written alongside the prompts).\n\nThe prompts themselves strike me as quite poorly written (see [[z9xavmmNq7xvNqzpnJ3HFXx:::Important attributes of good spaced repetition memory prompts]]):\n![](BearImages/D25A18F0-5713-49B8-B80D-613BBFF1084E/11CA5B0A-2791-48A7-A6FA-25F3B681A3D6.png)\n\nOne interesting property of this system is that each prompt is “backlinked” directly to some piece of the corresponding lecture.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z9xavmmNq7xvNqzpnJ3HFXx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "z4VAc2fvRiBBdfBFbvZ833i",
+  "title": "SICP",
+  "contentMarkdown": "# SICP\n\nThe Structure and Interpretation of Computer Programs, by Hal Abelson and Gerald Sussman. Classic text on computer science.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "SICM",
+      "linkingNoteSlug": "zJTBSJF2GwVvca1SdFb3JTE",
+      "contextBlocks": [
+        "The Structure and Interpretation of Classical Mechanics, a younger sibling of [[z4VAc2fvRiBBdfBFbvZ833i:::SICP]]. A prime candidate for [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

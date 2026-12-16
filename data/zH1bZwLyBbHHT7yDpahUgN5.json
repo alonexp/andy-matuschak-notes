@@ -1,0 +1,31 @@
+{
+  "slug": "zH1bZwLyBbHHT7yDpahUgN5",
+  "title": "Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?",
+  "contentMarkdown": "# Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?\n\n```yaml\nreferenceArchiveUUID: \"3b26eb45-5de8-4ebb-ada1-7755e94b6c21\"\nfullTitle: \"What Can Software Learn From Hypermedia?\"\nauthors: [\"Philip Tchernavskij\",\"Clemens Nylandsted Klokmose\",\"Michel Beaudouin-Lafon\"]\n```\n\nThis paper reframes work on [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] in terms of a critique of today’s ubiquitous software model, which separates apps from documents and renders the former opaque and immutable. Apps are monolithic and can’t be generally recombined or reprogrammed by users, except through limited, ad-hoc channels. The authors suggest we should revive the classical aspirations of [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]], which unify program and document into a negotiable medium:\n\n> *   Documents are built out of a shared medium with rich inter- connections to both manage and manipulate documents;\n> *   Links can be used to join, navigate, group, compare, tran-\n>     sclude and annotate documents.\n> *   Systems should support the different roles and (information)\n>     needs of collaborators;\n> *   Systems should not distinguish between authorship and con-\n>     sumption of media;\n> *   Remixing existing material is a common task;\n> *   To manage document volatility, systems should employ ubiq-\n>     uitous versioning.\n\n[[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]] and [[zKqEP8Fr7pfC2zcHgxtZGxX:::Philip Tchernavskij]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "[[zH1bZwLyBbHHT7yDpahUgN5:::Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tchernavskij, P. (2019). Designing and Programming Malleable Software (Doctoral dissertation). Université Paris-Saclay",
+      "linkingNoteSlug": "z7AJjX3SLiFNRHy7Kxu6rWu",
+      "contextBlocks": [
+        "The first few chapters elaborate at length on [[zH1bZwLyBbHHT7yDpahUgN5:::Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?]]. For me, the important conceptual distinction from the prior papers (particularly those in the [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] orbit) is that Philip’s focused on how *communities* might adapt and recombine tools; the prior work focused on individuals. He also grounds the effort in Marxist “modes of production”; for me, at least, this wasn’t clarifying."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z6dYBNwwiFPkvUXRzhWGyQm",
+    "z8YSXfqKSx8KmFsJ1wCc7oo",
+    "zHjCNQ5JvPCd1Htwo38ChLf",
+    "zKqEP8Fr7pfC2zcHgxtZGxX"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

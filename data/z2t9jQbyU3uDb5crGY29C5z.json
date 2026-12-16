@@ -1,0 +1,21 @@
+{
+  "slug": "z2t9jQbyU3uDb5crGY29C5z",
+  "title": "Knowledge work often requires solving search problems",
+  "contentMarkdown": "# Knowledge work often requires solving search problems\n\nDesigning an interface, writing a compelling introductory sentence, and making a diagnosis—many types of [[zGFtGAjdHWAT5sHiGxCLCqK:::Knowledge work]] depend on cycles of generating possibilities, culling them, and repeating based on observations or feedback.\n\nAnecdotally, my experiences in design and engineering suggest that experts are better at generating possibilities in the right “regions,” at rapidly culling possibilities which are unlikely to work, and at updating their search based on observations/feedback. One possible explanation: [[zK3Qi3FKpVtNp5Ss47d8136:::Expertise requires building sophisticated chunk recoding schemes]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Expertise requires building sophisticated chunk recoding schemes",
+      "linkingNoteSlug": "zK3Qi3FKpVtNp5Ss47d8136",
+      "contextBlocks": [
+        "[[z2t9jQbyU3uDb5crGY29C5z:::Knowledge work often requires solving search problems]]. Ericsson and Pool suggest that expert search performance comes from more complex chunk schemas (2016, p. 70-72). The argument’s not made very strongly, but because [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]], this would seem to explain superior culling and feedback-uptake performance."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGFtGAjdHWAT5sHiGxCLCqK",
+    "zK3Qi3FKpVtNp5Ss47d8136"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

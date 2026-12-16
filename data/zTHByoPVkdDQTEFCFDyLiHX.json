@@ -1,0 +1,29 @@
+{
+  "slug": "zTHByoPVkdDQTEFCFDyLiHX",
+  "title": "Ghost",
+  "contentMarkdown": "# Ghost\n\nGhost is a [[z8eC2mAbCzijcsYbCveu7Hd:::Commercial open-source software]] platform for publishers. It’s a [[z2cxZs6zaxTaBjNvCbmiipV:::Headless CMS]] which sustains itself by offering hosted cloud instances of the service. It’s fairly blog-centric; “posts” are central data types, and they’re assumed to be displayed reverse chronologically.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Commercial open-source software",
+      "linkingNoteSlug": "z8eC2mAbCzijcsYbCveu7Hd",
+      "contextBlocks": [
+        "A nice success story from [[zTHByoPVkdDQTEFCFDyLiHX:::Ghost]]: [Democratising publishing](https://john.onolan.org/democratising-publishing/)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Headless CMS",
+      "linkingNoteSlug": "z2cxZs6zaxTaBjNvCbmiipV",
+      "contextBlocks": [
+        "Traditional content management tools are responsible for authoring tools, storage and infrastructure, and also the frontend used by visitors. Headless CMSs consciously separate the administrative “back of house” from the web app which renders that content via an API layer. Some headless CMSs include frontend web apps which you can use or not (e.g. [[zTHByoPVkdDQTEFCFDyLiHX:::Ghost]]); others do include only the administrative interface (e.g. Contentful)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8eC2mAbCzijcsYbCveu7Hd",
+    "z2cxZs6zaxTaBjNvCbmiipV"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

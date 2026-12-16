@@ -1,0 +1,53 @@
+{
+  "slug": "zXRs9fj5BuX5FmrQzPxqWUs",
+  "title": "Daily working log",
+  "contentMarkdown": "# Daily working log\n\nEach day, I start a note titled with that day’s date; e.g. [[2020-03-12]]. It captures ephemera throughout the day: reflections, scratch work, etc. It’s an intentional dumping ground, a release valve so that there’s always “a place to put that thing.” \n\nIn the [[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]], this is the lowest-fidelity layer, ephemeral by design. But as scratch thoughts look like they might have legs, they get extracted into a note in my writing inbox ([[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]]). Sometimes I’ll use the daily working log as a drafting space, and I can extract sections roughly-as-is into [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]].\n\nFor me, the important bits are:\n\n1.  This is a space where I can put anything and feel zero friction. ([[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]])\n2.  I feel a natural pressure to extract anything which wants to “outlive the day”—to move up the [[zTDjZQbKAT9pALtsk2HfePx:::Taxonomy of note types]].\n\nBecause the daily working log is also a live note, it also functions as a useful stub for [[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]]: [[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "A writing inbox for transient and incomplete notes",
+      "linkingNoteSlug": "zUP4GuzPF33dWkZPiu9N6V5",
+      "contextBlocks": [
+        "I use a “writing inbox” for this purpose. Undeveloped ideas, excerpts from my [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], notes from reading, one-line prompts, etc all begin in that queue. During [[zHTevHGZQPu8QHpRhUmtsuK:::My morning writing practice]], I’ll look through notes in this inbox and spend time developing any that strike me. On most days, I spend the majority of my writing time in this way."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "Ephemeral scratchings in [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]]",
+        "“Log” notes, which accumulate ephemeral observations about a specific practice, system, or project over time. They’re akin to a [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], but sliced by some topic of interest rather than by date. e.g. [[Log: personal mnemonic medium]]",
+        "With better transclusion or support for [[zQtMfVrh8x4paaZv7MTp1Em:::Contextual backlinks]], such notes could be written directly in one’s [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], and “log” notes could be defined as a query over such notes."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My morning writing practice",
+      "linkingNoteSlug": "zHTevHGZQPu8QHpRhUmtsuK",
+      "contextBlocks": [
+        "For these prompts, I’ll use my [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]] as a scratch space, splatting a dozen or so one-liners into a haphazard bulleted list. After emptying my head, I’ll write about any that seem interesting. Usually that leads to rabbit holes which consume the rest of the session. I’ll add promising stragglers to my writing inbox for future days."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My daily routine",
+      "linkingNoteSlug": "zSve33D7x1qe5WUjojDcM9y",
+      "contextBlocks": [
+        "Start a [[zXRs9fj5BuX5FmrQzPxqWUs:::Daily working log]], write for a minute or so about how I’m feeling and my intentions for the day; look at my [[z7YL32DPACvqsSZrMpt88X5:::Menu]] for the week, get a sense of what I’d like to dig into."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "2020-03-12",
+    "zTDjZQbKAT9pALtsk2HfePx",
+    "zUP4GuzPF33dWkZPiu9N6V5",
+    "z5E5QawiXCMbtNtupvxeoEX",
+    "zFuk9QqspNYHAgvzZc33ZGH",
+    "zTDjZQbKAT9pALtsk2HfePx",
+    "zQtMfVrh8x4paaZv7MTp1Em",
+    "zL9q21MA7ygsKVfvn6FwBMq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "zTXimXrTsccVtL8aKZW2MgZ",
+  "title": "RenderMan sales are probably not important to Pixar’s business",
+  "contentMarkdown": "# RenderMan sales are probably not important to Pixar’s business\n\nDisney acquired Pixar in 2006, and it hasn’t reported revenues from its technology sales since [its Form 10-K in 2005](https://www.sec.gov/Archives/edgar/data/1002114/000119312506047278/d10k.htm). In that year, it reported that its software revenues represented about 5% of its total revenue. That number wasn’t growing at the time: it was roughly level over the 2003–2005 period. Meanwhile, over that same 3-year period, technology R&D costs represented 40-50% of Pixar’s total operating expenses.\n\nSo at least historically, technology was a significant cost center for Pixar. This is important to keep in mind when considering [[zB7bdhotesiTDgSjHwGr9i4:::Pixar’s movies and technology development act as coupled flywheels]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Pixar’s movies and technology development act as coupled flywheels",
+      "linkingNoteSlug": "zB7bdhotesiTDgSjHwGr9i4",
+      "contextBlocks": [
+        "Pixar has been quite successful as a business, but not at all due to direct sale of their technology: [[zTXimXrTsccVtL8aKZW2MgZ:::RenderMan sales are probably not important to Pixar’s business]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Corporate research lab practices",
+      "linkingNoteSlug": "zKHWU8WK3KKy9peGmq1nTwi",
+      "contextBlocks": [
+        "[[zTXimXrTsccVtL8aKZW2MgZ:::RenderMan sales are probably not important to Pixar’s business]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zB7bdhotesiTDgSjHwGr9i4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

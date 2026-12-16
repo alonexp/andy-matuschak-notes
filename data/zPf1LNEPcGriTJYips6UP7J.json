@@ -1,0 +1,86 @@
+{
+  "slug": "zPf1LNEPcGriTJYips6UP7J",
+  "title": "The Witness",
+  "contentMarkdown": "# The Witness\n\nBy [[zJXLfxsJJ7VnXYvaJWQZzyL:::Jonathan Blow]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Fine-grained task progressions as cognitive scaffolding",
+      "linkingNoteSlug": "zLtDuZSmdcEoAMgWNcxho6Z",
+      "contextBlocks": [
+        "Game designers are particularly good at this (Cook, 2007). [[zPf1LNEPcGriTJYips6UP7J:::The Witness]] is a great example: each puzzle unfurls one tiny new element of an unfamiliar skill. Later puzzles introduce combinations of those skills incrementally, until finally you’ll find yourself intricately weaving a dozen different new mechanics in creative ways."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "[[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]: In [[zPf1LNEPcGriTJYips6UP7J:::The Witness]], it rapidly becomes clear that the only interactive elements are ones which look like a circle connected to a line, and the only possible interaction is tracing a line."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games help players evaluate their developing skills",
+      "linkingNoteSlug": "zJP88EJ3qnPdZLMFK9g4Boh",
+      "contextBlocks": [
+        "You don’t have to guess about whether you solved a puzzle in [[zPf1LNEPcGriTJYips6UP7J:::The Witness]]: the game will tell you. You don’t have to guess about whether you aimed correctly in a shooter: the visual and aural feedback will tell you."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer is fundamentally an educational game",
+      "linkingNoteSlug": "zR6yKT7q1nZfQwYFy5Y3kqT",
+      "contextBlocks": [
+        "(I really don’t think that games are always drills dressed up in colorful clothing! Is [[z3aGFr9R7PZiWNAf4fCLenN:::Journey]] in any sense a drill? [[Braid]] and [[zPf1LNEPcGriTJYips6UP7J:::The Witness]] explicitly aim to avoid repetition in any of their puzzles.)",
+        "Q. Give some examples of games which are not “drills dressed up in colorful clothing”."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enacted experiences of intellectual discovery could foster Nell’s curiosity and interest (dubious)",
+      "linkingNoteSlug": "zMBNgBSjs2yKGU4Aduda1zn",
+      "contextBlocks": [
+        "**Warning: vague, allusive spoilers for The Witness**",
+        "In [[zPf1LNEPcGriTJYips6UP7J:::The Witness]]’s first layer, epiphanies are about in-game achievement; presence is rewarded by “progress,” which encourages more presence. In the second layer, epiphanies are still rewarded by “progress,” but the achievement mechanic is deliberately hollow, and the experiences have a strong sense of wonder that begin to encourage presence for its own sake."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Disneyland’s Star Wars rides compress design time to experienced time at an unusually high ratio",
+      "linkingNoteSlug": "zFwnhK3t1kER3aw7h2nBT8p",
+      "contextBlocks": [
+        "Immersive games like [[z3aGFr9R7PZiWNAf4fCLenN:::Journey]] and [[zPf1LNEPcGriTJYips6UP7J:::The Witness]] produce a compression feeling along these lines. These games are likely in the high tens of thousands of person-hours of creative work, but spread out over many hours of play-time. It’s interesting that they manage to produce such a strong feeling of compression, even though their time ratio is 10-100x lower. The explanation might be the efficiency of digital media: the physical environment and autonomous vehicles of the Disney rides likely consume vastly more time-per-detail to execute than a congruent virtual environment."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Games can amplify a sense of player-situated agency by minimizing camera moves and scene cuts",
+      "linkingNoteSlug": "zQbxupYjzLjdiyoi1dadZSw",
+      "contextBlocks": [
+        "Games like [[zPf1LNEPcGriTJYips6UP7J:::The Witness]], God of War (2018), and [[z3aGFr9R7PZiWNAf4fCLenN:::Journey]] (mostly) minimize the presence of the camera and avoid “cuts.” They’re more like movies that are “shot in one take.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jonathan Blow - Video Games and the Future of Education",
+      "linkingNoteSlug": "zE8jYD4jMMkyoLnTzChhuTH",
+      "contextBlocks": [
+        "[[zPf1LNEPcGriTJYips6UP7J:::The Witness]] demonstrates that you can come to an understanding of how something works without being able to verbalize it."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Why are the Witness’s puzzles more fun than high school math problems?",
+      "linkingNoteSlug": "zSdGqtP5CfTTmTRLJN3cqtg",
+      "contextBlocks": [
+        "Insights in [[zPf1LNEPcGriTJYips6UP7J:::The Witness]] walk a line between:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJXLfxsJJ7VnXYvaJWQZzyL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

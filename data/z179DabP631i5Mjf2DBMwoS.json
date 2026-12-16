@@ -1,0 +1,66 @@
+{
+  "slug": "z179DabP631i5Mjf2DBMwoS",
+  "title": "Interaction is a cost center in interface design",
+  "contentMarkdown": "# Interaction is a cost center in interface design\n\nInterface designers are often interested in designing “engaging interactions,” but interactions are, by default, a burden imposed upon the user—a tax to be avoided. If I’m using an interface to analyze some data, the ideal is zero interactions: I read a screen of information, notice a pattern, and answer my question. Every filter box, navigation button, and scrubber is an extra cost.\n\nOf course, sometimes there’s too much information to understand without interaction, no matter how thoughtfully presented. In these instances, careful use of interactivity can yield benefit by filtering the possibility space, but that benefit must always be carefully balanced against the excise it imposes.\n\nBret Victor additionally observes (2006):\n\n> Interactivity has even worse problems than simply being a frustrating waste of time:\n>\n> The user has to already know *what* she wants in order to ask for it. Software that infers from history and the environment can proactively offer potentially relevant information that the user wouldn’t otherwise know to ask for. Purely interactive software forces the user to make the first move.\n>\n> The user has to know *how* to ask. That is, she must learn to manipulate a machine. Donald Norman’s concept of determining a user’s “mental model” has become widespread in the software usability community, and is now considered a core design challenge. However, Norman described this concept in the context of *mechanical* devices. It only applies to software if the software actually contains hidden mechanisms that the user must model. A low-interaction, non-mechanical information graphic relieves both user and designer from struggling with mental models.\n>\n> Navigation implies state. Software that can be navigated is software in which the user can get lost. The more navigation, the more corners to get stuck in. The more manipulable state, the more ways to wander into a “bad mode.” State is the primary reason people fear computers—stateful things can be *broken*. (Sidenote: The only state kept by a book is which page it is open to, which is why “getting lost in a book” describes a pleasurable experience!)\n\n---\n\n## References\n\nVictor, B. (2006, March 15). Magic Ink: Information Software and the Graphical Interface. <http://worrydream.com/MagicInk/>\n\nArchie Tse from the New York Times interactive graphics team, on “Why We Are Doing Fewer Interactives”:\n<https://github.com/archietse/malofiej-2016/blob/master/tse-malofiej-2016-slides.pdf>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enacted experiences have incredible potential as a mass medium",
+      "linkingNoteSlug": "z984ZZLbG4wREM6HAZAovMB",
+      "contextBlocks": [
+        "There seems to be some essential tension here with [[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Self-graded spaced repetition memory systems are more efficient than machine-graded systems",
+      "linkingNoteSlug": "zTdvNo5ScxFo88ECREkzNjA",
+      "contextBlocks": [
+        "[[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]], so a machine-graded [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] impose greater costs on their users. If the user is meant to type in the answer, that can easily 2-4x the amount of time spent on each task."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s lessons unfurl their prose in response to reader interaction",
+      "linkingNoteSlug": "zWeMGj1huQaESSBTmRWSvD5",
+      "contextBlocks": [
+        "This fine-grained cycle is totally unlike reading a book, in which the reader controls the pacing and depth. In a traditional online book, all the text is present all the time; the only interaction is scrolling. Scrolling is continuous, while Execute Program’s steps are discrete, scrolling *for* you along the way. The former does seem noticeably more comfortable. In this sense, Execute Program is closer to mimicking a conversation, but one in which you nod and do as you’re told. See [[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Magic Ink - Bret Victor",
+      "linkingNoteSlug": "zUqAvUFxK4kFUddB3NhLmiC",
+      "contextBlocks": [
+        "[[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]]. In information software, interaction is mostly about specifying a slice of the data space. Bret proposes that this navigation can be done with much less interaction than we normally impose, both by making richer static information displays, but also by inferring the desired subset by incorporating *context* from the environment or user history."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Approaches for visualizing large graphs",
+      "linkingNoteSlug": "zKzxacem6kP5Ac8HKhH4ibR",
+      "contextBlocks": [
+        "Many of these approaches run afoul of [[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Approaches for visualizing navigation and history",
+      "linkingNoteSlug": "z78KXXKSNYfwP5QiK4URsC2",
+      "contextBlocks": [
+        "Related: [[zKzxacem6kP5Ac8HKhH4ibR:::Approaches for visualizing large graphs]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Questions by Julia Evans",
+      "linkingNoteSlug": "z3iB7xdmj5jzrd8nsL9TsYN",
+      "contextBlocks": [
+        "Even though the form factor is roughly flashcards, it’s not trying to be a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]. It’s more an unusual interactive article. I do find that it runs very much afoul of [[z179DabP631i5Mjf2DBMwoS:::Interaction is a cost center in interface design]]: I wonder if it would be possible to create a more fluid interaction, perhaps inspired in part by the rapid interactions in [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] (see [[zWeMGj1huQaESSBTmRWSvD5:::Execute Program’s lessons unfurl their prose in response to reader interaction]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "zBy719GfxuM9x1FioHdUpNn",
+  "title": "Channel capacity of humans as information processors",
+  "contentMarkdown": "# Channel capacity of humans as information processors\n\nOne way to examine the limits of human information processing is to ask how much information can a person can reproduce from some stimulus they observe. In this framing, we can model the observer as a communications channel using tools from information theory. This figure (Pollack, 1953, p. 422) depicts the model:\n![](BearImages/58D0BCA3-4597-4C03-BF05-95F3570E7903/54B6FF53-D8F9-4EF4-9637-501FC3D620C7.png)\n\nA perfect communications channel could reproduce any input you gave it. In practice, most channels (including humans) produce more errors as inputs contain more information. The behavior is usually asymptotic: a channel transmits its input perfectly until some threshold. Past that threshold, which we call the *{channel capacity}*, the correlation between outputs and inputs falls, and the total number of bits of transmitted information remains constant. [☉](orbit://task/kr_l8wpjUVejVN6OyBrymw)\n\nExperiments on human [[zMQK1sFXWbVMbSQAsjSTUvm:::Span of absolute judgment]] can be used to model humans in this way. Miller’s review (1956) of the empirical data suggested that human channel capacity for unidimensional stimuli is about {2.6} bits. [☉](orbit://task/oxEQ9-UDVqSiMi6_nciCwA)\n\nFor example, here’s a figure from Miller (1956, p. 83), using experimental data from Pollack (1952, 1953) on human absolute judgment of pitches, reframed with an information-theoretic approach.\n![](BearImages/58D0BCA3-4597-4C03-BF05-95F3570E7903/3D12BA5B-64F8-4AD4-8D08-1BE3F86CBCB8.png)\n\n---\n\nQ. If you know a subject’s span of absolute judgment (for single-item, unidimensional magnitudes), how would you find their channel capacity?\nA. channel capacity = log_2(span of absolute judgment) [☉](orbit://task/IipFp0KQV02PjseKYPiILg)\n\nQ. Why is the span of absolute judgment related to human channel capacity by a log*2 relation?\nA. Channel capacity is expressed in bits. If the span of absolute judgment is 8 categories, you need log*2(8) bits to represent every state. [☉](orbit://task/5VXE5NA5RwGKL0NccyPxyg)\n\n---\n\n## References\n\nMiller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97. <https://doi.org/10.1037/h0043158> [[zNCrrN6aGXeuiVXgnoiT7ND:::Miller - The magical number seven, plus or minus two]]\n\nPollack, I. (1952). The Information of Elementary Auditory Displays. The Journal of the Acoustical Society of America, 24(6), 745–749. <https://doi.org/10.1121/1.1906969>\n\nPollack, I. (1953). Assimilation of Sequentially Encoded Information. The American Journal of Psychology, 66(3), 421–435. JSTOR. <https://doi.org/10.2307/1418237>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Miller - The magical number seven, plus or minus two",
+      "linkingNoteSlug": "zNCrrN6aGXeuiVXgnoiT7ND",
+      "contextBlocks": [
+        "Which we can think of information-theoretically: [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human channel capacity increases with bits-per-chunk",
+      "linkingNoteSlug": "zRTbHLYsFnL2hThAZL6tVqD",
+      "contextBlocks": [
+        "One common workaround for [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]] appears to be making a sequence of smaller observations, rather than a single complex absolute judgment. This only works if you can hold the sequence in your head, so it’s limited by your [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]]. Happily, [[zAhASsrt9VhRDzh25hsLsyD:::Working memory span is mostly independent of item complexity]]. So you can increase your effective channel capacity by increasing the number of bits in each observed chunk ([[zXxUPAFZBthh97wAKBEj7Tq:::“Chunks” in human cognition]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Span of absolute judgment",
+      "linkingNoteSlug": "zMQK1sFXWbVMbSQAsjSTUvm",
+      "contextBlocks": [
+        "This quantity is important because it represents a fundamental limitation to human information processing: [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Human channel capacity increases with stimulus dimensionality",
+      "linkingNoteSlug": "z86ZRZ5s5ykUzGD8v8d33ro",
+      "contextBlocks": [
+        "For unidimensional stimuli, the [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]] is only a couple bits, but in everyday life, it seems that we routinely reproduce much more complex stimuli than that. One explanation for this discrepancy is that human channel capacity {increases} with the {dimensionality} of the stimulus. [☉](orbit://task/WPemVbwnUdSNdDjRfYscZQ)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "My implementation of a personal mnemonic medium",
+      "linkingNoteSlug": "z6sX7ZcYdPiya3SzQ5segaq",
+      "contextBlocks": [
+        "[[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMQK1sFXWbVMbSQAsjSTUvm",
+    "zNCrrN6aGXeuiVXgnoiT7ND"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

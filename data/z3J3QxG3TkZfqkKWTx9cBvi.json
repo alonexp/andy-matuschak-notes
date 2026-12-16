@@ -1,0 +1,38 @@
+{
+  "slug": "z3J3QxG3TkZfqkKWTx9cBvi",
+  "title": "Does concept mapping involve implicit retrieval practice?",
+  "contentMarkdown": "# Does concept mapping involve implicit retrieval practice?\n\nNaively, I would expect this activity to evoke [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]], but [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]] find otherwise, and so does Kornell (2012) (as cited in [[zV1xNteVY4otyHP5gCcanVN:::Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning]]).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Agarwal et al. - 2021 - Retrieval Practice Consistently Benefits Student Learning",
+      "linkingNoteSlug": "zV1xNteVY4otyHP5gCcanVN",
+      "contextBlocks": [
+        "A systematic review from [[zX5XZn5xwaR74RXAa4gjDtV:::Pooja Agarwal]] and colleagues examining “apples-to-apples” comparisons of [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] versus “business as usual” practice in classroom, typically lecture, but including any activities which don’t qualify as retrieval (including [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]], see [[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]). Highly focused on single-measure quantitative outcomes. Covers 50 experiments across 37 publications."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Concept mapping",
+      "linkingNoteSlug": "z2crTaHNqd6APCtmzXk7x6W",
+      "contextBlocks": [
+        "[[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Implicit retrieval practice",
+      "linkingNoteSlug": "zQGck6tJtxXKa79HWtsV9LT",
+      "contextBlocks": [
+        "[[z3J3QxG3TkZfqkKWTx9cBvi:::Does concept mapping involve implicit retrieval practice?]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQGck6tJtxXKa79HWtsV9LT",
+    "zFUBZG5yY1aKJ4hpak2jWPA",
+    "zV1xNteVY4otyHP5gCcanVN"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "zHztbCiRSE2LzMqkEN7HJiB",
+  "title": "BumpTop",
+  "contentMarkdown": "# BumpTop\n\n![](BearImages/89A7681F-2751-4726-A75B-B8B9094F3878/bumptop.github.io.jpg)\n[BumpTop](https://github.com/bumptop/BumpTop) was a 2006 3D multitouch desktop shell which attempted to capture the nuances of physical workspaces in a file management interface. Users can:\n\n*   kinetically rearrange their files on a desktop or a wall (anticipating some of the iPhone interactions)\n*   stack and riffle through files, or fan them out\n*   make some files larger to indicate their relative import\n*   crease and manipulate the iconic representations of files like you might dog-ear a book page\n\nPeople brought up this interface several times in my Twitter thread on [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]], but I don’t really think the ideas here meaningfully help with the issues I pointed at.\n\nThis was the master’s thesis of [[zLXY8Ru3EzeKyjhqoYgCJD7:::Anand Agarawala]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spatial (AR collaboration environment)",
+      "linkingNoteSlug": "z5Xbb5e9ZpBNBMxCpaMrsM1",
+      "contextBlocks": [
+        "[[zLXY8Ru3EzeKyjhqoYgCJD7:::Anand Agarawala]] of [[zHztbCiRSE2LzMqkEN7HJiB:::BumpTop]] is a co-founder and the CEO."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4geAr5cERWdJPrdhU5gy3N",
+    "zLXY8Ru3EzeKyjhqoYgCJD7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

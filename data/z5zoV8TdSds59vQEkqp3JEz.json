@@ -1,0 +1,121 @@
+{
+  "slug": "z5zoV8TdSds59vQEkqp3JEz",
+  "title": "Get curious",
+  "contentMarkdown": "# Get curious\n\nAn exhortation. When I find myself lost in tiny details, focused on execution over wondering and big-picture questions, I try to remind myself to *get curious.* My default mode, having spent so many years as a technologist, is to focus on *tasks,* on *doing,* on *accomplishing.* That’s often necessary to meaningful intellectual creative work, but it’s certainly not sufficient. Too much doing-focus will crowd out the expansive mindset which generates new insights. [[zWzVw2VM4TPjpKXnHUfLaso:::It’s hard to hear yourself think]].\n\nFor example, when writing about how to formulate spaced repetition prompts to represent list-like knowledge, I noticed that I was working in a fairly dull-minded, execution-oriented fashion. The work felt lifeless. I realized that there are lots of open questions in what I was writing about, and reframed my work from “write down what I know fluently about this topic” to “try to answer: how is list-like knowledge learned, cognitively speaking? how *should* that type of knowledge be developed via spaced repetition systems?” I experienced a “flip” like the classic vase/face swap, and suddenly the work felt vital again: I was curious about the answers to those questions, and I pushed my understanding of the topic forward.\n\nRelated: \n\n*   [[zTYb9ysCATFYCnvay3V5sF2:::\u0004Obsession as high-order bit]]\n*   [[zY4QE4Q6NJpGZZh4Binv2xB:::Process over product]]\n*   [[zDKZVL9Fr1NnDRsQD2B4EW1:::Research as Understanding - Kanjun Qiu]]\n\n> That rote process of science we’re taught in school—to start with a question, generate hypotheses, test with experiments, draw conclusions—it’s a good tool, but it doesn’t capture the most important element: {actually wanting to know the answer to the question}! [☉](orbit://task/YHv9ka2tQkCKLCw9jBSqUA)\n\n*   [[zUVBM3NDu1efs6vkrUtqz2Z:::Why Greatness Cannot Be Planned - Stanley and Lehman]]\n*   [[zPgc12cKuwjrRzEnbr2a8uK:::Focused software development work is self-abnegating]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Process over product",
+      "linkingNoteSlug": "zY4QE4Q6NJpGZZh4Binv2xB",
+      "contextBlocks": [
+        "[[z5zoV8TdSds59vQEkqp3JEz:::Get curious]], [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to hear yourself think",
+      "linkingNoteSlug": "zWzVw2VM4TPjpKXnHUfLaso",
+      "contextBlocks": [
+        "Exhortations which help: [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]; [[zL7p6gaECTXdiirrFVSUTAW:::Get bored]]; [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Inappropriate time pressures often harm creative work",
+      "linkingNoteSlug": "z9TuEpnqEtLdy2TWWVicLsU",
+      "contextBlocks": [
+        "So the initial moral of the story is something like: OK, slow down, use the correct approach, or else you’ll waste even more time flailing. But the more important moral, I think, is that I was stressed and unhappy during that whole period—including when I finally did stop to read carefully! That’s because I was still operating under the mindset of trying to finish everything before a super tight deadline. My [[Timekeeper]] ruled my emotional world. In this mindset, every setback becomes a threat—a problem to be solved, not an impetus to [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]. And it’s very hard to [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]]. Not only is this unpleasant, but it’s not a regime where I’ll do the kind of work I want to."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sense of abundance",
+      "linkingNoteSlug": "z6UeyEqpiLy4E6CSkTbN8Tc",
+      "contextBlocks": [
+        "[[z5zoV8TdSds59vQEkqp3JEz:::Get curious]] / [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]] / [[zL7p6gaECTXdiirrFVSUTAW:::Get bored]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "\u0004Obsession as high-order bit",
+      "linkingNoteSlug": "zTYb9ysCATFYCnvay3V5sF2",
+      "contextBlocks": [
+        "[[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Get playful",
+      "linkingNoteSlug": "zQ48c3CqTAtpJJ2itF7Uu85",
+      "contextBlocks": [
+        "An exhortation closely related to [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]], but suited to moments of action."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Why Greatness Cannot Be Planned - Stanley and Lehman",
+      "linkingNoteSlug": "zUVBM3NDu1efs6vkrUtqz2Z",
+      "contextBlocks": [
+        "They advocate instead for pursuing novelty/interestingness ([[z5zoV8TdSds59vQEkqp3JEz:::Get curious]], [[zY4QE4Q6NJpGZZh4Binv2xB:::Process over product]]) instead, as a “treasure hunter”. A sort of greedy algorithm. The trick with this approach is that you must give up any sense of control over the destination, the outcome. You just chase interestingness and find yourself delighted by what comes out."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Get bored",
+      "linkingNoteSlug": "zL7p6gaECTXdiirrFVSUTAW",
+      "contextBlocks": [
+        "It’s extremely tempting to fill spare moments with activity: books, tasks, web browsing, chat. [[zMmH3GBLKotdP4t1sdSvEQJ:::Culturally default behaviors fill spare time with others’ ideas]]; to make space for my own, I have to get comfortable with “empty” time. I find I often have to get bored before I can [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Non-coercive productivity",
+      "linkingNoteSlug": "zKAXykV6vxcnSNEpT2LfyWG",
+      "contextBlocks": [
+        "[[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]] / [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The high-order bit for my productivity is whether I complete a deeply-focused morning creative block",
+      "linkingNoteSlug": "z2q7U5ZvXeDxXD6vXAbZb9a",
+      "contextBlocks": [
+        "[[z3hBXnDxbvTaSPstyxoD5pj:::Meditation]] certainly helps here: [[zG8RB9kAnBBzZ8fpfGh8Drp:::Dullness and distraction in creative work may arise from the same causes as in meditation]]. The key does seem to be continuous metacognitive awareness. It also helps to [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]] and [[zQ48c3CqTAtpJJ2itF7Uu85:::Get playful]]. And part of it, I observe, is just practice. I spent many years doing quite task-oriented work. The project of moving into increasingly challenging creative work is in part the project of getting comfortable being lost, and still making progress while remaining lost. [[zGeqdWaGnGqP86hZBTUvTBm:::Deep research requires a slower pace than tech industry work]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Frame truth-seeking questions in terms of “to what extent?” and “in what sense?” rather than binaries",
+      "linkingNoteSlug": "zQA9XEs7Cph3PkM8hEiJDAn",
+      "contextBlocks": [
+        "The easiest, most common form of question-asking is to ask yes/no questions: “Is intelligence inherited?”. But meaningful human-scale topics are almost never so black and white, and often the most important details are in the edge cases. When trying to [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]], it’s almost always more interesting and instructive to ask “to what extent is X true?” or “when is X true?” than it is to ask “is X true?”. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Strike while the iron is hot",
+      "linkingNoteSlug": "zSaJcKdMDioA2cvT7D8Pywb",
+      "contextBlocks": [
+        "Very related to [[z5zoV8TdSds59vQEkqp3JEz:::Get curious]]. The principle is: if I’m feeling energy to do a thing right in this moment, *do it!*"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Paul Graham - How to Think for Yourself",
+      "linkingNoteSlug": "zJSKcfuiq25LpAasw4yK7xk",
+      "contextBlocks": [
+        "[[z5zoV8TdSds59vQEkqp3JEz:::Get curious]] over rationalistic hygiene:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWzVw2VM4TPjpKXnHUfLaso",
+    "zTYb9ysCATFYCnvay3V5sF2",
+    "zY4QE4Q6NJpGZZh4Binv2xB",
+    "zDKZVL9Fr1NnDRsQD2B4EW1",
+    "zUVBM3NDu1efs6vkrUtqz2Z",
+    "zPgc12cKuwjrRzEnbr2a8uK"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "zN9pG99Y6GY8f6YjUTiKi5Z",
+  "title": "LiquidText",
+  "contentMarkdown": "# LiquidText\n\nBy [[zuRJiaGpo4F21nKcq8j9JQ:::Craig Tashman]].\n\nI’ve found most academic HCI work on augmented reading pretty disappointing: a lot of “minimum viable paper” type stuff, often attempting to play out one idea, with just enough fidelity to do a user evaluation for a paper, but [[Academic software interfaces generally aren’t suitable for serious use|not enough for serious use]].\n\n## Reflections on LiquidText\n\nAs part of [[zNJPhoVmTNyo9pVsbRFAF4m:::Constructing richer readings]], I tried using LiquidText to actively read two papers, and to construct “posters” in the workspace representing my read of those texts. Immediately before this exercise, I performed a similar task by hand on printed versions of those papers, using ink, scissors and tape. See [[2026-09-15 - Making a poster for Creative Reading with LiquidText]] and [[2026-09-17 Voice Memo - Active reading and its discontents - LiquidText poster]] for full voice notes; summary and synthesis here.\n\n*   The biggest problem I experienced was a pervasive flattening of visual texture.\n    *   Text extracts are re-rendered so that they can be resized. We lose cues from the paper’s typography and line-level layout.\n    *   This also means that if you excerpt from two different papers into the same workspace, you don’t get visual cues to distinguish the papers—instead, you get a (non-customizable and ugly?) textual footer label.\n    *   Ink intersecting text extracts is left behind. In my paper posters, I used multi-level annotation to e.g. highlight and underline parts of a phrase, then extracted a broader segment. Those multi-level cues make the resulting layout much easier to parse visually.\n    *   It’s possible to add ink to an extract in the workspace, but the ink attaches to the extract rectangle, not the text, so it’ll lose its meaning if the extract is resized.\n    *   If part of the extract has a text highlight, that doesn’t come along quite as-is; instead, the extract gets a very bright border treatment. This feels lossy, and the visual hierarchy inappropriate.\n    *   If I’d written a comment on the text being excerpted, that comment is also left behind. This surprised me! It made excerpting very fiddly.\n    *   By default, my own text comments use identical typography to extracts from the paper’s. So there’s no visual distinction between my words and the authors’.\n    *   You can change this, but the controls are fiddly, require many taps, and don’t express built-in opinions about these distinctions.\n    *   If I draw an arrow connecting two excerpts, the arrowhead is removed: the model can only represent lines.\n    *   Likewise, on paper I’d sometimes write a comment, then draw an arrow from it to *part of* an extract (which I’d underline). No way to do this in LiquidText.\n    *   And on the paper I sometimes drew an arrow across several excerpts, linking them all together, as pointing to one destination. Can’t represent that either.\n    *   Ink on the workspace itself feels second-class. I tried labeling clusters of excerpts with handwritten headings, but there’s no way to make those headings “group with” the clusters. Text box headings can be created and grouped with the clusters, but it’s so fiddly that I found myself not wanting to bother.\n    *   Likewise, highlighter ink and “highlighted text” are treated differently in the document itself. The former doesn’t show up in the mini map, and doesn’t affect the edge banding of excerpts.\n    *   The result of all this is that the resulting “poster” created in LT feels much less expressive, is much harder to scan and read hierarchically, etc. This makes it less practically useful, but it also makes me feel less emotionally connected to the output, and feel less satisfied with my work.\n*   The base aesthetic experience of highlighting text and handwriting remarks is much, much worse digitally, even on an iPad Pro 13” with an Apple Pencil Pro. Lots of palm rejection issues; the screen is weirdly a little warm on my palm; my handwriting ends up messier. The paper experience was much more physically and viscerally enjoyable.\n*   I found myself distracted by a lot of basic issues with craft and execution: long hangs, a crash, interactions and controls that don’t follow the standard behaviors of the platform, etc. I found myself thinking: “This is just not software I would want to rely on.”\n*   LT was significantly better than the paper poster process in several ways:\n    *   Excerpting passages is way, way faster than with scissors. I particularly like that (via AutoExcerpt) I can create an excerpt on the workspace by direct interaction with part of the paper. (Also a big principle in [[Latticework]])\n    *   But AutoExcerpt just accretes vertically in a 1D column, which quickly falls of the bottom of the screen and doesn’t make good use of the two-dimensionality of the workspace. When I switched from “accretion mode” to “sensemaking mode”, I felt a big ugh around dealing with this big 1D column, which forced me to scroll and zoom around unpleasantly.\n    *   Entering text would have been much faster than handwriting (if I hadn’t encountered lots of weird keyboard bugs).\n    *   Excerpts have backlinks! That’s a categorical difference, not just an efficiency.\n    *   I can continue to manipulate and iterate on the workspace, unlike my posters, which are made of tape and ink.\n    *   Convenient storage and retrieval: I can put this work away without dismantling it.\n    *   I can more easily share this work with others.\n*   The 13” screen did not feel as restrictive as I’d expected. For processing 8-10 page papers, it seemed to be fine.\n    *   Working with multiple papers simultaneously feels quite cumbersome and constrained to me, though.\n*   I notice (per [[Nio Ono]]) that I find myself increasingly uninterested in using software that I can’t reshape as I please with coding agents.\n\nIf I ignore my complaints about the base aesthetic experience of working digitally, I think LiquidText delivers a lot of the foundational elements I find myself wanting in [[zNJPhoVmTNyo9pVsbRFAF4m:::Constructing richer readings]]. One angle would be to try to make a richer, more expressive, and much more malleable version of this system. But that still assumes a pure-digital workflow, which I’m not ready to sign up for.\n\nMaybe it’s better to think about a system like LT as an output for something like [[BookBridge]]: you do your primary reading and sensemaking with physical materials, and the digital canvas exists for retrieval and follow-up—a secondary surface, rather than a primary one. But I don’t necessarily want to think about this as a one-way operation: ideally I could move between physical and digital surfaces repeatedly without costly overhead.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Peripheral vision",
+      "linkingNoteSlug": "z4geAr5cERWdJPrdhU5gy3N",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] is a lovely counterexample: it works hard to display annotations in context. See also [[PeekQuotes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Maintaining multiple reading positions is difficult when reading digitally",
+      "linkingNoteSlug": "zJ4k4feCLspoCid7C4mzmvL",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] is the one exception here: it uses multitouch to create ad-hoc bookmarking and provides a canvas where one can accumulate increasingly durable references."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Few digital reading environments support marginal notes",
+      "linkingNoteSlug": "zGsRWkonFv1KGAsWwiYA3he",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] and MarginNote are the only exceptions which come to mind. Note that neither supports EPUB! [[zX95uZHiGWNiNTDF3wETWtq:::All desktop EPUB readers are awful]] More recently, [[zAt1K9ARQYguinoHH8cfaqQ:::Readwise]] Reader has added marginal notes. And they support EPUB—a rarity. Unfortunately, the PDF support is quite clunky."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Parallel reading is mostly impossible in digital reading",
+      "linkingNoteSlug": "zBeBbzwU8LAyi2D5jqBJpS",
+      "contextBlocks": [
+        "As far as I’m aware, no PDF or EPUB reader allows readers to view multiple non-contiguous pages at a time. If you want to look at the part of the bibliography which corresponds to the chapter you’re reading, you’ll need to flip back and forth. [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] is the only mass-market exception I know of."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Logos",
+      "linkingNoteSlug": "z2STKU9Q1AqbV18QD82Uz9Y",
+      "contextBlocks": [
+        "There’s a [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]]-like design which filters a book to just the passages which include notes (without actually showing the notes)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Continuous-scroll digital reading uncomfortably disrupts object permanence",
+      "linkingNoteSlug": "z9uM3R9kKGKfGowdMFWaSfH",
+      "contextBlocks": [
+        "When I read a physical book, if I find myself lost, I can flip backwards a few pages, keeping my finger in my current reading spot. [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]]’s solution probably suffices when flipping forward to understand the book’s structure, but it doesn’t help as much when flipping backwards because I’m also using the discrete physical layout of the page in this operation: for instance, I might vaguely recall that the sentence I’m looking for is on a right-facing page, towards the bottom, etc."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Physical cut and paste is a parallel act involving informal intermediate states",
+      "linkingNoteSlug": "zCRXo3avHi3fNuw43BHM8ch",
+      "contextBlocks": [
+        "The standard digital cut and paste prevents the fluidity of the physical process. Worse, there isn’t even “expert-level” software which enables something like the original behavior for sophisticated use cases. An approach like that of [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] might work, but there seem to be many unsolved problems in that space."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Craig Tashman",
+      "linkingNoteSlug": "zuRJiaGpo4F21nKcq8j9JQ",
+      "contextBlocks": [
+        "Author of [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Digital annotation is too formal",
+      "linkingNoteSlug": "zMHusNNzg8DveY5HJFbh1RU",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] and MarginNote are the interesting exceptions here."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Liu et al. - 2026 - Creative Reading",
+      "linkingNoteSlug": "zQMHf7gkj84AyWkMDnnyWZP",
+      "contextBlocks": [
+        "They also propose a spectrum for the reading *process*: are we *substituting* the reading process (which values the outcome), or are we *scaffolding* the reading process (which values the process of reading—the reflective flow, the good discovered from within the activity)? AI-generated summaries substitute (for transmission); sycophantic AI advice substitute (for transformation); tools like [[Fok et al. - 2023 - Scim|Scim]] scaffold (for transmission). Scaffolding for transformation is much rarer. [[Latticework]] aspired to that. [[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] aspires to that."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Peeking backlinks",
+      "linkingNoteSlug": "zpXGmjTGTXKfujTuQJ1L7j",
+      "contextBlocks": [
+        "[[zN9pG99Y6GY8f6YjUTiKi5Z:::LiquidText]] jumps the (singular) primary document to the location, possibly folding it if a finger is down"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zuRJiaGpo4F21nKcq8j9JQ",
+    "Academic software interfaces generally aren’t suitable for serious use|not enough for serious use",
+    "zNJPhoVmTNyo9pVsbRFAF4m",
+    "2026-09-15 - Making a poster for Creative Reading with LiquidText",
+    "2026-09-17 Voice Memo - Active reading and its discontents - LiquidText poster",
+    "Latticework",
+    "Nio Ono",
+    "zNJPhoVmTNyo9pVsbRFAF4m",
+    "BookBridge"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

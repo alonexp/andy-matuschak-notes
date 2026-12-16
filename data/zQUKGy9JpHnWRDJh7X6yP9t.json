@@ -1,0 +1,47 @@
+{
+  "slug": "zQUKGy9JpHnWRDJh7X6yP9t",
+  "title": "Knowledge workers usually have no specific methods for developing ideas over time",
+  "contentMarkdown": "# Knowledge workers usually have no specific methods for developing ideas over time\n\nSkilled knowledge workers are expected to innovate—to produce valuable, original insight. If they have some inkling of an idea, how do they actually go about fleshing that idea out over time? What does taking a step look like? [[zLg3XjSSrDofz6cW3F6DESx:::Where do ideas come from?]]\n\nMy intuition is that most knowledge workers develop ideas intuitively, often using tacit processes, but that the process is largely undirected and based on hope that insight emerges at some point. They generally develop some provisional methods and rarely work to subsequently improve them ([[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]]). I suspect that this is mostly because it’s not obvious that this is an improvable skill ([[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]).\n\nOne possible solution: [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do",
+      "linkingNoteSlug": "zMX9Lfuz8sGfDUivWZcyWT",
+      "contextBlocks": [
+        "By comparison, [[zMbCwoVdjsqPNyTRRr3phPN:::Knowledge work rarely involves deliberate practice]]. Knowledge workers seem surprisingly unserious about honing fundamental skills like reading ([[zL33c5cHy4bH7HvMcv2py9H:::People seem to forget most of what they read, and they mostly don’t notice]]), note-taking ([[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]), developing ideas over time ([[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]]). [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]], and knowledge workers generally don’t seem to pursue a serious program of improving in those core skills. I suspect that this is in large part because the possibility of improvement isn’t salient: [[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Naive approaches to practice rapidly plateau",
+      "linkingNoteSlug": "zALB77pBFKPZae7f5kD3ro1",
+      "contextBlocks": [
+        "This may partially explain [[zDfV5GX8kKScLkE8Dq1rFUk:::Note-writing practices are generally ineffective]]: anecdotally, most people seemed to spend some ineffectual effort thinking about note-taking practices in school, reached a level of automaticity, then stopped thinking about it again. It may also explain aspects of [[zPFYKBrsvL88opKh28UYxWv:::Core practices in knowledge work are often ad-hoc]] (e.g. [[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Salience of improvement drives skill development",
+      "linkingNoteSlug": "zQeW31KRF1tk2zCPPGWc7UD",
+      "contextBlocks": [
+        "I suspect that this is one key reason why [[zDV9WUPTpX5MbZb4UJEwXr1:::People generally develop skills to a plateau and then stop]], and in particular why [[zMX9Lfuz8sGfDUivWZcyWT:::Athletes and musicians pursue virtuosity in fundamental skills much more rigorously than knowledge workers do]]. If you’ve never heard of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s probably not obvious that memory can be made a solved problem. If you’ve never heard of [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], it’s probably not obvious that [[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[zQUKGy9JpHnWRDJh7X6yP9t:::Knowledge workers usually have no specific methods for developing ideas over time]] vs. [[zR6RRbCfY5rFkiimFnaJZKB:::Evergreen note-writing as fundamental unit of knowledge work]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLg3XjSSrDofz6cW3F6DESx",
+    "zDV9WUPTpX5MbZb4UJEwXr1",
+    "zQeW31KRF1tk2zCPPGWc7UD",
+    "z4EXkuLjdBrBZe7PVAGXc5a"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

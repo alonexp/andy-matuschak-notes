@@ -1,0 +1,50 @@
+{
+  "slug": "z2pzGHXwct867CYxcBwUABg",
+  "title": "Expert response heuristic, after Issa Rice",
+  "contentMarkdown": "# Expert response heuristic, after Issa Rice\n\n[[zUMr5mF3jwF3EG592NswPVM:::Issa Rice]] [suggests](https://wiki.issarice.com/wiki/Expert_response_heuristic_for_prompt_writing) that one useful heuristic for writing prompts for a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] (and in particular for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]) is that someone who’s already an expert in that topic should be able to answer the prompt without referring to a specific mnemonic essay or source.\n\nWhen a prompt fails this heuristic, it’s usually encoding author-specific interpretation, framing, example, wording, etc. This is often helpful, particularly as a sort of [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]] or a way of cultivating emotional interest. But it can also produce parochial understanding. In the case of shared prompts, or of the mnemonic medium, such prompts can produce frustrating false negatives, since they ask readers to learn how a specific source presents material: [[z3SGU4D3T6unE1YRJgSe1N7:::Mnemonic medium readers sometimes feel impeded by authors’ wording choices]].\n\nThere’s an interesting relationship here to [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]].\n\n---\n\nQ. According to the expert response heuristic, how should SRS prompts be written?\nA. So that an expert in that topic could answer them without referring to some specific source material. [☉](orbit://task/WlLdvcsUXGWAgwOh2KPUAA)\n\nQ. When an SRS prompt does not follow the expert response heuristic, what limitations on knowledge learned may ensue?\nA. It may be a parochial encoding of the knowledge. [☉](orbit://task/EqA4kshhUCe21IR6hRquMA)\n\nQ. Why are shared SRS prompts often frustrating when they do not follow the expert response heuristic?\nA. They may privilege a specific source’s presentation of some idea, rather than focusing on what is universal. [☉](orbit://task/GGHoWfE3XYq57f2knh1p5A)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Important attributes of good spaced repetition memory prompts",
+      "linkingNoteSlug": "z9xavmmNq7xvNqzpnJ3HFXx",
+      "contextBlocks": [
+        "[[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium readers sometimes feel impeded by authors’ wording choices",
+      "linkingNoteSlug": "z3SGU4D3T6unE1YRJgSe1N7",
+      "contextBlocks": [
+        "We didn’t get this feedback in reports on Quantum Country; I think it’s an issue specific to this being a *non-technical* text. The wording complaint arises because there isn’t a fixed, pre-specified way to refer to some notion, which makes it impossible to follow the [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]. The author had to come up with terms themselves, and the reader feels they might have used different ones. This happens in technical texts, too, but less frequently: the referents are more often precisely specifiable."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletions often create frustrations in non-technical mnemonic texts",
+      "linkingNoteSlug": "zLH8T1q526KdPKayK2G52jj",
+      "contextBlocks": [
+        "Many people felt that what they were forgetting was *my wording*—rather than some well-defined exogenous piece of knowledge ([[z3SGU4D3T6unE1YRJgSe1N7:::Mnemonic medium readers sometimes feel impeded by authors’ wording choices]]). That’s probably true in some sense. Cloze deletions may require readers to additionally remember *what the question is asking of them* to a greater degree: see [[zTYDjcneyTby8DhVGMU3zvc:::Spaced repetition memory prompts should unambiguously produce a specific answer]] for more discussion of this issue. This means cloze prompts usually fail the [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension questions are unpleasant",
+      "linkingNoteSlug": "zVKwVczp4nEAKPWqfS1BqMi",
+      "contextBlocks": [
+        "They’re usually banal, rarely connected with what’s interesting about the material. They often feel condescending; I often feel I’m trying to “guess the teacher’s password”, contra e.g. [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]. In sum, they feel like homework.",
+        "That second question, in particular, really reeks of failing [[z2pzGHXwct867CYxcBwUABg:::Expert response heuristic, after Issa Rice]]. Which could be OK… except that I think the book wants “the right” answer. The others just feel banal."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zUMr5mF3jwF3EG592NswPVM",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "z3SGU4D3T6unE1YRJgSe1N7",
+    "z2hQEhqWkdRLL9JUwfawZZx"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

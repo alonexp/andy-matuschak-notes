@@ -1,0 +1,30 @@
+{
+  "slug": "zWQxgb82VhMqsuL71KGWHpW",
+  "title": "Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading",
+  "contentMarkdown": "# Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading\n\n```yaml\nreferenceArchiveUUID: \"0a9f609e-6fd6-405a-96f2-468b45ca6718\"\nfullTitle: \"On Asking People Questions about What They are Reading\"\nauthors: [\"Richard C. Anderson\",\"W. Barry Biddle\"]\n```\n\nThe authors review the effects of inserting “adjunct questions” into the reading experience (i.e. [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]): under what conditions is performance improved? What might be the mechanism?\n\nConditions under which adjunct questions are found to help:\n\n*   **Repeated vs. new post-test items:** Repeated post-test questions get a bigger boost than new questions (no surprise)\n*   **Position:** Asking questions *after* each section seems consistently better than before\n*   **Timing:** The closer to the material it’s about, the better, it seems ([[zMRiwR4HFJHfFpyzLySREB9:::How often and where should mnemonic medium review areas be inserted?]])\n*   **Response mode:** The impact on short answer questions seems to be greater than the impact on multiple choice questions.\n*   **Feedback:** Providing feedback usually (but not always) produces better results on new items.\n*   **Overt vs. covert response:** Overt responses seem to produce more facilitation.\n*   **Motivation:** There’s some light evidence that effect may diminish or disappear with motivation.\n*   **Nature of the adjunct questions:** “comprehension”-style questions seem to produce bigger effects than “verbatim” questions (though this paper found the opposite in its experiments)\n*   **Questions vs. review statements:** questions perform better than mere statements expressing the most important things to remember (related:  [[zLZ3jitQiJenfFnnb33vNKo:::Mnemonic medium prompts signal what the author finds important]])\n*   **Relevancy:** the effect is only produced when the questions are relevant to the text\n\nThe author tries valiantly to experimentally validate a hypothesis that adjunct questions increase depth of processing, but they broadly fail.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Adjunct questions",
+      "linkingNoteSlug": "zSoTbuyrXFnDHibaSeEzPRx",
+      "contextBlocks": [
+        "[[zWQxgb82VhMqsuL71KGWHpW:::Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1974 - computer based study management system",
+      "linkingNoteSlug": "zFSbK7EzPkgZ2DgSve1d3rr",
+      "contextBlocks": [
+        "[[zWQxgb82VhMqsuL71KGWHpW:::Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading]] for a review from the second author on the effects of [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4m9Gat7zi9YUmZzQRR7pwt",
+    "zMRiwR4HFJHfFpyzLySREB9",
+    "zLZ3jitQiJenfFnnb33vNKo"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "zFQLMpveorBVNADH3bNroqX",
+  "title": "Ryan Singer",
+  "contentMarkdown": "# Ryan Singer\n\nProduct strategist, formerly of Basecamp. Author of [[zVZxa96S6X2anvmZBHC7W5u:::Shape Up - Singer]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Shape Up - Singer",
+      "linkingNoteSlug": "zVZxa96S6X2anvmZBHC7W5u",
+      "contextBlocks": [
+        "[Shape Up: Stop Running in Circles and Ship Work that Matters](https://basecamp.com/shapeup/webbook)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ryan Singer screened workshop participants for Shape Up to find hungry, motivated people",
+      "linkingNoteSlug": "zC4dA1sBimraEiNARLziMuA",
+      "contextBlocks": [
+        "[[zFQLMpveorBVNADH3bNroqX:::Ryan Singer]] used a workshop to push him to write [[zVZxa96S6X2anvmZBHC7W5u:::Shape Up - Singer]] ([[z9Ks9E6UseNapjj9scwpFjo:::Talks and classes provide pressure and emotional fuel for understanding]]). To make sure he got good feedback from the workshop, he screened candidates with a lengthy application form asking them to describe stories of their product development woes, so that he can find “the best possible audience for getting feedback: hungry and motivated with skin in the game.” To that end, he also charged $1,000 for it."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVZxa96S6X2anvmZBHC7W5u"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

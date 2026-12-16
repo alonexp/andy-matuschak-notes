@@ -1,0 +1,37 @@
+{
+  "slug": "zVTjgLMBoowDsAqAj8aZegg",
+  "title": "Vaughn & Kornell - 2019 - How to activate students’ natural desire to test themselves",
+  "contentMarkdown": "# Vaughn & Kornell - 2019 - How to activate students’ natural desire to test themselves\n\n```yaml\nreferenceArchiveUUID: \"89db0a10-1180-4340-84d3-a1c939e1eec7\"\nfullTitle: \"How to activate students’ natural desire to test themselves\"\nauthors: [\"Kalif E. Vaughn\",\"Nate Kornell\"]\n```\n\nSee also: [[zKjPPnk9zCkXvvAekpbxL8b:::Nate Kornell]].\n\nIt’s an old trope in the cogpsy literature that [[zJYiXNUcZgRqNtCCxydJPiW:::Students think restudying is more effective than retrieval practice]], even though the latter are much more effective. The experimenters suggest that this might be because retrieval practice seems to be too hard—the failure rate is too high—and that maybe retrieval practice could be made more appealing if people felt they would succeed with it.\n\nThe researchers allowed people (n.b. Mechanical Turkers) to request hints during retrieval practice (word pairs), and lo, most people chose retrieval practice. They ran a simplistic experiment to determine the impact of the hints on memory; they found that so long as the hints were subtle (say, 2 letters of the correct word), there wasn’t a significant impact on memory.\n\n> In other words, difficult test trials were like black coffee (revolting) while test trials with hints were like coffee with milk and sweetener (heavenly).\n\n> Retrieval with hints appears to be a rare case of ‘desirable easiness’; it was similar to a desirable difficulty in terms of the long-term benefits of retrieval being desirable for learning, but it was different in the short term because the easiness brought on by the hints made learners find retrieval desirable as well.\n\n> There is a related problem with telling people that testing is good for them. We argue that students already think testing is good for them. We hypothesize that the reason they chose restudy, instead of testing, is not because they think testing is bad. Rather, it is because they are trying to avoid failure.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Nate Kornell",
+      "linkingNoteSlug": "zKjPPnk9zCkXvvAekpbxL8b",
+      "contextBlocks": [
+        "[[zVTjgLMBoowDsAqAj8aZegg:::Vaughn & Kornell - 2019 - How to activate students’ natural desire to test themselves]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory systems make you feel like your memory is worse than it really is",
+      "linkingNoteSlug": "z7eDbmw9aUV7FCYYVstUQz4",
+      "contextBlocks": [
+        "[[zVTjgLMBoowDsAqAj8aZegg:::Vaughn & Kornell - 2019 - How to activate students’ natural desire to test themselves]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Students think restudying is more effective than retrieval practice",
+      "linkingNoteSlug": "zJYiXNUcZgRqNtCCxydJPiW",
+      "contextBlocks": [
+        "[[zVTjgLMBoowDsAqAj8aZegg:::Vaughn & Kornell - 2019 - How to activate students’ natural desire to test themselves]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKjPPnk9zCkXvvAekpbxL8b",
+    "zJYiXNUcZgRqNtCCxydJPiW"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

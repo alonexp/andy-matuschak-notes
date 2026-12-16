@@ -1,0 +1,77 @@
+{
+  "slug": "zMjGz9ddgwjxadBRxQCnnWY",
+  "title": "van Gog & Sweller - 2015 - Not New, but Nearly Forgotten",
+  "contentMarkdown": "# van Gog & Sweller - 2015 - Not New, but Nearly Forgotten\n\n```yaml\nreferenceArchiveUUID: \"07b8d99b-acdd-45e7-ae6e-d2db485f987c\"\nfullTitle: \"Not New, but Nearly Forgotten: the Testing Effect Decreases or even Disappears as the Complexity of Learning Materials Increases\"\nauthors: [\"Tamara van Gog\",\"John Sweller\"]\n```\n\nReview article opening a special issue of the journal on the limitations of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] with high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material. With [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]].\n\nThe authors point out that almost all the literature about the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] has worked with quite low complexity material, even when testing with students in classrooms. But there are studies dating back to 1914 (Kühn) and 1917 (Gates) which show diminished or absent testing effects for material with higher [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]. \n\nThe authors suggest a few possible explanations, informed by some of the relevant experiments:\n\n1.  With low element interactivity material, recall offers more of an opportunity to notice or generate organizational/relational structure than re-studying does. For high element interactivity material, this effect disappears because the material already exhibits clear organizational structure.\n2.  For low element interactivity material, students may estimate that they’re already quite familiar, so they may not put much effort/attention into re-studying; whereas with recollecting they have no  choice. For high element interactivity material, students know that they aren’t familiar with it, so they pay more attention when re-studying.\n\nNote that the authors aren’t claiming that testing doesn’t *work*—few of the cited studies find inverted testing effects. It’s just that the advantage over re-studying is diminished or absent.\n\n---\n\nThe special issue includes two commentaries criticizing Van Gog and Sweller’s conclusions.\n\n## Criticism by Karpicke and Aue\n\nKarpicke, J. D., & Aue, W. R. (2015). The testing effect is alive and well with complex materials. Educational Psychology Review, 27, 317–326. <https://doi.org/10.1007/s10648-015-9309-3>\n\n[[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] and Aue reply in the same issue with their disagreement:\n\n1.  Van Gog and Sweller conflate complexity of materials, the learning activity, and the assessment. K&A complain that [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] has no quantitative metric. As a result, K&A claim that VG&S mis-rated lots of prior experiments as having lower element interactivity than was appropriate.\n    *   “tasks in which students filled in individual words in isolated sentences were ratedas high in element interactivity, while tasks where students freely recalled, produced summa-ries, answered inferential short-answer questions, or created concept maps were deemed lowor, at best, medium in element interactivity”\n2.  Element interactivity wasn’t actually a manipulated variable in the cited experiments. (But it was in [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]], which they marked as having low/medium element interactivity).\n3.  VG+S simply fail to include some important experimental studies.\n\nFinally, they argue that the studies which VG+S did include as high-element-interactivity mostly fail for methodological reasons but that they *did* in fact demonstrate small positive testing effects.\n\n## Criticism by Rawson\n\nRawson, K. (2015). The Status of the Testing Effect for Complex Materials: Still a Winner. Educational Psychology Review, 27. <https://doi.org/10.1007/s10648-015-9308-4>\n\nShe echoes K+A’s criticism that the the articles which VG+S cite actually have a small positive effect, not a null effect.\n\nRegarding the prior literature, her conclusions are more moderated than those of K+A: she expresses concern that complex problem solving isn’t well represented in the literature, and notes that the experiments which exist report somewhat conflicting results. But on text material, she argues, the prior literature is on firmer footing (with feedback or high learning performance, g=0.73!)\n\n## Criticism in [[z2kS2Sj5WMfc3QqwoohbEGB:::Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks]]\n\nRoelle and Berthed mention van Gog and Sweller’s concerns here. They explain the lack of testing effect in the cited experiments by pointing out that the conditions didn’t have the same kind of knowledge construction. The re-study “might have had an advantage because their task (rereading) made it possible for them to make connections between the target content items, whereas the learners in the retrieval groups, who were instructed to retrieve keywords missing from the content, probably did not engage in this relational processing.” In R+B’s experiments, the tasks are the same, and retrieval is controlled by making study open vs closed book. And they do indeed find a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "While the term “worked example effect” usually refers to comparisons of studying related worked examples to solving related problems, it’s sometimes discussed in comparison to the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]—i.e. is it better to study related worked examples, or to engage in [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] by re-solving related problems? See e.g. Yeo and Fazio, 2019. [[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] argues (see commentary on [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]) that “the worked-example experiments all failed to show retrieval practice effects because of the way retrieval practice was implemented” (i.e. immediate, massed, “requiring no episodic context reinstatement”)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Element interactivity",
+      "linkingNoteSlug": "zBk3AaWYp4spoTbc1f5aYvC",
+      "contextBlocks": [
+        "[[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "And he’s suggested that the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] has limited application for complex material: [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], contra [[z6d4D1bSzhdaGpnAKGBX3FT:::Jeffrey Karpicke]] and others."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "See e.g. [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]] for a review of the broader issue being explored here."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect",
+      "linkingNoteSlug": "zR7pUgEqqBEPq2eZvMpRrHX",
+      "contextBlocks": [
+        "In their first two experiments, they find an inverted testing effect, but students are tested immediately ([[zWoEKdbmtbSgAp1tZjU4usY:::The testing effect may be diminished or inverted for immediate tests]]).  In experiment 3, the retention interval is extended to one week, and they find a slightly positive testing effect (not stat sig, though Rawson argues (see [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]) that it would be significant if they’d used a one-sided test, which would be justified given the prior literature)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How complex should tasks be for test-enhanced learning?",
+      "linkingNoteSlug": "z4jkVxd8nCgsfsz5mYGPU4z",
+      "contextBlocks": [
+        "There’s also [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], which claims that the testing effect doesn’t apply to complex tasks, but this seems to be at best only sometimes true."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning [Unpublished master’s thesis, Purdue University",
+      "linkingNoteSlug": "O’Day, G. M. (2019). Improving Problem Solving with Retrieval-Based Learning [Unpublished master’s thesis, Purdue University",
+      "contextBlocks": [
+        "Following the claims in [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]], the author ran several experiments intended to validate the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] for a complex problem-solving activity (solving Poisson probability problems). Mostly just reproducing [[zLXN7M8jgARxLcNdTnWS4yU:::Yeo, D. J., & Fazio, L. K. (2019). The optimal learning strategy depends on learning goals and processes: Retrieval practice versus worked examples. Journal of Educational Psychology, 111(1), 73–90]] with larger sample sizes."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "zBk3AaWYp4spoTbc1f5aYvC",
+    "zPgXrAJFwMCMLBTZiKaPtvD",
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "zBk3AaWYp4spoTbc1f5aYvC",
+    "z6d4D1bSzhdaGpnAKGBX3FT",
+    "zBk3AaWYp4spoTbc1f5aYvC",
+    "zFUBZG5yY1aKJ4hpak2jWPA",
+    "z2kS2Sj5WMfc3QqwoohbEGB",
+    "zTpJdbe6ub7uhBFLuHkFsrT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

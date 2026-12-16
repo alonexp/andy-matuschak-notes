@@ -1,0 +1,20 @@
+{
+  "slug": "zRxv4aMPUXowy5bPAiKPJEy",
+  "title": "Bridge notes narrowly relate two adjacent terms",
+  "contentMarkdown": "# Bridge notes narrowly relate two adjacent terms\n\nSay that another person has thought deeply about a similar idea to one of your own, and their conclusions seem mostly similar. You each have your own terms of art for various attributes of the theory. It’s tempting to subsume the other’s terms into your own, but there are probably subtle differences between your conceptions and theirs which would be lost in the process. You could just use the other person’s terms, but sometimes it’s hard to go in new directions when anchored to prior terminology which may carries many connotations. And yet you don’t want to be constantly referring to both sets of terms.\n\nOne solution is to create a note which relates your term of art to another similar term of art. This establishes a “bridge” between the theories, describing where you overlap and where you differ. The respective terminologies can maintain their “sovereignty” with their own main notes—the bridge note exists just to relate the two. For example: [[zQvwwb95vzcHcpow3GWy5Wi:::Similarities and differences between evergreen note-writing and Zettelkasten]].\n\nSuch notes remind me of entries in a relational database many-to-many join table.\n\n---\n\n## References\n\nConversation with Igor Dvorkin, 2020-05-11\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "[[zRxv4aMPUXowy5bPAiKPJEy:::Bridge notes narrowly relate two adjacent terms]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zQvwwb95vzcHcpow3GWy5Wi"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

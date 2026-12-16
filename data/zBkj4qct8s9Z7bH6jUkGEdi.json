@@ -1,0 +1,38 @@
+{
+  "slug": "zBkj4qct8s9Z7bH6jUkGEdi",
+  "title": "Anthropic AI",
+  "contentMarkdown": "# Anthropic AI\n\nAI research lab founded by many departing employees of [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]], including [[Chris Olah]] and [[Catherine Olsson]].\n\n[[zF3g5FjEexJGhAGH1n3Vrxb:::Anthropic - Core Views on AI Safety: When, Why, What, and How]]\n\n## Why was Anthropic founded?\n\n*   [[2021-05-28]]: [Rebel AI group raises record cash after machine learning schism | Financial Times](https://archive.is/HayD1)\n    *   “The schism followed differences over the group’s direction after it took a landmark $1bn investment from Microsoft in 2019, according to two people familiar with the split.”\n*   [[2021-05-28]]: <https://www.anthropic.com/index/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems>\n    *   “Anthropic’s goal is to make the fundamental research advances that will let us build more capable, general, and reliable AI systems, then deploy these systems in a way that benefits people.”\n*   [[2022-03-04]]: <https://www.youtube.com/watch?v=uAA6PZkek4A>\n    *   Daniela Amodei: “we really just wanted the opportunity to kind of get that group together to do this focused kind of research bet of building you know steerable interpretable and reliable ai systems uh with humans at the center of them\n    *   Dario Amodei: “we were all working at open ai and sort of you know trying to make this focused bet on you know basically scaling plus safety or you know or safety safety with a with a lens towards scaling being a big part of the path to agi um and yeah i mean we felt we were making this focused bet kind of within a within a larger organization and it just eventually came to the conclusion that it would be great to have an organization that like top to bottom was just was just focused on this bet and could make make kind of all strategic decisions with this with this with this bet in mind”\n\n## In what ways has Anthropic caused net acceleration?\n\n*   Did Claude accelerate/cause ChatGPT’s release?\n    *   <https://www.lesswrong.com/posts/xhKr5KtvdJRssMeJ3/anthropic-s-core-views-on-ai-safety?commentId=JFsSykMyQTkuHQJk5>\n    *   I think it’s pretty likely that OpenAI people heard about / saw Claude, and that stimulated work on ChatGPT deployment.\n\n## To what extent is Anthropic helping us avoid catastrophe?\n\n*   A nice March 2023 overview from [[Chris Olah]] of Anthropic’s safety projects: <https://www.lesswrong.com/posts/xhKr5KtvdJRssMeJ3/anthropic-s-core-views-on-ai-safety?commentId=28CwajRBsuJGQq7PJ>\n*   On publication, from [[Chris Olah]]: “We don't consider any research area to be blanket safe to publish. Instead, we consider all releases on a case by case basis, weighing expected safety benefit against capabilities/acceleratory risk. In the case of difficult scenarios, we have a formal infohazard review procedure.” ([source](https://www.lesswrong.com/posts/xhKr5KtvdJRssMeJ3/anthropic-s-core-views-on-ai-safety?commentId=cguvrCn9NZehzdt4r))\n*   March 2023 overview of policy work from Jack Clark: [source](https://www.lesswrong.com/posts/xhKr5KtvdJRssMeJ3/anthropic-s-core-views-on-ai-safety?commentId=Chwh6AqqaktNZ2MAN)\n\n## References\n\n[My understanding of Anthropic strategy - LessWrong](https://www.lesswrong.com/posts/MNpBCtmZmqD7yk4q8/my-understanding-of-anthropic-strategy)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "Q. What’s [[zBkj4qct8s9Z7bH6jUkGEdi:::Anthropic AI]]’s capability threshold for ASL-3?",
+        "Q. Which model caused the activation of [[zBkj4qct8s9Z7bH6jUkGEdi:::Anthropic AI]]’s ASL-3 deployment and security standards?",
+        "Q. What new deployment and security commitments did [[zBkj4qct8s9Z7bH6jUkGEdi:::Anthropic AI]] make in conjunction with Claude Opus 4?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Emergent capabilities of large foundation models often surprise their creators",
+      "linkingNoteSlug": "zRDdSNnfeT4joohJXpQnWkm",
+      "contextBlocks": [
+        "For example, chain-of-thought reasoning was discovered much after GPT-3’s development ([[z7jNwtTKn3T5q2CMu749jpW:::Bowman - 2023 - Eight Things to Know about Large Language Models]]). See also [this](https://www.washingtonpost.com/technology/2023/02/16/microsoft-bing-ai-chatbot-sydney/) from [[zBkj4qct8s9Z7bH6jUkGEdi:::Anthropic AI]]’s [[zFYDGXi8dNvE5HQFGeJwHim:::Dario Amodei]]:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWBf9to9Ye3jBWqybfU1Q5w",
+    "Chris Olah",
+    "Catherine Olsson",
+    "zF3g5FjEexJGhAGH1n3Vrxb",
+    "2021-05-28",
+    "2021-05-28",
+    "2022-03-04",
+    "Chris Olah",
+    "Chris Olah"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

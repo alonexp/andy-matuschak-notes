@@ -1,0 +1,37 @@
+{
+  "slug": "zFQ8beSWt5erQJnz8265Va2",
+  "title": "John Seely Brown",
+  "contentMarkdown": "# John Seely Brown\n\nBest known as director and chief scientist of [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]] during the 90’s.\n\n[[zEA174Nv3BkNkLeuoXerb9u:::Pendleton-Jullian and Brown, Design Unbound]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Cognitive apprenticeship",
+      "linkingNoteSlug": "zQgeXp15RWkzyiUv9WQsLtA",
+      "contextBlocks": [
+        "Concept proposed by Allan Collins, [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], and Susan Newman in the late 80’s. Heavily influenced by [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], the authors propose to solve [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]] and to help students acquire the [[zMdKRBZStQ4tCJJhomSYxvG:::Tacit knowledge]] involved in real practice by using techniques of [[z8aBPhjq7R6o8cwVNjzfDdr:::Apprenticeship]] in cognitive domains (math, reading, writing)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pendleton-Jullian and Brown, Design Unbound",
+      "linkingNoteSlug": "zEA174Nv3BkNkLeuoXerb9u",
+      "contextBlocks": [
+        "[[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Calm technology",
+      "linkingNoteSlug": "zRjguCrsEK2Yh31J1vjXKMu",
+      "contextBlocks": [
+        "Originally coined by [[zVcte8ZVoK9FeLQweJvRW4U:::Mark Weiser]] and [[zFQ8beSWt5erQJnz8265Va2:::John Seely Brown]], this [[Human-computer interaction]] vision emphasizes unobtrusive computers embedded in everyday objects, in [[z4geAr5cERWdJPrdhU5gy3N:::Peripheral vision]]. "
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDJ7GjZDcsc6d33FBWJPxyc",
+    "zEA174Nv3BkNkLeuoXerb9u"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "zFNsXgqNKRmNCM1J9FBeGFP",
+  "title": "John Anderson",
+  "contentMarkdown": "# John Anderson\n\nPioneer of [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Intelligent tutoring system",
+      "linkingNoteSlug": "zBy91z6f7RW6wn8iagJyCqG",
+      "contextBlocks": [
+        "[[zQVrSw6FWAKUCee81YaaZjY:::Cognitive Tutor]] systems (LISP Tutor, Geometry Tutor, MathIA, etc)—[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s branch of the tree"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] / Reder / [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] anti-situationist/[[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] flame war:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive Tutor",
+      "linkingNoteSlug": "zQVrSw6FWAKUCee81YaaZjY",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s approach to [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], which involve [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]]-inspired modeling of the student’s live production rules. See [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] for more."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "DARPA Digital Tutor",
+      "linkingNoteSlug": "zWAqJu2TEbirNZznpyn8ijJ",
+      "contextBlocks": [
+        "There are zero citations of [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] or his Cognitive Tutors, but the Digital Tutor seems to follow similar lines of formal student modeling: “The Tutor relies on a back-end that involves classic knowledge engineering—feature extraction, ontologies, and inferencing. The Inference Engine captures problem-solving processes—the strategy and path each learner is using to solve problems based on what the learner understands or misunderstands.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AutoTutor",
+      "linkingNoteSlug": "z3iR6PS6S8PMjJ9i2Xj9on5",
+      "contextBlocks": [
+        "A family of natural dialogue-based [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] initially developed by Arthur Graessler but later expanded into many variations by other researchers. These systems frame their ambition as attempting to simulate a human tutor; the initial designs were created to imitate conversational forms and moves observed in a pool of human tutors. Unlike [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s systems, which emphasize problem-solving, these dialogues mostly focus on explanation, implication, inference, and so on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1985 - Intelligent Tutoring Systems",
+      "linkingNoteSlug": "zJVYdtDqVvFbBDaF1fbW5ZT",
+      "contextBlocks": [
+        "By [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] and colleagues, summarizing early work on [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] in Science."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pardos et al. - 2023 - OATutor",
+      "linkingNoteSlug": "z6baPVwxrEvANeZytRiLTXE",
+      "contextBlocks": [
+        "I find [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]] incredibly tantalizing, intellectually. And I admire how [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s [[zQVrSw6FWAKUCee81YaaZjY:::Cognitive Tutor]]s take cognitive architecture seriously in a way that more simplistic KA-style exercises don’t. I’m very interested in JRA’s anecdotes about the tutors being so beloved that the cause disciplinary problems. But I *hate* using this ITS, in much the way I’d imagined I might given my read of the prior papers."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "ACT-R",
+      "linkingNoteSlug": "zRNMBFaUqDQCAnX9LKYzm85",
+      "contextBlocks": [
+        "Theory of cognition per [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1996 - Situated Learning and Education",
+      "linkingNoteSlug": "zNwHYafJejVD1CBXNDSLqFS",
+      "contextBlocks": [
+        "Criticism of [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and in particular [[zMhuu3pPa6FeNGYn3VfGCar:::Situated Learning - Lave and Wenger]], from [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology",
+      "linkingNoteSlug": "zGUDT5KyGRkfacvBktdXj26",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] criticize strong forms of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], which insist that it’s not possible to reason systematically about the representations in a learner’s head, that understandings must formed by the student without explicit guidance, that learning should happen in authentic, social situations, driven by students’ free choices."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chi et al. - 1989 - Self-explanations",
+      "linkingNoteSlug": "zEM6D2693bMZcQHJTozqn87",
+      "contextBlocks": [
+        "Q. How do the authors’ assumptions about bottlenecks in learning processes differ from [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Idea-centric memory system",
+      "linkingNoteSlug": "z7wCFe7MP9VeCVApcBLC7SN",
+      "contextBlocks": [
+        "A goofy observation: [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]]’s ACT-R models condition in terms of production rules. “If I see two intersecting lines where I know the angle here and I’m trying to find the angle there, I can do X.” They’re quite rote. I’ve been thinking recently that they’re probably the wrong level of abstraction, at least for the instructional designer. It seems unrealistic to imagine that we’re going to model hundreds of production rules for every subject. And possibly quite rigid too. Better, perhaps, to develop some way to infer them from a higher-level definition. FORTRAN for production rules. I’m sure there’s been a lot of work done like that in the [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]] space; I’m not well-read in the research there."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "Criticism by [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson & Schunn - 2000 - Implications of the ACT-R Learning Theory",
+      "linkingNoteSlug": "zARS7ixzXqcRupCJhXHoV6X",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] and Christian Schuss examine some of the implications of [[zRNMBFaUqDQCAnX9LKYzm85:::ACT-R]] for learning. Some of the key claims include:"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBy91z6f7RW6wn8iagJyCqG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

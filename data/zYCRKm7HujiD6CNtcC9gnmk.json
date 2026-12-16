@@ -1,0 +1,47 @@
+{
+  "slug": "zYCRKm7HujiD6CNtcC9gnmk",
+  "title": "Execute Program doesn’t have non-executable prompts",
+  "contentMarkdown": "# Execute Program doesn’t have non-executable prompts\n\n[[z9DRugkwcBv7iLRACEnWVDL:::Readers answer Execute Program’s prompts by executing a program]]. [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] doesn’t have any other types of prompts.\n\nFor example, a lesson on regular expressions might have this prompt:\n\n> Q. What’s the output of `/a..b/.test(“a\\ncb”)`?\n> A. `false`\n\nThe reader would answer this prompt by actually inputting `false` into the REPL and executing the expression.\n\nThat lesson couldn’t also have this more typical [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompt:\n\n> Q. What character(s) *doesn’t* `.` match (in many implementations)?\n> A. `\\n`\n\nLessons which are primarily conceptual (e.g. [SQL Constraint Analysis](https://www.executeprogram.com/courses/sql/lessons/constraint-analysis)) don’t fit well into this model.\n\nBecause Execute Program has just one prompt type: [[zUoZHzEPeQFKaUTYctg9fqq:::Execute Program’s prompts act both as application prompts and recall prompts]].\n\n---\n\nQ. What’s an example of a prompt which [[Execute Program]] can’t encode?\nA. [e.g. “Q. What’s the difference between `*` and `+`? A. `*` permits zero matches”] [☉](orbit://task/DUSSQckZX6WEP5Lu_EhYXA)\n\nQ. Why can’t [[Execute Program]]’s SQL constraint analysis lesson make use of its spaced-repetition system?\nA. That lesson is mostly conceptual, and its ideas are difficult to encode as executable expressions. [☉](orbit://task/DXrZLkjrQcmaqE7yj5Q9RQ)\n\n---\n\n## References\n\nConversation with Gary Bernhardt, 2020-03-24\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Execute Program",
+      "linkingNoteSlug": "zSsjk5UvNPGrYp8B6DEFCMS",
+      "contextBlocks": [
+        "[[zYCRKm7HujiD6CNtcC9gnmk:::Execute Program doesn’t have non-executable prompts]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chessable MoveTrainer",
+      "linkingNoteSlug": "zDr94hP6bG3jJYrdYy8B5hx",
+      "contextBlocks": [
+        "The input interface is a chess board, so responses can be auto-graded. In this way, it’s a bit like how the input interface to [[zSsjk5UvNPGrYp8B6DEFCMS:::Execute Program]] is a REPL. Presumably, this creates a similar challenge: there’s no way to use this spaced repetition mechanism to reinforce conceptual knowledge (see [[zYCRKm7HujiD6CNtcC9gnmk:::Execute Program doesn’t have non-executable prompts]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Execute Program’s prompts act both as application prompts and recall prompts",
+      "linkingNoteSlug": "zUoZHzEPeQFKaUTYctg9fqq",
+      "contextBlocks": [
+        "In this way, Execute Program’s procedural-knowledge prompts become declarative-knowledge prompts over time. Conversely, because [[zYCRKm7HujiD6CNtcC9gnmk:::Execute Program doesn’t have non-executable prompts]], its declarative-knowledge prompts are all phrased in terms of procedural-knowledge prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Readers answer Execute Program’s prompts by executing a program",
+      "linkingNoteSlug": "z9DRugkwcBv7iLRACEnWVDL",
+      "contextBlocks": [
+        "Like the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], Execute Program’s lessons interleave prose with interactive prompts. But the central conceit which gives Execute Program its namesake is that every interaction involves executing a program inside an embedded interpreter. In fact, [[zYCRKm7HujiD6CNtcC9gnmk:::Execute Program doesn’t have non-executable prompts]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9DRugkwcBv7iLRACEnWVDL",
+    "zSsjk5UvNPGrYp8B6DEFCMS",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zUoZHzEPeQFKaUTYctg9fqq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

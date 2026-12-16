@@ -1,0 +1,18 @@
+{
+  "slug": "zXH4ASvHNz488hCNgrBjQJK",
+  "title": "Prefer undo to confirmation steps",
+  "contentMarkdown": "# Prefer undo to confirmation steps\n\nWell-designed interfaces avoid irreversible or destructive actions. Rather than patching them over with an “Are you sure?” dialog, they strive to make every action undoable.\n\nSome unusual examples:\n\n*   In Gmail, you can undo sending an email (it delays sending it for several seconds)\n*   You can undo almost any operation in Git, including complex destructive actions.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Google Maps has no wrong turns",
+      "linkingNoteSlug": "zSXRUwqRFJpvqciCBV338kG",
+      "contextBlocks": [
+        "This is an interesting variation of the general design principle [[zXH4ASvHNz488hCNgrBjQJK:::Prefer undo to confirmation steps]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "zPKTfTLmK2LQEYQmzgV2JRw",
+  "title": "Duolingo",
+  "contentMarkdown": "# Duolingo\n\nDuolingo is a language learning app with [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] components.\n\nIt drew $100M in revenue in 2019 from advertising and subscriptions. At that time, it claimed around 30M monthly active users; its subscription costs $7/mo. So that would represent about 1.1M annual subscriptions if one assumes 0% revenue from advertising.\n\nJiang et al find that Duolingo compares favorable with fourth semester university courses (roughly equal outcomes in fewer hours).\n\n## References\n\nJiang, X., Rollinson, J., Plonsky, L., & Pajak, B. (2020). Duolingo efficacy study: Beginning-level courses equivalent to four university semesters. 11.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "How might spaced repetition memory systems intervene when the student struggles with material?",
+      "linkingNoteSlug": "z2hjUxMumvaotoFbPNdrg5W",
+      "contextBlocks": [
+        "[[zPKTfTLmK2LQEYQmzgV2JRw:::Duolingo]] might do this? I can’t tell."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Commercially-successful spaced repetition memory systems are all machine-graded",
+      "linkingNoteSlug": "zVfRmgwJ9Ybny2fnGf3gm3H",
+      "contextBlocks": [
+        "Anki, Mnemosyne, and SuperMemo are self-graded. [[zPKTfTLmK2LQEYQmzgV2JRw:::Duolingo]], Memrise, and [[zNeYdw8ag4qijewtZ3BEc9J:::Quizlet]] (for the most part) are machine-graded. The [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] products with widespread adoption and significant commercial success are all machine-graded."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Machine-graded spaced repetition memory systems can perform more advanced knowledge modeling",
+      "linkingNoteSlug": "zYMiPWyMjDDRh2uoBhueHLU",
+      "contextBlocks": [
+        "If [[zPKTfTLmK2LQEYQmzgV2JRw:::Duolingo]] asks me to translate a Spanish phrase into English, and I mistranslate a single word, it can notice *which* word I mistranslated, and adjust the schedule for related tasks accordingly. A self-graded [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] can only know that the entire response was wrong. (Note that I don’t think Duolingo actually does this!)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

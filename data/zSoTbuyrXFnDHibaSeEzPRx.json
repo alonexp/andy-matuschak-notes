@@ -1,0 +1,101 @@
+{
+  "slug": "zSoTbuyrXFnDHibaSeEzPRx",
+  "title": "Adjunct questions",
+  "contentMarkdown": "# Adjunct questions\n\nQuestions inserted into a reading experience. These may be presented either before or after the content being tested. When placed after, these produce the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] on the specific information being tested, as one would expect. But they also produce a more general effect: [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]. And there appear to be a [[zCaVdAEo3YDwAbuxLeW9JZ7:::Pre-testing effect]].\n\nRelated:\n\n*   [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]\n\n## References\n\n*   Reviews\n    *   [[zWQxgb82VhMqsuL71KGWHpW:::Anderson & Biddle - 1975 - On Asking People Questions about What They are Reading]]\n    *   Hamaker, C. (1986). The Effects of Adjunct Questions on Prose Learning. Review of Educational Research, 56(2), 212–242. <https://doi.org/10.3102/00346543056002212>\n*   [[zFNGutyLW3Eh22nAF7GhA8C:::Rothkopf - 1966 - Learning from Written Instructive Materials]].\n*   [[zV5b7Nezzjhy4pgRaGoDL7K:::Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension]]\n*   Less directly related: [[zd89Hw68oNc31Frr1EVr7f:::Ausubel - 1960 - use of advance organizers in the learning and retention of meaningful verbal material.]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Retrieval practice and transfer learning",
+      "linkingNoteSlug": "zRTw8KaPErhSCyC2NYGHyP7",
+      "contextBlocks": [
+        "high-level [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] produce much more transfer learning than low-level ones"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension",
+      "linkingNoteSlug": "zMybAxZcdkJHKSATuSZbEhz",
+      "contextBlocks": [
+        "[[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adjunct questions improve comprehension of related but untested content",
+      "linkingNoteSlug": "z4m9Gat7zi9YUmZzQRR7pwt",
+      "contextBlocks": [
+        "Beyond the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]], answering questions while reading a text ([[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]]) promotes better *general* absorption, including of untested material from the text."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium may push readers to read more slowly and attentively",
+      "linkingNoteSlug": "z5aepnaCuu6XiPqB4LgBDkH",
+      "contextBlocks": [
+        "In interviews, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers have variously told us that the embedded [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]) push them to read more carefully, or that the questions help them notice when their focus isn’t sharp (see also [[z58xEZ2ojjRjm1sMcih4bfQ:::Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly]]). Leaving aside the direct effect of the prompts on memory, the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s questions may simply help readers slow down and pay attention when they read. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], so this effect may produce deeper understanding. Or more simply, it may promote basic reading comprehension ([[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]]).",
+        "It’s interesting that the [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] literature doesn’t seem to find general facilitative effects for unrelated content (see [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]). One hypothesis: adjunct questions don’t make people read more attentively if they’re reading material they don’t care about."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pre-testing effect",
+      "linkingNoteSlug": "zCaVdAEo3YDwAbuxLeW9JZ7",
+      "contextBlocks": [
+        "The [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] literature explored this before the [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] literature, so there’s some discussion here: [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Roelle & Berthold - 2017 - Effects of incorporating retrieval into learning tasks",
+      "linkingNoteSlug": "z2kS2Sj5WMfc3QqwoohbEGB",
+      "contextBlocks": [
+        "The authors demonstrate that making [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] function as [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] (i.e. via closed-book testing) is a double-edged strategy: closed-book practice improves recall, but it also lowers immediate performance. When adjunct questions are complex, the impact on immediate performance is enough to produce an **inverted** [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]. i.e: “a closed-book implementation style can substantially moderate the superiority of high complexity adjunct questions.” This is an interesting answer to [[z4jkVxd8nCgsfsz5mYGPU4z:::How complex should tasks be for test-enhanced learning?]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cerdán et al. - 2009 - Impact of question-answering tasks on search processes and reading comprehension",
+      "linkingNoteSlug": "zV5b7Nezzjhy4pgRaGoDL7K",
+      "contextBlocks": [
+        "The authors compare the effects of low-level and high-level [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] on subsequent recall and inferential questions. They hold constant the textual coverage, i.e. writing more low-level questions to ensure that the same set of material is interrogated by the two question groups. They find no significant difference in recall performance, but ==students with high-level questions perform much better on inference questions which require deep comprehension==. Also, the students answering high-level questions take less total time. I don’t really understand this—maybe it’s because they’re required to compose answers, unlike as in [[zQGck6tJtxXKa79HWtsV9LT:::Implicit retrieval practice]]?",
+        "Q. Main finding?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension questions are unpleasant",
+      "linkingNoteSlug": "zVKwVczp4nEAKPWqfS1BqMi",
+      "contextBlocks": [
+        "[[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]] is a big issue: [[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]]. [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] are one proposed solution (see [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]). But I notice that when texts include basic reading comprehension questions, I find them terribly aversive."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly",
+      "linkingNoteSlug": "z58xEZ2ojjRjm1sMcih4bfQ",
+      "contextBlocks": [
+        "The [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] embedded into the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] do double duty. They’re primarily written as [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts, meant to be practiced repeatedly to reinforce long-term memory. But because [[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]], they also function as reading comprehension checks. Many readers told us that they finished reading a section, started the embedded review, and then discovered that they had no idea what some of the questions or answers were talking about. This feedback caused them to re-read the relevant section."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pressley et al. - 1990 - Sometimes Adults Miss the Main Ideas and Do Not Realize It",
+      "linkingNoteSlug": "zAjmbn5vyb2HskGDLBBR3aP",
+      "contextBlocks": [
+        "Q. Main finding?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTpJdbe6ub7uhBFLuHkFsrT",
+    "z4m9Gat7zi9YUmZzQRR7pwt",
+    "zCaVdAEo3YDwAbuxLeW9JZ7",
+    "zTzb8spnoqzxs3mkvPKprmn",
+    "zWQxgb82VhMqsuL71KGWHpW",
+    "zFNGutyLW3Eh22nAF7GhA8C",
+    "zV5b7Nezzjhy4pgRaGoDL7K",
+    "zd89Hw68oNc31Frr1EVr7f"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

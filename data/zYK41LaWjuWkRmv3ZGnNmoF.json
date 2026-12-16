@@ -1,0 +1,59 @@
+{
+  "slug": "zYK41LaWjuWkRmv3ZGnNmoF",
+  "title": "Optimizing spaced repetition system schedules",
+  "contentMarkdown": "# Optimizing spaced repetition system schedules\n\nMany papers published along these lines. Collecting some favorites:\n\n*   [[zGXgn3UjMpmMiTtFBxAa8GQ:::Mozer & Lindsey - 2016 - Predicting and Improving Memory Retention]]\n*   [[zGrLCQ873eCpFvTsZoMRCbE:::Ye et al. - 2022 - Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling]]\n    *   A [nice exposition of FSRS](https://borretti.me/article/implementing-fsrs-in-100-lines) from Fernando Borretti\n*   [Ebisu](https://fasiha.github.io/ebisu/) (a solution inspired by Bayesian statistics)\n*   [Comparison](https://github.com/open-spaced-repetition/srs-benchmark?tab=readme-ov-file#srs-benchmark) of contemporary implementations by [[z9sdjPVeU1Xit38PK7o1Cj3:::Jarrett Ye]] and collaborators\n*   Shu, M., Balepur, N., Feng, S., & Boyd-Graber, J. (2024). KARL: Knowledge-Aware Retrieval and Representations aid Retention and Learning in Students (arXiv:2402.12291). arXiv. <http://arxiv.org/abs/2402.12291>\n    *   this model cleverly uses BERT-based similarity metrics to parameterize new items\n\nSome of my own notes on the subject:\n\n*   [[zPJXUmNVuoMtkn4E1CZzRrZ:::Conceptual information may have much slower optimal spaced repetition schedules]]\n*   [[zVdX3T4ZCsgeHa3nsd5sKZD:::Forgotten spaced repetition prompts should probably be reviewed the next day]]\n*   [[zWCjuY1mFfjVkj5D58Mpte8:::Forgotten spaced repetition prompts should probably have smaller future spacing intervals]]\n*   more: [[Quantum Country data analyses]]\n\n## Queue\n\n*   Tabibian, B., Upadhyay, U., De, A., Zarezade, A., Schölkopf, B., & Gomez-Rodriguez, M. (2019). Enhancing human learning via spaced repetition optimization. Proceedings of the National Academy of Sciences, 116(10), 3988–3993. <https://doi.org/10.1073/pnas.1815156116>\n    *   derives an “optimal” scheduling algorithm using control theory\n*   Settles, B., & Meeder, B. (2016). A Trainable Spaced Repetition Model for Language Learning. Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 1848–1858. <https://doi.org/10.18653/v1/P16-1174>\n    *   “high-life regression” tested at scale on Duolingo\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[zYK41LaWjuWkRmv3ZGnNmoF:::Optimizing spaced repetition system schedules]]",
+        "[[zYK41LaWjuWkRmv3ZGnNmoF:::Optimizing spaced repetition system schedules]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ye et al. - 2022 - Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling",
+      "linkingNoteSlug": "zGrLCQ873eCpFvTsZoMRCbE",
+      "contextBlocks": [
+        "On [[zYK41LaWjuWkRmv3ZGnNmoF:::Optimizing spaced repetition system schedules]]. From Jarrett Ye, a patron."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What’s the maximum intake rate of an efficient spaced repetition memory system?",
+      "linkingNoteSlug": "zQQjjGJKWXbiA67R4jhzvz8",
+      "contextBlocks": [
+        "Note, though, that Quantum Country’s schedule may not be a good reference for optimality bounds: [[Quantum Country users rarely forget after demonstrating five-day retention]]! See also [[zYK41LaWjuWkRmv3ZGnNmoF:::Optimizing spaced repetition system schedules]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Conceptual information may have much slower optimal spaced repetition schedules",
+      "linkingNoteSlug": "zPJXUmNVuoMtkn4E1CZzRrZ",
+      "contextBlocks": [
+        "In particular, I expect that much more conservative review schedules can be used, effectively lowering the cost of retaining this type of material: [[zYK41LaWjuWkRmv3ZGnNmoF:::Optimizing spaced repetition system schedules]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jarrett Ye",
+      "linkingNoteSlug": "z9sdjPVeU1Xit38PK7o1Cj3",
+      "contextBlocks": [
+        "Author of FSRS (see [[zYK41LaWjuWkRmv3ZGnNmoF:::Optimizing spaced repetition system schedules]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGXgn3UjMpmMiTtFBxAa8GQ",
+    "zGrLCQ873eCpFvTsZoMRCbE",
+    "z9sdjPVeU1Xit38PK7o1Cj3",
+    "zPJXUmNVuoMtkn4E1CZzRrZ",
+    "zVdX3T4ZCsgeHa3nsd5sKZD",
+    "zWCjuY1mFfjVkj5D58Mpte8",
+    "Quantum Country data analyses"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

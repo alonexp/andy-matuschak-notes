@@ -1,0 +1,20 @@
+{
+  "slug": "zXq79C7aSnaoVv6riyVDqJM",
+  "title": "Athens Research",
+  "contentMarkdown": "# Athens Research\n\nOpen-source clone of [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]. Has raised VC money—yikes. I suppose business-wise they’re going to focus on enterprise and multiplayer, while Roam is focused on single-player.\n\n[Athens Research | Link Notes Privately & Collaboratively](https://athens-research.webflow.io)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Networked note-writing software",
+      "linkingNoteSlug": "zJRmoVPc9vyv8QxSD5voijR",
+      "contextBlocks": [
+        "[[zXq79C7aSnaoVv6riyVDqJM:::Athens Research]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXYQBEqc4T4YypNmPWwkn1y"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

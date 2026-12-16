@@ -1,0 +1,21 @@
+{
+  "slug": "zEK6pjc61VLLZDNYssz7W7M",
+  "title": "Retrieval practice appears to be a more effective learning activity than elaborative encoding",
+  "contentMarkdown": "# Retrieval practice appears to be a more effective learning activity than elaborative encoding\n\nMaking concept maps or generating one’s own questions seems like it’d be a great way to learn about a domain, but at least for basic knowledge, retrieval practice appears to be a more effective learning activity:\n\n*   [[zFUBZG5yY1aKJ4hpak2jWPA:::Karpicke & Blunt - 2011 - Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping]]\n*   [[z799fHyRM3qXFTLeEXUZQV7:::Karpicke & Smith - 2012 - Separate mnemonic effects of retrieval practice and elaborative encoding]] \n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Elaborative encoding",
+      "linkingNoteSlug": "z9Uq4yzBT1QaBU8twwyvm7P",
+      "contextBlocks": [
+        "Some [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] users explicitly write prompts to promote elaborative encoding. Experiments by Karpicke and Smith (2012) suggest this may not be adding much, vs. retrieval practice alone. Related: [[zEK6pjc61VLLZDNYssz7W7M:::Retrieval practice appears to be a more effective learning activity than elaborative encoding]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFUBZG5yY1aKJ4hpak2jWPA",
+    "z799fHyRM3qXFTLeEXUZQV7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "zM2ikywokud78swg5B6bZWx",
+  "title": "COGS 101B - Lecture 25 - Knowledge concepts and categories",
+  "contentMarkdown": "# COGS 101B - Lecture 25 - Knowledge concepts and categories\n\nQ. What is a “category” in cogsci?\nA. A set of things treated equivalently for some purpose [☉](orbit://task/UcxKiq2SU1K-2cXBvLzfng)\n\nQ. What is a “concept” in cogsci (according to COGS 101B)?\nA. A mental representation of a category (including the beliefs used to establish membership) [☉](orbit://task/8bE-ttekVJmAhNZrhnOKVQ)\n\nQ. In the classic view of concepts, what properties define a category?\nA. Some set of necessary and sufficient conditions [☉](orbit://task/P99Kh4gcWgaRGSp01P_NGA)\n\nQ. What’s the problem with the classic view of concepts for defining the category of a “vegetable”?\nA. Some vegetables seem consistently more “vegetable-y” than others, e.g. carrots vs. pumpkins. [☉](orbit://task/21doADrPXrWU2sIzbO1okw)\n\nQ. In the prototype view of concepts, how are concepts represented?\nA. You have some ideal “prototype” instance in your mind against which you grade new candidates [☉](orbit://task/JKwzUv_DUXuOz7wlaJ5g1w)\n\nQ. In the exemplar view of concepts, how are concepts represented?\nA. You compare new objects to specific prior examples of a category. [☉](orbit://task/moal12FjVe-OO32luxn9ug)\n\nQ. What’s an example of a categorization task which doesn’t seem to conform to the prototype or exemplar view of concepts?\nA. Is a 3-inch object more likely to be a coin or a pizza? [☉](orbit://task/GIW1sXMRWqe86iILeI3cGQ)\n\nQ. In the “theory” theory of concepts, what is the role of categories?\nA. They provide explanations for how things work in the world. [☉](orbit://task/R7Guu960XaKFQ5WlYsPr2w)\n\nQ. How did Springer and Keil (1989) demonstrate the “theory” theory of concepts?\nA. Told children about an animal that acts, looks, and sounds like a horse, but then described that it has cow innards and cow parents and cow babies. Children (>= age 7) think of them as cows, suggesting that category membership is determined by theories of biology. [☉](orbit://task/SF2Bbo3pX4OHrjzK0B4zYA)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Log: improve background domain knowledge",
+      "linkingNoteSlug": "z4aHDptpw3omTUsaMq1wRpj",
+      "contextBlocks": [
+        "[[zM2ikywokud78swg5B6bZWx:::COGS 101B - Lecture 25 - Knowledge concepts and categories]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

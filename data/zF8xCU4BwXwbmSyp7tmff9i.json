@@ -1,0 +1,198 @@
+{
+  "slug": "zF8xCU4BwXwbmSyp7tmff9i",
+  "title": "Evergreen notes should be densely linked",
+  "contentMarkdown": "# Evergreen notes should be densely linked\n\nIf we push ourselves to add lots of links between our notes, that makes us think expansively about what other concepts might be related to what we’re thinking about. It creates pressure to think carefully about how ideas relate to each other (see [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]] and [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]). It’ll also help you internalize the ideas more deeply through [[z9Uq4yzBT1QaBU8twwyvm7P:::Elaborative encoding]].\n\nFinding the right links requires reading old notes, so it’s also an organic mechanism for intermittently reviewing the notes we’ve written ([[zWbMsEFW9LD4vsoVhaDcF4u:::Evergreen note maintenance approximates spaced repetition]]). This may lead to surprising discoveries ([[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]]).\n\nAnd by recording the connections, we document how we came to our conclusions, which may be useful to us (or our colleagues) later. As much as is possible, we should [[zS27HJzP3uD366crN7PYDQU:::Prefer fine-grained associations]]. By contrast, [[zojJRcfGstU2Ss6JRMzd15:::Tags are an ineffective association structure]].\n\nWhen just reading through our notes, the connections offer many paths to move through idea-space. The temptation is to navigate hierarchically, but the links cut across fields and topics. [[z8SU3r8xyZyvwRhyDdJasJ2:::Prefer associative ontologies to hierarchical taxonomies]]\n\nLuhmann actually argues that…\n\n> In comparison with this structure, which offers possibilities of connection that can be actualized, the importance of what has actually been noted is secondary.\n\nYou don’t necessarily have to link to notes you’ve already written: [[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]. It feels high-friction to stop and add a new note whenever it feels necessary; it’s very freeing to be able to link to a stub. (see also [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]]).\n\nAside from the ongoing value of the captured links, they may help you shepherd your attention while drafting: [[zDGk8tvVDD1mbTgpMMB5UGh:::Release valves for non-linear thought may support improved linear output]].\n\n---\n\n## References\n\nLuhmann, N. (1992). Communicating with Slip Boxes. In A. Kieserling (Ed.), & M. Kuehn (Trans.), *Universität als Milieu: Kleine Schriften* (pp. 53–61). Retrieved from  <http://luhmann.surge.sh/communicating-with-slip-boxes> \n\n> **2. Possibility of linking (Verweisungsmöglichkeiten).** Since all papers have fixed numbers, you can add as many references to them as you may want. Central concepts can have many links which show on which other contexts we can find materials relevant for them. Through references, we can, without too work or paper, solve the problem of multiple storage. Given this technique, it is less important where we place a new note. If there are several possibilities, we can solve the problem as we wish and just record the connection by a link [or reference]. Often the context in which we are working suggests a multiplicity of links to other notes. This is especially the case when the card index is already voluminous. In such cases it is important to capture the connections radially, as it were, but at the same time also by right away recording back links in the slips that are being linked to. In this working procedure, the content that we take note of is usually also enriched\n\n> In any case, communication becomes more fruitful when we succeed to activate the internal network of links at the occasion of writing notes or making queries. Memory does not function as the sum of point by point accesses, but rather utilizes internal relationships and becomes fruitful only at this level of the reduction of its own complexity. In this way, more information becomes available at this isolated moment of an search impulse than one had in mind. There is also more information than was ever stored in the form of notes, The slip box provides combinatorial possibilities which were never planned, never preconceived, or conceived in this way.\n\n> If we ask, for instance, why on the one hand museums are empty, while on the other hand exhibitions of paintings by Monet, Picasso, or Medici are too crowded, the slip box accepts this question under the perspective of “preference for what is temporally limited.” The connections that already exist internally are, of course, selective, as this example was to prove. They also do not fall into the limits of what is obvious because we must cross the border between the one who takes note and the slip box itself.\n\n> In comparison with this structure, which offers possibilities of connection that can be actualized, the importance of what has actually been noted is secondary.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes",
+      "linkingNoteSlug": "z5E5QawiXCMbtNtupvxeoEX",
+      "contextBlocks": [
+        "[[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes should be atomic",
+      "linkingNoteSlug": "zNUaiGAXp21eorsER1Jm9yU",
+      "contextBlocks": [
+        "This way, it’s easier to form connections across topics and contexts. If your notes are too broad, you might not notice when you encounter some new idea about one of the notions contained within, and links to that note will be muddied. If your notes are too fragmented, you’ll also fragment your link network, which may make it harder to see certain connections. [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes should be concept-oriented",
+      "linkingNoteSlug": "z2hQEhqWkdRLL9JUwfawZZx",
+      "contextBlocks": [
+        "It’s best to factor [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] by concept (rather than by author, book, event, project, topic, etc). This way, you discover connections across books and domains as you update and link to the note over time ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps insight accumulate",
+      "linkingNoteSlug": "z4EXkuLjdBrBZe7PVAGXc5a",
+      "contextBlocks": [
+        "By contrast, because [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], they’re small enough in scope that you can start and finish one note in well under half an hour (see [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]]). Yet each note you write represents an increment in your thinking about that specific idea, and each note enriches the broader network of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]). Because these are [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], you now have a clear place to stand as you iterate on this specific idea."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer fine-grained associations",
+      "linkingNoteSlug": "zS27HJzP3uD366crN7PYDQU",
+      "contextBlocks": [
+        "Links between materials in an information system (e.g. [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) can be fine-grained (like a citation in the middle of a sentence of a paper) or coarse-grained (like a “see also” section)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "emphasis on linkage ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes permit smooth incremental progress in writing (“incremental writing”)",
+      "linkingNoteSlug": "zNqLdKMiTo9EHA9EWYGXs7b",
+      "contextBlocks": [
+        "Evergreen notes’ atomic size ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) and link structures ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) make it easy to stop and resume work. This helps us [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Hypertext",
+      "linkingNoteSlug": "zSzTnYqKsHgyS8ExW92gUpU",
+      "contextBlocks": [
+        "[[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]: [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps reading efforts accumulate",
+      "linkingNoteSlug": "zKiPFE1KYieeAJs3cEaCtdf",
+      "contextBlocks": [
+        "This is why part of why [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]: so that the structure of our notes pushes us to notice the relationships between the ideas in different texts—and in our own work (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]], [[zYaWNLqGvd3uLPDXkhRoWoq:::Notes should surprise you]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Notes should surprise you",
+      "linkingNoteSlug": "zYaWNLqGvd3uLPDXkhRoWoq",
+      "contextBlocks": [
+        "This is why we have dense networks of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]): so that searches help us see unexpected connections."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note maintenance approximates spaced repetition",
+      "linkingNoteSlug": "zWbMsEFW9LD4vsoVhaDcF4u",
+      "contextBlocks": [
+        "Because writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] with dense associative structure (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) requires that we constantly reread and revise our past writing, this type of note-taking approximates spaced repetition."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Release valves for non-linear thought may support improved linear output",
+      "linkingNoteSlug": "zDGk8tvVDD1mbTgpMMB5UGh",
+      "contextBlocks": [
+        "Likewise, in a [[zSzTnYqKsHgyS8ExW92gUpU:::Hypertext]] [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]], tangential thoughts can always be captured in another note and linked in: [[zSKD44o2VTbQuQYqmjupo4B:::Evergreen notes lower the emotional stakes in editing manuscripts]]. But this benefit isn’t necessarily about building up a well-connected ontology (as described in [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]); it’s more about maintaining hygiene and attention."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to process reading annotations into evergreen notes",
+      "linkingNoteSlug": "zEr7kCcH6zUUroDJBwDj2n5",
+      "contextBlocks": [
+        "See [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]] and [[z79rMNNuLrUj6R8q1CXSpDm:::Create speculative outlines while you write]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should connect and relate ideas",
+      "linkingNoteSlug": "z3whk8UxFRFLgUQX9f7Fr2o",
+      "contextBlocks": [
+        "Related: [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer explicit associations to inferred associations",
+      "linkingNoteSlug": "z8Ubad66AWp7ZLShUmRu3vu",
+      "contextBlocks": [
+        "When building an interconnected personal knowledge base (e.g. [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]), is it critical to build all the associations by hand? Tools like DEVONthink use machine learning to suggest “related” notes. And on the web, one’s history (perhaps even contextualized within a single tab’s timeline) can suggest some relationships between content. Or: can we just use search functionality when we want to navigate around a set of ideas?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer labeled associations",
+      "linkingNoteSlug": "zRaJxQBJgbD5wgRYLoqTpa3",
+      "contextBlocks": [
+        "Edges linking nodes in information systems (e.g. [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) should themselves be labeled in some way which contextualizes the association. It’s often not enough to say “X is related to Y”: better to say “X goes into more detail about Y in the context of Z.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes lower the emotional stakes in editing manuscripts",
+      "linkingNoteSlug": "zSKD44o2VTbQuQYqmjupo4B",
+      "contextBlocks": [
+        "But if one uses the note-based [[zCknixwETdFm1MWdWPwMcXs:::Executable strategy for writing]], then much of the work goes into writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]]. Material which isn’t essential for a particular piece can become a durable note, seeding a network of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) and contributing to future insight (see [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]]). Or if it needs more development, it can be added to one’s writing inbox ([[zUP4GuzPF33dWkZPiu9N6V5:::A writing inbox for transient and incomplete notes]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to navigate to unlinked “neighbors” in associative note systems",
+      "linkingNoteSlug": "zPpqLzE6VWKxXF6BpsAfr4C",
+      "contextBlocks": [
+        "[[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]], and if you follow the advice in [[z8SU3r8xyZyvwRhyDdJasJ2:::Prefer associative ontologies to hierarchical taxonomies]], you’ll find it’s easy to navigate along trails of related ideas. But if several notes are related topically, or related *through* another note, it’s difficult to navigate between them by the in-note links."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Existing spaced repetition systems discourage evergreen notes",
+      "linkingNoteSlug": "zMXZQANJPzCDUFPrUAYAFrn",
+      "contextBlocks": [
+        "The questions float in an undifferentiated mist, detached from any intrinsically meaningful context and not linked to relevant neighbors ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]), and not especially meant to be accessed except within the review experience. They’re not meant to be durable, growing units; they’re meant to be disposable flotsam. All this could be fine, if they had a clear relationship with a separate system for [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], but they don’t."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Brainstorming may often substitute for missing insight accretion systems",
+      "linkingNoteSlug": "zGbMMKcybSmwFR4jLS12iY2",
+      "contextBlocks": [
+        "A brainstorm’s generative, uncritical mindset might lead to surprising results, but often we also use brainstorming as a practical way to brain-dump all our ideas about a subject in one place. That may be a sign that we haven’t designed our knowledge systems as described in [[zTn3g4wTm1hbkNFUvLLjpev:::Knowledge work should accrete]]. With [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] and dense associative structure (see [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]), our ideas are collected and distilled continuously. [[z4EXkuLjdBrBZe7PVAGXc5a:::Evergreen note-writing helps insight accumulate]], so there’s less need for brainstorming because those insights have already emerged—and captured in an ongoing fashion—in one’s day-to-day work."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collaborative knowledge management systems tend to decay",
+      "linkingNoteSlug": "zHcouiwcynak2Xu5wh8FbFj",
+      "contextBlocks": [
+        "It’s difficult to maintain concept-orientation ([[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]) with multiple authors because each team member factors concepts differently. Without concept-orientation, it’s hard to know where to put a new insight, and it’s hard to maintain links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8ccRLda8BqJafNxjQBpzis",
+    "z2hQEhqWkdRLL9JUwfawZZx",
+    "z9Uq4yzBT1QaBU8twwyvm7P",
+    "zWbMsEFW9LD4vsoVhaDcF4u",
+    "zYaWNLqGvd3uLPDXkhRoWoq",
+    "zS27HJzP3uD366crN7PYDQU",
+    "zojJRcfGstU2Ss6JRMzd15",
+    "z8SU3r8xyZyvwRhyDdJasJ2",
+    "zL9q21MA7ygsKVfvn6FwBMq",
+    "zNqLdKMiTo9EHA9EWYGXs7b",
+    "zDGk8tvVDD1mbTgpMMB5UGh"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

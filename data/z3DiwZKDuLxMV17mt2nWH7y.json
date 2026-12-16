@@ -1,0 +1,48 @@
+{
+  "slug": "z3DiwZKDuLxMV17mt2nWH7y",
+  "title": "Regular spaced repetition memory practice is an onerous habit to adopt",
+  "contentMarkdown": "# Regular spaced repetition memory practice is an onerous habit to adopt\n\n[[zSTqsQ4ATXB61k3Z43TforN:::Spaced repetition memory systems make memory a choice]], but it requires that people adopt a regular memory practice habit. And adopting any new regular habit is a burden for most people. But most people find this to be a fairly unpleasant habit: rote review of flashcards, which may remind one of high school.\n\nSo a successful [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] must deliver significant personal value immediately to overcome this barrier to adoption. Most systems don’t: they’re an empty box meant for the user to fill. But [[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]], so most users’ initial review sessions will comprise a small number of mediocre prompts. And [[z8a6SPMmmTjzDGkbCmJP75Y:::Spaced repetition memory systems don’t rapidly demonstrate their benefits]]. So people churn.\n\n> We often meet people who say “Oh, I thought spaced repetition sounded great, and I tried Anki [*etc*], but it doesn’t work for me”. Dig down a little, and it turns out the person is using their memory system in a way guaranteed to fail. They’ll be writing terrible questions, or using it to learn a subject they don’t care about, or making some other error. They’re a little like a person who thinks “learning the guitar sounds great”, picks it up for half an hour, and then puts it down, saying that they sound terrible and therefore it’s a bad instrument. Of course, what’s really going on is that the guitar and memory systems are both skills that take time to develop. \n\n(Matuschak and Nielsen, 2019)\n\n---\n\n## References\n\nMatuschak, A., & Nielsen, M. (2019, October). How can we develop transformative tools for thought? <https://numinous.productions/ttft>\n\n[[O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval \\[Unpublished doctoral thesis, Purdue University\\]\\]] found improved attitudes to retrieval practice by appending easy questions at the end of a practice session.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Spaced repetition memory system",
+      "linkingNoteSlug": "z2D1qPwddPktBjpNuwYFVva",
+      "contextBlocks": [
+        "[[z3DiwZKDuLxMV17mt2nWH7y:::Regular spaced repetition memory practice is an onerous habit to adopt]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z3DiwZKDuLxMV17mt2nWH7y:::Regular spaced repetition memory practice is an onerous habit to adopt]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium onboarding depends on a critical mass of content",
+      "linkingNoteSlug": "zPUXHmQEkd33qkuTCnvKVL6",
+      "contextBlocks": [
+        "A core challenge for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] is that [[z3DiwZKDuLxMV17mt2nWH7y:::Regular spaced repetition memory practice is an onerous habit to adopt]]. Happily, [[zJSUEFHrJLVspreiCpnAnKJ:::The mnemonic medium may help scaffold prompt-writing through author-provided prompts]]. Author-provided prompts lower the cost (no need to write prompts) and deliver more value (they’re often high-quality). But regular memory practice still poses a significant fixed overhead. It wouldn’t make sense to start a new habit for the sake of remembering just ten prompts. A reader’s prompt collection must have higher value than the cost of practice."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval [Unpublished doctoral thesis, Purdue University",
+      "linkingNoteSlug": "O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval [Unpublished doctoral thesis, Purdue University",
+      "contextBlocks": [
+        "May be useful for [[z3DiwZKDuLxMV17mt2nWH7y:::Regular spaced repetition memory practice is an onerous habit to adopt]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zSTqsQ4ATXB61k3Z43TforN",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zKy4FsHTcf8LdkgXkMueeGL",
+    "z8a6SPMmmTjzDGkbCmJP75Y",
+    "O’Day, G. M. (2022). Ending on a high note: A simple technique for encouraging students to practice retrieval \\[Unpublished doctoral thesis, Purdue University\\]\\"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

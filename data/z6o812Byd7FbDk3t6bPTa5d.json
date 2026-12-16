@@ -1,0 +1,18 @@
+{
+  "slug": "z6o812Byd7FbDk3t6bPTa5d",
+  "title": "PDF",
+  "contentMarkdown": "# PDF\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Interactive PDF features are not widely supported",
+      "linkingNoteSlug": "z7HeegxNjfpbJJEp5w7vrTp",
+      "contextBlocks": [
+        "[[z6o812Byd7FbDk3t6bPTa5d:::PDF]] supports some surprising [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] features: hoverable elements, document states, interactive animations, even JavaScript actions. Unfortunately, these are not broadly supported; any document which uses these features will probably not work outside of Acrobat."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

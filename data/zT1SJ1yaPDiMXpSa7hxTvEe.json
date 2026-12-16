@@ -1,0 +1,18 @@
+{
+  "slug": "zT1SJ1yaPDiMXpSa7hxTvEe",
+  "title": "Logistic function",
+  "contentMarkdown": "# Logistic function\n\nA logistic function is an example of a {sigmoid} curve. [☉](orbit://task/VH5ot9T8W7CiQRX7wgN72Q)\n\nQ. What’s the general logistic function?\nA. $f(x) = \\\\frac{L}{1 + e^{-k(x - x_0)}}$ [☉](orbit://task/9vO_yhAPS6mByj339jvASQ)\n\nQ. What does $L$ represent in the equation of a logistic?\nA. The maximum value. [☉](orbit://task/9sIrjyF-WsGjmZzpDUZ0Xg)\n\nQ. What does $k$ represent in the equation of a logistic?\nA. The steepness of the curve. [☉](orbit://task/TnwamVaLXxilnv5W3Fr50g)\n\nQ. What does $x_0$ represent in the equation of a logistic?\nA. The $x$ value of the sigmoid’s midpoint. [☉](orbit://task/6tAuI6mBU6KVPin-loQwvA)\n\nQ. Visualize a logistic function with L = 1, k = 1, $x*0 = 0$\nA. (Sigmoid centered on $x=0$ stretching from $y=0$ to $y=1$, mostly asymptoted at ±4) [☉]\\(orbit://task/iFhD-vvZUNufXeQVA*Bbkg)\n\nQ. Why are logistic functions often used in statistics?\nA. They map $[-\\infty, \\infty]$ to $[0, 1]$, suitable for a probability. [☉](orbit://task/HvLMQrTYX2aOxbRYod3lew)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Rectifier",
+      "linkingNoteSlug": "zQaXXhgLVXWe9p8Wth3XPF6",
+      "contextBlocks": [
+        "These often outperform [[zT1SJ1yaPDiMXpSa7hxTvEe:::Logistic function]] and $tanh$ as activation functions in training deep neural networks."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

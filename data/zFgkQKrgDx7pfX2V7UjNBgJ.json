@@ -1,0 +1,11 @@
+{
+  "slug": "zFgkQKrgDx7pfX2V7UjNBgJ",
+  "title": "Readlang",
+  "contentMarkdown": "# Readlang\n\nLanguage-learning-focused [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] meant for ingesting vocabulary naturalistically as you browse. Its core mechanism is that you can highlight some foreign language text, see a translation, then add that text and its translation as an SRS prompt.\n\nQ. What’s the name of a popular language learning Chrome extension which turns web highlights into SRS prompts?\nA. Readlang [☉](orbit://task/gql6zfbaTQGKAdin12bFzA)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z2D1qPwddPktBjpNuwYFVva"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "zFQbUBF2APhuiRAnZiPksCS",
+  "title": "Gestalt psychology",
+  "contentMarkdown": "# Gestalt psychology\n\n{Early twentieth} century theory of perception organized around the idea that {perception acts on whole patterns, not just individual components}. [☉](orbit://task/TLY_NW8XQgK_kBSCAmmcCw)\n\n“Gestalt” in this context means {“pattern” or “configuration”}. [☉](orbit://task/UL4jqfOHTSCLmbVtU1QuhA)\n\n## Gestalt principles\n\nGestalt principles describe {consistent patterns you use to organize ambiguous stimuli into forms}. [☉](orbit://task/T8ecXy-kRa-KVuBRs3KY9w)\n\nFor example, the proximity gestalt principle suggests that {we tend to link close stimuli into groups}. [☉](orbit://task/qag11gOgRquA0aLm2GetKg)\n\nAmong other phenomena, these principles attempt to explain how it is that you can see a photo of various objects and make inferences about what’s behind them in the scene. If one object is partially occluded by another, you can interpret the blocked object as a single obscured shape, rather than two complex shapes joined behind the blocking shape. And so on.\n\n## References\n\n[[z978NSCu3SfmCRvFrfzxcqH:::Cognition - Reisberg]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Human perception",
+      "linkingNoteSlug": "zDpsPyKLRFGZowYaHoDpWnJ",
+      "contextBlocks": [
+        "[[zFQbUBF2APhuiRAnZiPksCS:::Gestalt psychology]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Internal family systems",
+      "linkingNoteSlug": "z76BRCd456Aam8MDXf58H8x",
+      "contextBlocks": [
+        "Therapeutic methodology with roots in [[zFQbUBF2APhuiRAnZiPksCS:::Gestalt psychology]]. Rather than trying to treat issues simply with [[z5URdYxJwnM5TVhQnbZER8b:::Non-identification]] as in [[zWZzZPYQXoZgLWsHC8tcokm:::Buddhism]] or [[zD5u69ppYDewUS5uLkoj1og:::Cognitive behavioral therapy]], it emphasizes “unblending” (as in those traditions) in order to build an explicit relationship with one’s burdened “parts.”"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Taylor - 1953 - “Cloze Procedure”",
+      "linkingNoteSlug": "z3XxxRTPi588HtWJq1hFioP",
+      "contextBlocks": [
+        "Q. What does “cloze” mean in “cloze deletion”?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z978NSCu3SfmCRvFrfzxcqH"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

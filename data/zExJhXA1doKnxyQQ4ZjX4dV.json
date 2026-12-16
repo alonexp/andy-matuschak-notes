@@ -1,0 +1,47 @@
+{
+  "slug": "zExJhXA1doKnxyQQ4ZjX4dV",
+  "title": "Shawn Douglas",
+  "contentMarkdown": "# Shawn Douglas\n\nResearching methods for nanobio engineering at [[zMgUuM2HV2TwmFJ7xyN8UsH:::UCSF]]. Much research in origami-folded DNA molecular mechanisms.\n\nHas collaborated with [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]] and [[zPGyDRQqrxGTdfw7jvPtdck:::Chaim Gingold]].\n\nBuilt on [[zHPHj8K67tH4JJCF9HhkALU:::Paul Rothemund]]’s early work on DNA origami; translated this into 3D lattices.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Powerful enabling environments usually arise as a byproduct of projects pursuing their own intrinsically meaningful purposes",
+      "linkingNoteSlug": "z2huUCj3ko99HdzFcmEDfZD",
+      "contextBlocks": [
+        "(see also [[zExJhXA1doKnxyQQ4ZjX4dV:::Shawn Douglas]] on DNA origami)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamicland",
+      "linkingNoteSlug": "zDpmsw9zxmk2eXsoHVUqidf",
+      "contextBlocks": [
+        "[[zExJhXA1doKnxyQQ4ZjX4dV:::Shawn Douglas]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Paul Rothemund",
+      "linkingNoteSlug": "zHPHj8K67tH4JJCF9HhkALU",
+      "contextBlocks": [
+        "See also [[zExJhXA1doKnxyQQ4ZjX4dV:::Shawn Douglas]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Biomolecular design in Realtalk - Bret Victor",
+      "linkingNoteSlug": "z9C7piFz8mthkGUUd1W2CR",
+      "contextBlocks": [
+        "[[Bret Victor]] gave this talk at [[2022-07 Foresight Workshop - Designing Molecular Machines]] on his latest evolution of [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]. His system is now embedded within [[zExJhXA1doKnxyQQ4ZjX4dV:::Shawn Douglas]]’s lab. His portion of the talk follows a talk from Shawn about a DNA origami project he’s pursuing; his demo shows how that project might be carried out in Realtalk."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMgUuM2HV2TwmFJ7xyN8UsH",
+    "zDpmsw9zxmk2eXsoHVUqidf",
+    "zPGyDRQqrxGTdfw7jvPtdck",
+    "zHPHj8K67tH4JJCF9HhkALU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

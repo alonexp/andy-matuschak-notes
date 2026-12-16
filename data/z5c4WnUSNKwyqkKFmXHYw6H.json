@@ -1,0 +1,46 @@
+{
+  "slug": "z5c4WnUSNKwyqkKFmXHYw6H",
+  "title": "Slow down AI",
+  "contentMarkdown": "# Slow down AI\n\ni.e. because of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]\n\n*   We probably can’t slow it down indefinitely:\n    *   Even if we slow down training runs, we’ll still make algorithmic and hardware progress, lowering the barrier to future training by defectors, or producing sudden discontinuous is a ban is suddenly lifted.\n    *   Matthew Barnett [argues](https://twitter.com/MatthewJBar/status/1643775713580052481?s=20) that at least theoretically, a private individual could afford to run inference with a brain-scale model.\n*   It might be better to slow/stop research later, when we’re closer to truly dangerous systems; i.e. maybe [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] is easier with more ASI-like systems\n    *   This is probably true of RLHF as an alignment method method.\n    *   I notice that much of the progress in [[zSCSFuVtGdkDNdurgoUHJqc:::Mechanistic interpretability]] has been made with very small systems, and that’s often cited as one of the more promising paths.\n*   Related: [[z9jGtMYQjAiLqf6v9JiViBA:::Preventing AI proliferation seems hard]]\n\n## References\n\n*   [[zWzTxS5zXu9f2cdsepLC6ws:::Let’s think about slowing down AI - Katja Grace]]\n*   [Pause Giant AI Experiments: An Open Letter - Future of Life Institute](https://futureoflife.org/open-letter/pause-giant-ai-experiments/)\n    *   n.b. signed by Yoshua Bengio and Stuart Russell; also [[Michael Nielsen]]; alongside plenty of charlatans and nakedly self-interested [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]] competitors\n    *   opposition: [Andrew Ng](https://twitter.com/AndrewYNg/status/1641121451611947009), [Eric Topol](https://twitter.com/EricTopol/status/1641223982887354369), [[zX5joMB2udc23Dd5WXkFvs3:::Yann LeCun]] ([source](https://twitter.com/ylecun/status/1640910484030255109)), [[zWcfQEgmKi495oFJbgC5hiF:::Tyler Cowen]], Scott Aaronson\n    *   unsurprisingly sama and gdb don’t sign, call for [regulation and coordination](https://twitter.com/sama/status/1641229941131051008), alignment with some democratic standard of behavior—not really sure how that would work\n    *   no response from Dario?\n    *   [very thoughtful thread of criticism from Matthew Barnett](https://twitter.com/MatthewJBar/status/1643775707313741824?s=20)\n    *   Leopold Aschenbrenner calls for an enormous, Operation Warp Speed type investment into [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]]: [Response to Tyler Cowen on AI risk](https://www.forourposterity.com/response-to-tyler-cowen-on-ai-risk/)\n    *   [[zRUxLPjCEZvWYEQCdjgxGRe:::Eliezer Yudkowsky]] doesn’t sign because it’s not nearly strong enough: [The Only Way to Deal With the Threat From AI? Shut It Down | Time](https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "So what? [[z5c4WnUSNKwyqkKFmXHYw6H:::Slow down AI]]? Accelerate [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] work? Unclear."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Many eminent AI scientists fear (various kinds of) AI risk",
+      "linkingNoteSlug": "zReAjWw7AxwzTJE3frkdtvs",
+      "contextBlocks": [
+        "See e.g. signatories of the [[z5c4WnUSNKwyqkKFmXHYw6H:::Slow down AI]] FHI letter."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Let’s think about slowing down AI - Katja Grace",
+      "linkingNoteSlug": "zWzTxS5zXu9f2cdsepLC6ws",
+      "contextBlocks": [
+        "[[zCe9f19E6sVKXzUpxqKzJS3:::Katja Grace]] argues that we should much seriously consider [[z5c4WnUSNKwyqkKFmXHYw6H:::Slow down AI]]. Her central point is that the AI community seems to have somehow internalized the idea that this is impossible, useless, unthinkable, not even worth trying. She tries to make the case that it’s more plausible/ordinary than we might think, that we haven’t thought enough about it to reject it so strongly, and that it may be much more helpful than we imagine."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zWdH18WY84nxY2YhLVyCyX6",
+    "zSCSFuVtGdkDNdurgoUHJqc",
+    "z9jGtMYQjAiLqf6v9JiViBA",
+    "zWzTxS5zXu9f2cdsepLC6ws",
+    "Michael Nielsen",
+    "zWBf9to9Ye3jBWqybfU1Q5w",
+    "zX5joMB2udc23Dd5WXkFvs3",
+    "zWcfQEgmKi495oFJbgC5hiF",
+    "zWdH18WY84nxY2YhLVyCyX6",
+    "zRUxLPjCEZvWYEQCdjgxGRe"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

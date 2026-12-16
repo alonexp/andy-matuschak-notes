@@ -1,0 +1,25 @@
+{
+  "slug": "zVikRBeZpBNse9VSgFUMga7",
+  "title": "Nand2Tetris",
+  "contentMarkdown": "# Nand2Tetris\n\nA scrappy project-based course in computer systems in which students build their own computer from raw gates all the way to the point of playing tetris. By Noam Nisan and Shimon Schocken, MIT profs. [Home | nand2tetris](https://www.nand2tetris.org)\n\nSome relationship to [[zLNcy2JiH3AGNaZjYkHzK9P:::Executable books]]: a significant part of the course resides in the circuits, operating system, and other software primitives built up by the student. There’s also a simulation/execution environment supplied by the instructors. One important element is that test input and outputs are supplied for each project, so the student can get automatic feedback on their work.\n\nUnlike most executable books, the point of this book isn’t for you to read and understand an expert’s code: it’s for you to write it yourself. ([[z97uezJ67HAt9YG1NUCuP4g:::Executable books emphasize understanding pre-existing code, not writing new code]])\n\nUnfortunately, the instructional materials are strongly divorced from the executable components; the former are delivered as PDFs, the latter as zipped files.\n\n---\n\nFlipping through this book on [[2023-07-18]] in the context of thinking about [[zVKwVczp4nEAKPWqfS1BqMi:::Reading comprehension questions are unpleasant]]. Do Nand2Tetris’s point to a better way?\n\nI notice that the first chapter, which is about 20 pages, feels quite long without any kind of comprehension or memory reinforcement. There’s a lot of material! Notation is introduced; concepts like “canonical representation” are introduced; a brief proof is sketched for the universality of Nand; etc etc.\n\nThe project is to implement the logic gates presented in the chapter from Nand. That would definitely reinforce the notion of the universality of Nand, but it wouldn’t be enough to ensure that I could sketch a proof of *why*. The implementation is done in HDL, so the task would reinforce all the syntax introduced there. But I think a lot of the conceptual material would slip away from me. I think I want finer-grained support than this offers.\n\nThe second chapter seems more amenable to the format. It’s on boolean arithmetic; the project is to build an ALU. There’s less conceptual material which wouldn’t be subsumed in that project.\n\n---\n\nQ. In HDL, if you have a bit string `x[8] = 01010101`, how would you refer to the first bit? The last?\nA. `x[7]`, `x[0]` [☉](orbit://task/bX63JOEVRpSjZ49AVOHPsA)\n\n## Reflections\n\nHaving completed the first ~half of the book in late 2023, some reflections:\n\n*   I would have forgotten all the details immediately if not for SRS (~150 prompts), as evidenced by the lapse count on these prompts\n*   It’s very gratifying to build the gates, memory chips, the ALU, the computer… but it’s easy to do so without really understanding or interrogating what’s going on—particularly for the ALU and computer.\n*   This project-based learning is certainly a lot more engaging and anchored in my authentic interest than traditional problem sets. And what knowledge I did acquire this way is probably a little more likely to transfer to contexts of use.\n*   I had no legitimate context for learning this stuff. Doing it socially with [[Laura Deming]], [[Elliott Jin]], etc helped… but not enough. It would need to be much more actively social to feel authentically anchored.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The Library - Bret Victor",
+      "linkingNoteSlug": "zBbWvLkDE6dLbHGQAqmDPWA",
+      "contextBlocks": [
+        "you and some friends are doing a series of activities called \"Constructing Computation\"--a kind of hyper-[[zVikRBeZpBNse9VSgFUMga7:::Nand2Tetris]] which involves you building up from a model of an electron to semiconductors to a CPU to a compiler and software"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLNcy2JiH3AGNaZjYkHzK9P",
+    "z97uezJ67HAt9YG1NUCuP4g",
+    "2023-07-18",
+    "zVKwVczp4nEAKPWqfS1BqMi",
+    "Laura Deming",
+    "Elliott Jin"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

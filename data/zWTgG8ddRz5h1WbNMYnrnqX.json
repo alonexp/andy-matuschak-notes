@@ -1,0 +1,31 @@
+{
+  "slug": "zWTgG8ddRz5h1WbNMYnrnqX",
+  "title": "Effective deep work depends on both time and intensity",
+  "contentMarkdown": "# Effective deep work depends on both time and intensity\n\nIt’s tough for many people to block off four contiguous hours for focused work, and even harder for many to avoid spending much of that time checking email or social media. But these things are doable, fairly mechanically: schedule the time; turn off the WiFi; block the web sites; etc. The trouble is that this isn’t enough. It’s relatively easy to zone out—not in a creative day-dreaming fashion, but in a scattered, dull fashion.\n\nIt’s very difficult to actually maintain your sharp, vivid attention on a problem for hours at a time. But that’s what’s necessary. Getting to the desk and clearing obvious nuisances out of the way is only table stakes. One hour of high intensity will often produce much more than five hours of dull focus, even if the latter includes no gratuitous distraction.\n\n[[zY4QE4Q6NJpGZZh4Binv2xB:::Process over product]], and one solution is to focus on measuring inputs instead. Measuring the time spent on a problem is a good start (see e.g. notes on [[zUc2ssyE7CrHCFX57zhgpgx:::Pomodoro technique]]); measuring the time spent authentically, without distraction, is better; but really what matters is closer to “time multiplied by intensity”, as [[zLbcu9oqrVCF3qbVmHLQUnG:::Cal Newport]] observes in *Deep Work*.\n\nGetting this intensity depends on more than just the right behavior during the actual moments of work:\n\n*   [[zJwcvZbtq2iQwpd63Go9tD4:::Unskillful attention outside of work hours harms attention during work hours]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The high-order bit for my productivity is whether I complete a deeply-focused morning creative block",
+      "linkingNoteSlug": "z2q7U5ZvXeDxXD6vXAbZb9a",
+      "contextBlocks": [
+        "But still, I often find that I sit down to my desk for four hours without ever really settling into any particular line of creative work. That’s not because I’m checking Twitter or my email or anything obvious like that. It’s just that I’ll jump around between various questions without ever committing to any one, or I’ll find myself solving some convenient problem which actually isn’t important, or my mind will simply wander. Or I’ll experience [[zVNTDbWaVNxgTSPx3cNLDPc:::Dullness]]. This is a problem because [[zWTgG8ddRz5h1WbNMYnrnqX:::Effective deep work depends on both time and intensity]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some outcomes are only achievable when working with very high intensity",
+      "linkingNoteSlug": "zC7zLF4Q7fzxffNXiEkyt53",
+      "contextBlocks": [
+        "Vaguely related: [[zWTgG8ddRz5h1WbNMYnrnqX:::Effective deep work depends on both time and intensity]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zY4QE4Q6NJpGZZh4Binv2xB",
+    "zUc2ssyE7CrHCFX57zhgpgx",
+    "zLbcu9oqrVCF3qbVmHLQUnG",
+    "zJwcvZbtq2iQwpd63Go9tD4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

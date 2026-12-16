@@ -1,0 +1,80 @@
+{
+  "slug": "z6sX7ZcYdPiya3SzQ5segaq",
+  "title": "My implementation of a personal mnemonic medium",
+  "contentMarkdown": "# My implementation of a personal mnemonic medium\n\nI have implemented [[zWWh96dE6YZYmDCoo37977X:::The mnemonic medium can be extended to one’s personal notes]] in my own [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]].\n\nThe system works by continuously scanning a set of Markdown files for embedded prompts (see syntax below). Prompts are then considered part of my working set for spaced repetition reviews. I’ve also implemented a component which continuously syncs those extracted prompts to Anki.\n\nSome example notes which include this feature:\n\n*   [[zBy719GfxuM9x1FioHdUpNn:::Channel capacity of humans as information processors]]\n*   [[zRTbHLYsFnL2hThAZL6tVqD:::Human channel capacity increases with bits-per-chunk]]\n\nFor the implementation, see <https://github.com/andymatuschak/computer-supported-thinking>.\n\nFor ongoing unprocessed thoughts, see [[Log: personal mnemonic medium]]\n\n## Syntax\n\n### Creating typical two-sided SRS prompts\n\n> Q. How many dimensions are in a qubit’s vector space?\n> A. Two.\n\nThe empty line between the question and answer is optional. The question and answer cannot currently span multiple paragraphs: the paragraph including Q. or A. is extracted as that field.\n\n### Creating cloze deletion prompts\n\nIn the context of prose notes, I’m finding cloze deletions are often somewhat more natural. This paragraph maps onto a single cloze deletion prompt with three cards:\n\n> Once activated, a service worker {performs one-time startup computation}, then transitions to {idle}. From that state, it’ll handle {fetch or message events} until it eventually terminates. [☉](orbit://task/hekCq36gQJ2g-a2ac-gd1w)\n\nThe cloze prompt will use the entire paragraph surrounding the text. For example, this two-sided prompt is equivalent to one of the cards extracted from the previous example:\n\n> Q. Once activated, a service worker **???**, then transitions to idle. From that state, it’ll handle fetch or message events until it eventually terminates.\n> A. Once activated, a service worker *performs one-time startup computation*, then transitions to idle. From that state, it’ll handle fetch or message events until it eventually terminates.\n\n### Idempotency and identity\n\nThis system is meant to operate idempotently. That is: you can keep revising your note files over time, and it’ll keep track of changes accordingly. As you change your notes, the system will maintain your SRS state for all the embedded prompts, except for the prompts you’ve directly edited.\n\nSomewhat more precisely, the embedded prompts have *identity*. You can modify the note around a prompt or even move the prompt to a new note, and your review history will be preserved. But if you modify a prompt’s text, it will be treated as a new prompt, and your review history won’t be ported from the old prompt. That’s because this system’s based on dumb plaintext files, which don’t have enough semantic structure to unambiguously specify whether a given modification represents a new prompt or a modification of an old one. Fixing this would require introducing heuristics or extra identifying markup.\n\nTwo-sided prompt identities are derived from the hash of their question and answer text. Cloze prompt identities are derived from the hash of their containing paragraph.\n\nWhile the system will happily track prompts if you move them between note files, the behavior is undefined if identical prompts appear in multiple note files.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "The mnemonic medium should give readers control over the prompts they collect",
+      "linkingNoteSlug": "z8kPkXQZ3wVR5DfJ79uhnuz",
+      "contextBlocks": [
+        "We can start to experiment with fluid interaction between the medium and the rest of the reader’s knowledge work by fleshing out [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]]. That direction is really not quite the same as what the rest of this note is talking about: I’m not sure how author-provided prompts interact with this kind of note-taking. So maybe it’s a red herring… but my instinct is that it’ll be instructive, and that all this work is intertwined."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The mnemonic medium can be extended to one’s personal notes",
+      "linkingNoteSlug": "zWWh96dE6YZYmDCoo37977X",
+      "contextBlocks": [
+        "[[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Turning any web page into the mnemonic medium",
+      "linkingNoteSlug": "zW94dg4Wym9QNwo471EaKpV",
+      "contextBlocks": [
+        "In these cases, assuming script injection is still possible, we could allow authors to add questions in a similar fashion to [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]], as plaintext, parsed and extracted at runtime by the script."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "LearnItFast",
+      "linkingNoteSlug": "z7ZZGEjL2qUcZPZAq6qBiT6",
+      "contextBlocks": [
+        "LIF is closer to [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]] in that prompts can be added and removed from notes, and this immediately modifies your effective collection of prompts. Mochi has a destructive, discrete “create prompts from note” step which I view as a significant barrier."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Decorated plaintext",
+      "linkingNoteSlug": "z2ibKZrbqX6TyxBri7t4rEp",
+      "contextBlocks": [
+        "[[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]] is a weaker version this… but not as much as I want: the editor isn’t “live-aware” of the elements, doesn’t decorate them with affordances in the editing experience itself."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cloze deletions can be used to create typical two-sided flashcards",
+      "linkingNoteSlug": "zRSkLa2CGXbyKJ6uxWSYbkD",
+      "contextBlocks": [
+        "I’ve been taking advantage of this observation in [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]]; see [[Log: personal mnemonic medium]] and e.g. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Interface for writing spaced repetition prompts inline while reading web content",
+      "linkingNoteSlug": "zRBUabiBg7c2o9i2vqamMFW",
+      "contextBlocks": [
+        "I write inline prompts using [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] (using the same format as described in [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prompts written in prose notes about source material lack context",
+      "linkingNoteSlug": "zLQt5BVGYwTpTgyzMBCmJ7j",
+      "contextBlocks": [
+        "In [[z6sX7ZcYdPiya3SzQ5segaq:::My implementation of a personal mnemonic medium]], I’ve noticed that working with prompts in prose format avoids some of the myopia characteristic of SRS authoring interfaces. But in one common situation, writing many prompts about a book I’m reading, the prose prompts still suffer for having been stripped of their source context."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWWh96dE6YZYmDCoo37977X",
+    "zGKtrhpZ3hS8bw8UGL8hMTP",
+    "zBy719GfxuM9x1FioHdUpNn",
+    "zRTbHLYsFnL2hThAZL6tVqD",
+    "Log: personal mnemonic medium"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

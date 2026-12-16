@@ -1,0 +1,55 @@
+{
+  "slug": "zWdH18WY84nxY2YhLVyCyX6",
+  "title": "AI alignment",
+  "contentMarkdown": "# AI alignment\n\nHere I specifically mean the technical alignment problem: creating a system which does what its operator would intend.\n\nThis is often discussed interchangeably with “AI safety”, or as “the name for the solution to [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]]”, but that’s obviously misleading. [[zKq6HTNzSFCPucsDhP8SQtk:::Aligned AI still poses terrible risk]].\n\n*   Is it even possible to align an AI?\n    *   People often call for more investment or people working on AI alignment, but I worry that work on AI alignment may be accelerating capabilities more than it accelerates safety.\n    *   [[zRDdSNnfeT4joohJXpQnWkm:::Emergent capabilities of large foundation models often surprise their creators]]\n\nOf course, there’s also the very serious problem of “aligned with what?!”.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "So what? [[z5c4WnUSNKwyqkKFmXHYw6H:::Slow down AI]]? Accelerate [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] work? Unclear."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI misalignment risk",
+      "linkingNoteSlug": "z9paiurgKkNxYEXXH8PU8E4",
+      "contextBlocks": [
+        "[[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] due to an AI (generally people are worried about ASI here) acting against its operators’ wishes. Generally people worried about this worry about it causing our total extinction, though of course intermediate possibilities also exist. [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] is about preventing this risk."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Slow down AI",
+      "linkingNoteSlug": "z5c4WnUSNKwyqkKFmXHYw6H",
+      "contextBlocks": [
+        "It might be better to slow/stop research later, when we’re closer to truly dangerous systems; i.e. maybe [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] is easier with more ASI-like systems",
+        "Leopold Aschenbrenner calls for an enormous, Operation Warp Speed type investment into [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]]: [Response to Tyler Cowen on AI risk](https://www.forourposterity.com/response-to-tyler-cowen-on-ai-risk/)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Aligned AI still poses terrible risk",
+      "linkingNoteSlug": "zKq6HTNzSFCPucsDhP8SQtk",
+      "contextBlocks": [
+        "[[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]] might be part of our solution to the problem of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]], but it’s not enough to prevent catastrophe."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AI capabilities research seems to be outpacing AI alignment research",
+      "linkingNoteSlug": "zXoaAbgiD8FcLP4V6aqNGV8",
+      "contextBlocks": [
+        "This is mostly just my impression as someone who’s passively been watching these fields for ~15 years. There have been a few smallish wins for [[zWdH18WY84nxY2YhLVyCyX6:::AI alignment]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zKq6HTNzSFCPucsDhP8SQtk",
+    "zRDdSNnfeT4joohJXpQnWkm"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

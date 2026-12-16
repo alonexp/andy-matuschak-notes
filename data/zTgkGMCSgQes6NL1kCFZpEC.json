@@ -1,0 +1,40 @@
+{
+  "slug": "zTgkGMCSgQes6NL1kCFZpEC",
+  "title": "Deliberate practice doesn’t have to be unenjoyable",
+  "contentMarkdown": "# Deliberate practice doesn’t have to be unenjoyable\n\nOne of Ericsson’s classic attributes of [[zTkRoDEXnMQqwb6uDxyA8Us:::Deliberate practice]] is that it’s not inherently enjoyable, and in fact is generally less enjoyable than other relevant activities. When he writes this, he’s usually making a descriptive claim—describing properties of expert practice of this kin in the world—rather than a normative claim. But he suggests that the non-enjoyability is a natural consequence of deliberate practice being a) necessarily difficult/effortful; and b) primarily for improving performance.\n\nI think his claim is wrong both descriptively and normatively.\n\nIn Ericsson (1993), the evidence he presents for this claim comes from a diary study of violinists. Solo practice gets 7.2 for pleasure. That's lower than playing for fun (8.3) but similar to solo performance (7.3), and higher than music theory (6.1) or the grand mean (6.5).\n![](BearImages/D81A4663-E8BE-49D8-B48D-642DB83ACC19/image.png)\n\nHyllegard and Yamamoto (2005) do a review and find that: “only 4% [of DP activities] received low ratings for inherent enjoyment or pleasure in practice”. (They suggest that this might be because of methodological problems in all those studies, but I don't find their conjectures very compelling)\n\nFor an athlete, DP might amount to physical pain; maybe that's aversive. But for a musician? Is the problem that the DP tasks are repetitive, unmusical exercises? For a given practice aim, isn't it possible, in principle, to construct a musically interesting task that's targeted and effortful?\n\nI practice sight reading every day by reading new music that’s roughly at the edge of my ability. It’s quite enjoyable—I’m playing music!—and it’s not repetitive at all. Can all DP activities be like this? For instance, if I’m trying to work on arpeggios of diminished chords, you could give me a sequence of different pieces which involve that move. You could even order them so that I’m first playing moody *largo* passages, and ultimately ending up with rapid *scherzo* snippets. Roughly: [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]. Notice that this contradicts [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]]\n\nI think part of why DP often seems unenjoyable is that it doesn’t feel like legitimate participation in the practice, to use the language of [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]. It feels like a detached, decontextualized preparation for legitimate participation. But I think DP can often (usually? always?) be reframed authentically. My sight reading practice checks that box. Playing scales doesn’t. But playing scales *in the context of a piece* does.\n\n## References\n\n[[zEkCRJXM9NYCXxzFoDaNhL:::Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance]]\n\nHyllegard, R., & Yamamoto, M. (2005). Testing Assumptions of Deliberate Practice Theory, Relevance, Effort, and Inherent Enjoyment of Practice on a Novel Task. Perceptual and Motor Skills, 101(1), 283–294. <https://doi.org/10.2466/pms.101.1.283-294>\n\nMy Twitter thread: <https://x.com/andy_matuschak/status/1778542381551530128>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deliberate practice",
+      "linkingNoteSlug": "zTkRoDEXnMQqwb6uDxyA8Us",
+      "contextBlocks": [
+        "But: [[zTgkGMCSgQes6NL1kCFZpEC:::Deliberate practice doesn’t have to be unenjoyable]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Typical work and performance environments don’t constitute deliberate practice",
+      "linkingNoteSlug": "z5Rvwe2Wo2UvxHxLujUWnsa",
+      "contextBlocks": [
+        "One point of partial disagreement discussed in [[zTgkGMCSgQes6NL1kCFZpEC:::Deliberate practice doesn’t have to be unenjoyable]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some activities (piano, cooking) offer a situated venue for targeted practice activities",
+      "linkingNoteSlug": "zM1anD1xFyk5aMFM6VXUjUE",
+      "contextBlocks": [
+        "The same is true for my piano practice. I usually play for an hour a day. If I want to learn about blues forms, I’ll play twenty minutes of new blues tunes each night. If I want to work on something technical, like arpeggios, I don’t do decontextualized warm-up drills: I play music which includes those figures. Throughout all of this, I’m *doing music*. I’m immersing myself in the sounds and into expression—I’m not just preparing myself for some later time when I’ll do music “for real”. My hour of piano practice (“practice” in the sense of authentic participation in a discipline—my music practice) really does legitimately double as practice (“practice” in the sense of deliberate improvement—practice as in drilling scales). Probably it’s somewhat less efficient, but I’m happy with my progress. (n.b. this contradicts [[z5Rvwe2Wo2UvxHxLujUWnsa:::Typical work and performance environments don’t constitute deliberate practice]], as discussed in [[zTgkGMCSgQes6NL1kCFZpEC:::Deliberate practice doesn’t have to be unenjoyable]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zTkRoDEXnMQqwb6uDxyA8Us",
+    "zLtDuZSmdcEoAMgWNcxho6Z",
+    "z5Rvwe2Wo2UvxHxLujUWnsa",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zEkCRJXM9NYCXxzFoDaNhL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

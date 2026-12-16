@@ -1,0 +1,34 @@
+{
+  "slug": "zG91aqpyGEiy8McMHAW7juq",
+  "title": "Audiobooks",
+  "contentMarkdown": "# Audiobooks\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Taxonomy of note types",
+      "linkingNoteSlug": "zTDjZQbKAT9pALtsk2HfePx",
+      "contextBlocks": [
+        "stubs implicitly defined through backlinks ([[zL9q21MA7ygsKVfvn6FwBMq:::Backlinks can be used to implicitly define nodes in knowledge management systems]]); e.g. [[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]], [[zG91aqpyGEiy8McMHAW7juq:::Audiobooks]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How might we adapt existing texts to the mnemonic medium, without participation of the author?",
+      "linkingNoteSlug": "zLcjaBnM5J2VdvfYVHKSEfF",
+      "contextBlocks": [
+        "[[z7qAUiBvoBGrsXVdxH7tj1M:::Mass adoption of the mnemonic medium seems to require mass adoption of web publishing]]. Furthermore: lots of important books aren’t available in any digital form at all; many people prefer hard-copy books and e-ink readers. Technical audiences will continue to use PDFs for ages. What about [[zG91aqpyGEiy8McMHAW7juq:::Audiobooks]] and video? It would be very powerful if we could “hoist” existing media into the medium without sacrificing its power."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Audiobooks are produced under a wide variety of business models",
+      "linkingNoteSlug": "zEA34EPnKUA8kUdj2Yektc6",
+      "contextBlocks": [
+        "[[zG91aqpyGEiy8McMHAW7juq:::Audiobooks]] are made in a surprising variety of organizational contexts."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

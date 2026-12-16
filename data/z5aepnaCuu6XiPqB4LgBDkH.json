@@ -1,0 +1,106 @@
+{
+  "slug": "z5aepnaCuu6XiPqB4LgBDkH",
+  "title": "The mnemonic medium may push readers to read more slowly and attentively",
+  "contentMarkdown": "# The mnemonic medium may push readers to read more slowly and attentively\n\nIn interviews, [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] readers have variously told us that the embedded [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] ([[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]]) push them to read more carefully, or that the questions help them notice when their focus isn’t sharp (see also [[z58xEZ2ojjRjm1sMcih4bfQ:::Interleaved mnemonic medium prompts uncover reading comprehension lapses, sometimes unpleasantly]]). Leaving aside the direct effect of the prompts on memory, the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]’s questions may simply help readers slow down and pay attention when they read. [[z8ccRLda8BqJafNxjQBpzis:::Understanding requires effortful engagement]], so this effect may produce deeper understanding. Or more simply, it may promote basic reading comprehension ([[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]]).\n\nIt’s interesting that the [[zSoTbuyrXFnDHibaSeEzPRx:::Adjunct questions]] literature doesn’t seem to find general facilitative effects for unrelated content (see [[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]). One hypothesis: adjunct questions don’t make people read more attentively if they’re reading material they don’t care about.\n\nThe review areas also create natural pauses in the reading experience, somewhat similar to [[zGoV53S3PbYbJGjYCkNSV4Q:::Eckhart Tolle’s pause symbol]], but perhaps not so reflective. Related: [[zK3NFrSoD22JaVYdBe5CbmE:::Mnemonic medium review sets create natural breaks in the reading experience]]\n\nThe flip side of this property is that the medium *demands* more attention than a typical written medium. Being pushed to read more slowly and attentively will feel unpleasant if you aren’t trying to engage in high-attention reading. See e.g. [[zR5H2t4iYJECveXmu1DnYvS:::The initial mnemonic medium is implicitly authoritarian in premise]]; [[z8kPkXQZ3wVR5DfJ79uhnuz:::The mnemonic medium should give readers control over the prompts they collect]].\n\nIt would be interesting to empirically compare the amount of time readers spend on an essay with and without questions, subtracting off the amount of time mnemonic medium readers spend directly engaged with questions. Eye-tracking data would be interesting tool.\n\nRelated: [[zo6qizTMapyWk2rh8amnF1:::Most explanatory media place heavy metacognitive demands on participants]]\n\nThere’s plenty of prior art for this kind of attention-centric mechanism in CAI systems; see e.g. [[zFSbK7EzPkgZ2DgSve1d3rr:::Anderson et al. - 1974 - computer based study management system]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Reading comprehension",
+      "linkingNoteSlug": "zMybAxZcdkJHKSATuSZbEhz",
+      "contextBlocks": [
+        "[[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Adjunct questions improve comprehension of related but untested content",
+      "linkingNoteSlug": "z4m9Gat7zi9YUmZzQRR7pwt",
+      "contextBlocks": [
+        "It’s possible that this is purely due to increased attention and focus: Rothkopf (1966) was able to achieve similar results on untested questions by simply admonishing students to read “slowly and carefully”. But the review by Hamaker (1986) emphasizes that this effect appears to be concentrated in related-but-not-directly-tested material, rather than wholly unrelated material. He finds only small effects measured under some conditions (higher-order questions, unrestricted time) for the latter. This is in interesting contrast to what we saw with the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]: [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts are interleaved into the reading experience",
+      "linkingNoteSlug": "zTzb8spnoqzxs3mkvPKprmn",
+      "contextBlocks": [
+        "[[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People often struggle to remember details of prose text because they never processed them in the first place",
+      "linkingNoteSlug": "z59PYkSdPeznr95fco4GRQx",
+      "contextBlocks": [
+        "[[z4m9Gat7zi9YUmZzQRR7pwt:::Adjunct questions improve comprehension of related but untested content]]; it’s proposed that this is in part because these questions put the reader into a more attentive state. See also [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What if the mnemonic medium were reframed as a means to engage more deeply with a text?",
+      "linkingNoteSlug": "zSKTbk3MzrCU4Dv9nFUrqS7",
+      "contextBlocks": [
+        "In thinking about [[z6eSdsLVZLGWuR7m3WQGgAY:::How might the mnemonic medium enable readers in genres outside platform knowledge?]], one approach is to use the prompts less as a means for building detailed memory and more as a means for prompting deeper engagement (a la [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]), not just during the reading experience but stretching through time ([[zCQuiDgcNqncwB6pTvhdRWk:::The mnemonic medium keeps readers in contact with material over time]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Lessons learned from applying the mnemonic medium to non-technical texts",
+      "linkingNoteSlug": "zG29usta2L9LLjkVbnvCzcV",
+      "contextBlocks": [
+        "Appears to also cause [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mnemonic medium prompts signal what the author finds important",
+      "linkingNoteSlug": "zLZ3jitQiJenfFnnb33vNKo",
+      "contextBlocks": [
+        "[[zTzb8spnoqzxs3mkvPKprmn:::Mnemonic medium prompts are interleaved into the reading experience]], not just supplied afterwards. One way this changes the reading experience is that it gives the author an opportunity to emphasize the details they find most important. This subtly pushes me to pay more attention to certain details, and gives me permission to pay less attention to others. It may also cause me to re-read if I felt I didn’t grasp the angle emphasized in the prompts. (See also: [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Glenberg & Epstein - 1985 - Calibration of comprehension",
+      "linkingNoteSlug": "z9SPby6qXe5YKQd9EhQciZw",
+      "contextBlocks": [
+        "This “updating on experience” finding aligns with [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1974 - computer based study management system",
+      "linkingNoteSlug": "zFSbK7EzPkgZ2DgSve1d3rr",
+      "contextBlocks": [
+        "The theoretical framing here is that this is a *study management system*. It’s not reinforcing memory; it’s *promoting deeper processing*. The (somewhat condescending but perhaps true) presumption is that “Students often fail to learn from books and other instructional sources because they do not study them carefully enough.”, i.e. [[z59PYkSdPeznr95fco4GRQx:::People often struggle to remember details of prose text because they never processed them in the first place]]. The proposed mechanism echoes [[z5aepnaCuu6XiPqB4LgBDkH:::The mnemonic medium may push readers to read more slowly and attentively]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "zSoTbuyrXFnDHibaSeEzPRx",
+    "zTzb8spnoqzxs3mkvPKprmn",
+    "z58xEZ2ojjRjm1sMcih4bfQ",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "z8ccRLda8BqJafNxjQBpzis",
+    "z59PYkSdPeznr95fco4GRQx",
+    "zSoTbuyrXFnDHibaSeEzPRx",
+    "z4m9Gat7zi9YUmZzQRR7pwt",
+    "zGoV53S3PbYbJGjYCkNSV4Q",
+    "zK3NFrSoD22JaVYdBe5CbmE",
+    "zR5H2t4iYJECveXmu1DnYvS",
+    "z8kPkXQZ3wVR5DfJ79uhnuz",
+    "zo6qizTMapyWk2rh8amnF1",
+    "zFSbK7EzPkgZ2DgSve1d3rr"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

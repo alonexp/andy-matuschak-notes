@@ -1,0 +1,38 @@
+{
+  "slug": "z7PvB1dwdm48sLP3Q3YKhAD",
+  "title": "Fok et al. - 2023 - Scim",
+  "contentMarkdown": "# Fok et al. - 2023 - Scim\n\n```yaml\nreferenceArchiveUUID: \"f5cd8f8f-cb1b-4805-9be0-422050f7ca04\"\nfullTitle: \"Scim: Intelligent Skimming Support for Scientific Papers\"\nauthors: [\"Raymond Fok\",\"Hita Kambhamettu\",\"Luca Soldaini\",\"Jonathan Bragg\",\"Kyle Lo\",\"Marti Hearst\",\"Andrew Head\",\"Daniel S Weld\"]\n```\n\n<https://doi.org/10.1145/3581641.3584034>\n\nAn [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interface which highlights key sentences in academic papers to support skimming (e.g. goals, novelty, methods, results).\n\nImplemented into [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] (maybe using [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]?)\n\n![](BearImages/33C9F6B3-CABA-44F3-80CE-A2559DC97F76/2-Figure1-1.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[z7PvB1dwdm48sLP3Q3YKhAD:::Fok et al. - 2023 - Scim]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skillful reading is often non-linear",
+      "linkingNoteSlug": "zGyuqjqaSGWzT9ndJJVxiaw",
+      "contextBlocks": [
+        "[[z7PvB1dwdm48sLP3Q3YKhAD:::Fok et al. - 2023 - Scim]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Graham - 1999 - The reader's helper",
+      "linkingNoteSlug": "zCLKyGcDyU3MR2qt6GrSb1C",
+      "contextBlocks": [
+        "Similar core ideas recapitulated later, using modern transformer models, in [[z7PvB1dwdm48sLP3Q3YKhAD:::Fok et al. - 2023 - Scim]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3",
+    "z67ymwJHKF1vpnH5QYELvhc",
+    "z91LGyZrzQLmANq92jrcxL5"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

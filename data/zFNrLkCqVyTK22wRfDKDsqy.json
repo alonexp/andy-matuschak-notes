@@ -1,0 +1,103 @@
+{
+  "slug": "zFNrLkCqVyTK22wRfDKDsqy",
+  "title": "Silent speech interface",
+  "contentMarkdown": "# Silent speech interface\n\n(see also [my survey article](https://www.patreon.com/posts/prospects-for-69855805) on this subject)\n\nSilent speech interfaces attempt to discern speech without any (or with very little) audible utterance. They’re a form of [[zWG9EgWoprv9cbXXkhg8YNS:::Voice-based interface]].\n\nI’m excited about these systems as a possible poor man’s [[z7dxuJewoUHQZyoDMLodTGc:::Brain-computer interface]]. In the ideal case, they’d allow pervasive, unobtrusive command and textual input, and even a slow form of synthetic telepathy. More practically, they’re perhaps a way to resolve [[z2bSwDuxY2Jbv1ntLKB3SL1:::Reading texts on computers is unpleasant]] by bringing elements of the [[zHYYdRPrLvyWy4xxXpNn4kE:::Dynamic medium]] to physical books.\n\nA huge variety of sensing modalities are possible here, all with different trade-offs, broadly focusing on:\n\n*   cortical and nervous system signals (EEG, iEEG)\n*   motor neuron signals (surface EMG)\n*   motion of lips, face, jaw, vocal tract (ultrasound, video, radar, Doppler, strain gauges, magnetic implants, etc)\n*   acoustics (special microphones for whispers / murmurs)\n\nMany of these approaches are invasive or highly obtrusive with current and foreseen sensors, and I’m interested in consumer scenarios, so I’ll focus on non-invasive and relatively non-obtrusive approaches.\n\nThe best routes I’ve seen seem to be (as of 2022 / 2024):\n\n*   [[zVYCFwNoxCc5iQqqdRk3hap:::Visual speech recognition]] (i.e. from video of the lips or face). Only cheap, widely-available equipment needed (some systems use RGB-D cameras).\n    *   For fixed-position scenarios, like one’s office or living room, this could be implemented without much disruption, though preparation of the environment may be a barrier. And one couldn’t move about the room freely.\n    *   This limitation could perhaps be improved by methods like those in [[zErnFZW6mtfdba5T1AQ2MzB:::Elgharib et al. - 2020 - Egocentric videoconferencing]].\n    *   Processing pipelines are currently quite compute-intensive, not yet suitable for real-time applications.\n    *   State of the art: \n    *   Wang, X., Su, Z., Rekimoto, J., & Zhang, Y. (2024). Watch Your Mouth: Silent Speech Recognition with Depth Sensing. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–15. <https://doi.org/10.1145/3613904.3642092>\n*   Sub-audible acoustic recognition\n    *   One promising implementation uses a microphone held at the lips and “ingressive”, non-voiced speech: [[zP3rFsKCXqB5FKmnaEDm8Jb:::Fukumoto - 2018 - SilentVoice]]\n    *   perhaps [[zQjRoZhSh3GTHgNt8HUf1Eb:::Augmental]] could go this route via a dental retainer?\n    *   Whispering:\n    *   Hiraki, H., & Rekimoto, J. (2022). SilentWhisper: Faint whisper speech using wearable microphone. The Adjunct Publication of the 35th Annual ACM Symposium on User Interface Software and Technology, 1–3. <https://doi.org/10.1145/3526114.3558715>\n    *   Other approaches use surface-mounted microphones (“non-audible murmur” microphones), but the citation tree suggests that these paths may have dead-ended.\n*   Electropalatography: capacitative sensing within the mouth\n    *   a dental retainer-like device—somewhat obtrusive: Kimura, N., Gemicioglu, T., Womack, J., Li, R., Zhao, Y., Bedri, A., Su, Z., Olwal, A., Rekimoto, J., & Starner, T. (2022). SilentSpeller: Towards mobile, hands-free, silent speech text entry using electropalatography. CHI Conference on Human Factors in Computing Systems.\n    *   “Live text entry speeds for seven participants averaged 37 words per minute at 87% accuracy.”\n*   Surface electromyography, i.e. detection of motor neuron signals involved in articulation\n    *   These approaches all involve sensing apparatus which extends onto the jaw or face—i.e. obtrusive!\n    *   The most promising example I’ve seen here is [[z9qN9FXjeUS42C3a1DkbihC:::AlterEgo]].\n*   Motion sensors (accelerometer et al, on the jaw):\n    *   This class has made less progress until recently, but the deep learning revolution may make this modality possible. The state of the art is still using SVMs, etc:\n    *   Khanna, P., Srivastava, T., Pan, S., Jain, S., & Nguyen, P. (2021). JawSense: Recognizing Unvoiced Sound using a Low-cost Ear-worn System. Proceedings of the 22nd International Workshop on Mobile Computing Systems and Applications, 44–49. <https://doi.org/10.1145/3446382.3448363>\n    *   Claims 92% accuracy rate for 9 most common phonemes\n\n## References\n\nApart from the specific systems above, this book offers a helpful survey:\n[[zAs9mqUkrLpirPjSejPFz3f:::Freitas et al. - 2017 - Introduction to Silent Speech Interfaces]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmental",
+      "linkingNoteSlug": "zQjRoZhSh3GTHgNt8HUf1Eb",
+      "contextBlocks": [
+        "The Augmental folks kindly invited me to visit their SF lab on [[2022-08-23]]. I was connected to them through my comments on TouchBoard, a [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] in the form factor of a dental retainer. They’re working on an input device in that form factor, currently targeting customers with motor disabilities.",
+        "In my recent survey, my favorite [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] modality was [[zP3rFsKCXqB5FKmnaEDm8Jb:::Fukumoto - 2018 - SilentVoice]]. But one problem with that approach was the form factor: in Fukumoto’s system, you had to hold a pen or ring up to your lips to speak. I think there’s a good chance you could use Fukumoto’s technique with a dental retainer modality like Augmental’s. Then you could wear it unobtrusively all day, and get SilentVoice-style silent speech, hands-free.",
+        "Invited to visit by Julian Castellón Odabachian, a friend of [[Mackenzie Dion]], by way of my article on [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Voice-based interface",
+      "linkingNoteSlug": "zWG9EgWoprv9cbXXkhg8YNS",
+      "contextBlocks": [
+        "[[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fukumoto - 2018 - SilentVoice",
+      "linkingNoteSlug": "zP3rFsKCXqB5FKmnaEDm8Jb",
+      "contextBlocks": [
+        "An approach to [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] using a modified microphone held to the lips and an “ingressive” whisper—i.e. articulation while breathing in."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Brain-computer interface",
+      "linkingNoteSlug": "z7dxuJewoUHQZyoDMLodTGc",
+      "contextBlocks": [
+        "September, 2022: fMRI-based [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]], internal (“imagined”) speech and perceived speech; *semantic* decoding"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Visual speech recognition",
+      "linkingNoteSlug": "zVYCFwNoxCc5iQqqdRk3hap",
+      "contextBlocks": [
+        "i.e. machine-assisted lip-reading. One approach to [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "AlterEgo",
+      "linkingNoteSlug": "z9qN9FXjeUS42C3a1DkbihC",
+      "contextBlocks": [
+        "Surface electromyography-based [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] project by [[zDaBAuDF7bsCxaRcrAMnRN6:::Arnav Kapur]], in [[zFGxUhgWwhyY43iWCakDHKk:::Pattie Maes]]’s group at [[z46zxKqhtFPVVVPXKFo9vHn:::MIT Media Lab]]. First publication in 2018. Its key innovation (AFAICT) is to bring contemporary deep learning practices to the EMG signal processing."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "Humane aspires to help people remain more connected and present—with each other, in the world, not staring at their screens. Does it succeed? I’ll need to try the device to say, really. My high-level impression is that it offers a less obtrusive avenue to input and output for many standard tasks than a smartphone, but it’s not obvious to me that it performs better in that regard than an AirPod. Or, if it does, that’s in large part only because of Apple’s AI limitations (see previous section). The laser ink display doesn’t strike me as a victory for staying present: it looks uncomfortable and anti-social. Likewise, public audio input and output seems pretty obtrusive to me. For most applications, I’d prefer private audio output and—ideally—a [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] for input."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Freitas et al. - 2017 - Introduction to Silent Speech Interfaces",
+      "linkingNoteSlug": "zAs9mqUkrLpirPjSejPFz3f",
+      "contextBlocks": [
+        "A short (~100p) book-length overview of 2017-era progress on [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] technology, across many modalities. Includes an overview of how human speech production works, from neurophysiology through to facial actuation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Arnav Kapur",
+      "linkingNoteSlug": "zDaBAuDF7bsCxaRcrAMnRN6",
+      "contextBlocks": [
+        "Created AlterEgo, a [[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] device using electromyography and ML"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Poor man’s brain-computer interface",
+      "linkingNoteSlug": "zD9nfQpyBzc6CkTVSbaAdoJ",
+      "contextBlocks": [
+        "[[zFNrLkCqVyTK22wRfDKDsqy:::Silent speech interface]] is one promising direction."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zWG9EgWoprv9cbXXkhg8YNS",
+    "z7dxuJewoUHQZyoDMLodTGc",
+    "z2bSwDuxY2Jbv1ntLKB3SL1",
+    "zHYYdRPrLvyWy4xxXpNn4kE",
+    "zVYCFwNoxCc5iQqqdRk3hap",
+    "zErnFZW6mtfdba5T1AQ2MzB",
+    "zP3rFsKCXqB5FKmnaEDm8Jb",
+    "zQjRoZhSh3GTHgNt8HUf1Eb",
+    "z9qN9FXjeUS42C3a1DkbihC",
+    "zAs9mqUkrLpirPjSejPFz3f"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

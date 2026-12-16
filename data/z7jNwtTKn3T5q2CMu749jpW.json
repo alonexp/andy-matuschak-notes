@@ -1,0 +1,29 @@
+{
+  "slug": "z7jNwtTKn3T5q2CMu749jpW",
+  "title": "Bowman - 2023 - Eight Things to Know about Large Language Models",
+  "contentMarkdown": "# Bowman - 2023 - Eight Things to Know about Large Language Models\n\n```yaml\nreferenceArchiveUUID: \"984bc0cd-cb4b-4879-8c48-f9ce523e8e7e\"\nfullTitle: \"Eight Things to Know about Large Language Models\"\nauthors: [\"Samuel R Bowman\"]\n```\n\nA nice overview, from a technical perspective, of some empirical properties of [[zBe9vHWwqLoyaeA7eJfLnBA:::Large language models]] which might be relevant to discussions of [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]].\n\nThe eight things to know:\n\n1.  LLMs predictably get more capable with increasing investment, even without targeted innovation.\n2.  Many important LLM behaviors emerge unpredictably as a byproduct of increasing investment.\n3.  LLMs often appear to learn and use representations of the outside world.\n4.  There are no reliable techniques for steering the behavior of LLMs.\n5.  Experts are not yet able to interpret the inner workings of LLMs.\n6.  Human performance on a task isn't an upper bound on LLM performance.\n7.  LLMs need not express the values of their creators nor the values encoded in web text.\n8.  Brief interactions with LLMs are often misleading.\n\nThe second is perhaps the most alarming:\n\nQ. Example of an important GPT-3 behavior which became apparent only after its public deployment?\nA. chain-of-thought reasoning [☉](orbit://task/iWCZ0b6NQjKw4Osif6-SFg)\n\nQ. Two reasons given for why LLMs can outperform humans on many tasks, despite being trained to imitate human writing?\nA. 1) they see more data than any human; 2) RLHF trains them to produce useful responses *without* requiring demonstrations from the human first [☉](orbit://task/BDmCDpxKQpKQKyy4ehorEg)\n\nQ. Samuel Bowman’s argument that “LLM developers inevitably have limited awareness of what capabilities an LLM has when they’re deciding whether to deploy it?”\nA. “There is no known evaluation or analysis procedure that can rule out surprises like chain-of-thought reasoning in GPT-3, where users discover a way to elicit some important new behavior that the developers had not been aware of.” [☉](orbit://task/P2LxGIibQDuTPZ2U0zz2Uw)\n\n![](BearImages/3681985F-7081-456B-BF28-060B68B648DB/A54D948F-24E3-420D-B1E5-87CC5A5DA521.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Emergent capabilities of large foundation models often surprise their creators",
+      "linkingNoteSlug": "zRDdSNnfeT4joohJXpQnWkm",
+      "contextBlocks": [
+        "For example, chain-of-thought reasoning was discovered much after GPT-3’s development ([[z7jNwtTKn3T5q2CMu749jpW:::Bowman - 2023 - Eight Things to Know about Large Language Models]]). See also [this](https://www.washingtonpost.com/technology/2023/02/16/microsoft-bing-ai-chatbot-sydney/) from [[zBkj4qct8s9Z7bH6jUkGEdi:::Anthropic AI]]’s [[zFYDGXi8dNvE5HQFGeJwHim:::Dario Amodei]]:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chain-of-thought reasoning",
+      "linkingNoteSlug": "z4wArCCX2McNMcxRTWKgSzH",
+      "contextBlocks": [
+        "This is an interesting case study in [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] because the GPT-3 paper was published 19 months earlier. And so, this is an instance of us discovering, a year and a half later, that a publicly-released model was in fact much more capable than we’d thought. This (and related instances) suggest that it may not be possible to reliably “evaluate models’ capabilities before public release”. See [[z7jNwtTKn3T5q2CMu749jpW:::Bowman - 2023 - Eight Things to Know about Large Language Models]] for more discussion on this point."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBe9vHWwqLoyaeA7eJfLnBA",
+    "zJTdFxHeAbY5qUNcdtAohrJ"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

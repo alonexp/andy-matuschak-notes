@@ -1,0 +1,108 @@
+{
+  "slug": "z2pjEUvJy7Ge6yDaBo66zEu",
+  "title": "Educational objectives often subvert themselves",
+  "contentMarkdown": "# Educational objectives often subvert themselves\n\n[[zLEjDywcZxWX1dibAHXi357:::Some “educational” activities have intrinsically meaningful purposes]], but in most educational environments, the primary concern is *cause others/oneself to know something*, which is generally not an intrinsically meaningful purpose (contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]).\n\nA fixation on learning outcomes is a fixation on what would normally be the effect of a deeper cause: an intrinsically meaningful purpose involving that material. By attempting to produce the effect without the cause, the teacher makes the students into dependents. He’s the source not only of expertise but also of purpose. In such a relationship, the teacher’s role is defined by his superiority. This often manifests as (unintentional) condescension.\n\n[[zXMrq3eeGJSZV9BqX1E35ex:::Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating]]. Students sense the abnegation and often respond either by disengaging or by shrinking their sense of intellectual responsibility. Both of these behaviors magnify the asymmetry between the teacher and student, which in turn magnifies (intentional or unintentional) sense of superiority the teacher conveys.\n\n[[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]. Condescension and external dependence are unlikely to produce such a connection. Often, the teacher/author themselves doesn’t have such a connection to the material, which makes the condescension worse (see [[z4wZFERkVVVVy6bN6BE8kQz:::Authored environments are significantly colored by authors’ motivations]]). Per Bret:\n\n> I don’t imagine that many designers are inherently fascinated by counting to ten, or addition.  So material on those subjects is created neither for direct empowerment or sharing the love, but from a standpoint of “I know this concept, and you don’t this concept, and I think you need to know what I know.”  That creates an imbalance, an asymmetry, between a “teacher” and a “student”.  And that asymmetry often expresses itself as *condescension*.\n\nRelated:\n\n*   [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]\n*   [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]\n*   [[zQDtyijWebs1Su1Z8rZptot:::Educational environments usually don’t involve original thought]]\n*   [[z2etsLyP1LJUwNDPCwvRdUG:::Enabling environments focus on doing what’s enabled]]\n\n---\n\n## References\n\nEmail with Bret Victor, 2015/03/19.  [Re: Toys with weight-bearing educative properties](message:%3CD03C8700-4B02-4578-95F6-5BDCB3FA934F@worrydream.com%3E)\n\nEmail with Michael Nielsen, 2019/08/23. [Re: Transcending the Primer](message:%3CFE203BA7-18E7-4561-B96D-43409E588C53@michaelnielsen.org%3E)\n\n> Of course, in some sense I’m quite enamoured of goals like “enabling people” … But I’m also very suspicious of such goals. I think > 99.9% of the time they end up patronizing.  The only thing I know of which consistently gets away from that failure pattern is to make the primary goal something else, something that’s intrinsically important.\n>\n> E.g., if you run the Apollo program you’ll certainly be enabling people. But it’ll be secondary to getting to the moon.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environment",
+      "linkingNoteSlug": "z492hGrHvRvJiEY9UfB4Mby",
+      "contextBlocks": [
+        "Schools ostensibly aspire to this purpose, but [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]] in large part because [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]. In general, [[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "Educational environments may ultimately aspire to intrinsically meaningful purposes like supporting your family or joining a professional community. Those high-level purposes often don’t translate to practical experiences in the environments. [[zLEjDywcZxWX1dibAHXi357:::Some “educational” activities have intrinsically meaningful purposes]], but in most cases, their activities are primarily about skill development, which is rarely intrinsically meaningful ([[z7d63BYfJrd81VFE25jkcDd:::Enabling environments focus on creating opportunities for growth and action, not on skill-building]]). For more: [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Educational game developers usually fail to see that empirically, game design is all about [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]. [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]] and [[zS7EYYnBEDPVcYdqCRTCi5Q:::Most games aren’t enabling environments]]. That’s not an accident: [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]]; learning objectives are usually not themselves intrinsically meaningful *or* fun. Particularly when they’re being foisted upon players. More generally speaking, for this reason and several others, [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Powerful enabling environments focus on expert use",
+      "linkingNoteSlug": "zY3aLuvtsYS54QnymGKFGwg",
+      "contextBlocks": [
+        "When environments focus on enabling simplified versions of an activity, the goal often becomes skill-building itself. This tends to subvert its own purpose (see [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]). Environments designed for e.g. solving important problems in a field will almost automatically avoid this trap."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating",
+      "linkingNoteSlug": "zXMrq3eeGJSZV9BqX1E35ex",
+      "contextBlocks": [
+        "[[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Spaced repetition memory prompts should encode ideas from multiple angles",
+      "linkingNoteSlug": "zEm3fU6X2i4YViURG8cd3Zx",
+      "contextBlocks": [
+        "Flashcards, like those of a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], get a deservedly bad reputation in part because they remind people of rote school learning. People remember being forced to memorize isolated facts like the names of different categories of cloud—and they remember parroting back those answers without building any enduring understanding. Part of the problem is that [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]: you probably didn’t really care about learning that material. But that issue aside, these isolated exercises are particularly brittle because they develop knowledge which can only be used in one context, disconnected from broader conceptual frameworks and understandings: [[zWuE8Qfbqzthu52QGwUb2NJ:::Rich understanding is about connection]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People underrate the importance of memory because of bad experiences with rote memorization in school",
+      "linkingNoteSlug": "zBH2vhMvD5xqMRocpFU7xux",
+      "contextBlocks": [
+        "See also [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]] for more on the anti-educationalist angle of this note."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer’s activities are only intrinsically meaningful to Nell because her life is impoverished",
+      "linkingNoteSlug": "zEEc8f3AEk3NfwQJEaC9hBY",
+      "contextBlocks": [
+        "Sometimes the Primer frames its purpose educationally: its challenges are there to help Nell grow and learn. But learning itself is rarely an intrinsically meaningful purpose; it’s usually something that happens in service of something else of intrinsic value (e.g. becoming more connected to a community, advancing a project, responding to aesthetic instincts). See [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]]. A child with access to other sources of meaning would likely not find such activities compelling."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Some “educational” activities have intrinsically meaningful purposes",
+      "linkingNoteSlug": "zLEjDywcZxWX1dibAHXi357",
+      "contextBlocks": [
+        "Most educational activities are primarily focused on learning outcomes, which subverts their own purpose ([[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]], contra [[z3PJFWDZ7gar2ttawQTmBek:::Enabling environments’ activities directly serve an intrinsically meaningful purpose]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer note titles with complete phrases to sharpen claims",
+      "linkingNoteSlug": "zLhoRUyjKU665EY16u4XXJy",
+      "contextBlocks": [
+        "When writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], I’ve found that using complete phrases as note titles helps maintain concept-orientation ([[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]]). For example: [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]], [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "(lots more notes here from that subtree and the anti-educationalism tag; [[z2pjEUvJy7Ge6yDaBo66zEu:::Educational objectives often subvert themselves]] is a good root ==todo structure subtree in outline==)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zLEjDywcZxWX1dibAHXi357",
+    "z3PJFWDZ7gar2ttawQTmBek",
+    "zXMrq3eeGJSZV9BqX1E35ex",
+    "zPMRGaKwPXyo4qaPdcXQA5Z",
+    "z4wZFERkVVVVy6bN6BE8kQz",
+    "z7d63BYfJrd81VFE25jkcDd",
+    "zUVBJdPc4kBud5fsLmPFpbw",
+    "zQDtyijWebs1Su1Z8rZptot",
+    "z2etsLyP1LJUwNDPCwvRdUG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

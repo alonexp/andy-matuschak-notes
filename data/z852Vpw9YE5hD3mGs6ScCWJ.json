@@ -1,0 +1,38 @@
+{
+  "slug": "z852Vpw9YE5hD3mGs6ScCWJ",
+  "title": "Expert coaches facilitate effective deliberate practice",
+  "contentMarkdown": "# Expert coaches facilitate effective deliberate practice\n\n[[zXDPKHgmQSdevyW1N2iiaSy:::Practice efficacy is highly sensitive to method design]]; past a certain level of performance, effective [[Deliberate practice, after Ericsson]] typically requires an expert coach’s knowledge about practice methods, as well as their supervision and feedback. For instance, an expert coach (typically also or formerly an expert practitioner) will invent new tasks (based on their knowledge of practice methods) to overcome weaknesses.\n\nSerious students may spend dozens of hours in practice per week, but because 1-on-1 instruction is expensive, most of that will probably be alone or in group settings. So a key role for expert coaches is to guide students’ individual practice: students meet with the coach once or twice a week for a couple hours, and the coach will suggest what the student should spend the other 20 hours that week doing.\n\n---\n\nQ. In most domains of practice, how do coaches influence students’ day-to-day efforts?\nA. By guiding their individual practice activities between practice sessions. [☉](orbit://task/o5yeUgsPVUKSaTErSPMZKg)\n\nQ. Why do students generally spend most of their time in individual practice, even if they have a coach?\nA. Expert-level skill requires many hours of practice, and one-on-one instruction is expensive. [☉](orbit://task/IWfXRg1hWZqboyyAkwIy_Q)\n\nQ. Why must coaches themselves usually be former expert practitioners?\nA. Expert facilitation often requires inventing new practice methods, which requires extensive personal experience with practice [☉](orbit://task/wDfOgP2IVHqVQgTpJ1usXQ)\n\nQ. Besides their knowledge as practitioners in the domain, what knowledge does an expert coach bring to a student’s practice?\nA. Knowledge of teaching methods [☉](orbit://task/OfjDE441TpumL2vLtpUs_A)\n\n---\n\n## References\n\nEricsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review*, *100*(3), 363. [[Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deliberate practice",
+      "linkingNoteSlug": "zTkRoDEXnMQqwb6uDxyA8Us",
+      "contextBlocks": [
+        "[[z852Vpw9YE5hD3mGs6ScCWJ:::Expert coaches facilitate effective deliberate practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Ericsson et al. - 1993 - role of deliberate practice in the acquisition of expert performance",
+      "linkingNoteSlug": "zEkCRJXM9NYCXxzFoDaNhL",
+      "contextBlocks": [
+        "[[z852Vpw9YE5hD3mGs6ScCWJ:::Expert coaches facilitate effective deliberate practice]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Practice efficacy is highly sensitive to method design",
+      "linkingNoteSlug": "zXDPKHgmQSdevyW1N2iiaSy",
+      "contextBlocks": [
+        "This often means that practice methods must be designed and maintained by an expert: [[z852Vpw9YE5hD3mGs6ScCWJ:::Expert coaches facilitate effective deliberate practice]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zXDPKHgmQSdevyW1N2iiaSy",
+    "Deliberate practice, after Ericsson",
+    "Ericsson et al - The Role of Deliberate Practice in the Acquisition of Expert Performance"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "zD86kdW9cFKsumdbszfpAQA",
+  "title": "Ben Reinhardt",
+  "contentMarkdown": "# Ben Reinhardt\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Boris Hanin",
+      "linkingNoteSlug": "zXyBbsWw1pcVYG3qD7eWBU9",
+      "contextBlocks": [
+        "Professor at [[z5PCwawCPVodrMqtU4tUYo5:::Princeton University]], focused on theory of machine learning and mathematics. Met via [[zD86kdW9cFKsumdbszfpAQA:::Ben Reinhardt]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "It’s hard to spend dozens of hours with friends as an adult",
+      "linkingNoteSlug": "z3QFffPTUNT89V1mtgDbTkt",
+      "contextBlocks": [
+        "Conversation with [[zD86kdW9cFKsumdbszfpAQA:::Ben Reinhardt]], [[2022-06-07]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Shadows of the future, after Michael Nielsen",
+      "linkingNoteSlug": "z6yQo2XrLw1uNq8weAsVKEE",
+      "contextBlocks": [
+        "[[zD86kdW9cFKsumdbszfpAQA:::Ben Reinhardt]] first related this concept to me in our [[2021-08-22]] conversation."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "zGd6kwtJ29Wvefso3ourpQw",
+  "title": "Soup",
+  "contentMarkdown": "# Soup\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Parsnip",
+      "linkingNoteSlug": "zFyZpGTPQKkmYKgYbxFrSx5",
+      "contextBlocks": [
+        "[[zGd6kwtJ29Wvefso3ourpQw:::Soup]]: Pureed with celery and onion, garnished with relish of pine nuts, parsley, lemon, currants (Six Seasons)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pozole rojo",
+      "linkingNoteSlug": "zRdtZrZzCT4KWGFqX3Xvug8",
+      "contextBlocks": [
+        "Mexican [[zGd6kwtJ29Wvefso3ourpQw:::Soup]] made of [[zGwA5XSUnFfZgMX7CTnGmqk:::Pork shoulder]] simmered with adobo. Garnished with hominy, cabbage, lime, chili powder, tortilla chips."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pressure-caramelized vegetable soup",
+      "linkingNoteSlug": "zL2tJC8gWP6X4yD2mGkftoG",
+      "contextBlocks": [
+        "This technique from Modernist Cuisine at Home (p178-181) uses a pressure cooker and a slightly alkaline cooking environment (via baking soda) to rapidly produce deeply flavored purée [[zGd6kwtJ29Wvefso3ourpQw:::Soup]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "zWceTLNTjH3DQ7iVpy38ocq",
+  "title": "Constructivism",
+  "contentMarkdown": "# Constructivism\n\nConstructivism has been adopted by so many opposing factions that a consensus definition seems almost mundane: to acquire knowledge, you must actively construct it through experience, interaction, and reflection; you can’t receive it passively. So to teach something, you can’t just *tell*—you have to facilitate that active construction.\n\nThis is a pretty reasonable claim, given what we know about long-term memory, schema acquisition, elaboration, depth of processing, and so on. It’s clearly not *exactly* true as stated, given that simple priming effects do exist. Simple exposure to a word list will increase your likelihood of recognizing those words during [[zVMUXKoCtjqGZZ2FLLjpW95:::Tachistoscope]] presentation, so in some sense it must be possible for you to passively absorb information (though probably attention is necessary for this effect to occur). Anyway, one might regard that as a triviality; for the kinds of knowledge we care about, the broad constructivist claim seems to be roughly true, and certainly underappreciated in almost all educational settings.\n\nPeople who emphasize constructivism often (over-?)emphasize [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]], discovery learning, problem-based learning, project-based learning, and other styles of learning which involve minimal guidance and explicit instruction. Instead, they tend to promote authentic interest, social embeddedness, complex naturalistic situations, and so on.\n\nAs these emphases become stronger, we move into “radical constructivism”, which strongly opposes decontextualization, decomposition, and generally any kind of guided learning activity. RC advocates may claim that all knowledge is subjective, contextual, provisional, and/or interrelational; and that there can be no authorities. Radical constructivists usually insist that all learning be [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]. It’s hard to reconcile these stronger views with the empirical realities of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]].\n\nDoes it work?\n\n*   A review of the evidence\n    *   [[zBtMjFiQKuh6VEuLw1V5UK2:::Lee & Anderson - 2013 - Student Learning]]\n*   Attacks:\n    *   [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]]\n    *   [[zGUDT5KyGRkfacvBktdXj26:::Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology]]\n*   Defenses:\n    *   [[zRBpS3sPPxfUf93C1gsnhTs:::Schwartz et al. - 2009 - Constructivism in an age of non-constructivist assessments]]\n\nAlso: [[zGUvgDWfRvt1VDJyZavtty2:::How can I reconcile my views on inquiry learning and memory systems?]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "Allied educational philosophies / methods: [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] (esp. radical constructivism), [[zHZJPK2nrvAzRstzA6XdmoG:::Anchored instruction]], [[zQgeXp15RWkzyiUv9WQsLtA:::Cognitive apprenticeship]]",
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]] / Reder / [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] anti-situationist/[[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] flame war:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Understanding requires effortful engagement",
+      "linkingNoteSlug": "z8ccRLda8BqJafNxjQBpzis",
+      "contextBlocks": [
+        "This notion is a core idea of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], and it’s why naive transmissionism doesn’t work."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Sweller",
+      "linkingNoteSlug": "zPgXrAJFwMCMLBTZiKaPtvD",
+      "contextBlocks": [
+        "He’s part of the big flame war against [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] ([[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "An opinion / review paper arguing against [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]], [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], and other methods which emphasize students solving authentic problems in authentic settings, often using [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]-laden versions of the authentic disciplinary methods."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tacit knowledge",
+      "linkingNoteSlug": "zMdKRBZStQ4tCJJhomSYxvG",
+      "contextBlocks": [
+        "Often discussed together with [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Inquiry-based learning",
+      "linkingNoteSlug": "zLCdZ9xcHzjks8vgoGkycSr",
+      "contextBlocks": [
+        "More generally: [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1998 - Radical Constructivism and Cognitive Psychology",
+      "linkingNoteSlug": "zGUDT5KyGRkfacvBktdXj26",
+      "contextBlocks": [
+        "[[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] criticize strong forms of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], which insist that it’s not possible to reason systematically about the representations in a learner’s head, that understandings must formed by the student without explicit guidance, that learning should happen in authentic, social situations, driven by students’ free choices.",
+        "Q. Why is it strange that [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and radical [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] shohuld be allied?",
+        "Q. What key ideas do [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and radical [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] share?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How can I reconcile my views on inquiry learning and memory systems?",
+      "linkingNoteSlug": "zGUvgDWfRvt1VDJyZavtty2",
+      "contextBlocks": [
+        "I seem to have contradictory instincts. I’m enormously sympathetic to [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] and [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], yet I also find myself quite persuaded by the undeniable effects of more instructionalist methods: I like textbooks; I use a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]; I’m excited about the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]; I believe in problem-solving practice. But I find [[zJnwHfze71uA7T6pUwfe36f:::Programmed instruction]] and [[zEmvW6adwLsMn6G3fDRL9VQ:::Direct Instruction]] repulsive. These preferences seem, on their surface, to be at odds."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anchored instruction",
+      "linkingNoteSlug": "zHZJPK2nrvAzRstzA6XdmoG",
+      "contextBlocks": [
+        "Anchored instruction is an instructional design concept pursued by John Bransford and his Cognitive and Technology Group at Vanderbilt, particularly in the 1990’s. Philosophically, it’s heavily informed by [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] and [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]]; practically, it’s mostly focused on problems of [[z7ffiDfqTR9pPcEEUUbCL7C:::Transfer learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Schwartz et al. - 2009 - Constructivism in an age of non-constructivist assessments",
+      "linkingNoteSlug": "zRBpS3sPPxfUf93C1gsnhTs",
+      "contextBlocks": [
+        "Another response to [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]], published a few years later. The main claim of this paper is that the reason the evidence for/against [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] is so equivocal is that it’s often being *evaluated through non-constructivist lenses.* And this matters because we actually (often) care about constructivist *outcomes*—that is, how well a learning activity sets up a student to subsequently learn from novel situations—rather than just recall or application of acquired knowledge/skill."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Lee & Anderson - 2013 - Student Learning",
+      "linkingNoteSlug": "zBtMjFiQKuh6VEuLw1V5UK2",
+      "contextBlocks": [
+        "Thoughtful review of empirical and mechanistic evidence or the efficacy of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] (vs. more explicit instruction), more balanced than [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]]. Broadly shows quite equivocal results, with many effects flipping sign in response to minor changes in experimental design. Lots and lots of details about how to probably optimize things, but as the authors note: “it is apparent that there is not a comprehensive understanding that would predict the outcome of different amounts of guidance across different learning situations.” Sometimes discovery methods win; sometimes direct instruction wins."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "Criticism by [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Advance organizer",
+      "linkingNoteSlug": "zEKjyJzYTbKEVyuKwY89EVh",
+      "contextBlocks": [
+        "relates to a claim often seen in [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] papers (e.g. [[zRBpS3sPPxfUf93C1gsnhTs:::Schwartz et al. - 2009 - Constructivism in an age of non-constructivist assessments]]) that pre-instruction inquiry activities provide anchors which structure and reinforce later details"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Library - Bret Victor",
+      "linkingNoteSlug": "zBbWvLkDE6dLbHGQAqmDPWA",
+      "contextBlocks": [
+        "2019 vision document by [[Bret Victor]] about applying the concepts of [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]] to a communal [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]]-oriented [[Enabling enviroment]] for learning, teaching, exploration, and play."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVMUXKoCtjqGZZ2FLLjpW95",
+    "zLCdZ9xcHzjks8vgoGkycSr",
+    "zLCdZ9xcHzjks8vgoGkycSr",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zCyoCsqj8ZNUR7vfYKVCUu7",
+    "zBtMjFiQKuh6VEuLw1V5UK2",
+    "zUiDqjKiS3udc3wcvcFbcpc",
+    "zGUDT5KyGRkfacvBktdXj26",
+    "zRBpS3sPPxfUf93C1gsnhTs",
+    "zGUvgDWfRvt1VDJyZavtty2"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

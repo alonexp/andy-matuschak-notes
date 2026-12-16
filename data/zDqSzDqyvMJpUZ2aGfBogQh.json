@@ -1,0 +1,22 @@
+{
+  "slug": "zDqSzDqyvMJpUZ2aGfBogQh",
+  "title": "TakeAway",
+  "contentMarkdown": "# TakeAway\n\nImplementation of the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]] by [[zB2cf1tzHqvLRg5Px4rBNbq:::Soren Bjornstad]] integrated into [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]] (and implemented natively *in* TiddlyWiki, impressively!). Implemented for his book, [Grok TiddlyWiki](https://groktiddlywiki.com/read/).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zDqSzDqyvMJpUZ2aGfBogQh:::TakeAway]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zB2cf1tzHqvLRg5Px4rBNbq",
+    "zNL7SH4PnAbixdEDgvGW6RA"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

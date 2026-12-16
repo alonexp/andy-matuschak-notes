@@ -1,0 +1,11 @@
+{
+  "slug": "zQaXXhgLVXWe9p8Wth3XPF6",
+  "title": "Rectifier",
+  "contentMarkdown": "# Rectifier\n\nA rectifier (often abbreviated {ReLU}) is an activation function defined as $f(x) =$ {$max(0, x)$}. [☉](orbit://task/5pmrzy3xTWy0_d8IwZj5Vw)\n\nThese often outperform [[zT1SJ1yaPDiMXpSa7hxTvEe:::Logistic function]] and $tanh$ as activation functions in training deep neural networks.\n\nOne reason rectifiers perform well is that they don’t suffer as much from the {vanishing gradient} problem caused by activation functions saturating in both directions (though they can still have this problem on one side). [☉](orbit://task/R_xlSynbRSezK-7sWXlz3w)\n\n![](BearImages/BEF08C47-1C48-48F2-8F97-9410CBD2E459/D2D8315A-8B93-497E-A7C9-C6AC75CA8958.png)\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "zT1SJ1yaPDiMXpSa7hxTvEe"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

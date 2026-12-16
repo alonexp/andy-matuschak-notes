@@ -1,0 +1,72 @@
+{
+  "slug": "zQp36KQ3k8phqVba6ZMpNEm",
+  "title": "Figma’s copy and paste playground situates instructional media inside the context of use",
+  "contentMarkdown": "# Figma’s copy and paste playground situates instructional media inside the context of use\n\n[Figma - Copy and paste playground | We’ve improved copying and pasting in Figma and added some new features to help you work faster. …](https://www.figma.com/community/file/1019677205098431673)\n\nHaving made changes to the behavior of its copy/paste tool, [[zF6yhcVZ2yT7xpRQTWBzstB:::Figma]] created a resource to teach designers how it worked. But they did this *by creating a Figma document* with embedded participatory exercises. It’s quite remarkable. Compared to the alternative—writing a blog post or something—it’s much more effective. It creates a real [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]].\n\nA related concept I’ve been excited about: [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]]\n\nWhy is this particularly achievable in Figma? One reason is that the tool itself is an open canvas, and so an author can create rich instructional content. The application contains abstractions which help the content unfold incrementally (artboards, the “N” key). Compare to, say, an IDE: you couldn’t delimit the boundaries between authored material and “stuff you’re supposed to edit” nearly so strongly. But it’s interesting inspiration. What’s the equivalent in an IDE? A set of tabs, say? What’s the equivalent in SolidWorks? In Final Cut Pro? There’s a certain amount of expressivity you need—you need some way to sequence, to linearize, to insert instructional material.\n\nIt’s worth noting that this material is *about* the environment. It’s not about, say, some design concept being implemented *within* the environment. I think the same interactions could work quite well for content about a design concept within Figma, rather than about Figma itself. Looking around Figma’s community for some examples:\n\n*   [Courses available | New Pragmatic Design Program](https://newpragmatic.com/courses/)\n    *   eg:\n    *   [Figma - Grids exercise | Recognition and usage of grids is fundamental to your ability to create usable modern designs. Th…](https://www.figma.com/community/file/792958512200684153)\n*   [Figma - Design Archetypes Exercise | This is in activity that will help you find your design archetype! We do this activity with our d…](https://www.figma.com/community/file/771880094775041192?preview=fullscreen)\n\nA much simpler related approach is to simply make expert work inspectable, e.g. in this “[neumorphism](https://www.figma.com/community/file/809290800661196901)” deck, where you can inspect the complex styles of a rendering to understand how an effect was achieved.\n\n![](BearImages/C0D36F77-1438-4EFE-BD81-F42AEA51C16A/8ABD651F-347C-4D2F-8E91-F5B6E2DAF707.png)\n![](BearImages/C0D36F77-1438-4EFE-BD81-F42AEA51C16A/E80869E9-D3C2-47B5-927B-1A559A8AE183.png)\n\nA slightly less sharpened version of the same idea was present in their earlier Auto Layout guide:\n[Figma - Figma Auto Layout playground | Auto Layout lets you create dynamic frames that respond to their content.With the new updates, …](https://www.figma.com/community/file/784448220678228461?preview=fullscreen)\n\nRocky’s Boots had this kind of vibe, too, though it’s not exactly an expert environment of use.\n\n[[2024-03-06]] observation: YouTube videos can [evidently](https://www.figma.com/community/file/1343991048099728924) be embedded into the canvas, in edit mode!\n\n## Background\n\nThis format was developed by [[Molly Mielke]] with collaborator [Brie Wolfson](https://briewolfson.com) and former RIT professor [Miggi](https://t.co/5QP41ztwig). Some notes from her:\n\n> 1.  the best playground files are around 40% lesson content and 60% interactive instructions to build a thing and (2) putting the lesson content into a recognizable “slides” format proved far more approachable to people — especially those who might not be as comfortable with an infinite canvas. A few more takeaways I recall: these files work best async (self-paced), ideally the interactive instructions build upon each other to create something more complex, and clearly marking a generous amount of playground space goes a long way in helping people feel like they can mess up and it’ll all be ok :)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Executable books emphasize understanding pre-existing code, not writing new code",
+      "linkingNoteSlug": "z97uezJ67HAt9YG1NUCuP4g",
+      "contextBlocks": [
+        "Such a book would be more like [[zEYFLQ99qFwbSswAV6NaX9T:::The Incredible Machine]] than a Rube Goldberg picture book: it might present [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]] and relevant information along the way. The reader’s doing the execution, but that execution is highly structured by the author: an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. Related: [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]. A concrete example, in design: [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?",
+      "linkingNoteSlug": "zFS2bUsK1vzv1M7cYcMFdCV",
+      "contextBlocks": [
+        "Figma actually did this, on a small scale: [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]. See also [[zJedAWTfuuZ1M99y2us61LV:::Unity Microgames]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Augmented reality environment for situated learning",
+      "linkingNoteSlug": "z7vwT25ymfiJN9N4Dzp4uFd",
+      "contextBlocks": [
+        "[[zCTbQSbvZcetaunR2MEgKLW:::Augmented reality]] seems promising for contextual learning a la [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]] and perhaps [[zWxp9Cw9Nc7ixAGAaXwqq3H:::The Primer++]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Figma",
+      "linkingNoteSlug": "zF6yhcVZ2yT7xpRQTWBzstB",
+      "contextBlocks": [
+        "[[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Figma is a surprisingly general-purpose infinite canvas",
+      "linkingNoteSlug": "zCkrFxaFTaxma4qvnLtyZLr",
+      "contextBlocks": [
+        "It also has some interesting hints of interactivity. You can create “links” in artboards ([[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]). Inspired by this, [[Michael Nielsen]] nerd sniped me into re-implementing the opening area of Myst in Figma. It was surprisingly pleasant to work with the spatial environment. No state, though, so you can’t really make Myst."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Unity Microgames",
+      "linkingNoteSlug": "zJedAWTfuuZ1M99y2us61LV",
+      "contextBlocks": [
+        "Akin to [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "natto.dev",
+      "linkingNoteSlug": "zV7FCdkt8ZJiDiW9s7WipTj",
+      "contextBlocks": [
+        "Also contains a nicely executed in-medium tutorial, a la [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]] or [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]: [natto - a canvas for JavaScript](https://natto.dev/tutorial/tip-calculator)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zF6yhcVZ2yT7xpRQTWBzstB",
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?",
+    "2024-03-06",
+    "Molly Mielke"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

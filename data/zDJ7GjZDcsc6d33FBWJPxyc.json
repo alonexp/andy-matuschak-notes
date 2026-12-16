@@ -1,0 +1,58 @@
+{
+  "slug": "zDJ7GjZDcsc6d33FBWJPxyc",
+  "title": "Xerox PARC",
+  "contentMarkdown": "# Xerox PARC\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Alan Kay",
+      "linkingNoteSlug": "zFBZqhTcPEXWpvTLYjgb9qG",
+      "contextBlocks": [
+        "See also [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "John Seely Brown",
+      "linkingNoteSlug": "zFQ8beSWt5erQJnz8265Va2",
+      "contextBlocks": [
+        "Best known as director and chief scientist of [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]] during the 90’s."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Weiser - 1999 - computer for the 21st century",
+      "linkingNoteSlug": "zC19qWHvd5Ln8mauXu5HDoP",
+      "contextBlocks": [
+        "The central claim is that powerful technologies disappear, become woven into our environments—like motors, electricity, plastics. Computers (in 1991) were still quite overt, separate places and things. Weiser (and his [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]) colleagues propose a vision of [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]] in which rooms contain hundreds of computational objects, with varying capabilities, which function either in isolation or collaboratively over a network. Activities can be freely moved from large displays (“pads” or “boards”) to small “tabs” which can be pocketed and easily moved around like other household objects."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Mark Weiser",
+      "linkingNoteSlug": "zVcte8ZVoK9FeLQweJvRW4U",
+      "contextBlocks": [
+        "[[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]] researcher, best known for [[zWDpQbW6cuFcdPtuGGCWHd:::Ubiquitous computing]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Smalltalk",
+      "linkingNoteSlug": "zD61GYmrENSR97x72P1tfEh",
+      "contextBlocks": [
+        "Historic GUI and programming language developed by [[zFBZqhTcPEXWpvTLYjgb9qG:::Alan Kay]] and associates at [[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "NoteCards",
+      "linkingNoteSlug": "zVYkBjLHq3AH6r2d5ydZktW",
+      "contextBlocks": [
+        "[[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]-developed early [[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]]. Graph-based, with typed links and nodes."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

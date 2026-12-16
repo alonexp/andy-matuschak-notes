@@ -1,0 +1,20 @@
+{
+  "slug": "zEUmzThvX3KnnzFaRUDvE4r",
+  "title": "Schilit et al. - 1998 - Beyond paper",
+  "contentMarkdown": "# Schilit et al. - 1998 - Beyond paper\n\n```yaml\nreferenceArchiveUUID: \"36570a20-6826-42bc-9327-0a0567be7eb1\"\nfullTitle: \"Beyond paper: supporting active reading with free form digital ink annotations\"\nauthors: [\"Bill N. Schilit\",\"Gene Golovchinsky\",\"Morgan N. Price\"]\n```\n\n<https://doi.org/10.1145/274644.274680>\n\nAn early [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] system, XLibris, demonstrating pen-on-tablet ink annotation. A few non-imitative design elements:\n\n*   a compact representation of the page’s location in the book\n*   a page thumbnail view as we see in modern PDF viewers\n*   a “collapsed” representation of the text showing only the portions of the document around annotations, called “The Reader’s Notebook”\n    *   very much like a prototype I designed earlier this year! oops!\n*   the system attempts to find papers related to annotations and displays links to them in the margin\n\n![](BearImages/6D279C62-1E7E-4F56-93DA-A9B1DDC2FF1B/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zEUmzThvX3KnnzFaRUDvE4r:::Schilit et al. - 1998 - Beyond paper]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

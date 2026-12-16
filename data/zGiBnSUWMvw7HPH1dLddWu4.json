@@ -1,0 +1,21 @@
+{
+  "slug": "zGiBnSUWMvw7HPH1dLddWu4",
+  "title": "AI misinformation risk",
+  "contentMarkdown": "# AI misinformation risk\n\nI’m mostly not terribly worried about “spambots flooding social media”-type [[zJTdFxHeAbY5qUNcdtAohrJ:::AI risk]] concerns. But collecting instances which seem more worrisome.\n\n*   <https://nypost.com/2023/04/12/ai-clones-teen-girls-voice-in-1m-kidnapping-scam/> a scammer (purportedly) generated audio of a woman’s sobbing daughter asking for help, demanded a ransom\n*   <https://twitter.com/browserdotsys/status/1643681089762861066> a bunch of wild ideas…\n    *   “herobot- a chatbot RLHF’d to provide the most persuasive personalized arguments for suicide and then finds teen girls to talk to online” (sort of [[zNFT9pJgVXDAFinFrynrBv7:::AI misuse]], I guess)\n    *   \"defamationbot- starts by doing web searches to gather true information about someone and then modifies it to create the most plausible damaging lies”\n    *   “sailerbot- a bot trained on someone’s writing that posts racist comments under their name on random blogs, news comment sections, etc”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI risk",
+      "linkingNoteSlug": "zJTdFxHeAbY5qUNcdtAohrJ",
+      "contextBlocks": [
+        "[[zGiBnSUWMvw7HPH1dLddWu4:::AI misinformation risk]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJTdFxHeAbY5qUNcdtAohrJ",
+    "zNFT9pJgVXDAFinFrynrBv7"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

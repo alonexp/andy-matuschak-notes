@@ -1,0 +1,22 @@
+{
+  "slug": "zDEG215yevAzznYMZCvBEA",
+  "title": "Kim et al. - 2023 - Papeos",
+  "contentMarkdown": "# Kim et al. - 2023 - Papeos\n\n```yaml\nreferenceArchiveUUID: \"9d0a57b9-52b8-4da9-9630-cb8775f057d0\"\nfullTitle: \"Papeos: Augmenting Research Papers with Talk Videos\"\nauthors: [\"Tae Soo Kim\",\"Matt Latzke\",\"Jonathan Bragg\",\"Amy X. Zhang\",\"Joseph Chee Chang\"]\n```\n\nAn [[z8DRL5y5vMuXA98uro9KeZ3:::Augmented reading]] interaction design aimed at linking article and video representations of research artifacts. Design elements:\n\n*   Segments of the video are associated with blocks of the article. \n*   Thumbnails of those segments are presented in the gutter alongside those regions.\n*   A small affordance near each linked block in the paper allows rapid scrubbing through the associated video clip.\n*   Key sentences can be bidirectionally linked between the article and the video transcript, so that clicking one navigates the other representation accordingly.\n*   A “top-level” video player can be used to “play” the entire paper, scrolling to successively linked passages in the article as the video plays.\n*   An authoring interface is included.\n    ![](BearImages/01B518A9-A892-46D1-B77B-FF985EA5E9DB/image.png)\n\nThe design is implemented in the [[z67ymwJHKF1vpnH5QYELvhc:::Semantic Reader]] via [[z91LGyZrzQLmANq92jrcxL5:::PaperCraft]]\n\n[Papeo Project @ CSCW 2022](https://papeo.app/demo)\n[Demos](https://papeo.app/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zDEG215yevAzznYMZCvBEA:::Kim et al. - 2023 - Papeos]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z8DRL5y5vMuXA98uro9KeZ3",
+    "z67ymwJHKF1vpnH5QYELvhc",
+    "z91LGyZrzQLmANq92jrcxL5"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

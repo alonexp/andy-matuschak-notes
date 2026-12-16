@@ -1,0 +1,20 @@
+{
+  "slug": "zVyxT1GbaAHNcoyqHnhAoEU",
+  "title": "Dendron",
+  "contentMarkdown": "# Dendron\n\n[Dendron - Dendron](https://www.dendron.so)\n\nVS Code-based [[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Networked note-writing software",
+      "linkingNoteSlug": "zJRmoVPc9vyv8QxSD5voijR",
+      "contextBlocks": [
+        "[[zVyxT1GbaAHNcoyqHnhAoEU:::Dendron]] (no persistently visible block reference affordances, transclusions visible only in read-only preview pane)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zJRmoVPc9vyv8QxSD5voijR"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

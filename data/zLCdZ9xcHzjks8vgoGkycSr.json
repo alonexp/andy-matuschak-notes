@@ -1,0 +1,65 @@
+{
+  "slug": "zLCdZ9xcHzjks8vgoGkycSr",
+  "title": "Inquiry-based learning",
+  "contentMarkdown": "# Inquiry-based learning\n\nSee e.g. [[zVdb1Ku6fzVAFP5A6BhBbWR:::Moore method]]\n\nMore generally: [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]]\n\n## Related\n\n*   [[zQDtyijWebs1Su1Z8rZptot:::Educational environments usually don’t involve original thought]]\n*   [[zXMrq3eeGJSZV9BqX1E35ex:::Internally-modulated learning is self-actualizing; externally-modulated learning is self-abnegating]]\n*   [[zCjT6omFavtr7Zx2S5do6qC:::The Young Lady’s Illustrated Primer]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Constructivism",
+      "linkingNoteSlug": "zWceTLNTjH3DQ7iVpy38ocq",
+      "contextBlocks": [
+        "People who emphasize constructivism often (over-?)emphasize [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]], discovery learning, problem-based learning, project-based learning, and other styles of learning which involve minimal guidance and explicit instruction. Instead, they tend to promote authentic interest, social embeddedness, complex naturalistic situations, and so on.",
+        "As these emphases become stronger, we move into “radical constructivism”, which strongly opposes decontextualization, decomposition, and generally any kind of guided learning activity. RC advocates may claim that all knowledge is subjective, contextual, provisional, and/or interrelational; and that there can be no authorities. Radical constructivists usually insist that all learning be [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]]. It’s hard to reconcile these stronger views with the empirical realities of [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Young Lady’s Illustrated Primer",
+      "linkingNoteSlug": "zCjT6omFavtr7Zx2S5do6qC",
+      "contextBlocks": [
+        "As described in *The Diamond Age*, the Young Lady’s Illustrated Primer (often just called “The Primer”) is a fictional electronic book which facilitates the remote, asynchronous education of children. Its curriculum includes practical skills like math and reading, principally via [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]], but [[zAQzpA63fdnYZKr9MqkePR3:::The Primer’s goal is to produce creative, subversive youth]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work",
+      "linkingNoteSlug": "zUiDqjKiS3udc3wcvcFbcpc",
+      "contextBlocks": [
+        "An opinion / review paper arguing against [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]], [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]], and other methods which emphasize students solving authentic problems in authentic settings, often using [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]]-laden versions of the authentic disciplinary methods."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Moore method",
+      "linkingNoteSlug": "zVdb1Ku6fzVAFP5A6BhBbWR",
+      "contextBlocks": [
+        "An [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] method used by mathematician Robert Lee Moore. Students generally aren’t allowed to read any texts on the subject[1]; instead, they’re given basic axioms and definitions, and asked to find proofs themselves for the sequence of theorems which might otherwise be presented in lecture. Lectures are absent; during class meetings, students are asked to prove the theorems they’re assigned. Students are meant to work alone[2], and they prove theorems in class individually, rotating only when one student can’t complete the proof."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How can I reconcile my views on inquiry learning and memory systems?",
+      "linkingNoteSlug": "zGUvgDWfRvt1VDJyZavtty2",
+      "contextBlocks": [
+        "I seem to have contradictory instincts. I’m enormously sympathetic to [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] and [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]], yet I also find myself quite persuaded by the undeniable effects of more instructionalist methods: I like textbooks; I use a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]]; I’m excited about the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]]; I believe in problem-solving practice. But I find [[zJnwHfze71uA7T6pUwfe36f:::Programmed instruction]] and [[zEmvW6adwLsMn6G3fDRL9VQ:::Direct Instruction]] repulsive. These preferences seem, on their surface, to be at odds."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Schwartz et al. - 2009 - Constructivism in an age of non-constructivist assessments",
+      "linkingNoteSlug": "zRBpS3sPPxfUf93C1gsnhTs",
+      "contextBlocks": [
+        "They review several experiments which include *preparedness for learning* measures—that is, the test itself includes a learning opportunity. In these experiments, students who had [[zLCdZ9xcHzjks8vgoGkycSr:::Inquiry-based learning]] opportunities before direct instruction were more able to apply new knowledge from a worked example to a distant transfer problem."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zVdb1Ku6fzVAFP5A6BhBbWR",
+    "zWceTLNTjH3DQ7iVpy38ocq",
+    "zQDtyijWebs1Su1Z8rZptot",
+    "zXMrq3eeGJSZV9BqX1E35ex",
+    "zCjT6omFavtr7Zx2S5do6qC"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

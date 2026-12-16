@@ -1,0 +1,33 @@
+{
+  "slug": "zF9ywLHqHfN5rFuPApiyqmP",
+  "title": "Anti-marketing, after Michael Nielsen",
+  "contentMarkdown": "# Anti-marketing, after Michael Nielsen\n\nWhen speaking publicly, researchers and entrepreneurs alike tend to present the rosiest possible picture of their work. This often leads to harmful over-claiming ([[z4ehFvVvhxoMGtBudLpDoeN:::Pitching out corrupts within]]) and a less personal, more transactional relationship with others. An interesting antidote is to  actively practice “anti-marketing”: to make a point of focusing publicly on the *least* rosy parts of one’s projects—what’s confusing, what’s frustrating, what’s not working.\n\nIf you make anti-marketing the goal, then interesting challenges become a positive thing: fodder for public conversation, not something to be swept under the rug. At least most of the time, you *should* be focused on your project’s biggest challenges, rather than what’s going well. I suspect it also builds a deeper, more authentic relationship with one’s audience (see also [[zCMhncA1iSE74MKKYQS5PBZ:::Work with the garage door up]]\n\nThis term was coined (as far as I know!) by [[Michael Nielsen]] in November, 2019 (in personal conversation).\n\n---\n\nQ. What’s Michael’s term for focusing public conversation on the least rosy elements of one’s projects?\nA. Anti-marketing.\n\n---\n\nRelated is [[Bret Victor]]’s term “anti-rhetoric”, as used [here](https://dynamicland.org/archive/2016/Transactional_interpretations) in an excerpted email to [[zHKy5xhvTYvKNrmQ1CyS1oQ:::Nicky Case]] about [[zRXEyTA5YxgqiBP3UE3C6si:::Explorable explanations]].\n\n> I'd like to suggest, as you work on your projects, you keep a couple questions in mind:\n>\n>     - By playing your model, can a reader learn something that you don't already know yourself?\n>     - Could a reader potentially use your model to argue *against* your position?\n>\n> If so, then you're enabling independent thought, not just pushing your own beliefs.  It's a kind of anti-rhetoric.  Sounds scary!  But I think you can do it, and you'll be onto something really valuable.\n\n“{anti-rhetoric}”: Bret’s term for {communications which enable independent thought, rather than just pushing the author’s beliefs—e.g. a reader should be able to learn something the author doesn’t know, or argue against the author} [☉](orbit://task/sevkirMlSdiArUoQgn5Lqw)\n\nQ. How does Bret Victor want John Cramer to convince him of his QM interpretation?\nA. By letting him actively try and fail to refute his interpretation, by making the experience of the book be about engagement with his computational models. ([source](https://dynamicland.org/archive/2016/Transactional_interpretations)) [☉](orbit://task/GzQ8C7o7ShKQejVx0qAttQ)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Work with the garage door up",
+      "linkingNoteSlug": "zCMhncA1iSE74MKKYQS5PBZ",
+      "contextBlocks": [
+        "One of my favorite ways that creative people communicate is by “working with their garage door up,” to riff on a passage from Robin Sloan (below). This is the opposite of the Twitter account which mostly posts announcements of finished work: it’s [Screenshot Saturday](https://twitter.com/hashtag/screenshotsaturday?lang=en); it’s giving a lecture about the problems you’re pondering in the shower; it’s thinking out loud about the ways in which your project doesn’t work at all. It’s so much of Twitch. I want to see the process. I want to see you trim the artichoke. I want to see you choose the color palette. [[zF9ywLHqHfN5rFuPApiyqmP:::Anti-marketing, after Michael Nielsen]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pitching out corrupts within",
+      "linkingNoteSlug": "z4ehFvVvhxoMGtBudLpDoeN",
+      "contextBlocks": [
+        "If you need to be brutally honest when talking to yourself, you’d better be brutally honest when talking to others about your work. I don’t think it’s possible to craft slanted marketing messages about your “great progress” without closing your eyes to what’s actually happening. By contrast, if you [[zCMhncA1iSE74MKKYQS5PBZ:::Work with the garage door up]] and openly discuss the challenges you’re struggling with (aka [[zF9ywLHqHfN5rFuPApiyqmP:::Anti-marketing, after Michael Nielsen]], you create a feedback loop which rewards skepticism and honesty. You make integrity a consistent part of your identity, rather than trying to wall it off from your marketing messages."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z4ehFvVvhxoMGtBudLpDoeN",
+    "zCMhncA1iSE74MKKYQS5PBZ",
+    "Michael Nielsen",
+    "Bret Victor",
+    "zHKy5xhvTYvKNrmQ1CyS1oQ",
+    "zRXEyTA5YxgqiBP3UE3C6si"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "zFayZce5hFs4k8Ya699XnmP",
+  "title": "Computational notebook",
+  "contentMarkdown": "# Computational notebook\n\n*   [[z2cqApsmXfT4gQ678JLXXNr:::Mathematica]]\n*   [[zC1rCKRuwyZixzuoDdnrNxQ:::Jupyter]]\n*   [[zV7AYvT1LLuPdZcoEkcmszJ:::Observable]]\n\nSee also [[z6gLawKeR1ntZJtvqnkXhcU:::Literate programming]].\n\n### Queue\n\nFog, B. V., & Klokmose, C. N. (2019). Mapping the Landscape of Literate Computing. PPIG 2019: 30th Annual Workshop, 10.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Literate programming",
+      "linkingNoteSlug": "z6gLawKeR1ntZJtvqnkXhcU",
+      "contextBlocks": [
+        "See also [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rädle et al. - 2017 - Codestrates",
+      "linkingNoteSlug": "z89QUBU4SDWiGFp3CnXTmJa",
+      "contextBlocks": [
+        "Inspired by [[z6gLawKeR1ntZJtvqnkXhcU:::Literate programming]], a codestrate’s code, style, and data are stored in the document itself, which is implemented with [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]. System code creates CodeMirror editors for those elements at runtime and mirrors changes to the invisible DOM `<style>` (etc) elements. Unlike a [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]], the interface of the “parent” environment can be reprogrammed, and it can be used to develop stateful, stand-alone applications.",
+        "==How to characterize the difference from [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]]?==",
+        "Q. Contrast with [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Observable",
+      "linkingNoteSlug": "zV7AYvT1LLuPdZcoEkcmszJ",
+      "contextBlocks": [
+        "Platform for data visualization and [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]], founded by Mike Bostock."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Glamorous Toolkit",
+      "linkingNoteSlug": "zNvwnSGWqHUragfeB88GyaB",
+      "contextBlocks": [
+        "Pharo-based “moldable development environment.” It’s a type of environment for [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]], using key Smalltalk ideas to allow varied and user-definable interactive representations of computational objects embedded into notebooks."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "natto.dev",
+      "linkingNoteSlug": "zV7FCdkt8ZJiDiW9s7WipTj",
+      "contextBlocks": [
+        "A sort of 2D adaptation of [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2cqApsmXfT4gQ678JLXXNr",
+    "zC1rCKRuwyZixzuoDdnrNxQ",
+    "zV7AYvT1LLuPdZcoEkcmszJ",
+    "z6gLawKeR1ntZJtvqnkXhcU"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

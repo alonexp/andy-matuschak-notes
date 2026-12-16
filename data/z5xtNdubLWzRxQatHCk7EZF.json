@@ -1,0 +1,26 @@
+{
+  "slug": "z5xtNdubLWzRxQatHCk7EZF",
+  "title": "Stoicism",
+  "contentMarkdown": "# Stoicism\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Hedonic treadmill",
+      "linkingNoteSlug": "zEN8rUCUPigoeYiPXC7Ais3",
+      "contextBlocks": [
+        "[[z5xtNdubLWzRxQatHCk7EZF:::Stoicism]] suggests the [[zTpi6fFg9qJZTYR5FqpCTA4:::Negative visualization exercise]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Negative visualization exercise",
+      "linkingNoteSlug": "zTpi6fFg9qJZTYR5FqpCTA4",
+      "contextBlocks": [
+        "A practice of [[z5xtNdubLWzRxQatHCk7EZF:::Stoicism]] meant to diminish the power of the [[zEN8rUCUPigoeYiPXC7Ais3:::Hedonic treadmill]]. In short: take something joyful in your life and imagine that you didn’t have that experience—or even that it was suddenly taken from you. Try to visualize that loss quite acutely. How would it feel? Keep it up for just a few seconds, then switch back to the present, and reflect on how you feel about that element of your life, knowing that it is present (for now)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

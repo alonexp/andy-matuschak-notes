@@ -1,0 +1,22 @@
+{
+  "slug": "zKDWDVyZ7kBQLnq6Fq5KSj6",
+  "title": "Blunt & Karpicke - 2014 - Learning With Retrieval-Based Concept Mapping",
+  "contentMarkdown": "# Blunt & Karpicke - 2014 - Learning With Retrieval-Based Concept Mapping\n\n```yaml\nreferenceArchiveUUID: \"b287dc2c-31bd-4e15-936b-e8b4a6e587d6\"\nfullTitle: \"Learning With Retrieval-Based Concept Mapping\"\nauthors: [\"Janell R. Blunt\",\"Jeffrey D. Karpicke\"]\n```\n\nFinding: [[z2crTaHNqd6APCtmzXk7x6W:::Concept mapping]] for [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] doesn’t produce a larger [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] than writing explanations.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Concept mapping",
+      "linkingNoteSlug": "z2crTaHNqd6APCtmzXk7x6W",
+      "contextBlocks": [
+        "[[zKDWDVyZ7kBQLnq6Fq5KSj6:::Blunt & Karpicke - 2014 - Learning With Retrieval-Based Concept Mapping]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2crTaHNqd6APCtmzXk7x6W",
+    "zXA8c6XtMLgRCGwJFGnZUvw",
+    "zTpJdbe6ub7uhBFLuHkFsrT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

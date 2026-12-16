@@ -1,0 +1,150 @@
+{
+  "slug": "z6dYBNwwiFPkvUXRzhWGyQm",
+  "title": "Webstrates",
+  "contentMarkdown": "# Webstrates\n\n“Sharable dynamic media” platform by [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]] and collaborators. [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]] exemplar!\n\n*   One notion: something like [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] might enable outside-in authoring of something along the lines of [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]], both because it provides for the malleability of the “pro” environment and because it would provide the stability necessary to decorate it with a tutorial\n*   TODO: write comparisons with [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]], [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]] (see 2021-09-06 notebook, page 96)\n\n## References\n\n*   Introduction\n    *   [[zR6q9f6Cf5rb5pTkKmx9WWE:::Klokmose et al. - 2015 - Webstrates]]\n    *   Overview talk (original paper thru Varv 2022): [[zQP4Q532QGEqRJcTkwEYjxk:::Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21]]\n*   Extensions and applications\n    *   [[z89QUBU4SDWiGFp3CnXTmJa:::Rädle et al. - 2017 - Codestrates]]\n    *   [[zNRANCJqdRyCaHuRW5TmwbT:::Borowski et al. - 2018 - Codestrate Packages]]\n    *   [[zHNVRcWGFTjwNsVESMYBD2B:::Borowski et al. - 2021 - Codestrates v2]]\n    *   [[zXhvBiW9pqLKJv8h7NvfL7S:::Badam et al. - 2019 - Vistrates]]\n    *   [[z7zD9s1CJ3D4s8QPMwLR5My:::Klokmose et al. - 2019 - Videostrates]]\n    *   Related systems, different implementations\n    *   [[z7AJjX3SLiFNRHy7Kxu6rWu:::Tchernavskij, P. (2019). Designing and Programming Malleable Software (Doctoral dissertation). Université Paris-Saclay]]\n    *   [[zGPJnJ4K7T34LghdgBTPgxd:::Borowski et al. - 2022 - Varv]]\n*   Philosophy and reflections\n    *   [[zPef3p4uE2ekf3gmun9CEw1:::Bouvin & Klokmose - 2016 - Classical Hypermedia Virtues on the Web with Webstrates]]\n    *   [[zH1bZwLyBbHHT7yDpahUgN5:::Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?]]\n    *   [[zGyu1CBhDi36FyMiuKZ2Quj:::Fox et al. - 2020 - Towards a dynamic multiscale personal information space]]\n*   Queue\n    *   Grønbæk, J. E. S., Borowski, M., Hoggan, E., Mackay, W. E., Beaudouin-Lafon, M., & Klokmose, C. N. (2023). Mirrorverse: Live Tailoring of Video Conferencing Interfaces. *Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology*, 1–14. ~<https://doi.org/10.1145/3586183.3606767>~\n    *   Borowski, M., Fog, B. V., Griggio, C. F., Eagan, J. R., & Klokmose, C. N. (2022). Between Principle and Pragmatism: Reflections on Prototyping Computational Media with Webstrates. *ACM Transactions on Computer-Human Interaction*, 3569895. ~<https://doi.org/10.1145/3569895>~\n    *   Nouwens, M., Borowski, M., Fog, B., & Klokmose, C. N. (2020). Between Scripts and Applications: Computational Media for the Frontier of Nanoscience. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13. <https://doi.org/10.1145/3313831.3376287>\n    *   Background\n    *   Beaudouin-Lafon, M. (2000). Instrumental interaction: An interaction model for designing post-WIMP user interfaces. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 446–453. <https://doi.org/10.1145/332040.332473>\n    *   Edwards, W. K., Newman, M. W., & Poole, E. S. (2010). The infrastructure problem in HCI. Proceedings of the 28th International Conference on Human Factors in Computing Systems - CHI ’10, 423. <https://doi.org/10.1145/1753326.1753390>\n    *   Olsen, D. R. (2007). Evaluating user interface systems research. Proceedings of the 20th Annual ACM Symposium on User Interface Software and Technology  - UIST ’07, 251. <https://doi.org/10.1145/1294211.1294256>\n    *   Adjacent\n    *   Beaudouin-Lafon, M. (2017). Towards Unified Principles of Interaction. Proceedings of the 12th Biannual Conference on Italian SIGCHI Chapter. <https://doi.org/10.1145/3125571.3125602>\n    *   diSessa, A. A., & Abelson, H. (1986). Boxer: A reconstructible computational medium. Communications of the ACM, 29(9), 859–868. <https://doi.org/10.1145/6592.6595>\n*   Related background work:\n    *   [[zC19qWHvd5Ln8mauXu5HDoP:::Weiser - 1999 - computer for the 21st century]]\n    *   [[zDpmsw9zxmk2eXsoHVUqidf:::Dynamicland]]\n    *   [[zNL7SH4PnAbixdEDgvGW6RA:::Tiddlywiki]]\n    *   [[zWoaSFAiKxAxBPXTv34qL8P:::Hypercard]]\n    *   [[zD61GYmrENSR97x72P1tfEh:::Smalltalk]]\n\n---\n\nQ. Who’s the original first author?\nA. [[Clemens Klokmose]] [☉](orbit://task/Aa1rrHWYT9uWi03_mfg6tg)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "One notion: something like [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] might enable outside-in authoring of something along the lines of [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]], both because it provides for the malleability of the “pro” environment and because it would provide the stability necessary to decorate it with a tutorial"
+      ],
+      "hidden": false
+    },
+    {
+      "linkingNoteTitle": "Malleable software",
+      "linkingNoteSlug": "zGL5Kx3PXVwb6b8h2xUKqNd",
+      "contextBlocks": [
+        "[[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] and related works (see index)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Clemens Klokmose",
+      "linkingNoteSlug": "zHjCNQ5JvPCd1Htwo38ChLf",
+      "contextBlocks": [
+        "Original first author on [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]], has been facilitating its subsequent development"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rädle et al. - 2017 - Codestrates",
+      "linkingNoteSlug": "z89QUBU4SDWiGFp3CnXTmJa",
+      "contextBlocks": [
+        "Inspired by [[z6gLawKeR1ntZJtvqnkXhcU:::Literate programming]], a codestrate’s code, style, and data are stored in the document itself, which is implemented with [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]. System code creates CodeMirror editors for those elements at runtime and mirrors changes to the invisible DOM `<style>` (etc) elements. Unlike a [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]], the interface of the “parent” environment can be reprogrammed, and it can be used to develop stateful, stand-alone applications."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tchernavskij, P. (2019). Designing and Programming Malleable Software (Doctoral dissertation). Université Paris-Saclay",
+      "linkingNoteSlug": "z7AJjX3SLiFNRHy7Kxu6rWu",
+      "contextBlocks": [
+        "The first few chapters elaborate at length on [[zH1bZwLyBbHHT7yDpahUgN5:::Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?]]. For me, the important conceptual distinction from the prior papers (particularly those in the [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] orbit) is that Philip’s focused on how *communities* might adapt and recombine tools; the prior work focused on individuals. He also grounds the effort in Marxist “modes of production”; for me, at least, this wasn’t clarifying.",
+        "On the technical side, Philip makes several important observations which I hadn’t seen in prior [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]-adjacent papers:",
+        "Q. Two key problems identified with [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Fox et al. - 2020 - Towards a dynamic multiscale personal information space",
+      "linkingNoteSlug": "zGyu1CBhDi36FyMiuKZ2Quj",
+      "contextBlocks": [
+        "can be presented in multiple representations and multiple levels of abstraction (a la [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose, C. N. (2021, October 19). Software as Computational Media. LIVE ’21",
+      "linkingNoteSlug": "zQP4Q532QGEqRJcTkwEYjxk",
+      "contextBlocks": [
+        "By [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]]. Review of [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] through [[zGPJnJ4K7T34LghdgBTPgxd:::Borowski et al. - 2022 - Varv]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Borowski et al. - 2021 - Codestrates v2",
+      "linkingNoteSlug": "zHNVRcWGFTjwNsVESMYBD2B",
+      "contextBlocks": [
+        "This paper extends Codestrates ([[zNRANCJqdRyCaHuRW5TmwbT:::Borowski et al. - 2018 - Codestrate Packages]]) to build a more robust foundation for developing [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]. The central move is separation of concerns: the codestrate’s data (“fragments”) are now stored as non-rendered DOM nodes, which are synced to rendered DOM nodes by the authoring environment, which may express a computational notebook, or something more like a traditional IDE, or whatever.",
+        "This is certainly a more flexible architecture, but I can’t help feeling it’s somehow moving away from the transparency and malleability of the original [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]. HTML interface elements must be escaped in their source fragments (e.g. `&lt;p&gt;Hello world&lt;/p&gt;`). Cauldron, the demonstration IDE, isn’t implemented using code fragments, sacrificing malleability."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Borowski et al. - 2022 - Varv",
+      "linkingNoteSlug": "zGPJnJ4K7T34LghdgBTPgxd",
+      "contextBlocks": [
+        "Varv is a system for building software through malleable declarative data structures. These structures specify schemas for domain data types and describe how they change according to events. Views separately describe how this data is rendered and may provide triggers for those events. In the tradition of [[zGL5Kx3PXVwb6b8h2xUKqNd:::Malleable software]], these data structures are meant to be easy to personalize and modify incrementally over time. The system is implemented on top of [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]], but they demonstrate proofs-of-concept of different implementation environments (Electron, Observable)."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tchernavskij et al. - 2017 - What Can Software Learn From Hypermedia?",
+      "linkingNoteSlug": "zH1bZwLyBbHHT7yDpahUgN5",
+      "contextBlocks": [
+        "This paper reframes work on [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] in terms of a critique of today’s ubiquitous software model, which separates apps from documents and renders the former opaque and immutable. Apps are monolithic and can’t be generally recombined or reprogrammed by users, except through limited, ad-hoc channels. The authors suggest we should revive the classical aspirations of [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]], which unify program and document into a negotiable medium:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose et al. - 2015 - Webstrates",
+      "linkingNoteSlug": "zR6q9f6Cf5rb5pTkKmx9WWE",
+      "contextBlocks": [
+        "This paper introduces [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]], a platform for malleable, sharable, distributable media. Via [[z9kzYUuqT3dmhyD5JTqxpyt:::Joel Chan]]. First author [[zHjCNQ5JvPCd1Htwo38ChLf:::Clemens Klokmose]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Badam et al. - 2019 - Vistrates",
+      "linkingNoteSlug": "zXhvBiW9pqLKJv8h7NvfL7S",
+      "contextBlocks": [
+        "This paper reports on a system which builds on Codestrates ([[z89QUBU4SDWiGFp3CnXTmJa:::Rädle et al. - 2017 - Codestrates]]) to offer a modular data visualization pipeline. Components like CSV parsers, mapping views, and plotting tools, can be independently created and composed using the same principles of “sharable dynamic media” which characterize [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Bouvin & Klokmose - 2016 - Classical Hypermedia Virtues on the Web with Webstrates",
+      "linkingNoteSlug": "zPef3p4uE2ekf3gmun9CEw1",
+      "contextBlocks": [
+        "This paper frames the aims of [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] in the context of classical [[z8YSXfqKSx8KmFsJ1wCc7oo:::Hypermedia]]: recombining the viewer and the editor, and using transclusion to add some of the more complex representations (e.g. bidirectional links).",
+        "Q. Why was [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] centralized as of 2016?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Klokmose et al. - 2019 - Videostrates",
+      "linkingNoteSlug": "z7zD9s1CJ3D4s8QPMwLR5My",
+      "contextBlocks": [
+        "This paper demonstrates how the “sharable dynamic media” concept seen in [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] can support complex, high-performance applications: video composition and editing. The authors propose a new substrate for representing video. It’s still DOM-based, like a normal webstrate, but a videostrate may contain many `<video>` tags, transitions (e.g. via CSS), procedurally generated video (e.g. via `<canvas>`) and effects (e.g. via WebGL)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zHjCNQ5JvPCd1Htwo38ChLf",
+    "zGL5Kx3PXVwb6b8h2xUKqNd",
+    "z6dYBNwwiFPkvUXRzhWGyQm",
+    "What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?",
+    "zDpmsw9zxmk2eXsoHVUqidf",
+    "zNL7SH4PnAbixdEDgvGW6RA",
+    "zR6q9f6Cf5rb5pTkKmx9WWE",
+    "zQP4Q532QGEqRJcTkwEYjxk",
+    "z89QUBU4SDWiGFp3CnXTmJa",
+    "zNRANCJqdRyCaHuRW5TmwbT",
+    "zHNVRcWGFTjwNsVESMYBD2B",
+    "zXhvBiW9pqLKJv8h7NvfL7S",
+    "z7zD9s1CJ3D4s8QPMwLR5My",
+    "z7AJjX3SLiFNRHy7Kxu6rWu",
+    "zGPJnJ4K7T34LghdgBTPgxd",
+    "zPef3p4uE2ekf3gmun9CEw1",
+    "zH1bZwLyBbHHT7yDpahUgN5",
+    "zGyu1CBhDi36FyMiuKZ2Quj",
+    "zC19qWHvd5Ln8mauXu5HDoP",
+    "zDpmsw9zxmk2eXsoHVUqidf",
+    "zNL7SH4PnAbixdEDgvGW6RA",
+    "zWoaSFAiKxAxBPXTv34qL8P",
+    "zD61GYmrENSR97x72P1tfEh"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

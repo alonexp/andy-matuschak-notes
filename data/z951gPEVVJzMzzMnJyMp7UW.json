@@ -1,0 +1,22 @@
+{
+  "slug": "z951gPEVVJzMzzMnJyMp7UW",
+  "title": "Programmable highlighter",
+  "contentMarkdown": "# Programmable highlighter\n\nA programmable highlighter enqueues some action when a condition is met, e.g.:\n\n*   when I highlight a citation in green, find it and print it out\n*   when I highlight a passage in orange, create and print a skeptical fact-check\n\nIt would probably make sense to extend this to any kind of ink, not just highlighters. e.g. If I draw a purple arrow next to any handwritten remark, submit that remark as a prompt to my agent.\n\nPrototyped this in [[2026-09 September]]. First described in [[Astera residency]] materials. Relates to the [[BookBridge]] notion of causing side effects when recognizing a symbol (like a check box).\n![](BearImages/415880B8-FAC7-4EFD-8609-A4D7BD62976B/IMG_2395.jpeg)\n[2026-09-15 Programmable highlighters - compressed.mp4](BearImages/415880B8-FAC7-4EFD-8609-A4D7BD62976B/2026-09-15%20Programmable%20highlighters%20-%20compressed.mp4)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Constructing richer readings",
+      "linkingNoteSlug": "zNJPhoVmTNyo9pVsbRFAF4m",
+      "contextBlocks": [
+        "What, if anything, should the representation of green citation highlights ([[z951gPEVVJzMzzMnJyMp7UW:::Programmable highlighter]]) be on the poster?"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "2026-09 September",
+    "Astera residency",
+    "BookBridge"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

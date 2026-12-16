@@ -1,0 +1,91 @@
+{
+  "slug": "z9VDvQzzC4JD4DBWMVaVGjk",
+  "title": "Games effectively develop players’ skills",
+  "contentMarkdown": "# Games effectively develop players’ skills\n\nGame designers are some of the best teachers in the world. They create environments which reliably teach complex skills—often without words. And people love the experience, unlike most educational experiences.\n\nBut beware, “educational game” designers: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]\n\n## Games are participatory\n\nA game is a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]]; that’s what distinguishes it from television and movies played on the same TV. And [[zU3Cw3dParuur9TFVNJMiqS:::Participatory environments support learning]].\n\n## Games are scaffolded\n\nGame designers carefully deploy [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]] to ensure players are building the skills they need to enjoy and master the game.\n\n[[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]]: In [[Braid]], levels are carefully sequenced and structured to (wordlessly) introduce concepts incrementally. Completing a level often requires a player to demonstrate that he understands something, so making progress in the game *is the same as* coming to understand new things.\n\n[[z7TJeAJjP5FrruVXwUXheW4:::Constraints as cognitive scaffolding]]: In [[zPf1LNEPcGriTJYips6UP7J:::The Witness]], it rapidly becomes clear that the only interactive elements are ones which look like a circle connected to a line, and the only possible interaction is tracing a line.\n\n[[zL2zRTTRhWf1Lx4x9p2uCDt:::Metacognitive supports as cognitive scaffolding]]: Because they’re dynamic media, games are also able to provide dynamic supports for metacognition. In particular, [[zJP88EJ3qnPdZLMFK9g4Boh:::Games help players evaluate their developing skills]] and [[z8cCUawpidfMcH7bYE67CEf:::Games help players make and adapt plans]].\n\n## Games are full of enacted experiences\n\nA game is an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]], so in games like [[Braid]] (unlike in a naive [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]]), players don’t feel that they are being “taught.” Emotionally, their experience is that they’re constructing their own understanding, which can be intensely satisfying; see also [[zJxSaJaCeXZsY7pH2Q6t89t:::Enacted experiences can create intense personal connection to authored targets]].\n\nSee also [[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Enabling environments’ activities directly serve an intrinsically meaningful purpose",
+      "linkingNoteSlug": "z3PJFWDZ7gar2ttawQTmBek",
+      "contextBlocks": [
+        "For example, Mathematica might contain [[zWSH2QNUsrTGP4V15JBaaEv:::Cognitive scaffolding]], but its activities are primarily about doing math and science. [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games are a doomed approach to creating enabling environments",
+      "linkingNoteSlug": "zUVBJdPc4kBud5fsLmPFpbw",
+      "contextBlocks": [
+        "Because [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], people imagine that it’s possible to make a viable [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] which “teaches” specific skills. This usually doesn’t work for several structural reasons:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skill development in games is subservient to other intrinsically meaningful purposes",
+      "linkingNoteSlug": "zKt9wffdgJVT97ca4roAUWD",
+      "contextBlocks": [
+        "[[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], but that’s not the point of the experience: the skills are incidental to intrinsically meaningful purposes—aesthetic, social, narrative, etc. The true purpose is aesthetic, not practical: [[z1oPWxPot5pYAfDu5Crtuh:::Games are an aesthetic medium of action]]. And that aesthetic is generally guided by [[zHAGZzVW1jygpT2SoFXZwSA:::“Find the fun”]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational games try to teach through enacted experiences",
+      "linkingNoteSlug": "zB3bu9n53v6UCnqUYKxdAtG",
+      "contextBlocks": [
+        "Most games deploy this mechanism ([[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]]), but outside the educational game genre, [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Most games aren’t enabling environments",
+      "linkingNoteSlug": "zS7EYYnBEDPVcYdqCRTCi5Q",
+      "contextBlocks": [
+        "[[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], so it’s tempting to think of a good game as an [[z492hGrHvRvJiEY9UfB4Mby:::Enabling environment]], but they rarely “unlock or significantly expands [players’] capacity to do things they find meaningful and important.” The primary purpose of most games is to create an aesthetic or emotional experience. That experience might be extremely powerful (which is why the skill-building works: [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]), but it generally won’t expand the player’s capacity to *do things* they find meaningful and important. Related: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "and they’re good at building skills: [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "But, of course: [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], and they do it in a way  which often does feel motivating, so long as instruction doesn’t become the main point ([[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Huang et al. - 2021 - AdapTutAR",
+      "linkingNoteSlug": "zF38TT4wN2NSpY5utwYiEun",
+      "contextBlocks": [
+        "The feedback echoes [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zKt9wffdgJVT97ca4roAUWD",
+    "zRWEWHx4cQyqQWRh26gp7ad",
+    "zU3Cw3dParuur9TFVNJMiqS",
+    "zWSH2QNUsrTGP4V15JBaaEv",
+    "zLtDuZSmdcEoAMgWNcxho6Z",
+    "Braid",
+    "z7TJeAJjP5FrruVXwUXheW4",
+    "zPf1LNEPcGriTJYips6UP7J",
+    "zL2zRTTRhWf1Lx4x9p2uCDt",
+    "zJP88EJ3qnPdZLMFK9g4Boh",
+    "z8cCUawpidfMcH7bYE67CEf",
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "Braid",
+    "zPf3vk65fBYtn5iTWj3PTEE",
+    "zJxSaJaCeXZsY7pH2Q6t89t",
+    "zB3bu9n53v6UCnqUYKxdAtG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

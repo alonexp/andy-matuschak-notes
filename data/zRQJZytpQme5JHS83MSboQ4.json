@@ -1,0 +1,69 @@
+{
+  "slug": "zRQJZytpQme5JHS83MSboQ4",
+  "title": "In prompt generation, LLMs often need extra hints about what angle to reinforce",
+  "contentMarkdown": "# In prompt generation, LLMs often need extra hints about what angle to reinforce\n\nIn the problem of [[zBjh9jUahGSm7VpFtEjvKqT:::Using machine learning to generate good spaced repetition prompts from explanatory text]], it’s often not enough to give a model a text passage and a highlighted range. There are often so many things one *could* reinforce about a phrase of explanatory text: a declarative detail, why it’s true, its implications, its contrast to an earlier statement, etc. Many very different good prompts *could* be written. The model doesn’t know which you want ([[zPZqDQquq8TAxRVqCQTkxkq:::In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems]]).\n\nBut I get much better results if I give the model a word or two hinting at what *aspect* of the phrase I want to reinforce. Interface-wise, this might look a bit like: highlighting something you find important, then scribbling “why” above it. Or a little note to yourself: “this is much higher than I thought.”\n\nFor example, reading Griffiths’ Introduction to Quantum Mechanics, I was surprised by the usage of $V$ as notation for potential energy—I’m used to $U$. I wanted a prompt about that. But if I just highlight the $V$ in the phrase “the force can be expressed as the derivative of a potential energy function, 1 F = −∂ V /∂ x”, I get “What is the relationship between force and potential energy in conservative systems?”. This isn’t terribly surprising. How could it know that my issue was that the notation was surprising to me? By contrast, if I ask the model to emphasize “notation”, I get “In the context of classical mechanics, what does the symbol “V” represent?”\n\nSo far, I’ve found that hints are only consistently unnecessary when reinforcing simple statements of fact. (“Carbon’s atomic number is 6.”)\n\n## Personal connection; personal notes\n\nOne fundamental issue here is that the best prompts often involve making the material personally meaningful—connecting some abstract information to a goal you have, or honing in on a detail or angle you find particularly striking, but which the author doesn’t emphasize. A model can’t easily know these things.\n\nOne approach that might help is to also generate prompts from one’s notes about a text.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Using machine learning to generate good spaced repetition prompts from explanatory text",
+      "linkingNoteSlug": "zBjh9jUahGSm7VpFtEjvKqT",
+      "contextBlocks": [
+        "[[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, choosing reinforcement targets and writing prompts for those targets are two separate problems",
+      "linkingNoteSlug": "zPZqDQquq8TAxRVqCQTkxkq",
+      "contextBlocks": [
+        "I see this difficulty as basically fine. It’s very natural to use a highlighter while reading to point at the parts which seem most important or interesting ([[z4ipbCkPaf5wwDkpgqUFgTg:::Deciding to remember something with a spaced repetition system is (aspirationally) a lightweight gesture]]). That mostly does the job here. Going back through and writing prompts, *given* those highlights, is quite effortful and time-consuming ([[zKy4FsHTcf8LdkgXkMueeGL:::Writing good spaced repetition memory prompts is hard]]); if models can help with that, that’s great. Even highlights aren’t quite enough: [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material",
+      "linkingNoteSlug": "zGkLPdiEs7Qohkesq7TNiBe",
+      "contextBlocks": [
+        "This shouldn’t be terribly surprising. The training set isn’t going to include lots of flashcards breaking down complex conceptual topics; that’s an unusual thing to do. In my brief exercises thus far, the language model can generate these sorts of more elaborated prompts if I provide a lot of guidance, but a simple hint doesn’t suffice (as in [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]). For example, I didn’t have success with just the hint that I want prompts about “applying the concept to examples”; I have to say “Generate an example linear system and ask whether it’s in echelon form.” The notion of asking about examples as a strategy to understand concepts, is apparently not highly salient to the model, at least in the context of writing spaced repetition prompts."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "GPT-4 can often generate usable spaced repetition prompts for declarative knowledge from explanatory text with guidance",
+      "linkingNoteSlug": "zJRDpsHzhrx87XxabV5jqXg",
+      "contextBlocks": [
+        "[[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]; I provide those hints."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Framing prompt generation as a filtering problem on reinforcement targets",
+      "linkingNoteSlug": "zH8aesAjdej6KjCrPA8cAMi",
+      "contextBlocks": [
+        "What’s the nature of the “rejected” samples? I find that they’re usually not nonsense. They’re almost always well-formed questions, and they’re usually not unreasonable. They just lack any sense of understanding what’s interesting about a passage. Some of that is subjective—one person might be interested in who/what/when or key definitions while another is interested in big-picture implications ([[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]; [[zGkLPdiEs7Qohkesq7TNiBe:::In prompt generation, LLMs lack prompt-writing patterns for complex conceptual material]]). But I wonder if some of it is more objective."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "A dataset of expert-written prompts would help development of prompt generation systems",
+      "linkingNoteSlug": "zAetJawFYvTkJHubeyCbevq",
+      "contextBlocks": [
+        "For that matter, now that I’m using [[z53bJfaxPoRbHsVeKQMx8kn:::Hypothes.is]] and my own prototype to do much of my prompt-writing about explanatory text, I should consider creating a pipeline which automatically attempts to generate prompts from the same highlights in the same textual context. I can evaluate them with [[zJ7PMGzjcgBUoPjLUHBF9jn:::GPT-4 can probably estimate whether two flashcards are functionally equivalent]] (assuming I get that to work). It’ll also help me determine how often it’s true that [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]], since these prompts won’t have those special annotations."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "In prompt generation, LLMs may perform better with ample context",
+      "linkingNoteSlug": "zHRwF3FnuQnSUt67g9LYkww",
+      "contextBlocks": [
+        "In some sense, this context is doing the job of providing more hints about what’s appropriate for the user; see also [[zRQJZytpQme5JHS83MSboQ4:::In prompt generation, LLMs often need extra hints about what angle to reinforce]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjh9jUahGSm7VpFtEjvKqT",
+    "zPZqDQquq8TAxRVqCQTkxkq"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

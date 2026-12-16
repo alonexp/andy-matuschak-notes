@@ -1,0 +1,32 @@
+{
+  "slug": "zQmSCJ2G8pw6ct6nJJR4Hhz",
+  "title": "Anderson et al. - 1997 - Situative Versus Cognitive Perspectives",
+  "contentMarkdown": "# Anderson et al. - 1997 - Situative Versus Cognitive Perspectives\n\n```yaml\nreferenceArchiveUUID: \"5516a9ad-4819-44ff-a0cc-9ce5dfb5b3dd\"\nfullTitle: \"Situative Versus Cognitive Perspectives: Form Versus Substance\"\nauthors: [\"John R. Anderson\",\"Lynne M Reder\",\"Herbert A Simon\"]\n```\n\nA somewhat exasperated rejoinder to [[zV82AgvZPxBiDMXDW8bFGab:::Greeno - 1997 - On Claims That Answer the Wrong Questions]] on criticism of [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]].\n\nThe most persuasive argument here is that this is not merely a philosophical argument. [[zCyoCsqj8ZNUR7vfYKVCUu7:::Cognitivism]] developed in response to [[zKiPNZsc9Eqk7Hvxx7TavqM:::Behaviorism]]’s concrete failures to model complex human competence. By developing “an understanding of the mental processes of learning”, cognitivism has demonstrated concrete ways to make progress in the problems of learning. Situated learning advocates don’t seem to be engaged in the same project of developing these kind of modeling and prediction tools—in fact in many cases they actively oppose these kinds of formalisms—and so, on wonders: how exactly does it propose to make progress?\n\nThey make another key point: [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] insists that meaning comes from social participation in communities of practice. But:\n\n> Anyone who has explored the structure of a beautiful flower or of a coral reef knows that learning about something can have a joy quite independent of any social structure, instruction, interpersonal interaction, or group participation.\n> I think this is right. The situative perspective is quite valuable, on the margin in a schooling-obsessed world, but the claims are too strong.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "[[zQmSCJ2G8pw6ct6nJJR4Hhz:::Anderson et al. - 1997 - Situative Versus Cognitive Perspectives]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Greeno - 1997 - On Claims That Answer the Wrong Questions",
+      "linkingNoteSlug": "zV82AgvZPxBiDMXDW8bFGab",
+      "contextBlocks": [
+        "See reply from Anderson et al: [[zQmSCJ2G8pw6ct6nJJR4Hhz:::Anderson et al. - 1997 - Situative Versus Cognitive Perspectives]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zV82AgvZPxBiDMXDW8bFGab",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zCyoCsqj8ZNUR7vfYKVCUu7",
+    "zKiPNZsc9Eqk7Hvxx7TavqM",
+    "zL7XdosCZ9qeCSSCrhcYfwY"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

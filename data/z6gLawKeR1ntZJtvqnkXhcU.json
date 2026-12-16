@@ -1,0 +1,29 @@
+{
+  "slug": "z6gLawKeR1ntZJtvqnkXhcU",
+  "title": "Literate programming",
+  "contentMarkdown": "# Literate programming\n\nPioneered by [[zShC1oMTArnLEecxg7NpAkc:::Donald Knuth]], literate programming is a paradigm in which a program and prose which explains its construction are interleaved.\n\nSee also [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Computational notebook",
+      "linkingNoteSlug": "zFayZce5hFs4k8Ya699XnmP",
+      "contextBlocks": [
+        "See also [[z6gLawKeR1ntZJtvqnkXhcU:::Literate programming]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Rädle et al. - 2017 - Codestrates",
+      "linkingNoteSlug": "z89QUBU4SDWiGFp3CnXTmJa",
+      "contextBlocks": [
+        "Inspired by [[z6gLawKeR1ntZJtvqnkXhcU:::Literate programming]], a codestrate’s code, style, and data are stored in the document itself, which is implemented with [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]]. System code creates CodeMirror editors for those elements at runtime and mirrors changes to the invisible DOM `<style>` (etc) elements. Unlike a [[zFayZce5hFs4k8Ya699XnmP:::Computational notebook]], the interface of the “parent” environment can be reprogrammed, and it can be used to develop stateful, stand-alone applications."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zShC1oMTArnLEecxg7NpAkc",
+    "zFayZce5hFs4k8Ya699XnmP"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

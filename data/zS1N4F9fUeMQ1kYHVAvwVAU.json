@@ -1,0 +1,57 @@
+{
+  "slug": "zS1N4F9fUeMQ1kYHVAvwVAU",
+  "title": "Performance plateaus often require a change in approach to surmount",
+  "contentMarkdown": "# Performance plateaus often require a change in approach to surmount\n\n[[z9uHnUB5sQeGcEmmmqEGqBV:::Purposeful practice, after Ericsson and Pool]] requires that you’re always pushing your comfort zone. By honing a given set of practices, it’s often possible to perform incrementally better, but returns usually diminish. At that point, “generally the solution is not ‘try harder’ but rather ‘try differently’” (Ericsson & Pool, 2016, p. 19). (Compare to [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]])\n\nConsequently: [[zXDPKHgmQSdevyW1N2iiaSy:::Practice efficacy is highly sensitive to method design]].\n\nCoaches can help here, since they’re generally familiar with the barriers you might encounter, and what alternative approaches might help.\n\nNicely summarized by “What got you here won’t get you there.” (Marshall Goldsmith).\n\nEmpirical examples:\n\n*   In a series of experiments on [[z3zo16mx2Dp3PB4J1ty1DGy:::Span of working memory]], Chase and Ericsson report that their subject was stuck at a plateau until he replaced his initial strategy of rehearsal with a mnemonic technique (1981, p. 146–147).\n\nRelated: [[zEd3Kv6pV5PF7hEJZT4khP:::Powerful innovations often focus on creating new paradigms, not solving problems of the current context]]\n\n---\n\n## References\n\nChase, W. G., & Ericsson, A. (1981). Skilled memory. In A. Ericsson (Ed.), Cognitive skills and their acquisition (pp. 141–189). Erlbaum. <https://apps.dtic.mil/dtic/tr/fulltext/u2/a114635.pdf>\n\nEricsson, A., & Pool, R. (2016). *Peak: Secrets from the New Science of Expertise* (1 edition). Eamon Dolan/Houghton Mifflin Harcourt. [[zEwJDpZiu1YQoXYznxioznL:::Peak - Ericsson and Pool]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Peak - Ericsson and Pool",
+      "linkingNoteSlug": "zEwJDpZiu1YQoXYznxioznL",
+      "contextBlocks": [
+        "[[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Purposeful practice, after Ericsson and Pool",
+      "linkingNoteSlug": "z9uHnUB5sQeGcEmmmqEGqBV",
+      "contextBlocks": [
+        "Because you’re always pushing yourself in this type of practice, success requires intense focus. You’ll also have to contend with the problems described in [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Naive approaches to practice rapidly plateau",
+      "linkingNoteSlug": "zALB77pBFKPZae7f5kD3ro1",
+      "contextBlocks": [
+        "If you want to pick up a new skill, like sketching, you might read some books, take a few lessons, then repeat the basic procedures you’ve seen until they’re comfortable. This approach often plateaus rapidly once you reach a basic level of automaticity. Ericsson and Pool (2016) call this “{naive practice}”: a student {performs an action repeatedly}, expecting that {repetition alone} will {improve performance} (p. 14), contra [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]. [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. [☉](orbit://task/nRE5Qj5WUhK9L4YQLW-Q9A)"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "People generally develop skills to a plateau and then stop",
+      "linkingNoteSlug": "zDV9WUPTpX5MbZb4UJEwXr1",
+      "contextBlocks": [
+        "This happens because [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. Once that plateau is reached, it takes renewed effort to keep making progress: [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. At that point, the extra effort may not be worth it, or it might not be clear how to improve. Or the possibility of improvement may not be *salient:* [[zQeW31KRF1tk2zCPPGWc7UD:::Salience of improvement drives skill development]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Practice efficacy is highly sensitive to method design",
+      "linkingNoteSlug": "zXDPKHgmQSdevyW1N2iiaSy",
+      "contextBlocks": [
+        "Naive practice methods are limited in scope: [[zALB77pBFKPZae7f5kD3ro1:::Naive approaches to practice rapidly plateau]]. But it’s not as simple as replacing naive methods with better methods because [[zS1N4F9fUeMQ1kYHVAvwVAU:::Performance plateaus often require a change in approach to surmount]]. One’s practice methods must evolve with one’s performance because [[zV6BU6otjQF7BPeJkskyoaT:::Skill development requires challenging homeostasis]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z9uHnUB5sQeGcEmmmqEGqBV",
+    "zALB77pBFKPZae7f5kD3ro1",
+    "zXDPKHgmQSdevyW1N2iiaSy",
+    "z3zo16mx2Dp3PB4J1ty1DGy",
+    "zEd3Kv6pV5PF7hEJZT4khP",
+    "zEwJDpZiu1YQoXYznxioznL"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

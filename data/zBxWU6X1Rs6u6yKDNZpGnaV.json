@@ -1,0 +1,18 @@
+{
+  "slug": "zBxWU6X1Rs6u6yKDNZpGnaV",
+  "title": "Sleep regulation",
+  "contentMarkdown": "# Sleep regulation\n\nSleep regulation is thought to be driven by two processes: a {homeostatic} mechanism (“Process {S}”) which {increases sleep pressure with time awake}, and a {circadian} mechanism (“Process {C}”) which {varies with the body’s circadian rhythm}. [☉](orbit://task/2cVhZVWQU2SstxEMiSLlJQ)\n\n---\n\n## References\n\nBorbély, A. A. (1982). A two process model of sleep regulation. *Human Neurobiology*, *1*(3), 195–204.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Sleep maintenance insomnia",
+      "linkingNoteSlug": "zMb9oaTUF8PHnyvZVN5bE5L",
+      "contextBlocks": [
+        "See [[zBxWU6X1Rs6u6yKDNZpGnaV:::Sleep regulation]] for discussion of mechanisms."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "z2HXEg3hVrvWJg3a7mCph9P",
+  "title": "Podcast discussions are rarely expert-level",
+  "contentMarkdown": "# Podcast discussions are rarely expert-level\n\nLikely because [[z2j1371wLMTmSegvpEUp6gW:::Podcast]] presenters usually want to reach a wide audience, they typically facilitate conversations at a shallow level, relative to natural conversation between experts. That’s a shame: many intelligent outsiders to a field would enjoy deeper discussions. And the practice of constantly keeping the listener’s understanding in mind often makes the conversation feel performative.\n\nSome good counter-examples: Peter Attia when discussing longevity with peers on “The Drive”; Eric Weinstein more recently (e.g. with Garrett Lisi) on “The Portal”; Tyler Cowen with fellow economists on “Conversations with Tyler.”\n\nIt seems that there’s a valuable opportunity to produce podcasts which represent authentic technical conversation between intelligent experts.\n\n---\n\n## References\n\nConversation with Patrick Collison and Michael Nielsen, 2019-12-24\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Podcast discussions are usually performative",
+      "linkingNoteSlug": "zLmvkPgyU7keiTy7v8weJ3D",
+      "contextBlocks": [
+        "All this leads to anodyne and somewhat cynical discussions. It’s part of why [[z2HXEg3hVrvWJg3a7mCph9P:::Podcast discussions are rarely expert-level]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Podcasts offer unusually high return on effort",
+      "linkingNoteSlug": "zYQo6dhaLvhJ6aHJ9StXbnu",
+      "contextBlocks": [
+        "The ideas presented won’t be nearly as polished or clear as in the other mediums, and [[z2HXEg3hVrvWJg3a7mCph9P:::Podcast discussions are rarely expert-level]], so it’s a terrible format for canonical presentation of ideas. But it’s a decent format for “thinking out loud.” The public gets to hear ideas that might not appear “in print” for years, because they’re still being edited. In other cases, the public gets to hear thoughts from speakers who almost never write publicly."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z2j1371wLMTmSegvpEUp6gW"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

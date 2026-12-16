@@ -1,0 +1,20 @@
+{
+  "slug": "zW3GsmddgTQoGsjwbabRWxC",
+  "title": "Harberger taxation",
+  "contentMarkdown": "# Harberger taxation\n\nNamed after economist Arnold Harberger, Harberger taxation introduces a scheme in which the owner of a good pays a continuous tax based on the self-assessed value of that good, and at any time, someone else can buy the good from the owner at the taxed price.\n\nIf the owner tries to lower their tax burden by publicly undervaluing the asset relative to their true value, they risk losing the asset to another buyer. Posner and [[zDBZFsgnPcSSJpiuMxWp4Nh:::Glen Weyl]] point out that the scheme dampens monopoly power over property because an owner who tries to “hold out” for a high sale price must pay taxes on the high price while they wait.\n\nThe downside of this model is that owners have less incentive to invest in their property to increase its value. Imagine that you buy a house where you intend to reside indefinitely, and you remodel the kitchen, increasing its effective worth by $50k. Now you have to pay taxes on that marginal $50k indefinitely, even though you don’t intend to sell.\n\nThe rate of the tax moderates the balance between “allocative efficiency” (i.e. buyers can purchase a good when they value it more than a seller) and “investment efficiency” (i.e. increases in values to both buyer and seller are captured by seller).\n\n---\n\nQ. What is investment efficency?\nA. A seller captures the increases in value to an asset (as agreed upon by both seller and buyer) [☉](orbit://task/H0pOAexqXD2j2dfdoZ29dg)\n\nQ. What is allocation efficiency?\nA. A buyer can purchase a good when they value it more than a seller. [☉](orbit://task/MXn13Q6SUA-KmxRVrytjSg)\n\nQ. Why does high Harberger taxation discourage investment in property?\nA. A seller pays taxes on improvements they make to the property, lowering investment efficiency. [☉](orbit://task/DhOHpbeTW3uvkDmzG-qEyw)\n\nQ. Why do traditional property markets discourage allocation efficiency?\nA. Sellers have asymmetric power, can cheaply “hold out” for high prices from buyers. [☉](orbit://task/LtkOLkktVmucGhvkCpI-bg)\n\nQ. In Harberger taxation, where does the price basis for the tax come from?\nA. Self-assessed by seller, a price at which they’d agree to sell the good [☉](orbit://task/khkbFEGOUNOHAMmUW7pTyg)\n\n## References\n\nPosner, E. A., & Weyl, E. G. (2017). Property Is Only Another Name for Monopoly. Journal of Legal Analysis, 9(1), 51–123. <https://doi.org/10.1093/jla/lax001>\n\nPosner, E. A., & Weyl, E. G. (2018). *Radical Markets: Uprooting Capitalism and Democracy for a Just Society*. Princeton University Press.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Patronage through Harberger taxation can create a profit incentive",
+      "linkingNoteSlug": "zWZ5kb3u4G1pJGagN6AiX94",
+      "contextBlocks": [
+        "This system, proposed by Simon de la Rouviere, proposes incentivizing patronage through collectibles which can accrue social and financial capital. In this model, projects seeking patrons would issue a limited number of collectible tokens. Holders of these tokens would provide ongoing funding for the project through [[zW3GsmddgTQoGsjwbabRWxC:::Harberger taxation]]. If the tokens become more valuable—for instance because the project becomes higher-profile—they could earn a profit by selling their token to another buyer."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zDBZFsgnPcSSJpiuMxWp4Nh"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "zGFzEc1FNp3AtmS6sXq1XAT",
+  "title": "Programming by demonstration",
+  "contentMarkdown": "# Programming by demonstration\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Magic Ink - Bret Victor",
+      "linkingNoteSlug": "zUqAvUFxK4kFUddB3NhLmiC",
+      "contextBlocks": [
+        "Bret suggests an analogue to [[zGFzEc1FNp3AtmS6sXq1XAT:::Programming by demonstration]] which, by focusing on dynamic information graphics rather than stateful processes, dodges some of the problems of that field."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

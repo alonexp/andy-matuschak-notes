@@ -1,0 +1,28 @@
+{
+  "slug": "zYDaEHgMh5jBEwnvSF8bE2q",
+  "title": "Fok et al. - 2024 - Qlarify",
+  "contentMarkdown": "# Fok et al. - 2024 - Qlarify\n\n```yaml\nreferenceArchiveUUID: \"1716bf20-4cb9-4b13-a99a-d7d2201a281b\"\nfullTitle: \"Qlarify: Recursively Expandable Abstracts for Dynamic Information Retrieval over Scientific Papers\"\nauthors: [\"Raymond Fok\",\"Joseph Chee Chang\",\"Tal August\",\"Amy X. Zhang\",\"Daniel S. Weld\"]\n```\n\n<https://doi.org/10.1145/3654777.3676397>\n<https://www.youtube.com/watch?v=O2vkBa0OJ6E>\n\nAn elaborated targeted [[zPLUdgxrXo5z24ccuyz8YQ4:::Stretchtext]] implementation, focused on abstracts of research papers. Users can select text in an abstract, then recursively expand it by asking for a definition, an expansion, or just an answer to a question. Expansions include links to source locations in the paper, enabling readers to dig in for more.\n\n![](BearImages/FCCCB3AC-F0AA-458F-B50A-247D4649A47E/image.png)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Augmented reading",
+      "linkingNoteSlug": "z8DRL5y5vMuXA98uro9KeZ3",
+      "contextBlocks": [
+        "[[zYDaEHgMh5jBEwnvSF8bE2q:::Fok et al. - 2024 - Qlarify]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Skillful reading is often non-linear",
+      "linkingNoteSlug": "zGyuqjqaSGWzT9ndJJVxiaw",
+      "contextBlocks": [
+        "[[zYDaEHgMh5jBEwnvSF8bE2q:::Fok et al. - 2024 - Qlarify]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPLUdgxrXo5z24ccuyz8YQ4"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

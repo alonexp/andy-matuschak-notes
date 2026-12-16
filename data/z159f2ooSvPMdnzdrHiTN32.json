@@ -1,0 +1,26 @@
+{
+  "slug": "z159f2ooSvPMdnzdrHiTN32",
+  "title": "Palladium Magazine",
+  "contentMarkdown": "# Palladium Magazine\n\n“Palladium Magazine is a non-partisan publication that explores the future of governance and society.”\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Quit Your Job - Wolf Tivy",
+      "linkingNoteSlug": "z5beUfpCZpi6fibB4vFfhzF",
+      "contextBlocks": [
+        "By [[zFdjHeXg9d92bJd9hgPHaSP:::Wolf Tivy]], in [[z159f2ooSvPMdnzdrHiTN32:::Palladium Magazine]] <https://palladiummag.com/2022/01/06/quit-your-job/>"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Wolf Tivy",
+      "linkingNoteSlug": "zFdjHeXg9d92bJd9hgPHaSP",
+      "contextBlocks": [
+        "Co-founder, Editor-in-Chief of [[z159f2ooSvPMdnzdrHiTN32:::Palladium Magazine]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

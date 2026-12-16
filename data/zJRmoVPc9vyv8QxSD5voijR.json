@@ -1,0 +1,51 @@
+{
+  "slug": "zJRmoVPc9vyv8QxSD5voijR",
+  "title": "Networked note-writing software",
+  "contentMarkdown": "# Networked note-writing software\n\n[[zGKtrhpZ3hS8bw8UGL8hMTP:::Note-writing system]] emphasizing links between parts of different documents\n\n*   Block-level\n    *   graph-oriented (i.e. blocks are outliner nodes)\n    *   [[zXYQBEqc4T4YypNmPWwkn1y:::Roam Research]]\n    *   [[zvZiz35n9aN8RJSEoa4yE5:::RemNote]]\n    *   [[zL1spAm8YguH3xjcotd8CC9:::Logseq]]\n    *   [[zXq79C7aSnaoVv6riyVDqJM:::Athens Research]]\n    *   prose-oriented\n    *   [[zVJzGg7mUtvY8FH6AnZ2tqG:::Obsidian]]\n        *   transclusion and linking supported to individual paragraphs, heading sections\n        *   cannot edit transcluded content at transclusion sites\n*   Weak block-level support\n    *   [[zVyxT1GbaAHNcoyqHnhAoEU:::Dendron]] (no persistently visible block reference affordances, transclusions visible only in read-only preview pane)\n*   Page-level\n    *   [[zVYkBjLHq3AH6r2d5ydZktW:::NoteCards]]\n    *   Bear\n    *   [org-roam](https://www.orgroam.com)\n    *   [Foam](https://foambubble.github.io/foam/)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Note-writing system",
+      "linkingNoteSlug": "zGKtrhpZ3hS8bw8UGL8hMTP",
+      "contextBlocks": [
+        "[[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Obsidian",
+      "linkingNoteSlug": "zVJzGg7mUtvY8FH6AnZ2tqG",
+      "contextBlocks": [
+        "Highly extensible, closed-source [[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]] based on [[zT5ig6GJpSBmaYtS3rhSiWq:::Electron]]. "
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dendron",
+      "linkingNoteSlug": "zVyxT1GbaAHNcoyqHnhAoEU",
+      "contextBlocks": [
+        "VS Code-based [[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "NoteCards",
+      "linkingNoteSlug": "zVYkBjLHq3AH6r2d5ydZktW",
+      "contextBlocks": [
+        "[[zDJ7GjZDcsc6d33FBWJPxyc:::Xerox PARC]]-developed early [[zJRmoVPc9vyv8QxSD5voijR:::Networked note-writing software]]. Graph-based, with typed links and nodes."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zGKtrhpZ3hS8bw8UGL8hMTP",
+    "zXYQBEqc4T4YypNmPWwkn1y",
+    "zvZiz35n9aN8RJSEoa4yE5",
+    "zL1spAm8YguH3xjcotd8CC9",
+    "zXq79C7aSnaoVv6riyVDqJM",
+    "zVJzGg7mUtvY8FH6AnZ2tqG",
+    "zVyxT1GbaAHNcoyqHnhAoEU",
+    "zVYkBjLHq3AH6r2d5ydZktW"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

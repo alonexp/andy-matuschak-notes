@@ -1,0 +1,51 @@
+{
+  "slug": "z7RGGgVdDVHXkzJ6BVFKws8",
+  "title": "Mental states of deep software development and deep research thinking are mutually exclusive",
+  "contentMarkdown": "# Mental states of deep software development and deep research thinking are mutually exclusive\n\n[[z6JLcoBBGh7uKrgTiKLcPv2:::Insight through making]] in [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] requires developing new software interfaces which express domain theories, then studying those interfaces and their usage to improve your theories. In practice, it’s quite difficult to think deeply about theories while in the midst of a significant software development project. And it’s hard to build momentum on software development when spending much of one’s day in reflection and writing. Worse: [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]].\n\nIn March 2020, I wrote a list of research questions for the [[zKPv6qkSErdRGqyryvgS2wS:::Mnemonic medium]], then embarked on building [[zDRdgSZguFsSj49gtbf1dJg:::Orbit]]. Writing now in October 2020, I’ve not made any meaningful progress on any of those research questions. At some point I’ll need to execute a “hard switch” back to thinking about those questions again, at which point it’ll be difficult for me to take on any significant new features for Orbit.\n\nI struggled with a similar challenge in June and July of 2019 while designing and implementing the [[zNVVrcxnkjk7pCabiBvaic1:::Quantum Country]] user journey project. Then in December 2019 and early 2020 when working on theory with Michael, I little no progress on the medium.\n\nThis is one more reason why it might make more sense to collaborate: [[zG1S2XhBhJa7PWeSkKna2Y2:::Deep collaborations between tool-makers and tool-users may support insight through making]].\n\nA related issue: [[zPgc12cKuwjrRzEnbr2a8uK:::Focused software development work is self-abnegating]].\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Deep collaborations between tool-makers and tool-users may support insight through making",
+      "linkingNoteSlug": "zG1S2XhBhJa7PWeSkKna2Y2",
+      "contextBlocks": [
+        "This approach also allows each person to remain focused and avoid switching costs: [[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Switching costs are high between software development and research thinking",
+      "linkingNoteSlug": "zD2oDSCgLEyM4xDhjRLXtuH",
+      "contextBlocks": [
+        "[[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]]. Worse: at least in my experience, it’s quite costly to switch between those two mental states. I’ve not had much success dividing up my days or even my weeks into “building” and “thinking” times. This makes bricolage particularly difficult, contra [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Focused software development work is self-abnegating",
+      "linkingNoteSlug": "zPgc12cKuwjrRzEnbr2a8uK",
+      "contextBlocks": [
+        "When I’m deep in software development, reaching flow on a daily basis, my mind narrows to a kind of tunnel-vision, totally fixated on the software systems and their problems. This is a classic problem in design (Cooper, 2004): engineers typically make bad designers because they focus on their software and its edge cases, rather than the actual human problem to be solved. It’s also practically troubling for research ([[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]]). But I find this effect increasingly unpleasant on a personal level. When I’m in this state, I feel my sense of self shrinking. I become unreflective. Creative thoughts cease to arise. I find writing difficult. And so on."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Tools for thought collaboration seems to prefer either part-time contractor help, or deep full-time partners, with a big chasm between",
+      "linkingNoteSlug": "zCPXepV6zuoDDGosHBY62ai",
+      "contextBlocks": [
+        "A key problem for developing [[z88M2wwQ8FggV7p8Wu1b8LG:::Tools for thought]] is that [[z7RGGgVdDVHXkzJ6BVFKws8:::Mental states of deep software development and deep research thinking are mutually exclusive]], and [[zD2oDSCgLEyM4xDhjRLXtuH:::Switching costs are high between software development and research thinking]]. A natural response is to hire help—designers, engineers, project managers, etc. But a challenge I’ve noticed here is that because [[zT2CnA38ERsCY2NKGw2thSL:::Insight through making prefers bricolage to big design up front]], it’s very difficult to externalize a long runway of legible work which can be accomplished by a typical contractor or intern. Most of the time I can only see a short distance ahead of myself. I’m sure I could get better at looking around corners, but I suspect there’s some immutable component of this too."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z6JLcoBBGh7uKrgTiKLcPv2",
+    "z88M2wwQ8FggV7p8Wu1b8LG",
+    "zD2oDSCgLEyM4xDhjRLXtuH",
+    "zKPv6qkSErdRGqyryvgS2wS",
+    "zDRdgSZguFsSj49gtbf1dJg",
+    "zNVVrcxnkjk7pCabiBvaic1",
+    "zG1S2XhBhJa7PWeSkKna2Y2",
+    "zPgc12cKuwjrRzEnbr2a8uK"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

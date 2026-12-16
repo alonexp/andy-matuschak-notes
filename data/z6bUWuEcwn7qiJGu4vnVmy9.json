@@ -1,0 +1,18 @@
+{
+  "slug": "z6bUWuEcwn7qiJGu4vnVmy9",
+  "title": "Bush, V. (1945, July). As We May Think. Atlantic Monthly, 176, 101–108.",
+  "contentMarkdown": "# Bush, V. (1945, July). As We May Think. Atlantic Monthly, 176, 101–108.\n\nThe prescient origin of many ideas in personal computing.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Federated wiki",
+      "linkingNoteSlug": "z6sssnA9A7qUseuWxeoxeoL",
+      "contextBlocks": [
+        "One central idea in [[z6bUWuEcwn7qiJGu4vnVmy9:::Bush, V. (1945, July). As We May Think. Atlantic Monthly, 176, 101–108.]] is that readers may create links between documents in the system (both theirs and others’). These links are stored separately from the documents themselves, in a special area at the bottom of the microfilm. The WWW does not have this property: only the author of a web page can add links to it."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

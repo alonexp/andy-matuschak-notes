@@ -1,0 +1,31 @@
+{
+  "slug": "z4iLYNrW4FT34UpFsPZtR9h",
+  "title": "Walter Kintsch",
+  "contentMarkdown": "# Walter Kintsch\n\nCognitive psychologist known for theories of comprehension (including [[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]]) and learning.\n\n*   [[zES5WRczfGgXptmM9tSCwvy:::Comprehension - Kintsch]]\n*   [[zBHPw9pNzXjh84EutqH25o1:::Kintsch - 1994 - Text comprehension, memory, and learning]]\n*   [[zVK5wwaPssqH5ZoRV2zxYgE:::Wade-Stein & Kintsch - 2004 - Summary Street]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Kintsch - 1994 - Text comprehension, memory, and learning",
+      "linkingNoteSlug": "zBHPw9pNzXjh84EutqH25o1",
+      "contextBlocks": [
+        "Excellent classic review paper from [[z4iLYNrW4FT34UpFsPZtR9h:::Walter Kintsch]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Construction-integration model",
+      "linkingNoteSlug": "zHTLU2rAxAo8i1xBGVQPPcr",
+      "contextBlocks": [
+        "([[z4iLYNrW4FT34UpFsPZtR9h:::Walter Kintsch]]’s model of [[zMybAxZcdkJHKSATuSZbEhz:::Reading comprehension]] (and comprehension somewhat more broadly)."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zMybAxZcdkJHKSATuSZbEhz",
+    "zES5WRczfGgXptmM9tSCwvy",
+    "zBHPw9pNzXjh84EutqH25o1",
+    "zVK5wwaPssqH5ZoRV2zxYgE"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

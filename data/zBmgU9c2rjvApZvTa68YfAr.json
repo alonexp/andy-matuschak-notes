@@ -1,0 +1,47 @@
+{
+  "slug": "zBmgU9c2rjvApZvTa68YfAr",
+  "title": "Dot",
+  "contentMarkdown": "# Dot\n\nProject by new.computer from [[zCda2HasLdjEuRSNTpmjxCt:::Jason Yuan]] and Sam Whitmore, an entrant into [[zWspAdjzQPvuYKtQ6zPnKRp:::AI-centric personal computing paradigm]]. Mostly an elaborated virtual assistant, an augmented ChatGPT.\n\n## Core elements\n\nRelative to ChatGPT, Dot adds:\n\n*   “Memory”: supplies context for conversation through information from previous conversations, presumably through [[z3ch6F4sqmJbBnqHRScEGNr:::Retrieval-augmented generation]].\n    *   This appears to include both explicit and implicit elements. For instance, the marketing material suggests that you could snap a photo of a recipe, and ask Dot to remember it; the recipe would be represented as a “recipe card” with structured data. But also, you can just mention your interests in conversation, and it’ll pick up on those and reference them later.\n    *   [[Taylor Rogalski]] points out ([[2023-11-10]]) that one significant element of Dot’s explicit memory design is that it gives consistent identity and consistent representation to information—it’s not all just fuzzy text; that recipe lives on a “card” and that “card” is used to represent it when it appears later.\n    *   The system is designed to overtly use these memories to help you make connections. “Dot can recall moments from the past in surprising & serendipitous ways, tying it with the present to give old memories renewed life.” (see also [[z9hscgkG2TeqgUtu3vAEW3U:::Spaced everything]])\n*   System context: Dot also augments generation with context from information available on your device, like your location, your calendar, etc.\n*   Inline ad-hoc UI types: besides plain messages, the conversation stream can include cards containing context-appropriate interfaces, like task lists, quizzes, or collages.\n*   Proactivity: Dot acts as something like a lightweight coach; it can send you messages from time to time with suggestions or questions about advancing your interests.\n*   Automation: you can ask Dot to send messages to accomplish particular tasks at particular times (like walk you through a weekly review)\n*   Personality: relative to standard ChatGPT, Dot has been groomed with an opinionated conversational “voice” and personality. It’s trying to be friendly, approachable, coach-like, and attuned to emotional vibe.\n*   And, of course, this being Jason, it’s executed at a much higher level of aesthetic craft than ChatGPT.\n\n## Impressions\n\n*   The emphasis on memory strikes me as the right one. The logical conclusion of the conversational assistant modality seems surely to be an assistant which has panoptic information about you and your life. Probably we’ll end up letting these agents see everything we see, [[zQsnvaENsU2B53Ag8gDCLyb:::Rewind]]-style.\n*   I find myself most excited about and interested in what it means for a system like this to be *proactive*. Can we actually give it enough context that it can intercede in big, meaningful ways, helping me identify and live by my values? Or is its potential more mundane—helping me maintain my calendar, etc? There are some crucial signal-to-noise design issues here, too: after a handful of weak suggestions, I imagine I’d rapidly start ignoring proactive messages.\n*   The aesthetic execution is a joy, as is typical for Jason. Just lovely work. And a very sensitive voice in the copy, too: contrast the emotional, human beats of Mei’s story to the technocentric emphasis of most AI marketing.\n*   I’m worried that there isn’t enough differentiation here to be defensible vs. [[zWBf9to9Ye3jBWqybfU1Q5w:::OpenAI]]. I think it’s pretty likely that they’ll launch memory-like features in the coming months; and the ChatGPT app is in a strong position to provide the same system context that Dot can provide. And it seems pretty likely that they’ll do some of the rest of it, too. I wouldn’t want to be in these founders’ shoes.\n    *   Dot’s marketing materials emphasize the way that conversation becomes personalized. I’m a bit skeptical of the specialness of these claims: ChatGPT already aggressively matches your tone and picks up on your interests and background when provided. If you ask it to do this explicitly (e.g. in Custom Instructions), it does so to almost a sycophantic degree. The devil’s in the details, maybe, but I’m not sure what Dot is doing differently here.\n\nSee also [[zA168aoKhaJgTHukw9SbF7n:::Humane]].\n\n## References\n\n<https://new.computer/>\n\n[Meet Dot, an AI companion designed by an Apple alum, here to help you live your best life](https://www.fastcompany.com/90975882/meet-dot-an-ai-companion-designed-by-an-apple-alum-here-to-help-you-live-your-best-life)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "AI-centric personal computing paradigm",
+      "linkingNoteSlug": "zWspAdjzQPvuYKtQ6zPnKRp",
+      "contextBlocks": [
+        "[[zBmgU9c2rjvApZvTa68YfAr:::Dot]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Humane",
+      "linkingNoteSlug": "zA168aoKhaJgTHukw9SbF7n",
+      "contextBlocks": [
+        "This same logic is what makes [[zBmgU9c2rjvApZvTa68YfAr:::Dot]] interesting to me.",
+        "The main problem with the AirPod and Apple Watch combination is that they’re made by Apple, and Apple isn’t presently participating in frontier language model applications. Apple strikes me as exceedingly unlikely to partner with OpenAI, given its privacy stance. I expect that Apple will [continue to lose in competition](https://arstechnica.com/gadgets/2022/05/remote-work-conflict-continues-at-apple-with-at-least-one-prominent-staff-departure/) for top-tier ML talent. Maybe they can replicate something like GPT-4 with their internal teams, but given that [[Anthropic]] and Google haven’t managed to do so after eight months, I expect this will take some time. Meanwhile, Apple won’t let third-party apps like [[zBmgU9c2rjvApZvTa68YfAr:::Dot]] have enough access to the hardware to create interactions which have as little friction as the Ai Pin’s.",
+        "I’m honestly quite shocked by the contrast between [Humane’s 10 minute marketing video](https://player.vimeo.com/video/882968794) and [[zBmgU9c2rjvApZvTa68YfAr:::Dot]]’s marketing story. Humane’s is quite technology-centric, thing-centric. The first sentences? “It’s a standalone device and software platform build from the ground up for AI. It comes in three colorways… There’s two pieces, a computer and a battery booster. Now, the battery booster powers a small battery inside the main computer… This is a perpetual power system… Built right in, our own Humane network, connected by T-Mobile… It runs a Qualcomm Snapdragon chip set…” What?!",
+        "Tell me stories! Tell me about how this helps me live a better life!Contrast to [[zBmgU9c2rjvApZvTa68YfAr:::Dot]]’s warm and human story of Mei and her journey. And gosh: the delivery is bafflingly low-affect, low-energy. Imran, friend, are you OK? And why are we looking at this device in your extremely cold and sterile lab, rather than out in the world—the one it’s supposed to help us remain connected with? I’m a fan of Humane’s ideas, and of Imran and Bethany and Ken, but I can’t fathom why they made their headline introductory video this way, or why they thought this was an attractive way to present all their hard work."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Jason Yuan",
+      "linkingNoteSlug": "zCda2HasLdjEuRSNTpmjxCt",
+      "contextBlocks": [
+        "[[zBmgU9c2rjvApZvTa68YfAr:::Dot]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zCda2HasLdjEuRSNTpmjxCt",
+    "zWspAdjzQPvuYKtQ6zPnKRp",
+    "z3ch6F4sqmJbBnqHRScEGNr",
+    "Taylor Rogalski",
+    "2023-11-10",
+    "z9hscgkG2TeqgUtu3vAEW3U",
+    "zQsnvaENsU2B53Ag8gDCLyb",
+    "zWBf9to9Ye3jBWqybfU1Q5w",
+    "zA168aoKhaJgTHukw9SbF7n"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

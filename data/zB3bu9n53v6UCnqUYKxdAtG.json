@@ -1,0 +1,52 @@
+{
+  "slug": "zB3bu9n53v6UCnqUYKxdAtG",
+  "title": "Educational games try to teach through enacted experiences",
+  "contentMarkdown": "# Educational games try to teach through enacted experiences\n\nConceptually, the core mechanism [[zPf3vk65fBYtn5iTWj3PTEE:::Educational game]] designers try to use is [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. They try to design game activities such that natural participation in the game environment produces an experience of *understanding.* At least instinctually, the underlying motivation for this circuitous approach to instructional design here is that [[zJxSaJaCeXZsY7pH2Q6t89t:::Enacted experiences can create intense personal connection to authored targets]]. In other words, they hope to “Make kids love learning!”\n\nMost games deploy this mechanism ([[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]]), but outside the educational game genre, [[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]].\n\nThe experiences in educational games rarely feel enacted. The “teacher’s” hand is usually too heavy; players feel like helpless rats in someone else’s maze. [[zXEtC5KNkZ3kERSyyuJ9sy1:::Enacted experiences require participant-situated cause and effect]].\n\nEven when the experiences do feel enacted (e.g. maybe in *Oregon Trail*), they don’t meaningfully succeed in enabling players: [[zUVBJdPc4kBud5fsLmPFpbw:::Educational games are a doomed approach to creating enabling environments]]. But they may build enthusiasm for a domain or begin to instill its values—weak forms of [[zKubRcJXKjiCDPsPgJWckkP:::Enacted experiences can bootstrap active participation in enabling environments]].\n\n[[zHZJPK2nrvAzRstzA6XdmoG:::Anchored instruction]] was a 90’s-era attempt at many of the same goals via videodisc.\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Games effectively develop players’ skills",
+      "linkingNoteSlug": "z9VDvQzzC4JD4DBWMVaVGjk",
+      "contextBlocks": [
+        "See also [[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "The Primer is an enormous enacted experience",
+      "linkingNoteSlug": "zY9FkPizEf7uncVi5NdWyMc",
+      "contextBlocks": [
+        "[[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]], and indeed, [[zR6yKT7q1nZfQwYFy5Y3kqT:::The Primer is fundamentally an educational game]]. But the Primer is much more ambitious in its use of enacted experiences than any existing educational game."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Educational game",
+      "linkingNoteSlug": "zPf3vk65fBYtn5iTWj3PTEE",
+      "contextBlocks": [
+        "An educational game is an authored experience which attempts to convey knowledge or values in a [[zRWEWHx4cQyqQWRh26gp7ad:::Participatory environment]], often motivating through emotional and aesthetic drives rather than explicit learning goals. The core design mechanism: [[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "[[zB3bu9n53v6UCnqUYKxdAtG:::Educational games try to teach through enacted experiences]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zPf3vk65fBYtn5iTWj3PTEE",
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "zJxSaJaCeXZsY7pH2Q6t89t",
+    "z9VDvQzzC4JD4DBWMVaVGjk",
+    "zKt9wffdgJVT97ca4roAUWD",
+    "zXEtC5KNkZ3kERSyyuJ9sy1",
+    "zUVBJdPc4kBud5fsLmPFpbw",
+    "zKubRcJXKjiCDPsPgJWckkP",
+    "zHZJPK2nrvAzRstzA6XdmoG"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "zFS2bUsK1vzv1M7cYcMFdCV",
+  "title": "What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?",
+  "contentMarkdown": "# What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?\n\nHow far can you break down the wall between the [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]] and professional practice? ([[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]])\n\nShenzhen I/O is essentially a series of programming puzzles. It takes place in an artificial development environment, created for the purposes of the game. Could you instead situate those same interactions and lessons inside a professional IDE?\n\nWould the intrinsically meaningful purpose for the interactions remain puzzle-based? Or would this be an opportunity to motivate those interactions by the user’s actual problems, more akin to [[z9MxCsvv8DcHndqRECbxrRi:::Y Combinator]]? If so, would this become a more powerful opportunity because of [[zPMRGaKwPXyo4qaPdcXQA5Z:::Deep understanding requires (and is a result of) intense personal connection]]?\n\nFigma actually did this, on a small scale: [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]. See also [[zJedAWTfuuZ1M99y2us61LV:::Unity Microgames]]\n\nSome discussion on this in [[z611NYK3NCXzSWMbdZmuqXK:::Dynamic mediums usually lack an authored time dimension]].\n\n---\n\n## References\n\nConversation with Jonathan Blow, 2019-09-28\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Webstrates",
+      "linkingNoteSlug": "z6dYBNwwiFPkvUXRzhWGyQm",
+      "contextBlocks": [
+        "One notion: something like [[z6dYBNwwiFPkvUXRzhWGyQm:::Webstrates]] might enable outside-in authoring of something along the lines of [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]], both because it provides for the malleability of the “pro” environment and because it would provide the stability necessary to decorate it with a tutorial"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Executable books emphasize understanding pre-existing code, not writing new code",
+      "linkingNoteSlug": "z97uezJ67HAt9YG1NUCuP4g",
+      "contextBlocks": [
+        "Such a book would be more like [[zEYFLQ99qFwbSswAV6NaX9T:::The Incredible Machine]] than a Rube Goldberg picture book: it might present [[zLtDuZSmdcEoAMgWNcxho6Z:::Fine-grained task progressions as cognitive scaffolding]] and relevant information along the way. The reader’s doing the execution, but that execution is highly structured by the author: an [[z92TGMiBsnraf5KXxSTNkBJ:::Enacted experience]]. Related: [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]. A concrete example, in design: [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Figma’s copy and paste playground situates instructional media inside the context of use",
+      "linkingNoteSlug": "zQp36KQ3k8phqVba6ZMpNEm",
+      "contextBlocks": [
+        "A related concept I’ve been excited about: [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Dynamic mediums usually lack an authored time dimension",
+      "linkingNoteSlug": "z611NYK3NCXzSWMbdZmuqXK",
+      "contextBlocks": [
+        "It’s interesting to consider flipping that dynamic, just as video games center on the environment and present narrative as a transitory overlay. Instead of an article on programming with small embedded playground environments floating alongside the text, a programming environment with natural affordances for narrative. (e.g. [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]]) This might both resolve some of the narrative issues described above. More importantly, it makes serious use the primary consideration when designing the dynamic representation ([[zY3aLuvtsYS54QnymGKFGwg:::Powerful enabling environments focus on expert use]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Readers answer Execute Program’s prompts by executing a program",
+      "linkingNoteSlug": "z9DRugkwcBv7iLRACEnWVDL",
+      "contextBlocks": [
+        "A related, more ambitious conceit: [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Enabling environments, games, and the Primer",
+      "linkingNoteSlug": "zGSGS1UHDogPKtvZB5hdT2A",
+      "contextBlocks": [
+        "TODO [[zFS2bUsK1vzv1M7cYcMFdCV:::What might it mean to situate games like Shenzhen I/O inside pro environments like an IDE?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Unity Microgames",
+      "linkingNoteSlug": "zJedAWTfuuZ1M99y2us61LV",
+      "contextBlocks": [
+        "Tutorial projects included with [[zJNAXa6GNc9LadRYBSoyQRo:::Unity]], with built-in editor instructional affordances. Sort of an answer to [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "natto.dev",
+      "linkingNoteSlug": "zV7FCdkt8ZJiDiW9s7WipTj",
+      "contextBlocks": [
+        "Also contains a nicely executed in-medium tutorial, a la [[What might it mean to situate games like Shenzhen I\\/O inside pro environments like an IDE?]] or [[zQp36KQ3k8phqVba6ZMpNEm:::Figma’s copy and paste playground situates instructional media inside the context of use]]: [natto - a canvas for JavaScript](https://natto.dev/tutorial/tip-calculator)"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "z92TGMiBsnraf5KXxSTNkBJ",
+    "zY3aLuvtsYS54QnymGKFGwg",
+    "z9MxCsvv8DcHndqRECbxrRi",
+    "zPMRGaKwPXyo4qaPdcXQA5Z",
+    "zQp36KQ3k8phqVba6ZMpNEm",
+    "zJedAWTfuuZ1M99y2us61LV",
+    "z611NYK3NCXzSWMbdZmuqXK"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "zHfnJGF5Y8e6uMJ2AK3bUR",
+  "title": "What kind of memory support do proofs want?",
+  "contentMarkdown": "# What kind of memory support do proofs want?\n\nIf I’m studying a math textbook, and I want to avoid the problem of [[zL33c5cHy4bH7HvMcv2py9H:::People seem to forget most of what they read, and they mostly don’t notice]] by using a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]], it’s pretty clear how to do that for some details. For instance, in linear algebra, the text might introduce the concept of singularity and discuss some of its implications. I want to remember those details, and to be able to classify examples, and it’s easy to write prompts which achieve that. But how should I treat proofs discussed in the text?\n\nThe appropriate answer here seems to depend a lot on my stance towards the text, and my interest in this particular proof. Some things I might want:\n\n*   To remember the theorem itself\n*   To remember the theorem’s implications—why it’s interesting or useful\n*   To remember interesting details about the theorem itself: its domain, why it only applies to that domain, how it relates to other theorems, etc\n*   To remember the proof’s critical insight (see e.g. MN’s essay)\n*   To remember any interesting “moves” done in the proof\n*   To ensure I can reproduce the proof in its entirety in the future\n\nAnd if the proof is part of a problem set, rather than being discussed in the text ([[zJhkUm4qnimLAY38KdaMg2R:::Active learning insights need memory support too]]), I might want:\n\n*   To remember how I stumbled upon the key insights\n*   To remember what didn’t work and why\n*   If I failed to spot an important “move”, give me more different proofs in the future which require an analogous move, until I reliably notice when it applies\n\n## References\n\n*   [Studying myself studying linear algebra - Patreon letter, August 2023](https://www.patreon.com/posts/studying-myself-88583610?cid=116545797)\n*   [[zT8XEeFLdnpYheco8XxSicY:::Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen]]\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Mnemonic medium",
+      "linkingNoteSlug": "zKPv6qkSErdRGqyryvgS2wS",
+      "contextBlocks": [
+        "[[zHfnJGF5Y8e6uMJ2AK3bUR:::What kind of memory support do proofs want?]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Active learning insights need memory support too",
+      "linkingNoteSlug": "zJhkUm4qnimLAY38KdaMg2R",
+      "contextBlocks": [
+        "“tricks” used (e.g. [[zHfnJGF5Y8e6uMJ2AK3bUR:::What kind of memory support do proofs want?]])"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zL33c5cHy4bH7HvMcv2py9H",
+    "z2D1qPwddPktBjpNuwYFVva",
+    "zJhkUm4qnimLAY38KdaMg2R",
+    "zT8XEeFLdnpYheco8XxSicY"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

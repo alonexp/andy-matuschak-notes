@@ -1,0 +1,101 @@
+{
+  "slug": "zBk3AaWYp4spoTbc1f5aYvC",
+  "title": "Element interactivity",
+  "contentMarkdown": "# Element interactivity\n\nOriginated in [[zBjmQuuhR8d1WsimXGX7srF:::Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design]]. A central concept of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]].\n\nQ. What does [[John Sweller]] mean by “element interactivity”?\nA. “The extent to which the elements of a task can be meaningfully learned without having to learn the relations between other elements. Elements interact if they [must be] assimilated simultaneously. … Elements do not interact if they can be assimilated serially.” [☉](orbit://task/CGgIMNXlRymCyyZxu4QpQg)\n\n*   [[zACCVs7DZQCm7H4txDJD134:::van Gog et al. - 2015 - Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy]]\n*   [[zMjGz9ddgwjxadBRxQCnnWY:::van Gog & Sweller - 2015 - Not New, but Nearly Forgotten]]\n*   [[zR7pUgEqqBEPq2eZvMpRrHX:::Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect]]\n*   [[z2kL5dsbU6myECcr4Cn7ZGc:::Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials]]\n\nA whole issue in Ed Psy Rev about high element interactivity and the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]]: <https://link.springer.com/journal/10648/volumes-and-issues/27-2>\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Worked example effect",
+      "linkingNoteSlug": "zD8D8PPRBDEFk3JeM2vaWrn",
+      "contextBlocks": [
+        "Q. Relate the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]] to intrinsic, extrinsic, and germane [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Cognitive load theory",
+      "linkingNoteSlug": "zKPm7dRfoX7TPXR9KvBCAeM",
+      "contextBlocks": [
+        "Q. Two main factors which determine a task’s intrinsic cognitive load?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Complex ideas may be hard to learn in part because their components overflow working memory",
+      "linkingNoteSlug": "z7JRyqSwVbW2a8U44w2RkR6",
+      "contextBlocks": [
+        "Ideas typically build on other ideas. Some directly combine a few prior insights; others might be difficult to express without special notation or terminology. When an idea has few dependencies (low [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]), you can introduce them all, then immediately express the idea: green means go; red means go; a green or red stoplight pointing right means you can or can’t turn right."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog et al. - 2015 - Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy",
+      "linkingNoteSlug": "zACCVs7DZQCm7H4txDJD134",
+      "contextBlocks": [
+        "For high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material (modestly complex problem solving), the authors fail to find a [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and instead find a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]: restudying isomorphic worked examples leads to better results on final test performance. This holds both when the [[zXA8c6XtMLgRCGwJFGnZUvw:::Retrieval practice]] involves solving isomorphic/identical problems and also when it involves simply recalling the text of the example solution."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Memory augmentation may make it easier to learn complex topics by decreasing working memory load",
+      "linkingNoteSlug": "zS33ebqMsefTfnh8cwgHYFR",
+      "contextBlocks": [
+        "And in particular it suggests problems for topics with high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "van Gog & Sweller - 2015 - Not New, but Nearly Forgotten",
+      "linkingNoteSlug": "zMjGz9ddgwjxadBRxQCnnWY",
+      "contextBlocks": [
+        "Review article opening a special issue of the journal on the limitations of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] with high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] material. With [[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]].",
+        "The authors point out that almost all the literature about the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] has worked with quite low complexity material, even when testing with students in classrooms. But there are studies dating back to 1914 (Kühn) and 1917 (Gates) which show diminished or absent testing effects for material with higher [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]. ",
+        "Van Gog and Sweller conflate complexity of materials, the learning activity, and the assessment. K&A complain that [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] has no quantitative metric. As a result, K&A claim that VG&S mis-rated lots of prior experiments as having lower element interactivity than was appropriate."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Sweller - 1994 - Cognitive load theory, learning difficulty, and instructional design",
+      "linkingNoteSlug": "zBjmQuuhR8d1WsimXGX7srF",
+      "contextBlocks": [
+        "A task can be thought of as having *intrinsic* cognitive load—constant for a particular task, a basic component of the material; and *extraneous* cognitive load, which can be manipulated by instructional design. He suggests that intrinsic cognitive load is mostly a function of [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]—the extent to which components of the problem must be apprehended simultaneously in order for any of them to be learned. Foreign vocabulary learning has relatively low element interactivity. By contrast, complex algebra problems might have higher element interactivity: if you’re learning to solve (a + b)/c = d for a, you need to understand several steps in sequence. The intermediate steps may not be internalizable apart from the full sequence.",
+        "Q. Sweller conjectures that the primary determinant of intrinsic cognitive load is…?"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Chen et al. - 2018 - Undesirable difficulty effects in the learning of high-element interactivity materials",
+      "linkingNoteSlug": "z2kL5dsbU6myECcr4Cn7ZGc",
+      "contextBlocks": [
+        "Theoretical summary integrating recent studies demonstrating a failure of the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] and [[z26C6ing3sqiZMHRVFuT6xn:::Generation effect]] in situations where [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] is high. They extrapolate to suggest that [[zYB7kwEFRu8QALcbzbcoy9T:::Desirable difficulties, after Bjork]] in general may be undesirable when element interactivity is high, by reasoning in terms of [[zKPm7dRfoX7TPXR9KvBCAeM:::Cognitive load theory]] and working memory availability. This logic may also explain the [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Leahy et al. - 2015 - High Element Interactivity Information During Problem Solving may Lead to Failure to Obtain the Testing Effect",
+      "linkingNoteSlug": "zR7pUgEqqBEPq2eZvMpRrHX",
+      "contextBlocks": [
+        "[[zPgXrAJFwMCMLBTZiKaPtvD:::John Sweller]] and colleagues run three experiments intended to explore the hypothesis that the [[zTpJdbe6ub7uhBFLuHkFsrT:::Testing effect]] may not hold for high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]] tasks; students who study more worked examples may prevail (i.e. a [[zD8D8PPRBDEFk3JeM2vaWrn:::Worked example effect]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+      "linkingNoteSlug": "zNYimPwCAD9FtQV6DTLj377",
+      "contextBlocks": [
+        "The core of their arguments against constructivism are similar to those in [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]], but given their interest in [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], these authors understandably underscore their insistence that knowledge *can* be decomposed and decontextualized. Most things *don’t* have irreducibly high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]]."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zBjmQuuhR8d1WsimXGX7srF",
+    "zKPm7dRfoX7TPXR9KvBCAeM",
+    "zACCVs7DZQCm7H4txDJD134",
+    "zMjGz9ddgwjxadBRxQCnnWY",
+    "zR7pUgEqqBEPq2eZvMpRrHX",
+    "z2kL5dsbU6myECcr4Cn7ZGc",
+    "zTpJdbe6ub7uhBFLuHkFsrT"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

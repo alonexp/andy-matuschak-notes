@@ -1,0 +1,11 @@
+{
+  "slug": "zCM3diBBuCNDtu8TjYsHdD2",
+  "title": "Blot",
+  "contentMarkdown": "# Blot\n\nBlot is a blogging platform “with no interface”: it turns a folder on your hard drive into a blog. You put files into the folder, and Blot turns them into blog posts. The folder is sent to Blot via Dropbox or Git.\n\nThis is a very interesting design approach to escape some of the issues in [[z8SJfaDYKU4mtqkzdfDtM8V:::Cloud software architectures encourage user data siloing]]. It’s shortcutting TimBL’s Solid.\n\n\n\n\n",
+  "backlinkedNotes": [],
+  "linkedNoteSlugs": [
+    "z8SJfaDYKU4mtqkzdfDtM8V"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

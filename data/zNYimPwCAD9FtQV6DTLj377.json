@@ -1,0 +1,30 @@
+{
+  "slug": "zNYimPwCAD9FtQV6DTLj377",
+  "title": "Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education",
+  "contentMarkdown": "# Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education\n\n```yaml\nreferenceArchiveUUID: \"fb04dd92-50b2-4016-8894-47aed709129d\"\nfullTitle: \"Applications and Misapplications of Cognitive Psychology to Mathematics Education\"\nauthors: [\"John R Anderson\",\"Lynne M Reder\",\"Herbert A Simon\"]\n```\n\nCriticism by [[zFNsXgqNKRmNCM1J9FBeGFP:::John Anderson]], Reder, and [[z2khQEBddUwRBv2hXGqNzBq:::Herb Simon]] of [[zWceTLNTjH3DQ7iVpy38ocq:::Constructivism]] and [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]].\n\nThe situated learning section was adapted into [[zNwHYafJejVD1CBXNDSLqFS:::Anderson et al. - 1996 - Situated Learning and Education]].\n\nThe core of their arguments against constructivism are similar to those in [[zUiDqjKiS3udc3wcvcFbcpc:::Kirschner et al. - 2006 - Why Minimal Guidance During Instruction Does Not Work]], but given their interest in [[zBy91z6f7RW6wn8iagJyCqG:::Intelligent tutoring system]], these authors understandably underscore their insistence that knowledge *can* be decomposed and decontextualized. Most things *don’t* have irreducibly high [[zBk3AaWYp4spoTbc1f5aYvC:::Element interactivity]].\n\nLike Kirschner et al, these authors agree with the constructivist claim that learning *must* be active, but that doesn’t mean that guidance or structure should be minimal. Rather, we should focus on creating sequences of tasks which produce motivated, active learning. I think that a [[zL7XdosCZ9qeCSSCrhcYfwY:::Situated learning]] advocate would reply that this is an impossible task in general, because most knowledge mostly has meaning for people w.r.t. communities of practice.\n\nBut, of course: [[z9VDvQzzC4JD4DBWMVaVGjk:::Games effectively develop players’ skills]], and they do it in a way  which often does feel motivating, so long as instruction doesn’t become the main point ([[zKt9wffdgJVT97ca4roAUWD:::Skill development in games is subservient to other intrinsically meaningful purposes]]).\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Situated learning",
+      "linkingNoteSlug": "zL7XdosCZ9qeCSSCrhcYfwY",
+      "contextBlocks": [
+        "[[zNYimPwCAD9FtQV6DTLj377:::Anderson et al. - 1995 - Applications and Misapplications of Cognitive Psychology to Mathematics Education]]"
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zFNsXgqNKRmNCM1J9FBeGFP",
+    "z2khQEBddUwRBv2hXGqNzBq",
+    "zWceTLNTjH3DQ7iVpy38ocq",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "zNwHYafJejVD1CBXNDSLqFS",
+    "zUiDqjKiS3udc3wcvcFbcpc",
+    "zBy91z6f7RW6wn8iagJyCqG",
+    "zBk3AaWYp4spoTbc1f5aYvC",
+    "zL7XdosCZ9qeCSSCrhcYfwY",
+    "z9VDvQzzC4JD4DBWMVaVGjk",
+    "zKt9wffdgJVT97ca4roAUWD"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}

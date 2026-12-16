@@ -1,0 +1,173 @@
+{
+  "slug": "zNUaiGAXp21eorsER1Jm9yU",
+  "title": "Evergreen notes should be atomic",
+  "contentMarkdown": "# Evergreen notes should be atomic\n\nIt’s best to create notes which are only about one thing—but which, as much as possible, capture the entirety of that thing.\n\nThis way, it’s easier to form connections across topics and contexts. If your notes are too broad, you might not notice when you encounter some new idea about one of the notions contained within, and links to that note will be muddied. If your notes are too fragmented, you’ll also fragment your link network, which may make it harder to see certain connections. [[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]\n\nThere’s no clear litmus test or correct answer here—just a bunch of tradeoffs.\n\nThe notion is quite similar to the software engineering principle of *separation of concerns,* which suggests that modules should only be “about” one thing, so that they’re more easily reusable. But likewise, if you fragment modules too much, you’ll have a cohesion problem. In this way, [[zDh1yhNFQNxDEre12B4zd8k:::Evergreen note titles are like APIs]].\n\n---\n\n## References\n\n[Create Zettel from Reading Notes • Zettelkasten Method](https://zettelkasten.de/posts/create-zettel-from-reading-notes/)\n\n> The underlying principle I’d call the **principle of atomicity:** put things which belong together in a *Zettel*, but try to separate concerns from one another. For example, I might collect a list of assumptions in one *Zettel* which serves as an overview. like  [hard determinism](http://en.wikipedia.org/wiki/Hard_determinism) . A related argument and its conclusion will be kept in another *Zettel*.  [Moral responsibility under hard determinism](http://en.wikipedia.org/wiki/Moral_responsibility#Hard_determinism)  is a good example. I can re-use the arguments without buying into the assumptions because the arguments are of sufficiently general form. Atomicity fosters re-use which in turn multiplies the amount of connections in the network of *Zettels.*\n\nAn interesting attempt at this in philosophy: [Philosophy Dictionary of Arguments - Controversies in Philosophy, Science, Humanities](https://philosophy-science-humanities-controversies.com/index.php)\n\n\n\n\n",
+  "backlinkedNotes": [
+    {
+      "linkingNoteTitle": "Evergreen notes",
+      "linkingNoteSlug": "z5E5QawiXCMbtNtupvxeoEX",
+      "contextBlocks": [
+        "[[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes should be concept-oriented",
+      "linkingNoteSlug": "z2hQEhqWkdRLL9JUwfawZZx",
+      "contextBlocks": [
+        "The most straightforward way to take notes is to start a new note for each book, each project, or each research topic. Because each note covers many concepts, it can be hard to find what you’ve written when a concept comes up again later: you have to remember the name of each book or project which dealt with the topic (by contrast: [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note titles are like APIs",
+      "linkingNoteSlug": "zDh1yhNFQNxDEre12B4zd8k",
+      "contextBlocks": [
+        "Some effective note “API design” techniques: separation of concerns ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]), sharp titles ([[zLhoRUyjKU665EY16u4XXJy:::Prefer note titles with complete phrases to sharpen claims]]), and positive framings ([[z63PA5ATVi8oyhyLgeGvL3p:::Prefer positive note titles to promote systematic theory]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen note-writing helps insight accumulate",
+      "linkingNoteSlug": "z4EXkuLjdBrBZe7PVAGXc5a",
+      "contextBlocks": [
+        "By contrast, because [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], they’re small enough in scope that you can start and finish one note in well under half an hour (see [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]]). Yet each note you write represents an increment in your thinking about that specific idea, and each note enriches the broader network of links ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]). Because these are [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]], you now have a clear place to stand as you iterate on this specific idea."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Similarities and differences between evergreen note-writing and Zettelkasten",
+      "linkingNoteSlug": "zQvwwb95vzcHcpow3GWy5Wi",
+      "contextBlocks": [
+        "atomicity ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes permit smooth incremental progress in writing (“incremental writing”)",
+      "linkingNoteSlug": "zNqLdKMiTo9EHA9EWYGXs7b",
+      "contextBlocks": [
+        "Evergreen notes’ atomic size ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) and link structures ([[zF8xCU4BwXwbmSyp7tmff9i:::Evergreen notes should be densely linked]]) make it easy to stop and resume work. This helps us [[zFuk9QqspNYHAgvzZc33ZGH:::Close open loops]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Use notes to avoid preconceived conclusions",
+      "linkingNoteSlug": "z6H1QypHEq3vak9sV7XLdKx",
+      "contextBlocks": [
+        "When writing manuscripts, one often begins with a conclusion (or at least an angle) in mind, and then we write or do research with an eye to supporting that idea. If we’re not careful, those preconceptions will distort our thinking. But if we begin by writing [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], we can let the conclusions and topic *emerge* from our careful thinking."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Using spaced repetition systems to see through a piece of mathematics - Michael Nielsen",
+      "linkingNoteSlug": "zT8XEeFLdnpYheco8XxSicY",
+      "contextBlocks": [
+        "[[Michael Nielsen]] explores a method for deepening one’s understanding of a mathematical result, to the point that one becomes so familiar with the pieces that you can almost *see* the result directly. The method is expressed in terms of writing [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] prompts, but as he notes near the end of the piece, the SRS format isn’t really necessary to the process. It just provides some pressure to piece apart the ideas into fine-grained atoms. (Note-writing does something similar for me, at a coarser grain: [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) But the advantage of writing these pieces as SRS prompts, of course, is that one will remember the results."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Write notes for yourself by default, disregarding audience",
+      "linkingNoteSlug": "zXDPrYcxUSZbF5M8vM5Y1U9",
+      "contextBlocks": [
+        "More concretely, this manifests as a common failure mode for me when I’m writing notes as part of explicit preparation for some public writing. I’ll often try to do both jobs at once. That is, I might be writing atomic-style notes ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) but I try to write them *as if* they’re sections in a larger essay or work. Or even just: I try to write things with all the context and clear prose needed for an outsider to understand what I’m talking about. Then I often find that I can’t write anything at all! Better to write at a level where I can produce something, then use that to lever myself upward. ([[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]])"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "How to process reading annotations into evergreen notes",
+      "linkingNoteSlug": "zEr7kCcH6zUUroDJBwDj2n5",
+      "contextBlocks": [
+        "Are there multiple big ideas? Write multiple broad notes to maintain [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Pocket memo pad to capture into writing inbox while out",
+      "linkingNoteSlug": "z2iksmfhifvy5a16Abv5MUW",
+      "contextBlocks": [
+        "Each idea gets its own tiny page. This helps me process them ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]): a good conversation might generate half a dozen memo pad pages, but each might require very different mental contexts to process."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes are a safe place to develop wild ideas",
+      "linkingNoteSlug": "zE92ANLEszr5pwoYatKzka8",
+      "contextBlocks": [
+        "Instead, nurture the wild idea and let it develop over time by incrementally writing [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] about small facets of the idea. Those notes have much tighter scope: they just have to describe one atomic concept ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], [[z2hQEhqWkdRLL9JUwfawZZx:::Evergreen notes should be concept-oriented]])."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Prefer note titles with complete phrases to sharpen claims",
+      "linkingNoteSlug": "zLhoRUyjKU665EY16u4XXJy",
+      "contextBlocks": [
+        "These are often declarative or imperative phrases making a strong claim. This puts pressure on me to adequately support the claim in the body. If I write a note but struggle to summarize it in a sharp title, that’s often a sign that my thinking is muddy or that this note is about several topics (contra [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]). In both cases, the solution is to break the ideas down and write about the bits I understand best first."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Remembrance Agent",
+      "linkingNoteSlug": "zPDNGzz9zuEhFgrvEUZ4XfE",
+      "contextBlocks": [
+        "The authors suggest that atomic documents ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) work better as suggestions because:"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Existing spaced repetition systems discourage evergreen notes",
+      "linkingNoteSlug": "zMXZQANJPzCDUFPrUAYAFrn",
+      "contextBlocks": [
+        "Though notes in a [[z2D1qPwddPktBjpNuwYFVva:::Spaced repetition memory system]] are atomic in the same way as [[z5E5QawiXCMbtNtupvxeoEX:::Evergreen notes]] ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]), they’re in many ways *too* atomized ([[zCjyEsQTBSY7MJf6KxXKXb9:::Traditional spaced repetition memory prompts are atomized]]). The form discourages incremental synthesis and distillation."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Evergreen notes can increase conversational bandwidth",
+      "linkingNoteSlug": "z4RDymitJVXdYzjNgDYWqQK",
+      "contextBlocks": [
+        "In some ways, evergreen notes are more useful in a conversational context than well-developed publications. [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], so they’re short and highly focused. They’re often short enough, in fact, to be read on the spot in the course of conversation. A conventional publication would take too long to read, so it becomes a follow-up reference. An evergreen note’s contents can evolve the conversation in realtime."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Collaborative knowledge management systems tend to decay",
+      "linkingNoteSlug": "zHcouiwcynak2Xu5wh8FbFj",
+      "contextBlocks": [
+        "It’s difficult to maintain atomicity ([[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]) because doing so requires regularly refactoring clusters of notes, which feels obtrusive in a team setting. Without atomicity, note boundaries rapidly fuzz."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "§Note-writing systems",
+      "linkingNoteSlug": "zEZi3ytBhZHHweRYNAosQ1g",
+      "contextBlocks": [
+        "[[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]]"
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Digital note-writing systems fixate on the presentation and manipulation of individual notes, mostly ignoring inter-note sense-making",
+      "linkingNoteSlug": "zsRuFxYgckGS81tr2eiBAP",
+      "contextBlocks": [
+        "If I read a note some time later, I have the unnerving sense that it’s part of some “whole” that I can’t see at all. Here, the practices described in [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]] work against me. If I was working with physical notes, I’d pull a bunch of notes onto my desk and arrange them. Shuffling the notes around would help me make sense of the structure. There isn’t really a digital equivalent."
+      ],
+      "hidden": true
+    },
+    {
+      "linkingNoteTitle": "Gingko",
+      "linkingNoteSlug": "zCG5nh9ZibpSGagZGGGqu9Y",
+      "contextBlocks": [
+        "The model relates to the practices suggested in [[z79rMNNuLrUj6R8q1CXSpDm:::Create speculative outlines while you write]], but with a stronger connection between the outline note and its constituents. This structure emphasizes ease through atomicity (see [[zNUaiGAXp21eorsER1Jm9yU:::Evergreen notes should be atomic]], [[zNqLdKMiTo9EHA9EWYGXs7b:::Evergreen notes permit smooth incremental progress in writing (“incremental writing”)]])."
+      ],
+      "hidden": true
+    }
+  ],
+  "linkedNoteSlugs": [
+    "zF8xCU4BwXwbmSyp7tmff9i",
+    "zDh1yhNFQNxDEre12B4zd8k"
+  ],
+  "ctimeMillis": 0,
+  "mtimeMillis": 0
+}
